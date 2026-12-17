@@ -89,6 +89,7 @@
     <button id="nav-wizard" class="actief">Wizard</button>
     <button id="nav-bronnen">Bronnen en relaties</button>
     <button id="nav-over">Over deze wizard</button>
+    <button id="nav-nieuw" title="Alle antwoorden en projectgegevens wissen en opnieuw beginnen">Nieuw</button>
   </nav>
 </header>
 
@@ -559,6 +560,12 @@
   dlg.addEventListener("cancel", (ev) => ev.preventDefault());   // alleen sluiten via OK
   $("start-ok").addEventListener("click", () => dlg.close ? dlg.close() : dlg.removeAttribute("open"));
   $("nav-over").addEventListener("click", openStart);
+  $("nav-nieuw").addEventListener("click", () => {
+    if (!confirm("Nieuwe inkoop beginnen? Alle projectgegevens, antwoorden en keuzes in deze browser worden gewist. Sla ze eerst op via 'Antwoorden opslaan' als u ze wilt bewaren.")) return;
+    try { localStorage.removeItem(OPSLAG); } catch (e) {}
+    T = normaliseer({});
+    toon("wizard"); window.scrollTo(0, 0);
+  });
 
   // bij afdrukken alle ingeklapte onderdelen openen
   let dichtVoorPrint = [];
