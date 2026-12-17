@@ -1,0 +1,20 @@
+id: D1.05
+titel: Auditrecht eigen aanvullend onderzoek
+domein: D1
+categorie: d1-eigen-organisatie
+eis: >-
+  Voer zelfstandig aanvullend onderzoek uit ter validatie van door de leverancier aangeleverd bewijsmateriaal
+  en borg het recht op externe audit contractueel.
+niveau: verplicht
+moscow: must
+activatie: always
+verificatie:
+  n1: Auditrecht opgenomen in contract.
+  n2: Aanvullend onderzoek aantoonbaar uitgevoerd; bevindingen gedocumenteerd.
+  n3: >-
+    Structurele aanvullende toetsing periodiek; auditresultaten vertaald naar contractmanagement.
+bronnen:
+- BIO2:5.20.04
+- ISO27002:5.22
+grondslag_v05: BIO2 5.20.04 | ISO 27002:2022 §5.22
+status: concept

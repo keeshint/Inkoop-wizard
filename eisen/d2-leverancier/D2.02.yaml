@@ -1,0 +1,27 @@
+id: D2.02
+titel: ISO 27001-certificaat (scope dekkend)
+domein: D2
+categorie: d2-leverancier
+eis: >-
+  De leverancier overlegt een geldig ISO 27001-certificaat, afgegeven door een RvA-geaccrediteerde certificerende
+  instelling. De scope dekt de volledige gecontracteerde dienst, inclusief relevante toeleveranciers.
+  Een certificaat dat alleen de hoofdvestiging of een deeldienst omvat is niet toereikend. Verlies of
+  neerwaartse bijstelling van de certificering wordt binnen 5 werkdagen gemeld.
+pve_tekst: >-
+  Opdrachtnemer overlegt bij contractsluiting een geldig ISO 27001:2022-certificaat. Scope omvat aantoonbaar
+  de geleverde dienst. Verloop certificaat wordt uiterlijk 30 dagen voor afloopdatum gemeld.
+niveau: verplicht
+moscow: must
+activatie: always
+van_toepassing:
+  borging_min: n2
+verificatie:
+  n1: N.v.t. bij N1.
+  n2: Certificaat aanwezig; scope gecontroleerd; geldigheid geverifieerd.
+  n3: Jaarlijkse review certificaat-scope; aanvullend auditrecht bedongen.
+bronnen:
+- Cbb:10-lid-2
+- BIO2:5.20.03
+- ISO27002:5.20
+grondslag_v05: Cbb art. 10 lid 2 | BIO2 5.20.03 | ISO 27002:2022 §5.20
+status: concept

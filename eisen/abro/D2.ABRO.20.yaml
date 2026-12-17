@@ -1,0 +1,25 @@
+id: D2.ABRO.20
+titel: ABRO — Privileged Access Management en functiescheiding
+domein: D2
+categorie: abro
+eis: >-
+  Beheerdersrechten worden beperkt tot Beheerdersaccounts, toegekend via een Privileged Access Management
+  (PAM)-systeem. Beheeractiviteiten worden uitsluitend uitgevoerd vanaf een Beheerdersaccount. Functiescheiding
+  is toegepast op basis van een risicoanalyse.
+pve_tekst: >-
+  Opdrachtnemer past functiescheiding toe op basis van risicoanalyse. Beheerdersrechten uitsluitend via
+  PAM-systeem. Beheerdersaccounts uitsluitend voor beheertaken. Beheerdersrechten minimaal driemaandelijks
+  geëvalueerd.
+niveau: verplicht
+moscow: must
+activatie: abro
+verificatie:
+  n1: PAM-systeem aanwezig; functiescheiding gedocumenteerd.
+  n2: Rechtenevaluatie aantoonbaar; PAM-configuratie gecontroleerd.
+  n3: Onafhankelijke IAM-audit.
+bronnen:
+- ABRO2026:4.3.4
+- ABRO2026:4.3.9
+- ABRO2026:4.3.11
+grondslag_v05: ABRO 2026 §4.3.4 | §4.3.9 | §4.3.11
+status: concept

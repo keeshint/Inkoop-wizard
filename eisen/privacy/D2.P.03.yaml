@@ -1,0 +1,25 @@
+id: D2.P.03
+titel: Privacy — Datalek-melding binnen 24 uur aan verwerkingsverantwoordelijke
+domein: D2
+categorie: privacy
+eis: >-
+  Bij (vermoeden van) datalek: melding aan verwerkingsverantwoordelijke binnen 24 uur met minimaal: aard
+  incident, betrokken gegevens, aantal betrokkenen, getroffen maatregelen, contactpersoon. Verwerkingsverantwoordelijke
+  beslist over melding AP (art. 33, 72u). Documentatie alle datalekken.
+pve_tekst: >-
+  Opdrachtnemer meldt (vermoeden van) datalek binnen 24 uur aan verwerkingsverantwoordelijke met: aard
+  incident, betrokken gegevens, aantal betrokkenen, maatregelen, contactpersoon. Alle datalekken worden
+  gedocumenteerd.
+niveau: verplicht
+moscow: must
+activatie: privacy
+verificatie:
+  n1: Meldprocedure contractueel; FG geïnformeerd.
+  n2: Meldprocedure gedocumenteerd; contactgegevens beschikbaar.
+  n3: Procedure getest; DPIA aanwezig voor hoog-risico verwerkingen.
+bronnen:
+- AVG:33-lid-1
+- AVG:33-lid-3
+- BIO2:5.24.07
+grondslag_v05: AVG art. 33.1 | AVG art. 33.3 | BIO2 5.24.07
+status: concept

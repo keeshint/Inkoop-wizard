@@ -1,0 +1,29 @@
+id: D3.S.10
+titel: DPIA-ondersteuning (informatie op verzoek)
+domein: D3
+categorie: d3-dienst
+eis: >-
+  De leverancier verstrekt op verzoek alle informatie die nodig is voor een DPIA door de opdrachtgever
+  (AVG art. 35): verwerkersovereenkomst, overzicht verwerkte datacategorieën, beveiligingsmaatregelen,
+  sub-verwerkers en datalocaties.
+pve_tekst: >-
+  Opdrachtnemer verstrekt op verzoek alle informatie voor een DPIA (AVG art. 35): VWO, overzicht datacategorieën,
+  beveiligingsmaatregelen, sub-verwerkers, datalocaties. Informatie beschikbaar binnen 2 weken na verzoek.
+niveau: normatief
+moscow: should
+activatie: privacy
+van_toepassing:
+  type:
+  - saas
+  - iaas
+  - managed
+  borging_min: n2
+verificatie:
+  n1: N.v.t.
+  n2: DPIA-informatiepakket beschikbaar; tijdig verstrekt.
+  n3: Gestandaardiseerde DPIA-bijlage als vaste bijlage bij contract.
+bronnen:
+- AVG:35
+- Cbb:11-lid-1
+grondslag_v05: AVG art. 35 | Cbb art. 11 lid 1
+status: concept

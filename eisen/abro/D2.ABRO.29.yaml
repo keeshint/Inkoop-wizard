@@ -1,0 +1,27 @@
+id: D2.ABRO.29
+titel: ABRO — SSDLC voor maatwerksoftware t.b.v. Bijzondere Opdracht
+domein: D2
+categorie: abro
+eis: >-
+  Het ontwikkelen van maatwerksoftware ten behoeve van een Bijzondere Opdracht verloopt via een gedocumenteerde
+  Secure Software Development Lifecycle (SSDLC). Broncode is toegankelijk alleen voor geautoriseerde medewerkers.
+pve_tekst: >-
+  Opdrachtnemer ontwikkelt maatwerksoftware voor de Bijzondere Opdracht conform een gedocumenteerde SSDLC.
+  Beveiliging getest aan acceptatiecriteria vóór productie. Broncode uitsluitend toegankelijk voor geautoriseerde
+  medewerkers. Externe codelibraries geregistreerd.
+niveau: verplicht
+moscow: must
+activatie: abro
+van_toepassing:
+  type:
+  - maatwerk
+verificatie:
+  n1: SSDLC-documentatie aanwezig.
+  n2: Testrapport beveiliging ontvangen; externe libraries geregistreerd.
+  n3: Onafhankelijke code-audit of penetratietest maatwerksoftware.
+bronnen:
+- ABRO2026:4.15.1
+- ABRO2026:4.15.17
+- ABRO2026:4.15.22
+grondslag_v05: ABRO 2026 §4.15.1 | §4.15.17 | §4.15.22
+status: concept

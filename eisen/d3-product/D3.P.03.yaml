@@ -1,0 +1,28 @@
+id: D3.P.03
+titel: MFA voor beheerders en eindgebruikers
+domein: D3
+categorie: d3-product
+eis: >-
+  Het product ondersteunt multi-factorauthenticatie (MFA) voor alle beheerders- en eindgebruikersaccounts.
+  MFA is afdwingbaar via centraal beleid. Ondersteunde methoden: TOTP (RFC 6238), FIDO2 of SAML/OIDC-federatie.
+pve_tekst: >-
+  Opdrachtnemer biedt MFA voor alle beheerders- en eindgebruikersaccounts. MFA is afdwingbaar via centraal
+  beleid. Ondersteunde methoden: TOTP (RFC 6238), FIDO2 of SAML/OIDC-federatie.
+niveau: normatief
+moscow: should
+activatie: always
+van_toepassing:
+  type:
+  - cots
+  - maatwerk
+  - ot
+  borging_min: n2
+verificatie:
+  n1: N.v.t.
+  n2: MFA-functionaliteit gedemonstreerd; productdocumentatie aanwezig.
+  n3: MFA verplicht voor alle accounts; naleving gemonitord.
+bronnen:
+- Cbb:11-lid-1
+- ISO27002:5.14
+grondslag_v05: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
+status: concept

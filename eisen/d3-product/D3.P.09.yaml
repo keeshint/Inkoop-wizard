@@ -1,0 +1,29 @@
+id: D3.P.09
+titel: Hardening-richtlijn / secure configuratiegids
+domein: D3
+categorie: d3-product
+eis: >-
+  De leverancier verstrekt een actuele secure configuratiegids (hardening guide) voor het product. De
+  gids beschrijft welke standaardinstellingen beveiligingsrisico veroorzaken en hoe deze te mitigeren.
+  De gids wordt bij iedere major release bijgewerkt.
+pve_tekst: >-
+  Opdrachtnemer verstrekt een actuele secure configuratiegids. Gids beschrijft risicovolle standaardinstellingen
+  en mitigaties. Bijgewerkt bij iedere major release.
+niveau: normatief
+moscow: should
+activatie: always
+van_toepassing:
+  type:
+  - cots
+  - maatwerk
+  - ot
+  borging_min: n2
+verificatie:
+  n1: N.v.t.
+  n2: Gids aanwezig en actueel; gecheckt bij oplevering.
+  n3: Gids geïmplementeerd; naleving geverifieerd via technische audit.
+bronnen:
+- Cbb:11-lid-1
+- ISO27002:5.14
+grondslag_v05: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
+status: concept

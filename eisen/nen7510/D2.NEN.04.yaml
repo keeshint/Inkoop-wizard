@@ -1,0 +1,25 @@
+id: D2.NEN.04
+titel: Rolgebaseerd toegangsbeheer patiëntgegevens
+domein: D2
+categorie: nen7510
+eis: >-
+  De leverancier demonstreert aantoonbaar rolgebaseerd toegangsbeheer op patiëntgegevens, waarbij iedere
+  toegangshandeling herleidbaar is tot een geïdentificeerde functionaris met een functiegebonden grondslag.
+  Toegangsreviews worden minimaal jaarlijks uitgevoerd en gedocumenteerd.
+pve_tekst: >-
+  Opdrachtnemer past aantoonbaar RBAC toe op patiëntgegevens. Elke toegangshandeling is herleidbaar tot
+  een geïdentificeerde functionaris. Toegangsreviews minimaal jaarlijks, gedocumenteerd.
+niveau: verplicht
+moscow: must
+activatie: nen7510
+verificatie:
+  n1: RBAC-documentatie aanwezig.
+  n2: RBAC aantoonbaar; toegangsreviews gedocumenteerd.
+  n3: Geautomatiseerde RBAC-rapportage; reviews kwartaals.
+bronnen:
+- AVG:5
+- Wkkgz:7
+- NEN7510-2:5.15
+- NEN7510-2:5.18
+grondslag_v05: AVG art. 5 | Wkkgz art. 7 | NEN 7510-2 §5.15 | NEN 7510-2 §5.18
+status: concept

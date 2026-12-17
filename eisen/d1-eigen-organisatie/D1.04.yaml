@@ -1,0 +1,22 @@
+id: D1.04
+titel: Onafhankelijke verificatie leverancier vereisen
+domein: D1
+categorie: d1-eigen-organisatie
+eis: >-
+  Eis contractueel dat de leverancier jaarlijks via een onafhankelijke derde aantoont te voldoen aan de
+  overeengekomen beveiligingseisen, met een scope die de gecontracteerde dienst inclusief toeleveringsketen
+  dekt.
+niveau: verplicht
+moscow: must
+activatie: always
+verificatie:
+  n1: Contractuele bepaling aanwezig; leverancier levert jaarlijks assurance-rapport aan.
+  n2: >-
+    Scope van het rapport dekkend voor gecontracteerde dienst; bevindingen beoordeeld en gedocumenteerd.
+  n3: >-
+    Eigen aanvullend onderzoek ter validatie; auditrecht contractueel geborgd en aantoonbaar uitgeoefend.
+bronnen:
+- BIO2:5.20.03
+- ISO27002:5.22
+grondslag_v05: BIO2 5.20.03 OVM | ISO 27002:2022 §5.22
+status: concept

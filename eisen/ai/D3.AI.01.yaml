@@ -1,0 +1,22 @@
+id: D3.AI.01
+titel: Uitlegbaarheid van de output en beslislogica
+domein: D3
+categorie: ai
+eis: >-
+  Het systeem biedt een voor de gebruiker en de betrokkene begrijpelijke toelichting op de totstandkoming
+  van de output, inclusief de belangrijkste gebruikte factoren.
+pve_tekst: >-
+  Het systeem levert een begrijpelijke toelichting op de totstandkoming van de output, inclusief de belangrijkste
+  gebruikte factoren.
+niveau: normatief
+moscow: should
+activatie: ai
+verificatie:
+  n1: Toelichtingsfunctie aanwezig.
+  n2: Toelichting getoetst op begrijpelijkheid.
+  n3: Toelichting geverifieerd door onafhankelijke derde.
+bronnen:
+- AIAct:13
+- Awb:3-46
+grondslag_v05: AI Act art. 13 | Awb art. 3:46 (motiveringsbeginsel)
+status: concept

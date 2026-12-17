@@ -1,0 +1,9 @@
+# Bronnen uit NCS 7510. Id = KADER:vindplaats; eisen verwijzen hiernaar.
+kader:
+  code: NCS7510
+  naam: NCS 7510
+  soort: norm
+  publicatie: NEN
+items:
+- id: NCS7510:algemeen
+  vindplaats: algemeen

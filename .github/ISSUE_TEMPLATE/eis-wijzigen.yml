@@ -11,7 +11,7 @@ body:
     id: eis-id
     attributes:
       label: Code van de eis
-      placeholder: PRIV-D2-001
+      placeholder: D2.07
     validations:
       required: true
   - type: dropdown
@@ -21,7 +21,7 @@ body:
       options:
         - Tekst verduidelijken
         - Bron corrigeren of aanvullen
-        - Toepasbaarheid aanpassen (risiconiveau, soort dienst)
+        - Toepasbaarheid aanpassen (activatie, soort dienst, borgingsniveau)
         - Eis laten vervallen
         - Anders
     validations:

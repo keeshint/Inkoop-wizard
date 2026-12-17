@@ -1,0 +1,30 @@
+id: D3.S.01
+titel: Beschikbaarheid SLA met financiële consequenties
+domein: D3
+categorie: d3-dienst
+eis: >-
+  Het SLA bevat meetbare beschikbaarheidsgaranties met financiële consequenties bij niet-nakoming: N1
+  ≥99,0%, N2 ≥99,5%, N3 ≥99,9% (gemeten per kalendermaand, exclusief gepland onderhoud met kennisgeving
+  ≥5 werkdagen vooraf). RTO en RPO zijn per dienstklasse contractueel vastgesteld.
+pve_tekst: >-
+  SLA bevat meetbare beschikbaarheidsgaranties met financiële consequenties: N1 ≥99,0%, N2 ≥99,5%, N3
+  ≥99,9% per kalendermaand. RTO en RPO per dienstklasse contractueel vastgesteld.
+niveau: normatief
+moscow: must
+activatie: always
+van_toepassing:
+  type:
+  - saas
+  - iaas
+  - managed
+  borging_min: n2
+verificatie:
+  n1: N.v.t.
+  n2: SLA aanwezig; beschikbaarheidspercentage en boetebepaling gecontroleerd.
+  n3: SLA jaarlijks geëvalueerd; uptime-rapportage beschikbaar.
+bronnen:
+- Cbb:11-lid-1
+- UV2024-2690:Bijlage-5.1.4
+- ISO27002:5.14
+grondslag_v05: Cbb art. 11 lid 1 | UV 2024/2690 Bijlage 5.1.4 | ISO 27002:2022 §5.14
+status: concept

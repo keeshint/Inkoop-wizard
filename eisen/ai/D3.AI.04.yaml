@@ -1,0 +1,22 @@
+id: D3.AI.04
+titel: Registratie in het algoritmeregister
+domein: D3
+categorie: ai
+eis: >-
+  Het systeem wordt, voor zover van toepassing, opgenomen in het algoritmeregister van de overheidsorganisatie
+  met een actuele beschrijving van doel, werking en risicoclassificatie.
+pve_tekst: >-
+  Opdrachtgever neemt het systeem op in het algoritmeregister met een actuele beschrijving van doel, werking
+  en risicoclassificatie; opdrachtnemer levert de benodigde informatie aan.
+niveau: aanbevolen
+moscow: must
+activatie: ai_besluit_overheid
+verificatie:
+  n1: Registratie voorbereid.
+  n2: Registratie gepubliceerd en actueel.
+  n3: Registratie periodiek herzien bij wijziging van het systeem.
+bronnen:
+- Algoritmeregister:algemeen
+- AIAct:71
+grondslag_v05: Rijksbreed algoritmeregister | AI Act art. 71
+status: concept

@@ -1,0 +1,30 @@
+id: D3.P.11
+titel: Pentest door opdrachtgever aangewezen derde (N3)
+domein: D3
+categorie: d3-product
+eis: >-
+  Op verzoek van de opdrachtgever laat de leverancier een penetratietest uitvoeren door een door de opdrachtgever
+  aangewezen onafhankelijke testpartij. De leverancier verleent toegang tot de relevante testomgeving.
+  Kosten en scope worden vooraf schriftelijk overeengekomen.
+pve_tekst: >-
+  Opdrachtnemer verleent op verzoek medewerking aan een penetratietest door een door opdrachtgever aangewezen
+  gekwalificeerde testpartij (OSCP, CREST of gelijkwaardig). Kosten en scope vooraf schriftelijk overeengekomen.
+niveau: normatief
+moscow: must
+activatie: always
+van_toepassing:
+  type:
+  - cots
+  - maatwerk
+  - ot
+  borging_min: n3
+verificatie:
+  n1: N.v.t.
+  n2: N.v.t.
+  n3: Pentest-rapport ontvangen; critical/highs getraceerd; oplossingsstatus geverifieerd.
+bronnen:
+- Cbb:11-lid-1
+- BIO2:8.08.04
+- ISO27002:5.14
+grondslag_v05: Cbb art. 11 lid 1 | BIO2 OVM §8.8.04 | ISO 27002:2022 §5.14
+status: concept

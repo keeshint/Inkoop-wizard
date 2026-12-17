@@ -1,0 +1,29 @@
+id: D2.P.11
+titel: Privacy — Jaarlijkse externe audit + pentest (bijzondere persoonsgegevens)
+domein: D2
+categorie: privacy
+eis: >-
+  Jaarlijks onafhankelijke beoordeling informatiebeveiliging (ISO 27001/BIO2). Bevindingen binnen 4 weken
+  gerapporteerd aan verwerkingsverantwoordelijke inclusief herstelplan. Jaarlijkse externe penetratietest
+  door gecertificeerde pentester (OSCP, CREST of gelijkwaardig); scope: applicatie + infrastructuur +
+  persoonsgegevensverwerking.
+pve_tekst: >-
+  Opdrachtnemer voert jaarlijks een externe audit uit (ISO 27001/BIO2) en een externe penetratietest door
+  gecertificeerde pentester (OSCP, CREST of gelijkwaardig). Resultaten binnen 4 weken gerapporteerd aan
+  VVA. Critical findings: herstelbevestiging binnen 2 weken.
+niveau: normatief
+moscow: should
+activatie: privacy
+van_toepassing:
+  borging_min: n2
+verificatie:
+  n1: N.v.t.
+  n2: Audit- en pentest-rapport beschikbaar; scope gecontroleerd.
+  n3: Critical findings getraceerd; oplossingsstatus geverifieerd.
+bronnen:
+- AVG:28-lid-3-sub-h
+- AVG:32-lid-1-sub-d
+- BIO2:5.35.02
+- BIO2:8.08.04
+grondslag_v05: AVG art. 28.3.h | AVG art. 32.1.d | BIO2 5.35.02 | BIO2 8.08.04
+status: concept

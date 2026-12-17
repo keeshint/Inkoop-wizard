@@ -1,0 +1,22 @@
+id: D3.AI.02
+titel: Menselijke tussenkomst vóór een definitief besluit
+domein: D3
+categorie: ai
+eis: >-
+  Een bevoegde medewerker kan de output van het systeem beoordelen en corrigeren voordat deze leidt tot
+  een besluit met rechtsgevolg voor de betrokkene.
+pve_tekst: >-
+  Het systeem voorziet in een controlepunt waarop een bevoegde medewerker de output beoordeelt en kan
+  corrigeren voordat een besluit met rechtsgevolg ontstaat.
+niveau: verplicht
+moscow: must
+activatie: ai_besluit
+verificatie:
+  n1: Controlepunt ingericht.
+  n2: Controlepunt aantoonbaar gebruikt; overrides gelogd.
+  n3: Effectiviteit van menselijke tussenkomst periodiek geëvalueerd.
+bronnen:
+- AIAct:14
+- AVG:22
+grondslag_v05: AI Act art. 14 | AVG art. 22
+status: concept

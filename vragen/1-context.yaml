@@ -1,0 +1,138 @@
+stap: 1
+titel: Organisatiecontext
+toelichting: Deze vragen bepalen de wettelijke context en activeren de eisenpakketten.
+vragen:
+- sleutel: bio2
+  code: A
+  vraag: Is uw organisatie een overheidsorganisatie die verplicht is aan BIO2?
+  opties:
+  - waarde: ja
+    label: Ja
+  - waarde: nee
+    label: Nee
+- sleutel: cbw
+  code: B
+  vraag: Valt uw organisatie onder de Cyberbeveiligingswet (Cbw)?
+  toelichting: 'Essentieel of Belangrijk: motor Cbw + BIO2 + Cbb + UV 2024/2690 is van toepassing.'
+  opties:
+  - waarde: ess
+    label: Essentiële entiteit
+  - waarde: bel
+    label: Belangrijke entiteit
+  - waarde: nee
+    label: Nee
+  - waarde: onbekend
+    label: Onbekend
+- sleutel: privacy
+  code: C
+  vraag: Worden persoonsgegevens verwerkt (AVG art. 28)?
+  toelichting: 'Let op: BSN valt onder UAVG art. 46, niet onder AVG art. 9 (bijzonder persoonsgegevens).'
+  opties:
+  - waarde: nee
+    label: Nee
+  - waarde: basis
+    label: Gewone persoonsgegevens
+  - waarde: bijzonder
+    label: Bijzondere persoonsgegevens
+- sleutel: nen7510
+  code: D
+  vraag: Betreft het zorggegevens waarop NEN 7510 van toepassing is?
+  opties:
+  - waarde: ja
+    label: Ja
+  - waarde: nee
+    label: Nee
+- sleutel: abro
+  code: E
+  vraag: Betreft het een Rijksoverheidsopdracht met Te Beschermen Belang (ABRO 2026)?
+  toelichting: >-
+    Kies "Ja" als de ABRO verplicht van toepassing is. Kies "Nee, maar ABRO wel toepassen" als u de ABRO
+    vrijwillig wilt gebruiken als kwaliteitsborging. Bij beide opties wordt stap 2 (TBB-classificatie)
+    geactiveerd.
+  opties:
+  - waarde: ja
+    label: Ja
+  - waarde: nee-ja
+    label: Nee, maar ABRO wel toepassen
+  - waarde: nee-nee
+    label: Nee, ABRO niet toepassen
+- sleutel: type
+  code: F
+  vraag: Type in te kopen product of dienst?
+  opties:
+  - waarde: cots
+    label: COTS
+  - waarde: maatwerk
+    label: Maatwerk
+  - waarde: saas
+    label: SaaS
+  - waarde: iaas
+    label: IaaS
+  - waarde: managed
+    label: Managed service
+  - waarde: ot
+    label: OT-systeem
+- sleutel: ot_object
+  code: G
+  vraag: OT-objecttype (alleen bij GIBIT 2025 / gemeente)?
+  toelichting: >-
+    Gemeente met GIBIT 2025 en OT-systeem: kies het objecttype. Normenset per objecttype volgt in een
+    latere versie.
+  tonen_als:
+    alle:
+    - vraag: type
+      in:
+      - ot
+    - vraag: inkoopvw
+      in:
+      - gibit
+  opties:
+  - waarde: scada
+    label: SCADA/DCS
+  - waarde: plc
+    label: PLC/RTU
+  - waarde: hmi
+    label: HMI/SCADA-interface
+  - waarde: netwerk
+    label: OT-netwerk/gateway
+  - waarde: overig
+    label: Overig OT-object
+- sleutel: inkoopvw
+  code: H
+  vraag: Welke inkoopvoorwaarden hanteert uw organisatie?
+  toelichting: >-
+    AIP 2022 = Algemene Inkoopvoorwaarden Provincies 2022, vastgesteld door alle 12 provincies (juni 2022).
+  opties:
+  - waarde: gibit
+    label: GIBIT 2025 (gemeenten)
+  - waarde: arbit
+    label: ARBIT (Rijk ICT)
+  - waarde: arvodi
+    label: ARVODI (Rijk diensten)
+  - waarde: aip2022
+    label: AIP 2022 (provincies)
+  - waarde: awvodi
+    label: AWVODI (waterschappen)
+  - waarde: awiv
+    label: AWIV (waterschappen lever.)
+  - waarde: anders
+    label: Anders
+  - waarde: onbekend
+    label: Onbekend
+- sleutel: ai
+  code: I
+  vraag: Bevat het product of de dienst een algoritme of AI-systeem?
+  toelichting: >-
+    Ondersteunend: het systeem adviseert, een mens beslist. (Mede)besluitvormend: het systeem neemt zelf
+    een besluit of levert een advies dat in de praktijk bepalend is. Bij "ja" wordt het AI-eisencluster
+    geactiveerd (EU AI Act); bij (mede)besluitvormend gelden de zwaarste eisen (menselijke tussenkomst,
+    hoogrisico-conformiteit).
+  opties:
+  - waarde: nee
+    label: Nee
+  - waarde: ja-ondersteunend
+    label: Ja, ondersteunend (mens beslist)
+  - waarde: ja-besluitvormend
+    label: Ja, (mede)besluitvormend
+  - waarde: onbekend
+    label: Onbekend

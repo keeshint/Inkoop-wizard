@@ -1,0 +1,28 @@
+id: D3.SN.03
+titel: Pseudonimisering en anonimisering zorggegevens
+domein: D3
+categorie: nen7510
+eis: >-
+  De dienst ondersteunt configureerbare pseudonimisering en anonimisering van gezondheidsgegevens (AVG
+  art. 25). De effectiviteit is aantoonbaar getest en gedocumenteerd.
+pve_tekst: >-
+  Opdrachtnemer ondersteunt configureerbare pseudonimisering en anonimisering van gezondheidsgegevens.
+  Effectiviteit aantoonbaar getest en gedocumenteerd.
+niveau: normatief
+moscow: should
+activatie: nen7510
+van_toepassing:
+  type:
+  - saas
+  - iaas
+  - managed
+verificatie:
+  n1: Functionaliteit gedocumenteerd.
+  n2: Test-resultaten beschikbaar; pseudonimisering geconfigureerd.
+  n3: Anonimiseringstest door onafhankelijke derde.
+bronnen:
+- AVG:25
+- Wkkgz:7
+- NEN7510-2:5.34
+grondslag_v05: AVG art. 25 | Wkkgz art. 7 | NEN 7510-2 §5.34
+status: concept

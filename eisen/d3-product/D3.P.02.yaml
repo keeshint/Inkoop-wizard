@@ -1,0 +1,29 @@
+id: D3.P.02
+titel: Logging en audittrail (SIEM-integreerbaar)
+domein: D3
+categorie: d3-product
+eis: >-
+  Het product beschikt over beveiligingsevenementenlogging, exporteerbaar in een gestandaardiseerd formaat
+  (Syslog, CEF of JSON) en integreerbaar met een externe SIEM. Logretentie is minimaal 12 maanden. Logs
+  zijn beschikbaar binnen 24 uur na verzoek.
+pve_tekst: >-
+  Opdrachtnemer levert beveiligingslogging in gestandaardiseerd formaat (Syslog, CEF of JSON). Logretentie
+  minimaal 12 maanden. SIEM-integratie mogelijk via API of protocol.
+niveau: normatief
+moscow: should
+activatie: always
+van_toepassing:
+  type:
+  - cots
+  - maatwerk
+  - ot
+  borging_min: n2
+verificatie:
+  n1: N.v.t.
+  n2: Logfunctionaliteit gedemonstreerd; formaat gecontroleerd; retentie aantoonbaar.
+  n3: SIEM-koppeling operationeel; geautomatiseerde alerting.
+bronnen:
+- Cbb:11-lid-1
+- ISO27002:5.14
+grondslag_v05: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
+status: concept

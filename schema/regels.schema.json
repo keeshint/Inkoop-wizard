@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Activatieregels",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["afgeleid", "regels"],
+  "properties": {
+    "afgeleid": { "type": "object", "additionalProperties": {
+      "type": "object", "required": ["waarden"], "properties": { "label": {"type": "string"}, "waarden": { "type": "array", "items": { "type": "string" } }, "berekend_in": {"type": "string"} } } },
+    "regels": { "type": "array", "items": { "type": "object", "additionalProperties": false, "required": ["id", "voorwaarde"],
+      "properties": { "id": { "type": "string", "pattern": "^[a-z0-9_]+$" }, "omschrijving": { "type": "string" }, "voorwaarde": { "type": "object" } } } }
+  }
+}

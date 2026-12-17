@@ -1,8 +1,11 @@
-"""Controleert alle eisen en vragen tegen het schema en bouwt de data voor de wizard.
+"""Controleert de hele datastructuur en bouwt de data voor de wizard.
 
 Gebruik:  python scripts/build.py
-Uitvoer:  docs/data/eisen.json, docs/data/vragen.json en docs/data/data.js
-Stopt met foutcode 1 bij een schemafout, een dubbel id of een id dat niet past bij bestandsnaam of domein.
+Uitvoer:  docs/data/model.json en docs/data/data.js
+Controleert per bestand het schema en daarna de verwijzingen tussen de tabellen:
+  eis -> categorie, eis -> activatieregel, eis -> bronnen,
+  regel/tonen_als -> vraag en geldige antwoordwaarden, bron -> gekoppelde bronnen.
+Stopt met foutcode 1 bij een fout. Waarschuwingen (bijv. ongebruikte bronnen) stoppen de build niet.
 """
 import json
 import sys
@@ -14,65 +17,172 @@ from jsonschema import Draft202012Validator
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "docs" / "data"
+fouten, waarschuwingen = [], []
 
 
-def laad_schema(naam):
+def schema(naam):
     return Draft202012Validator(json.loads((ROOT / "schema" / naam).read_text(encoding="utf-8")))
 
 
-def main():
-    fouten = []
-    eis_validator = laad_schema("eis.schema.json")
-    vragen_validator = laad_schema("vragen.schema.json")
+def laad(pad, validator):
+    rel = pad.relative_to(ROOT)
+    try:
+        data = yaml.safe_load(pad.read_text(encoding="utf-8"))
+    except yaml.YAMLError as e:
+        fouten.append(f"{rel}: geen geldige YAML ({e})")
+        return None
+    for f in validator.iter_errors(data):
+        plek = "/".join(str(p) for p in f.path) or "(bestand)"
+        fouten.append(f"{rel}: {plek}: {f.message}")
+    return data
 
+
+def main():
+    # --- categorieën
+    cats = yaml.safe_load((ROOT / "model/categorieen.yaml").read_text(encoding="utf-8"))["categorieen"]
+    cat_ids = {c["id"] for c in cats}
+
+    # --- regels
+    regels = laad(ROOT / "regels/activatie.yaml", schema("regels.schema.json")) or {"afgeleid": {}, "regels": []}
+    regel_ids = [r["id"] for r in regels["regels"]]
+    for r in set(regel_ids):
+        if regel_ids.count(r) > 1:
+            fouten.append(f"regels/activatie.yaml: regel {r} komt dubbel voor")
+
+    # --- vragen per stap
+    stappen, sleutels = [], {}
+    for pad in sorted((ROOT / "vragen").glob("*.yaml")):
+        st = laad(pad, schema("vragen.schema.json"))
+        if not st:
+            continue
+        st["_bestand"] = pad.name
+        stappen.append(st)
+        for q in st["vragen"]:
+            if q["sleutel"] in sleutels:
+                fouten.append(f"vragen/{pad.name}: sleutel {q['sleutel']} bestaat al")
+            sleutels[q["sleutel"]] = [o["waarde"] for o in q["opties"]]
+        for a in st.get("assen", []):
+            for s in a["vragen"]:
+                if s not in [q["sleutel"] for q in st["vragen"]]:
+                    fouten.append(f"vragen/{pad.name}: as '{a['titel']}' verwijst naar onbekende vraag {s}")
+    for naam, af in regels["afgeleid"].items():
+        sleutels[naam] = af["waarden"]
+    stappen.sort(key=lambda s: s["stap"])
+
+    def check_voorwaarde(vw, waar):
+        if not isinstance(vw, dict) or len(vw) == 0:
+            fouten.append(f"{waar}: lege of ongeldige voorwaarde")
+            return
+        if "altijd" in vw:
+            return
+        if "alle" in vw or "een_van" in vw:
+            for sub in vw.get("alle", []) + vw.get("een_van", []):
+                check_voorwaarde(sub, waar)
+            return
+        if "vraag" in vw and "in" in vw:
+            if vw["vraag"] not in sleutels:
+                fouten.append(f"{waar}: onbekende vraag '{vw['vraag']}'")
+                return
+            for w in vw["in"]:
+                if w not in sleutels[vw["vraag"]]:
+                    fouten.append(f"{waar}: '{w}' is geen geldig antwoord op '{vw['vraag']}'")
+            return
+        fouten.append(f"{waar}: voorwaarde niet herkend: {vw}")
+
+    for r in regels["regels"]:
+        check_voorwaarde(r["voorwaarde"], f"regels/activatie.yaml: regel {r['id']}")
+    for st in stappen:
+        if "tonen_als" in st:
+            check_voorwaarde(st["tonen_als"], f"vragen/{st['_bestand']}")
+        for q in st["vragen"]:
+            if "tonen_als" in q:
+                check_voorwaarde(q["tonen_als"], f"vragen/{st['_bestand']}: {q['sleutel']}")
+
+    # --- bronnen
+    bronnen, kaders = {}, {}
+    for pad in sorted((ROOT / "bronnen").glob("*.yaml")):
+        b = laad(pad, schema("bronnen.schema.json"))
+        if not b:
+            continue
+        code = b["kader"]["code"]
+        if code != pad.stem:
+            fouten.append(f"bronnen/{pad.name}: kadercode {code} komt niet overeen met bestandsnaam")
+        kaders[code] = b["kader"]
+        for it in b["items"]:
+            if not it["id"].startswith(code + ":"):
+                fouten.append(f"bronnen/{pad.name}: {it['id']} hoort niet bij kader {code}")
+            if it["id"] in bronnen:
+                fouten.append(f"bronnen/{pad.name}: {it['id']} komt dubbel voor")
+            bronnen[it["id"]] = {**it, "kader": code}
+    for bid, b in bronnen.items():
+        for k in b.get("koppelingen", []):
+            if k not in bronnen:
+                fouten.append(f"bronnen/{b['kader']}.yaml: {bid} koppelt naar onbekende bron {k}")
+
+    # --- eisen
     eisen, ids = [], set()
+    ev = schema("eis.schema.json")
     for pad in sorted((ROOT / "eisen").rglob("*.yaml")):
         rel = pad.relative_to(ROOT)
-        try:
-            eis = yaml.safe_load(pad.read_text(encoding="utf-8"))
-        except yaml.YAMLError as e:
-            fouten.append(f"{rel}: geen geldige YAML ({e})")
+        e = laad(pad, ev)
+        if not isinstance(e, dict):
             continue
-        for fout in eis_validator.iter_errors(eis):
-            plek = "/".join(str(p) for p in fout.path) or "(hele eis)"
-            melding = fout.message
-            if fout.validator == "not":
-                melding = "een D1-eis (eigen organisatie) heeft geen vraag aan de leverancier"
-            fouten.append(f"{rel}: {plek}: {melding}")
-        eid = eis.get("id") if isinstance(eis, dict) else None
-        if eid:
-            if eid != pad.stem:
-                fouten.append(f"{rel}: id {eid} komt niet overeen met bestandsnaam")
-            if eid in ids:
-                fouten.append(f"{rel}: id {eid} komt dubbel voor")
-            if eis.get("domein") and f"-{eis['domein']}-" not in eid:
-                fouten.append(f"{rel}: id {eid} past niet bij domein {eis['domein']}")
-            ids.add(eid)
-        eisen.append(eis)
+        eid = e.get("id")
+        if eid != pad.stem:
+            fouten.append(f"{rel}: id {eid} komt niet overeen met bestandsnaam")
+        if eid in ids:
+            fouten.append(f"{rel}: id {eid} komt dubbel voor")
+        ids.add(eid)
+        if e.get("categorie") not in cat_ids:
+            fouten.append(f"{rel}: onbekende categorie {e.get('categorie')}")
+        elif pad.parent.name != e["categorie"]:
+            fouten.append(f"{rel}: staat in map {pad.parent.name} maar heeft categorie {e['categorie']}")
+        if e.get("activatie") not in regel_ids:
+            fouten.append(f"{rel}: onbekende activatieregel {e.get('activatie')}")
+        for b in e.get("bronnen", []):
+            if b not in bronnen:
+                fouten.append(f"{rel}: onbekende bron {b}")
+        eisen.append(e)
 
-    vragen = {}
-    for pad in sorted((ROOT / "vragen").glob("*.yaml")):
-        data = yaml.safe_load(pad.read_text(encoding="utf-8"))
-        for fout in vragen_validator.iter_errors(data):
-            fouten.append(f"{pad.relative_to(ROOT)}: {fout.message}")
-        vragen.setdefault("vragen", []).extend(data.get("vragen", []))
+    gebruikt = {b for e in eisen for b in e.get("bronnen", [])}
+    for bid in bronnen:
+        if bid not in gebruikt and not any(bid in bronnen[x].get("koppelingen", []) for x in bronnen):
+            waarschuwingen.append(f"bron {bid} wordt door geen enkele eis gebruikt")
 
+    for w in waarschuwingen:
+        print("  let op:", w)
     if fouten:
         print(f"{len(fouten)} fout(en) gevonden:")
         for f in fouten:
             print("  -", f)
         sys.exit(1)
 
-    meta = {"gebouwd": date.today().isoformat(), "aantal_eisen": len(eisen)}
+    # --- omgekeerde index: welke eisen hangen aan welke bron
+    per_bron = {}
+    for e in eisen:
+        for b in e["bronnen"]:
+            per_bron.setdefault(b, []).append(e["id"])
+
+    for st in stappen:
+        st.pop("_bestand", None)
+    volgorde = ["BIO2", "ISO27002", "Cbw", "Cbb", "UV2024-2690", "AVG", "CRA", "AIAct", "NEN7510-1", "NEN7510-2", "NCS7510",
+                "Wkkgz", "Begz", "ABRO2026", "Wvo", "CADA", "Awb", "Grondwet", "Algoritmeregister", "Besluit"]
+    kaders = dict(sorted(kaders.items(), key=lambda kv: volgorde.index(kv[0]) if kv[0] in volgorde else 99))
+    model = {
+        "meta": {"gebouwd": date.today().isoformat(), "aantal_eisen": len(eisen), "aantal_bronnen": len(bronnen)},
+        "categorieen": cats,
+        "regels": regels,
+        "stappen": stappen,
+        "kaders": kaders,
+        "bronnen": bronnen,
+        "eisen": eisen,
+        "eisen_per_bron": per_bron,
+    }
     OUT.mkdir(parents=True, exist_ok=True)
-    (OUT / "eisen.json").write_text(json.dumps({"meta": meta, "eisen": eisen}, ensure_ascii=False, indent=2), encoding="utf-8")
-    (OUT / "vragen.json").write_text(json.dumps(vragen, ensure_ascii=False, indent=2), encoding="utf-8")
-    # data.js laat de wizard ook werken als index.html direct van schijf wordt geopend
-    (OUT / "data.js").write_text(
-        "window.WIZARD_DATA = " + json.dumps({"meta": meta, "eisen": eisen, **vragen}, ensure_ascii=False) + ";\n",
-        encoding="utf-8",
-    )
-    print(f"OK: {len(eisen)} eisen en {len(vragen.get('vragen', []))} vragen gecontroleerd en gebouwd.")
+    (OUT / "model.json").write_text(json.dumps(model, ensure_ascii=False, indent=1), encoding="utf-8")
+    (OUT / "data.js").write_text("window.WIZARD_DATA = " + json.dumps(model, ensure_ascii=False) + ";\n", encoding="utf-8")
+    print(f"OK: {len(eisen)} eisen, {len(bronnen)} bronnen in {len(kaders)} kaders, "
+          f"{len(regels['regels'])} regels en {sum(len(s['vragen']) for s in stappen)} vragen in {len(stappen)} stappen.")
 
 
 if __name__ == "__main__":

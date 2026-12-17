@@ -1,0 +1,137 @@
+stap: 3
+titel: PLC-classificatie (borgingsniveau)
+toelichting: >-
+  Drie assen (IBD PLC-model), negen vragen. De score van een as is de hoogste score van de drie vragen.
+  Opgeteld (laag 0, midden 1, hoog 2): 0 tot 1 geeft N1, 2 tot 3 geeft N2, 4 tot 6 geeft N3.
+berekening:
+  soort: plc
+  uitkomst: borgingsniveau
+  scores:
+    laag: 0
+    midden: 1
+    hoog: 2
+  grenzen:
+    n1: 1
+    n2: 3
+niveaus:
+- waarde: n1
+  label: 'N1: basisborging'
+  toelichting: Wettelijke vloer volstaat. Geen aanvullende certificeringseisen.
+- waarde: n2
+  label: 'N2: verhoogde borging'
+  toelichting: ISO 27001, auditrecht, exitplan, penetratietest.
+- waarde: n3
+  label: 'N3: maximale borging'
+  toelichting: ISAE 3402/SOC 2 Type II, escrow, RTO 4 uur, MFA verplicht.
+assen:
+- titel: Dienstkritiek
+  toelichting: 'Impact bij uitval of compromittering van de dienst · ICO 1.5-domein: continuïteit en weerbaarheid'
+  vragen:
+  - q3a
+  - q3b
+  - q3c
+- titel: Ketenpositie
+  toelichting: 'Centraliteit van de leverancier in de informatieketen · ICO 1.5-domein: leveranciers-
+    en ketenrisico'
+  vragen:
+  - q3d
+  - q3e
+  - q3f
+- titel: Digitale autonomie
+  toelichting: 'Mate van regie bij wegvallen of vertrek van de leverancier · ICO 1.5-domein: digitale
+    autonomie en veranderbaarheid'
+  vragen:
+  - q3g
+  - q3h
+  - q3i
+vragen:
+- sleutel: q3a
+  code: 3a
+  vraag: Overheidstaak die deze dienst ondersteunt?
+  opties:
+  - waarde: laag
+    label: Administratief / intern
+  - waarde: midden
+    label: Publieke dienstverlening regulier
+  - waarde: hoog
+    label: Kritieke/essentiële overheidstaak
+- sleutel: q3b
+  code: 3b
+  vraag: Effect op burgers of bedrijven bij uitval >4 uur?
+  opties:
+  - waarde: laag
+    label: Geen/verwaarloosbaar
+  - waarde: midden
+    label: Aanzienlijk maar herstelbaar
+  - waarde: hoog
+    label: Kritiek / maatschappelijk risico
+- sleutel: q3c
+  code: 3c
+  vraag: Alternatief werkproces bij uitval?
+  opties:
+  - waarde: laag
+    label: Volledig handmatig alternatief
+  - waarde: midden
+    label: Beperkt handmatig alternatief
+  - waarde: hoog
+    label: Geen alternatief beschikbaar
+- sleutel: q3d
+  code: 3d
+  vraag: Toegang van de leverancier tot systemen/data?
+  opties:
+  - waarde: laag
+    label: Geen directe toegang
+  - waarde: midden
+    label: Beperkte/gecontroleerde toegang
+  - waarde: hoog
+    label: Volledige beheertoegang
+- sleutel: q3e
+  code: 3e
+  vraag: Afhankelijkheid van andere diensten van deze leverancier?
+  opties:
+  - waarde: laag
+    label: Geen andere afhankelijke diensten
+  - waarde: midden
+    label: 1–2 afhankelijke diensten
+  - waarde: hoog
+    label: Meerdere/centrale afhankelijke diensten
+- sleutel: q3f
+  code: 3f
+  vraag: Subverwerkers of cloud van derden gebruikt door leverancier?
+  opties:
+  - waarde: laag
+    label: Nee / alles in eigen beheer
+  - waarde: midden
+    label: Ja, uitsluitend binnen EU
+  - waarde: hoog
+    label: Ja, (deels) buiten EU
+- sleutel: q3g
+  code: 3g
+  vraag: Data exporteerbaar in open/standaard formaat?
+  opties:
+  - waarde: laag
+    label: Ja, volledig en gedocumenteerd
+  - waarde: midden
+    label: Gedeeltelijk / met beperkingen
+  - waarde: hoog
+    label: Nee / vendor-specifiek formaat
+- sleutel: q3h
+  code: 3h
+  vraag: Dienst vervangbaar door alternatief binnen 6 maanden?
+  opties:
+  - waarde: laag
+    label: Ja, meerdere alternatieven beschikbaar
+  - waarde: midden
+    label: Ja, maar met aanzienlijke inspanning
+  - waarde: hoog
+    label: Nee / geen reëel alternatief
+- sleutel: q3i
+  code: 3i
+  vraag: Mate van vendor lock-in?
+  opties:
+  - waarde: laag
+    label: Nauwelijks — open standaarden, lage overstapkosten
+  - waarde: midden
+    label: Enigszins — enige propriëtaire afhankelijkheid
+  - waarde: hoog
+    label: Zwaar / totaal — hoge overstapkosten of uniek product

@@ -1,0 +1,29 @@
+id: D2.12
+titel: Veilige ontwikkelingspraktijken (maatwerk)
+domein: D2
+categorie: d2-leverancier
+eis: >-
+  De leverancier werkt aantoonbaar conform een Secure Software Development Lifecycle (S-SDLC). Dit omvat
+  minimaal: threat modeling bij aanvang van elk project, code review met vier-ogenprincipe inclusief securityfocus,
+  en beheer van derde-partijafhankelijkheden inclusief vulnerability scanning.
+pve_tekst: >-
+  Opdrachtnemer werkt aantoonbaar conform een S-SDLC: threat modeling, vier-ogen code review met securityfocus,
+  dependency management inclusief vulnerability scanning. Resultaten van beveiligingstests beschikbaar
+  op verzoek.
+niveau: normatief
+moscow: must
+activatie: always
+van_toepassing:
+  type:
+  - maatwerk
+  borging_min: n1
+verificatie:
+  n1: S-SDLC-beschrijving beschikbaar.
+  n2: Threat models, code review-documentatie en scan-resultaten beschikbaar.
+  n3: SAST/DAST geïntegreerd in CI/CD; continue monitoring aantoonbaar.
+bronnen:
+- Cbb:10-lid-2
+- Cbb:11-lid-1
+- ISO27002:5.20
+grondslag_v05: Cbb art. 10 lid 2 | Cbb art. 11 lid 1 | ISO 27002:2022 §5.20
+status: concept

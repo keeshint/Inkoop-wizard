@@ -1,0 +1,24 @@
+id: D2.ABRO.10
+titel: ABRO — Incident Response Procedure voor TBB-incidenten
+domein: D2
+categorie: abro
+eis: >-
+  De leverancier beschikt over een Incident Response Procedure voor TBB-incidenten. Compromittatie van
+  TBB wordt direct aan NBIV en de opdrachtgever gemeld. Toegangsregistratie wordt minimaal 3 maanden bewaard
+  (TBB-3 en hoger: 6 maanden).
+pve_tekst: >-
+  Opdrachtnemer beschikt over een gedocumenteerde IRP voor TBB-incidenten. Compromittatie direct gemeld
+  aan NBIV en opdrachtgever. TBB-toegangsgegevens minimaal 3 maanden bewaard (TBB-3+: 6 maanden).
+niveau: verplicht
+moscow: must
+activatie: abro
+verificatie:
+  n1: N.v.t.
+  n2: N.v.t.
+  n3: N.v.t.
+bronnen:
+- ABRO2026:1.7.1
+- ABRO2026:1.7.3
+- ABRO2026:1.7.4
+grondslag_v05: ABRO 2026 §1.7.1 | §1.7.3 | §1.7.4
+status: concept

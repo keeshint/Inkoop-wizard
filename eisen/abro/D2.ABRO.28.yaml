@@ -1,0 +1,26 @@
+id: D2.ABRO.28
+titel: ABRO — Backup en herstel TBB (off-site, versleuteld)
+domein: D2
+categorie: abro
+eis: >-
+  Back-ups van Bijzondere Informatie worden bewaard op een off-site locatie, beveiligd op hetzelfde niveau
+  als de primaire omgeving. Back-ups worden minimaal 1 jaar bewaard. Herstelprocedures zijn gedocumenteerd
+  en getest.
+pve_tekst: >-
+  Opdrachtnemer bewaart back-ups van TBB op een off-site locatie, beveiligd op hetzelfde niveau als het
+  primaire systeem. Back-ups minimaal 1 jaar bewaard. Herstelprocedures jaarlijks getest. Back-uplocaties
+  en -activiteiten geregistreerd.
+niveau: verplicht
+moscow: must
+activatie: abro
+verificatie:
+  n1: Back-upbeleid aanwezig; off-site locatie opgegeven.
+  n2: Laatste hersteltest aantoonbaar; bewaartermijn geverifieerd.
+  n3: Onafhankelijke audit back-up- en herstelketen.
+bronnen:
+- ABRO2026:4.14.4
+- ABRO2026:4.14.6
+- ABRO2026:4.14.7
+- ABRO2026:4.14.8
+grondslag_v05: ABRO 2026 §4.14.4 | §4.14.6 | §4.14.7 | §4.14.8
+status: concept

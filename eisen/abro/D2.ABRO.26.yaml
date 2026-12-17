@@ -1,0 +1,26 @@
+id: D2.ABRO.26
+titel: ABRO — Monitoring, logging en SIEM conform JSCU-richtlijnen
+domein: D2
+categorie: abro
+eis: >-
+  Systeem- en gebruikersactiviteiten worden minimaal gelogd conform JSCU Logging Baseline (TBB-4) of JSCU
+  Logging Advanced (TBB-3+). Activiteiten zijn herleidbaar tot een individu. SIEM of gelijkwaardig is
+  ingericht voor geautomatiseerde alertering.
+pve_tekst: >-
+  Opdrachtnemer logt systeem- en gebruikersactiviteiten conform JSCU Logging Baseline (TBB-4) of Advanced
+  (TBB-3+). Alle activiteiten herleidbaar tot individu. SIEM ingericht voor geautomatiseerde alertering
+  op drempelwaarden. Logbestanden beschermd tegen manipulatie.
+niveau: verplicht
+moscow: must
+activatie: abro
+verificatie:
+  n1: Logging baseline gedocumenteerd.
+  n2: SIEM-configuratie gecontroleerd; logtermijnen geverifieerd.
+  n3: SIEM-review; detectiecapaciteit gevalideerd.
+bronnen:
+- ABRO2026:4.13.1
+- ABRO2026:4.13.3
+- ABRO2026:4.13.4
+- ABRO2026:4.13.5
+grondslag_v05: ABRO 2026 §4.13.1 | §4.13.3 | §4.13.4 | §4.13.5
+status: concept

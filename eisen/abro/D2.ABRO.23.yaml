@@ -1,0 +1,26 @@
+id: D2.ABRO.23
+titel: ABRO — Netwerksegmentatie en versleuteld transport TBB
+domein: D2
+categorie: abro
+eis: >-
+  De technische infrastructuur is ingedeeld in netwerksegmenten met gedefinieerd rubriceringsniveau. Bijzondere
+  Informatie wordt uitsluitend verzonden over versleutelde verbindingen. Draadloze communicatie is behandeld
+  als externe netwerkkoppeling of verboden (TBB-3+).
+pve_tekst: >-
+  Opdrachtnemer deelt netwerk in in segmenten met gedefinieerd rubriceringsniveau. TBB wordt uitsluitend
+  verzonden via versleutelde verbindingen met actuele protocollen. Draadloze communicatie behandeld als
+  externe koppeling. Netwerksegmentatie schematisch gedocumenteerd.
+niveau: verplicht
+moscow: must
+activatie: abro
+verificatie:
+  n1: Netwerksegmentatieschema aanwezig.
+  n2: Encryptieconfiguratie gecontroleerd; segmentatie aantoonbaar.
+  n3: Penetratietest netwerksegmentatie en transport.
+bronnen:
+- ABRO2026:4.5.16
+- ABRO2026:4.5.20
+- ABRO2026:4.5.29
+- ABRO2026:4.5.33
+grondslag_v05: ABRO 2026 §4.5.16 | §4.5.20 | §4.5.29 | §4.5.33
+status: concept

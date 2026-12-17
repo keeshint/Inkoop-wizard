@@ -1,0 +1,23 @@
+id: D3.AI.03
+titel: Non-discriminatie en bias-toetsing
+domein: D3
+categorie: ai
+eis: >-
+  De leverancier toont aan dat het systeem periodiek is getoetst op ongewenste vooringenomenheid (bias)
+  en ongelijke behandeling van groepen betrokkenen.
+pve_tekst: >-
+  Opdrachtnemer toont aan dat het systeem periodiek is getoetst op bias en ongelijke behandeling van groepen
+  betrokkenen, met een beschrijving van de testmethode.
+niveau: normatief
+moscow: should
+activatie: ai
+verificatie:
+  n1: Bias-toets uitgevoerd bij oplevering.
+  n2: Bias-toets periodiek herhaald; resultaten gedocumenteerd.
+  n3: Bias-toets door onafhankelijke derde; afwijkingen opgevolgd.
+bronnen:
+- AIAct:10
+- AVG:5
+- Grondwet:1
+grondslag_v05: AI Act art. 10 | AVG art. 5 | Grondwet art. 1
+status: concept

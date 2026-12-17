@@ -1,0 +1,28 @@
+id: D3.S.03
+titel: Beveiligingsmonitoring SIEM-integratie
+domein: D3
+categorie: d3-dienst
+eis: >-
+  De dienst ondersteunt beveiligingsmonitoring via API of gestandaardiseerd logprotocol (Syslog/CEF/JSON),
+  integreerbaar met de SIEM van de opdrachtgever. Bij SaaS: minimaal een SIEM-exportmogelijkheid via API.
+pve_tekst: >-
+  Opdrachtnemer ondersteunt SIEM-integratie via API of gestandaardiseerd logprotocol (Syslog/CEF/JSON).
+  Integratie gedocumenteerd en aantoonbaar.
+niveau: normatief
+moscow: should
+activatie: always
+van_toepassing:
+  type:
+  - saas
+  - iaas
+  - managed
+  borging_min: n1
+verificatie:
+  n1: SIEM-exportmogelijkheid aanwezig.
+  n2: SIEM-koppeling operationeel; events gevalideerd.
+  n3: Geautomatiseerde alerting; correlatie in SIEM opdrachtgever.
+bronnen:
+- Cbb:11-lid-1
+- ISO27002:5.14
+grondslag_v05: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
+status: concept

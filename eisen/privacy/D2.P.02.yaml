@@ -1,0 +1,25 @@
+id: D2.P.02
+titel: Privacy — Geheimhouding en training medewerkers met toegang
+domein: D2
+categorie: privacy
+eis: >-
+  Alle medewerkers (en sub-verwerkers) met toegang tot persoonsgegevens tekenen een geheimhoudingsverklaring.
+  Geheimhouding geldt ook na uitdiensttreding. Medewerkers volgen minimaal jaarlijks training over AVG
+  en informatiebeveiliging. Deelname is gedocumenteerd.
+pve_tekst: >-
+  Opdrachtnemer laat alle medewerkers met toegang tot persoonsgegevens een geheimhoudingsverklaring tekenen.
+  Jaarlijkse AVG/IB-training verplicht; deelname geregistreerd. Geheimhouding geldt ook na uitdiensttreding.
+niveau: verplicht
+moscow: must
+activatie: privacy
+verificatie:
+  n1: Geheimhoudingsverklaringen aanwezig.
+  n2: Training aantoonbaar; deelnameregistratie beschikbaar.
+  n3: Training-compliance gemonitord; jaarlijkse evaluatie.
+bronnen:
+- AVG:28-lid-3-sub-b
+- AVG:32-lid-4
+- BIO2:5.10.02
+- BIO2:6.03.01
+grondslag_v05: AVG art. 28.3.b | AVG art. 32.4 | BIO2 5.10.02 | BIO2 6.03.01
+status: concept

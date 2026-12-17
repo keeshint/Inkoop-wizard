@@ -1,0 +1,31 @@
+id: D3.P.14
+titel: CE-markering CRA — COTS (per 11-12-2027)
+domein: D3
+categorie: d3-product
+eis: >-
+  Het product draagt de CE-markering conform de Cyber Resilience Act (per 11-12-2027). Voor kritieke of
+  belangrijke producten (CRA Bijlage III/IV) is de beoordeling uitgevoerd door een notified body. Het
+  EG-conformiteitsbesluit is op verzoek beschikbaar.
+pve_tekst: >-
+  Opdrachtnemer garandeert CE-markering conform CRA per 11-12-2027. Voor producten in CRA Bijlage III/IV:
+  notified body betrokken bij conformiteitsbeoordeling. EG-conformiteitsbesluit op verzoek beschikbaar.
+niveau: normatief
+moscow: should
+activatie: always
+van_toepassing:
+  type:
+  - cots
+  - ot
+  borging_min: n1
+verificatie:
+  n1: Tijdpad CRA-conformiteit aanwezig.
+  n2: Conformiteitstraject gedocumenteerd.
+  n3: CE-markering aanwezig; conformiteitsdossier volledig.
+bronnen:
+- CRA:13
+- CRA:28
+- CRA:Bijlage-III-IV
+opmerkingen:
+- Per 11-12-2027
+grondslag_v05: CRA art. 13, 28, Bijlage III/IV | Per 11-12-2027
+status: concept

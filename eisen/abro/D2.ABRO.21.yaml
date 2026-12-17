@@ -1,0 +1,24 @@
+id: D2.ABRO.21
+titel: ABRO — Wachtwoordbeleid (min. 15 tekens, MFA beheerders)
+domein: D2
+categorie: abro
+eis: >-
+  Wachtwoorden bestaan uit minimaal 15 tekens. MFA is verplicht voor beheerdersaccounts. Accounts worden
+  geblokkeerd na 3 foutieve inlogpogingen (beheerders) resp. na 40 dagen inactiviteit.
+pve_tekst: >-
+  Opdrachtnemer hanteert een wachtwoordbeleid met minimaal 15 tekens. Beheerdersaccounts beveiligd met
+  MFA. Accounts geblokkeerd na 3 foutieve pogingen (beheerders) of 40 dagen inactiviteit. Wachtwoorden
+  nooit in platte tekst opgeslagen.
+niveau: verplicht
+moscow: must
+activatie: abro
+verificatie:
+  n1: Wachtwoordbeleid gedocumenteerd.
+  n2: Technische afdwinging gecontroleerd; MFA-configuratie geverifieerd.
+  n3: Penetratietest authenticatiesystemen.
+bronnen:
+- ABRO2026:4.3.27
+- ABRO2026:4.3.30
+- ABRO2026:4.3.35
+grondslag_v05: ABRO 2026 §4.3.27 | §4.3.30 | §4.3.35
+status: concept

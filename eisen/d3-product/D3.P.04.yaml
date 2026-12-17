@@ -1,0 +1,28 @@
+id: D3.P.04
+titel: RBAC — least privilege aantoonbaar
+domein: D3
+categorie: d3-product
+eis: >-
+  Het product beschikt over rolgebaseerd toegangsbeheer (RBAC) op basis van het least-privilege-principe.
+  Rollen zijn configureerbaar per functionarisprofiel. Alle rechtentoewijzingen zijn gelogd en auditeerbaar.
+pve_tekst: >-
+  Opdrachtnemer levert product met RBAC op least-privilege basis. Rollen zijn configureerbaar per functie.
+  Alle rechtentoewijzingen zijn gelogd en auditeerbaar.
+niveau: normatief
+moscow: should
+activatie: always
+van_toepassing:
+  type:
+  - cots
+  - maatwerk
+  - ot
+  borging_min: n2
+verificatie:
+  n1: N.v.t.
+  n2: RBAC-documentatie aanwezig; rechtenmodel gecontroleerd.
+  n3: RBAC-audit jaarlijks; niet-gebruikte rechten tijdig ingetrokken.
+bronnen:
+- Cbb:11-lid-1
+- ISO27002:5.14
+grondslag_v05: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
+status: concept

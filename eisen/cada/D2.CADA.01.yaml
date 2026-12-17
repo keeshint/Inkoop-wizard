@@ -1,0 +1,25 @@
+id: D2.CADA.01
+titel: CADA — Hosting uitsluitend binnen EU (L1)
+domein: D2
+categorie: cada
+eis: >-
+  De leverancier verwerkt en slaat alle data van de opdrachtgever uitsluitend op in infrastructuur die
+  zich fysiek in de Europese Unie bevindt, inclusief back-ups en replica's. Datacenters worden bij contractsluiting
+  met naam en locatie opgegeven. Wijziging vereist voorafgaande schriftelijke instemming van de opdrachtgever.
+pve_tekst: >-
+  Opdrachtnemer garandeert dat alle data van opdrachtgever inclusief back-ups en replica's uitsluitend
+  in de EU wordt verwerkt en opgeslagen. Datacenters bij naam opgegeven bij contractsluiting. Wijziging
+  vereist schriftelijke instemming.
+niveau: normatief
+moscow: must
+activatie: cada
+verificatie:
+  n1: Locatieverklaring aanwezig; EU-locatie aantoonbaar.
+  n2: Jaarlijkse bevestiging EU-locatie; sub-verwerkers gedekt.
+  n3: Locatie aantoonbaar via onafhankelijke audit; DLP-beleid borgt EU-grens.
+bronnen:
+- CADA:4
+- AVG:44-49
+- Besluit:algemeen
+grondslag_v05: CADA art. 4 (L1) | AVG art. 44–49 | bestuurlijk soevereiniteitsbesluit
+status: concept

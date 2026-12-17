@@ -1,0 +1,19 @@
+id: D1.02
+titel: Risicoclassificatie per inkoopopdracht
+domein: D1
+categorie: d1-eigen-organisatie
+eis: >-
+  Voer vóór contractsluiting een risicoclassificatie uit per inkoopopdracht en leg de uitkomst aantoonbaar
+  vast. Gebruik de classificatie als basis voor de te stellen beveiligingseisen.
+niveau: verplicht
+moscow: must
+activatie: always
+verificatie:
+  n1: Classificatiedocument aanwezig per opdracht.
+  n2: Classificatie aantoonbaar gebruikt als input voor eisenset; besluitvormer gedocumenteerd.
+  n3: Classificatie onafhankelijk getoetst; methodiek reproduceerbaar en periodiek herzien.
+bronnen:
+- BIO2:5.19.01
+- ISO27002:5.19
+grondslag_v05: BIO2 5.19.01 OVM | ISO 27002:2022 §5.19
+status: concept

@@ -3,180 +3,312 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Inkoop-wizard (concept)</title>
+<title>Inkoop-wizard (pilot)</title>
 <style>
-  :root { --navy:#162F65; --licht:#EEF2F8; --rand:#D0D7E2; --tekst:#1F2733; --grijs:#5A6475; }
+  :root { --navy:#162F65; --licht:#EEF2F8; --rand:#D0D7E2; --tekst:#1F2733; --grijs:#5A6475;
+          --rood:#B42318; --rood-bg:#FDECEA; --oranje:#B54708; --oranje-bg:#FEF3E2; --geel:#8A6D00; --geel-bg:#FFF8D6; }
   * { box-sizing:border-box; }
-  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Calibri, sans-serif; color:var(--tekst); background:#fff; line-height:1.5; }
-  header { background:var(--navy); color:#fff; padding:20px 24px; }
-  header h1 { margin:0; font-size:1.4rem; }
-  header p { margin:4px 0 0; opacity:.85; font-size:.95rem; }
-  main { max-width:960px; margin:0 auto; padding:24px; }
-  .let-op { background:#FFF6E0; border:1px solid #F0D58A; padding:10px 14px; border-radius:6px; font-size:.92rem; margin-bottom:24px; }
-  fieldset { border:1px solid var(--rand); border-radius:8px; padding:16px 18px; margin:0 0 16px; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Calibri, sans-serif; color:var(--tekst); line-height:1.5; }
+  header { background:var(--navy); color:#fff; padding:16px 24px; display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; }
+  header h1 { margin:0; font-size:1.3rem; }
+  header p { margin:2px 0 0; opacity:.85; font-size:.9rem; }
+  header nav button { background:transparent; color:#fff; border:1px solid rgba(255,255,255,.5); }
+  header nav button.actief { background:#fff; color:var(--navy); }
+  main { max-width:1000px; margin:0 auto; padding:20px 24px 40px; }
+  .let-op { background:#FFF6E0; border:1px solid #F0D58A; padding:10px 14px; border-radius:6px; font-size:.9rem; margin-bottom:18px; }
+  .stappen { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:18px; }
+  .stappen span { font-size:.85rem; padding:5px 10px; border-radius:14px; background:var(--licht); color:var(--grijs); }
+  .stappen span.actief { background:var(--navy); color:#fff; }
+  .stappen span.klaar { background:#DDE7F6; color:var(--navy); }
+  h2 { color:var(--navy); font-size:1.2rem; margin:6px 0 4px; }
+  h3 { color:var(--navy); font-size:1.02rem; margin:22px 0 8px; }
+  .uitleg { color:var(--grijs); font-size:.9rem; margin:0 0 12px; }
+  fieldset { border:1px solid var(--rand); border-radius:8px; padding:12px 16px; margin:0 0 12px; }
   legend { font-weight:600; padding:0 6px; }
-  .uitleg { color:var(--grijs); font-size:.9rem; margin:0 0 10px; }
-  label.optie { display:flex; gap:10px; align-items:flex-start; padding:6px 0; cursor:pointer; }
-  label.optie small { display:block; color:var(--grijs); }
-  button { font:inherit; border-radius:6px; padding:9px 16px; cursor:pointer; border:1px solid var(--navy); }
+  .code { display:inline-block; min-width:1.6em; text-align:center; background:var(--navy); color:#fff; border-radius:4px; font-size:.78rem; padding:0 5px; margin-right:6px; }
+  .opties { display:flex; flex-wrap:wrap; gap:6px; }
+  .opties label { border:1px solid var(--rand); border-radius:6px; padding:5px 10px; cursor:pointer; font-size:.92rem; }
+  .opties label:has(input:checked) { border-color:var(--navy); background:var(--licht); font-weight:600; }
+  .opties input { margin-right:6px; }
+  .as { border:1px solid var(--rand); border-radius:8px; padding:12px 16px; margin-bottom:12px; }
+  .as h4 { margin:0; color:var(--navy); }
+  .uitkomst { background:var(--licht); border-radius:8px; padding:12px 16px; margin:12px 0; }
+  input[type=text], textarea, select { font:inherit; padding:6px 8px; border:1px solid var(--rand); border-radius:6px; }
+  input[type=text] { width:100%; margin-bottom:8px; }
+  button { font:inherit; border-radius:6px; padding:8px 14px; cursor:pointer; border:1px solid var(--navy); background:#fff; color:var(--navy); }
   button.primair { background:var(--navy); color:#fff; }
-  button.primair:disabled { opacity:.4; cursor:not-allowed; }
-  button.secundair { background:#fff; color:var(--navy); }
-  .knoppen { display:flex; gap:10px; flex-wrap:wrap; margin:8px 0 24px; }
-  #resultaat { display:none; }
-  .samenvatting { background:var(--licht); border-radius:8px; padding:12px 16px; margin-bottom:20px; font-size:.95rem; }
-  h2 { color:var(--navy); font-size:1.2rem; margin:28px 0 4px; }
-  h2 + .uitleg { margin-bottom:12px; }
-  .eis { border:1px solid var(--rand); border-left:4px solid var(--navy); border-radius:6px; padding:14px 16px; margin-bottom:12px; }
-  .eis-kop { display:flex; justify-content:space-between; gap:12px; align-items:baseline; flex-wrap:wrap; }
-  .eis-kop h3 { margin:0; font-size:1.02rem; }
-  .code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size:.82rem; color:var(--grijs); }
-  .eis p { margin:8px 0; }
-  .label { font-weight:600; font-size:.85rem; color:var(--navy); display:block; margin-top:10px; }
-  .bron { font-size:.85rem; color:var(--grijs); }
-  .eis a { font-size:.85rem; color:var(--navy); }
+  button:disabled { opacity:.4; cursor:not-allowed; }
+  .knoppen { display:flex; gap:8px; flex-wrap:wrap; margin:16px 0; justify-content:space-between; }
+  .eis { border:1px solid var(--rand); border-left:5px solid var(--rand); border-radius:6px; padding:12px 14px; margin-bottom:10px; }
+  .eis.verplicht { border-left-color:var(--rood); }
+  .eis.normatief { border-left-color:var(--oranje); }
+  .eis.aanbevolen { border-left-color:var(--geel); }
+  .eis.uit { opacity:.55; }
+  .eis-kop { display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap; align-items:baseline; }
+  .eis-kop h4 { margin:0; font-size:1rem; }
+  .mono { font-family: ui-monospace, Menlo, Consolas, monospace; font-size:.8rem; color:var(--grijs); }
+  .tag { font-size:.75rem; border-radius:10px; padding:1px 8px; margin-left:4px; }
+  .tag.verplicht { background:var(--rood-bg); color:var(--rood); }
+  .tag.normatief { background:var(--oranje-bg); color:var(--oranje); }
+  .tag.aanbevolen { background:var(--geel-bg); color:var(--geel); }
+  .eis p { margin:6px 0; }
+  .label { font-weight:600; font-size:.82rem; color:var(--navy); }
+  .bron { display:inline-block; font-size:.78rem; background:var(--licht); border-radius:4px; padding:1px 6px; margin:2px 4px 2px 0; cursor:pointer; border:0; color:var(--navy); }
+  .rij { display:flex; gap:12px; align-items:center; flex-wrap:wrap; font-size:.88rem; margin-top:8px; }
+  .samenvatting { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:8px; margin:12px 0; }
+  .samenvatting div { background:var(--licht); border-radius:8px; padding:8px 12px; font-size:.88rem; }
+  .samenvatting b { display:block; font-size:1.3rem; color:var(--navy); }
+  details summary { cursor:pointer; font-size:.85rem; color:var(--navy); }
   .leeg { color:var(--grijs); font-style:italic; }
-  footer { max-width:960px; margin:0 auto; padding:16px 24px 40px; color:var(--grijs); font-size:.85rem; border-top:1px solid var(--rand); }
-  @media print {
-    header, .knoppen, #intake, .let-op, .eis a { display:none !important; }
-    #resultaat { display:block !important; }
-    .eis { break-inside:avoid; }
-  }
+  table { border-collapse:collapse; width:100%; font-size:.88rem; }
+  th, td { text-align:left; border-bottom:1px solid var(--rand); padding:6px 8px; vertical-align:top; }
+  th { background:var(--licht); }
+  footer { max-width:1000px; margin:0 auto; padding:14px 24px 40px; color:var(--grijs); font-size:.85rem; border-top:1px solid var(--rand); }
+  @media print { header nav, .knoppen, .stappen, .let-op, .noprint { display:none !important; } .eis { break-inside:avoid; } }
 </style>
 </head>
 <body>
 <header>
-  <h1>Inkoop-wizard</h1>
-  <p>Niet-functionele eisen voor stap 1 (initiatief en behoefte) en stap 2 (voorbereiden en selecteren)</p>
+  <div>
+    <h1>Inkoop-wizard</h1>
+    <p>Pilot: eisen voor veilig inkopen in stap 1 en 2 van de inkoop</p>
+  </div>
+  <nav>
+    <button id="nav-wizard" class="actief">Wizard</button>
+    <button id="nav-bronnen">Bronnen en relaties</button>
+  </nav>
 </header>
 
 <main>
-  <div class="let-op"><strong>Concept.</strong> De eisen zijn voorbeelden en nog niet vastgesteld; deze versie bevat alleen eisen voor privacy. De wizard vervangt je eigen risicoanalyse niet: gebruik de uitkomst daarvan om het risiconiveau te kiezen.</div>
-
-  <section id="intake">
-    <div id="vragen"></div>
-    <div class="knoppen">
-      <button class="primair" id="toon" disabled>Toon eisen</button>
-    </div>
-  </section>
-
-  <section id="resultaat">
-    <div class="samenvatting" id="samenvatting"></div>
-    <div class="knoppen">
-      <button class="secundair" id="csv">Download als CSV</button>
-      <button class="secundair" onclick="window.print()">Afdrukken of opslaan als PDF</button>
-      <button class="secundair" id="opnieuw">Antwoorden wijzigen</button>
-    </div>
-    <div id="eisen"></div>
-  </section>
+  <div class="let-op"><strong>Pilot en concept.</strong> Inhoud overgenomen uit ICO-wizard 1.5 v05 en nog niet vastgesteld. Verwijzingen naar de BIO2 worden nog getoetst aan de vastgestelde tekst. De wizard vervangt de eigen risicoanalyse niet.</div>
+  <div id="wizard"></div>
+  <div id="bronnen" hidden></div>
 </main>
 
-<footer>
-  <span id="meta"></span> · Bron en wijzigingsvoorstellen: <a href="https://github.com/keeshint/Inkoop-wizard">github.com/keeshint/Inkoop-wizard</a>
-</footer>
+<footer><span id="meta"></span> · Bron en wijzigingsvoorstellen: <a href="https://github.com/keeshint/Inkoop-wizard">github.com/keeshint/Inkoop-wizard</a></footer>
 
 <script src="data/data.js"></script>
 <script>
 (function () {
+  "use strict";
   const REPO = "https://github.com/keeshint/Inkoop-wizard";
-  const DOMEINEN = {
-    D1: ["D1: eigen organisatie", "Maatregelen die de organisatie zelf neemt. Deze gaan niet de aanbesteding in."],
-    D2: ["D2: leverancier als organisatie", "Eisen aan hoe de leverancier zijn werk doet. Deze gaan in het contract of de verwerkersovereenkomst."],
-    D3: ["D3: product of dienst", "Eisen aan wat het product of de dienst moet kunnen. Deze gaan in het programma van eisen."]
-  };
-  const data = window.WIZARD_DATA;
-  const antwoorden = {};
+  const D = window.WIZARD_DATA;
   const $ = (id) => document.getElementById(id);
   const esc = (s) => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-
-  if (!data) {
-    $("vragen").innerHTML = '<p class="leeg">Geen data gevonden. Draai eerst <code>python scripts/build.py</code>.</p>';
-    return;
-  }
-  $("meta").textContent = `Gebouwd op ${data.meta.gebouwd} · ${data.meta.aantal_eisen} eisen`;
-
-  // Intakevragen opbouwen
-  $("vragen").innerHTML = data.vragen.map(v => `
-    <fieldset>
-      <legend>${esc(v.vraag)}</legend>
-      ${v.toelichting ? `<p class="uitleg">${esc(v.toelichting)}</p>` : ""}
-      ${v.opties.map(o => `
-        <label class="optie">
-          <input type="radio" name="${esc(v.sleutel)}" value="${esc(o.waarde)}">
-          <span>${esc(o.label)}${o.toelichting ? `<small>${esc(o.toelichting)}</small>` : ""}</span>
-        </label>`).join("")}
-    </fieldset>`).join("");
-
-  $("vragen").addEventListener("change", (e) => {
-    antwoorden[e.target.name] = e.target.value;
-    $("toon").disabled = data.vragen.some(v => !antwoorden[v.sleutel]);
-  });
-
-  // Een eis geldt als elk veld in van_toepassing het gegeven antwoord bevat
-  const geldt = (eis) => Object.entries(eis.van_toepassing || {})
-    .every(([sleutel, waarden]) => waarden.includes(antwoorden[sleutel]));
-
-  const labelVan = (sleutel) => {
-    const v = data.vragen.find(x => x.sleutel === sleutel);
-    const o = v && v.opties.find(x => x.waarde === antwoorden[sleutel]);
-    return o ? o.label : antwoorden[sleutel];
+  const DOMEINEN = {
+    D1: ["D1: eigen organisatie", "Maatregelen die de organisatie zelf neemt. Ze gaan niet de aanbesteding in, maar zijn voorwaarde voor een verantwoorde inkoop."],
+    D2: ["D2: leverancier als organisatie", "Eisen aan hoe de leverancier zijn werk doet. Ze gaan in het contract of de verwerkersovereenkomst."],
+    D3: ["D3: product of dienst", "Eisen aan wat het product of de dienst moet kunnen. Ze gaan in het programma van eisen."]
   };
+  const OPSLAG = "inkoopwizard-v1";
+  if (!D) { $("wizard").innerHTML = '<p class="leeg">Geen data gevonden. Draai eerst <code>python scripts/build.py</code>.</p>'; return; }
+  $("meta").textContent = `Gebouwd op ${D.meta.gebouwd} · ${D.meta.aantal_eisen} eisen · ${D.meta.aantal_bronnen} bronnen`;
 
-  let selectie = [];
+  const regels = Object.fromEntries(D.regels.regels.map(r => [r.id, r]));
+  const catLabel = Object.fromEntries(D.categorieen.map(c => [c.id, c.label]));
 
-  function toon() {
-    selectie = data.eisen.filter(e => e.status !== "vervallen" && geldt(e));
-    $("samenvatting").innerHTML =
-      data.vragen.map(v => `<strong>${esc(v.vraag)}</strong> ${esc(labelVan(v.sleutel))}`).join("<br>") +
-      `<br><br>${selectie.length} van de ${data.eisen.length} eisen zijn van toepassing.`;
+  // ---------- toestand ----------
+  let T = { a: {}, org: "", onderwerp: "", handmatig: "", keuze: {}, stap: 0 };
+  try { const s = localStorage.getItem(OPSLAG); if (s) T = Object.assign(T, JSON.parse(s)); } catch (e) {}
+  const bewaar = () => { try { localStorage.setItem(OPSLAG, JSON.stringify(T)); } catch (e) {} };
 
-    $("eisen").innerHTML = Object.keys(DOMEINEN).map(d => {
-      const lijst = selectie.filter(e => e.domein === d);
-      return `<h2>${DOMEINEN[d][0]}</h2><p class="uitleg">${DOMEINEN[d][1]}</p>` +
-        (lijst.length ? lijst.map(kaart).join("") : '<p class="leeg">Geen eisen van toepassing.</p>');
-    }).join("");
-
-    $("intake").style.display = "none";
-    $("resultaat").style.display = "block";
-    window.scrollTo(0, 0);
+  // ---------- berekeningen ----------
+  function tbbNiveau() {
+    const st = D.stappen.find(s => s.berekening && s.berekening.soort === "tbb_hoogste");
+    if (!st || !voldoet(st.tonen_als, T.a)) return undefined;
+    const nrs = st.vragen.map(q => T.a[q.sleutel]).filter(w => w && w !== "geen").map(w => parseInt(w.replace("tbb", ""), 10));
+    return nrs.length ? "tbb" + Math.min(...nrs) : "geen";
+  }
+  function plc() {
+    const st = D.stappen.find(s => s.berekening && s.berekening.soort === "plc");
+    const sc = st.berekening.scores, gr = st.berekening.grenzen;
+    const assen = st.assen.map(a => {
+      const w = a.vragen.map(k => T.a[k]).filter(Boolean);
+      return w.length === a.vragen.length ? Math.max(...w.map(x => sc[x])) : null;
+    });
+    if (assen.some(x => x === null)) return { assen, niveau: null };
+    const tot = assen.reduce((a, b) => a + b, 0);
+    return { assen, totaal: tot, niveau: tot <= gr.n1 ? "n1" : tot <= gr.n2 ? "n2" : "n3" };
+  }
+  function waarden() {
+    const w = Object.assign({}, T.a);
+    w.tbb = tbbNiveau();
+    w.borgingsniveau = T.handmatig || plc().niveau || undefined;
+    return w;
+  }
+  function voldoet(vw, w) {
+    if (!vw) return true;
+    w = w || waarden();
+    if (vw.altijd) return true;
+    if (vw.alle) return vw.alle.every(x => voldoet(x, w));
+    if (vw.een_van) return vw.een_van.some(x => voldoet(x, w));
+    if (vw.vraag) return vw.in.includes(w[vw.vraag]);
+    return false;
+  }
+  function actief(e, w) {
+    if (!voldoet(regels[e.activatie].voorwaarde, w)) return false;
+    const vt = e.van_toepassing || {};
+    if (vt.type && w.type && !vt.type.includes(w.type)) return false;
+    const ord = { n1: 1, n2: 2, n3: 3 };
+    if (vt.borging_min && w.borgingsniveau && ord[w.borgingsniveau] < ord[vt.borging_min]) return false;
+    return e.status !== "vervallen";
   }
 
-  function kaart(e) {
+  // ---------- stappen ----------
+  const zichtbareStappen = () => D.stappen.filter(s => voldoet(s.tonen_als)).concat([{ stap: 99, titel: "Eisen en export", resultaat: true }]);
+  const zichtbareVragen = (st) => st.vragen.filter(q => voldoet(q.tonen_als));
+  function stapKlaar(st) {
+    if (st.resultaat) return true;
+    if (st.berekening && st.berekening.soort === "tbb_hoogste") return true;
+    if (st.berekening && st.berekening.soort === "plc") return !!(T.handmatig || plc().niveau);
+    return zichtbareVragen(st).every(q => T.a[q.sleutel]);
+  }
+
+  function vraagHtml(q) {
+    return `<fieldset><legend><span class="code">${esc(q.code)}</span>${esc(q.vraag)}</legend>
+      ${q.toelichting ? `<p class="uitleg">${esc(q.toelichting)}</p>` : ""}
+      <div class="opties">${q.opties.map(o => `<label title="${esc(o.toelichting || "")}"><input type="radio" name="${esc(q.sleutel)}" value="${esc(o.waarde)}" ${T.a[q.sleutel] === o.waarde ? "checked" : ""}>${esc(o.label)}</label>`).join("")}</div>
+    </fieldset>`;
+  }
+
+  function render() {
+    const stappen = zichtbareStappen();
+    if (T.stap >= stappen.length) T.stap = stappen.length - 1;
+    const st = stappen[T.stap];
+    let h = `<div class="stappen">${stappen.map((s, i) => `<span class="${i === T.stap ? "actief" : i < T.stap ? "klaar" : ""}">${i + 1}. ${esc(s.titel)}</span>`).join("")}</div>`;
+    if (st.resultaat) h += resultaatHtml();
+    else {
+      h += `<h2>${esc(st.titel)}</h2>${st.toelichting ? `<p class="uitleg">${esc(st.toelichting)}</p>` : ""}`;
+      if (st.stap === 1) h += `<input type="text" id="org" placeholder="Organisatie" value="${esc(T.org)}"><input type="text" id="onderwerp" placeholder="Inkoopobject of onderwerp" value="${esc(T.onderwerp)}">`;
+      if (st.assen) {
+        const p = plc(); const sc = ["laag", "midden", "hoog"];
+        h += st.assen.map((a, i) => `<div class="as"><h4>As ${i + 1}: ${esc(a.titel)} ${p.assen[i] !== null ? `<span class="tag ${["aanbevolen","normatief","verplicht"][p.assen[i]]}">${sc[p.assen[i]]}</span>` : ""}</h4>
+          <p class="uitleg">${esc(a.toelichting || "")}</p>${a.vragen.map(k => vraagHtml(st.vragen.find(q => q.sleutel === k))).join("")}</div>`).join("");
+        const niv = st.niveaus.find(n => n.waarde === (T.handmatig || p.niveau));
+        h += `<div class="uitkomst"><strong>Borgingsniveau:</strong> ${niv ? esc(niv.label) + " · " + esc(niv.toelichting || "") : "nog niet te berekenen"}${p.niveau && T.handmatig && T.handmatig !== p.niveau ? ` <em>(handmatig; berekend: ${p.niveau.toUpperCase()})</em>` : ""}
+          <div class="rij">Handmatig vaststellen: <select id="handmatig"><option value="">berekend niveau gebruiken</option>${st.niveaus.map(n => `<option value="${n.waarde}" ${T.handmatig === n.waarde ? "selected" : ""}>${esc(n.label)}</option>`).join("")}</select></div></div>`;
+      } else {
+        h += zichtbareVragen(st).map(vraagHtml).join("");
+        if (st.berekening && st.berekening.soort === "tbb_hoogste") {
+          const n = st.niveaus.find(x => x.waarde === tbbNiveau());
+          h += `<div class="uitkomst"><strong>TBB-niveau:</strong> ${esc(n ? n.label : "")}</div>`;
+        }
+      }
+      h += `<div class="knoppen"><button id="terug" ${T.stap === 0 ? "disabled" : ""}>Vorige</button><button class="primair" id="verder" ${stapKlaar(st) ? "" : "disabled"}>Volgende</button></div>`;
+    }
+    $("wizard").innerHTML = h;
+    koppel();
+  }
+
+  function selectie() {
+    const w = waarden();
+    return D.eisen.filter(e => actief(e, w));
+  }
+  function keuze(e) { return T.keuze[e.id] || {}; }
+  function toegepast(e) { const k = keuze(e); return e.niveau === "verplicht" || k.toepassen !== false; }
+
+  function resultaatHtml() {
+    const w = waarden(); const sel = selectie();
+    const aan = sel.filter(toegepast);
+    const niv = w.borgingsniveau || "n1";
+    let h = `<h2>Eisen voor ${esc(T.onderwerp || "deze inkoop")}${T.org ? " · " + esc(T.org) : ""}</h2>
+      <div class="samenvatting">
+        <div><b>${sel.length}</b>van toepassing (van ${D.eisen.length})</div>
+        <div><b>${aan.filter(e => (keuze(e).moscow || e.moscow) === "must").length}</b>must</div>
+        <div><b>${aan.filter(e => (keuze(e).moscow || e.moscow) === "should").length}</b>should</div>
+        <div><b>${sel.length - aan.length}</b>niet toegepast</div>
+        <div><b>${(w.borgingsniveau || "-").toUpperCase()}</b>borgingsniveau</div>
+        <div><b>${w.tbb ? w.tbb.toUpperCase() : "-"}</b>TBB</div>
+      </div>
+      <div class="knoppen noprint"><button id="terug">Antwoorden wijzigen</button><span>
+        <button id="csv">Download CSV</button> <button onclick="window.print()">Afdrukken of PDF</button>
+        <button id="bewaar">Antwoorden opslaan</button> <label class="noprint" style="font-size:.85rem">Antwoorden laden <input type="file" id="laad" accept=".json"></label></span></div>
+      <p class="uitleg">Verplichte eisen gelden altijd. Normatieve eisen kun je met motivering buiten toepassing laten. De verificatie hoort bij borgingsniveau ${niv.toUpperCase()}.</p>`;
+    for (const d of Object.keys(DOMEINEN)) {
+      const lijst = sel.filter(e => e.domein === d);
+      h += `<h3>${DOMEINEN[d][0]} (${lijst.length})</h3><p class="uitleg">${DOMEINEN[d][1]}</p>`;
+      if (!lijst.length) { h += '<p class="leeg">Geen eisen van toepassing.</p>'; continue; }
+      h += lijst.map(e => kaart(e, niv)).join("");
+    }
+    return h;
+  }
+
+  function kaart(e, niv) {
+    const k = keuze(e); const aan = toegepast(e);
     const issue = `${REPO}/issues/new?template=eis-wijzigen.yml&title=${encodeURIComponent("Wijziging " + e.id)}&eis-id=${encodeURIComponent(e.id)}`;
-    return `<article class="eis">
-      <div class="eis-kop"><h3>${esc(e.titel)}</h3><span class="code">${esc(e.id)} · fase ${e.fase.join(", ")} · ${esc(e.status)}</span></div>
+    return `<article class="eis ${e.niveau} ${aan ? "" : "uit"}">
+      <div class="eis-kop"><h4>${esc(e.titel)}<span class="tag ${e.niveau}">${e.niveau}</span></h4><span class="mono">${esc(e.id)} · ${esc(catLabel[e.categorie] || e.categorie)}</span></div>
       <p>${esc(e.eis)}</p>
-      ${e.vraag ? `<span class="label">Vraag aan de leverancier</span><p>${esc(e.vraag)}</p>` : ""}
-      ${e.toelichting ? `<span class="label">Toelichting</span><p>${esc(e.toelichting)}</p>` : ""}
-      ${e.verificatie ? `<span class="label">Verificatie</span><p>${e.verificatie.map(esc).join("; ")}</p>` : ""}
-      <p class="bron">Bron: ${e.bronnen.map(b => esc(b.kader + " " + b.vindplaats)).join("; ")}</p>
-      <a href="${issue}" target="_blank" rel="noopener">Wijziging voorstellen</a>
+      ${e.pve_tekst ? `<details><summary>Tekst voor het programma van eisen</summary><p>${esc(e.pve_tekst)}</p></details>` : ""}
+      <p><span class="label">Verificatie (${niv.toUpperCase()}):</span> ${esc(e.verificatie[niv])}</p>
+      <div>${e.bronnen.map(b => `<button class="bron" data-bron="${esc(b)}" title="${esc((D.kaders[D.bronnen[b].kader] || {}).naam || "")}">${esc(bronLabel(b))}</button>`).join("")}</div>
+      <div class="rij noprint">
+        MoSCoW <select data-moscow="${esc(e.id)}">${["must", "should", "could", "wont"].map(m => `<option ${(k.moscow || e.moscow) === m ? "selected" : ""}>${m}</option>`).join("")}</select>
+        ${e.niveau !== "verplicht" ? `<label><input type="checkbox" data-toepassen="${esc(e.id)}" ${aan ? "checked" : ""}> toepassen</label>
+          ${aan ? "" : `<input type="text" data-motivering="${esc(e.id)}" placeholder="Motivering voor niet toepassen" value="${esc(k.motivering || "")}" style="flex:1;margin:0">`}` : ""}
+        <a href="${issue}" target="_blank" rel="noopener">Wijziging voorstellen</a>
+      </div>
     </article>`;
   }
 
-  function csv() {
-    const kolommen = ["id", "domein", "titel", "eis", "vraag", "toelichting", "verificatie", "bronnen", "status"];
-    const cel = (w) => `"${String(w ?? "").replace(/"/g, '""')}"`;
-    const regels = [kolommen.join(";")].concat(selectie.map(e => [
-      e.id, e.domein, e.titel, e.eis, e.vraag, e.toelichting,
-      (e.verificatie || []).join(" | "),
-      e.bronnen.map(b => b.kader + " " + b.vindplaats).join(" | "),
-      e.status
-    ].map(cel).join(";")));
-    const blob = new Blob(["﻿" + regels.join("\r\n")], { type: "text/csv;charset=utf-8" });
-    const a = document.createElement("a");
-    a.href = URL.createObjectURL(blob);
-    a.download = `inkoop-wizard-eisen-${data.meta.gebouwd}.csv`;
-    a.click();
-    URL.revokeObjectURL(a.href);
+  function bronLabel(id) {
+    const b = D.bronnen[id]; const kd = D.kaders[b.kader];
+    const kort = { "ISO27002": "ISO 27002", "UV2024-2690": "UV 2024/2690", "AIAct": "AI Act", "ABRO2026": "ABRO 2026", "NEN7510-1": "NEN 7510-1", "NEN7510-2": "NEN 7510-2" }[b.kader] || b.kader;
+    return `${kort} ${b.vindplaats === "algemeen" ? "" : b.vindplaats}${b.kenmerk ? " " + b.kenmerk : ""}`.trim();
   }
 
-  $("toon").addEventListener("click", toon);
-  $("csv").addEventListener("click", csv);
-  $("opnieuw").addEventListener("click", () => {
-    $("resultaat").style.display = "none";
-    $("intake").style.display = "block";
-  });
+  // ---------- bronnenoverzicht ----------
+  function bronnenHtml(focus) {
+    let h = `<h2>Bronnen en relaties</h2><p class="uitleg">Elke eis verwijst naar een of meer bronnen. Hier zie je per kader welke artikelen en maatregelen gebruikt worden en door welke eisen.</p>`;
+    for (const [code, kd] of Object.entries(D.kaders)) {
+      const items = Object.values(D.bronnen).filter(b => b.kader === code);
+      h += `<h3 id="k-${esc(code)}">${esc(kd.naam)} <span class="mono">(${items.length})</span></h3><p class="uitleg">${esc(kd.publicatie || "")}</p>
+        <table><tr><th style="width:30%">Vindplaats</th><th>Eisen</th></tr>${items.map(b => `<tr id="b-${esc(b.id)}" ${b.id === focus ? 'style="background:#FFF6E0"' : ""}><td>${esc(bronLabel(b.id))}${b.toelichting ? `<br><span class="mono">${esc(b.toelichting)}</span>` : ""}</td>
+          <td>${(D.eisen_per_bron[b.id] || []).map(id => { const e = D.eisen.find(x => x.id === id); return `<span class="mono">${esc(id)}</span> ${esc(e.titel)}`; }).join("<br>")}</td></tr>`).join("")}</table>`;
+    }
+    $("bronnen").innerHTML = h;
+    if (focus) { const el = document.getElementById("b-" + focus); if (el) el.scrollIntoView({ block: "center" }); }
+  }
+  function toon(view, focus) {
+    $("wizard").hidden = view !== "wizard"; $("bronnen").hidden = view !== "bronnen";
+    $("nav-wizard").classList.toggle("actief", view === "wizard"); $("nav-bronnen").classList.toggle("actief", view === "bronnen");
+    if (view === "bronnen") bronnenHtml(focus); else render();
+  }
+
+  // ---------- export ----------
+  function csv() {
+    const w = waarden(); const niv = w.borgingsniveau || "n1";
+    const kol = ["id", "domein", "categorie", "titel", "eis", "pve_tekst", "niveau", "moscow", "toepassen", "motivering", "verificatie", "bronnen"];
+    const cel = (x) => `"${String(x ?? "").replace(/"/g, '""')}"`;
+    const regelsCsv = [kol.join(";")].concat(selectie().map(e => {
+      const k = keuze(e);
+      return [e.id, e.domein, catLabel[e.categorie], e.titel, e.eis, e.pve_tekst, e.niveau, k.moscow || e.moscow,
+        toegepast(e) ? "ja" : "nee", k.motivering, e.verificatie[niv], e.bronnen.map(bronLabel).join(" | ")].map(cel).join(";");
+    }));
+    download(new Blob(["\ufeff" + regelsCsv.join("\r\n")], { type: "text/csv;charset=utf-8" }), `inkoop-wizard-${D.meta.gebouwd}.csv`);
+  }
+  function download(blob, naam) { const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = naam; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); }
+
+  // ---------- events ----------
+  function koppel() {
+    const w = $("wizard");
+    w.querySelectorAll("input[type=radio]").forEach(r => r.addEventListener("change", () => { T.a[r.name] = r.value; bewaar(); render(); }));
+    const o = $("org"); if (o) o.addEventListener("input", () => { T.org = o.value; bewaar(); });
+    const on = $("onderwerp"); if (on) on.addEventListener("input", () => { T.onderwerp = on.value; bewaar(); });
+    const hm = $("handmatig"); if (hm) hm.addEventListener("change", () => { T.handmatig = hm.value; bewaar(); render(); });
+    const t = $("terug"); if (t) t.addEventListener("click", () => { T.stap = Math.max(0, T.stap - 1); bewaar(); render(); window.scrollTo(0, 0); });
+    const v = $("verder"); if (v) v.addEventListener("click", () => { T.stap++; bewaar(); render(); window.scrollTo(0, 0); });
+    w.querySelectorAll("[data-moscow]").forEach(s => s.addEventListener("change", () => { (T.keuze[s.dataset.moscow] ||= {}).moscow = s.value; bewaar(); render(); }));
+    w.querySelectorAll("[data-toepassen]").forEach(c => c.addEventListener("change", () => { (T.keuze[c.dataset.toepassen] ||= {}).toepassen = c.checked; bewaar(); render(); }));
+    w.querySelectorAll("[data-motivering]").forEach(i => i.addEventListener("change", () => { (T.keuze[i.dataset.motivering] ||= {}).motivering = i.value; bewaar(); }));
+    w.querySelectorAll("[data-bron]").forEach(b => b.addEventListener("click", () => toon("bronnen", b.dataset.bron)));
+    const c = $("csv"); if (c) c.addEventListener("click", csv);
+    const bw = $("bewaar"); if (bw) bw.addEventListener("click", () => download(new Blob([JSON.stringify(T, null, 1)], { type: "application/json" }), "inkoop-wizard-antwoorden.json"));
+    const ld = $("laad"); if (ld) ld.addEventListener("change", async () => { try { T = Object.assign({ a: {}, keuze: {} }, JSON.parse(await ld.files[0].text())); bewaar(); render(); } catch (e) { alert("Dit bestand kan niet worden gelezen."); } });
+  }
+  $("nav-wizard").addEventListener("click", () => toon("wizard"));
+  $("nav-bronnen").addEventListener("click", () => toon("bronnen"));
+  render();
 })();
 </script>
 </body>

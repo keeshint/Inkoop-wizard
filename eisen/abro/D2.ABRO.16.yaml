@@ -1,0 +1,21 @@
+id: D2.ABRO.16
+titel: ABRO — Geheimhouding bestaan en inhoud Bijzondere Opdracht
+domein: D2
+categorie: abro
+eis: >-
+  De opdrachtnemer maakt het bestaan van, noch kennis opgedaan tijdens, de Bijzondere Opdracht openbaar
+  zonder schriftelijke toestemming van de opdrachtgever.
+pve_tekst: >-
+  Opdrachtnemer publiceert niets over het bestaan of de inhoud van de Bijzondere Opdracht zonder schriftelijke
+  toestemming opdrachtgever. Verbod geldt ook voor vacatures, referenties en social media.
+niveau: verplicht
+moscow: must
+activatie: abro
+verificatie:
+  n1: N.v.t.
+  n2: N.v.t.
+  n3: N.v.t.
+bronnen:
+- ABRO2026:1.6.1
+grondslag_v05: ABRO 2026 §1.6.1
+status: concept

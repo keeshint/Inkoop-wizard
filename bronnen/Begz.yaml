@@ -1,0 +1,9 @@
+# Bronnen uit Besluit elektronische gegevensverwerking door zorgaanbieders. Id = KADER:vindplaats; eisen verwijzen hiernaar.
+kader:
+  code: Begz
+  naam: Besluit elektronische gegevensverwerking door zorgaanbieders
+  soort: amvb
+  publicatie: wetten.overheid.nl
+items:
+- id: Begz:3
+  vindplaats: art. 3

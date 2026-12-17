@@ -1,0 +1,27 @@
+id: D3.NEN.04
+titel: NEN 7510 — Communicatie bij noodsituaties in zorgsystemen
+domein: D3
+categorie: nen7510
+eis: >-
+  Het zorginformatiesysteem ondersteunt veilige communicatie tijdens nood- of rampsituaties conform NEN
+  7510-2 §5.42.
+pve_tekst: >-
+  Het zorginformatiesysteem bevat een noodcommunicatievoorziening die functioneert bij uitval van reguliere
+  communicatiemiddelen. Noodprocedures zijn in het systeem ondersteund en gedocumenteerd.
+niveau: normatief
+moscow: should
+activatie: nen7510
+van_toepassing:
+  type:
+  - cots
+  - maatwerk
+verificatie:
+  n1: Noodcommunicatiefunctionaliteit gedocumenteerd in productspec.
+  n2: Functionele test noodcommunicatie.
+  n3: Resilience-test bij gedeeltelijke netwerkuitval.
+bronnen:
+- NEN7510-2:5.42
+- Cbw:21-lid-3-sub-c
+- Cbb:9
+grondslag_v05: NEN 7510-2:2024 §5.42 | Cbw art. 21.3.c | Cbb art. 9
+status: concept

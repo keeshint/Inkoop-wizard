@@ -1,0 +1,24 @@
+id: D2.MIN.01
+titel: Schriftelijke beveiligingsafspraken
+domein: D2
+categorie: minimum
+eis: >-
+  De overeenkomst bevat expliciete schriftelijke afspraken over informatiebeveiliging als onderdeel van
+  het contract of als onlosmakelijke bijlage. Algemene voorwaarden van de leverancier zijn uitdrukkelijk
+  uitgesloten.
+pve_tekst: >-
+  De overeenkomst bevat expliciete schriftelijke beveiligingsafspraken. Algemene voorwaarden van de leverancier
+  zijn uitgesloten; bij onmogelijkheid worden risico's gedocumenteerd en een acceptatiebeslissing vastgelegd.
+niveau: verplicht
+moscow: must
+activatie: always
+verificatie:
+  n1: Contractbepaling aanwezig.
+  n2: Beveiligingsbijlage aanwezig en gereviewed.
+  n3: Jaarlijkse review bijlage; afdwingbaarheid getoetst.
+bronnen:
+- Cbb:10-lid-2
+- BIO2:5.20.01
+- ISO27002:5.20
+grondslag_v05: Cbb art. 10 lid 2 | BIO2 5.20.01 | ISO 27002:2022 §5.20
+status: concept

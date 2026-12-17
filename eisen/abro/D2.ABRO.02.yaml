@@ -1,0 +1,22 @@
+id: D2.ABRO.02
+titel: ABRO — Beveiligingsfunctionaris aangemeld bij NBIV
+domein: D2
+categorie: abro
+eis: >-
+  De leverancier wijst een beveiligingsfunctionaris aan die is aangemeld bij NBIV conform het ABRO-formulier.
+  De beveiligingsfunctionaris is het primaire aanspreekpunt voor NBIV en de opdrachtgever.
+pve_tekst: >-
+  Opdrachtnemer wijst een beveiligingsfunctionaris aan, aangemeld bij NBIV via ABRO-formulier. Primair
+  aanspreekpunt voor opdrachtgever en NBIV. Wijziging binnen 5 werkdagen gemeld.
+niveau: verplicht
+moscow: must
+activatie: abro
+verificatie:
+  n1: N.v.t.
+  n2: N.v.t.
+  n3: N.v.t.
+bronnen:
+- ABRO2026:1.1.4
+- ABRO2026:1.2
+grondslag_v05: ABRO 2026 §1.1.4 | §1.2
+status: concept

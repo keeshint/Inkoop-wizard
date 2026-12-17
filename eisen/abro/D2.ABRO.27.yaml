@@ -1,0 +1,24 @@
+id: D2.ABRO.27
+titel: 'ABRO — Patchmanagement: kritieke patches zo spoedig mogelijk'
+domein: D2
+categorie: abro
+eis: >-
+  De opdrachtnemer beschikt over een kwetsbaarheidsbeheerproces. Kritieke patches worden zo spoedig mogelijk
+  doorgevoerd. Bij een CVSS-score ≥ 4.0 op een extern bereikbaar systeem: directe mitigatiemaatregelen.
+pve_tekst: >-
+  Opdrachtnemer beschikt over een gedocumenteerd kwetsbaarheden- en patchmanagementproces. Kritieke patches
+  zo spoedig mogelijk doorgevoerd. CVSS ≥ 4.0 op extern bereikbaar systeem: directe mitigatie en melding
+  aan opdrachtgever. Patchstatus op verzoek beschikbaar.
+niveau: verplicht
+moscow: must
+activatie: abro
+verificatie:
+  n1: Patchmanagementproces gedocumenteerd.
+  n2: Patchstatus gecontroleerd; gemiddelde doorlooptijd kritieke patches geverifieerd.
+  n3: Onafhankelijke kwetsbaarhedenscan uitgevoerd en beoordeeld.
+bronnen:
+- ABRO2026:4.10.1
+- ABRO2026:4.10.3
+- ABRO2026:4.10.4
+grondslag_v05: ABRO 2026 §4.10.1 | §4.10.3 | §4.10.4
+status: concept

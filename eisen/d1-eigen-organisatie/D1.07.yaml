@@ -1,0 +1,20 @@
+id: D1.07
+titel: Exit-strategie verplicht onderdeel contract
+domein: D1
+categorie: d1-eigen-organisatie
+eis: >-
+  Maak vóór contractsluiting een risicoafweging over afhankelijkheid van de leverancier en neem een exit-strategie
+  als vast onderdeel op in elk contract (exportformaat, termijnen, kennisoverdracht).
+niveau: verplicht
+moscow: must
+activatie: always
+verificatie:
+  n1: Exit-strategie opgenomen in contract; exportformaat en termijnen gespecificeerd.
+  n2: Exit-strategie getoetst op uitvoerbaarheid; escalatie- en transitieplan aanwezig.
+  n3: >-
+    Exit-strategie periodiek geoefend of geëvalueerd; afhankelijkheidsrisico jaarlijks herbeoordeeld.
+bronnen:
+- BIO2:5.20.06
+- ISO27002:5.20
+grondslag_v05: BIO2 5.20.06 OVM | ISO 27002:2022 §5.20
+status: concept

@@ -1,0 +1,24 @@
+id: D2.ABRO.01
+titel: ABRO — Beveiligingsplan conform ABRO-bijlage 1
+domein: D2
+categorie: abro
+eis: >-
+  De leverancier stelt vóór aanvang van de werkzaamheden een beveiligingsplan op conform ABRO 2026 bijlage
+  1. Het plan is alleen toegankelijk voor geautoriseerde medewerkers. Goedkeuring vereist van opdrachtgever.
+  Na gunning werkt de leverancier mee aan verificatie en toezicht door NBIV.
+pve_tekst: >-
+  Opdrachtnemer stelt vóór aanvang werkzaamheden een beveiligingsplan op conform ABRO bijlage 1. Plan
+  alleen toegankelijk voor geautoriseerde medewerkers. Goedkeuring opdrachtgever vereist. Medewerking
+  aan verificatie door NBIV na gunning.
+niveau: verplicht
+moscow: must
+activatie: abro
+verificatie:
+  n1: N.v.t.
+  n2: N.v.t.
+  n3: N.v.t.
+bronnen:
+- ABRO2026:1.1.8
+- ABRO2026:1.2.3
+grondslag_v05: ABRO 2026 §1.1.8 | §1.2.3
+status: concept

@@ -1,0 +1,106 @@
+# Activatieregels: elke eis verwijst met 'activatie' naar een regel-id.
+# Een voorwaarde is {altijd: true}, {vraag: sleutel, in: [waarden]}, {alle: [...]} of {een_van: [...]}.
+afgeleid:
+  tbb:
+    label: TBB-niveau
+    waarden:
+    - geen
+    - tbb4
+    - tbb3
+    - tbb2
+    - tbb1
+    berekend_in: tbb
+  borgingsniveau:
+    label: Borgingsniveau
+    waarden:
+    - n1
+    - n2
+    - n3
+    berekend_in: plc
+regels:
+- id: always
+  omschrijving: Altijd van toepassing
+  voorwaarde:
+    altijd: true
+- id: cbw
+  omschrijving: Essentiële of belangrijke entiteit onder de Cbw
+  voorwaarde:
+    vraag: cbw
+    in:
+    - ess
+    - bel
+- id: privacy
+  omschrijving: Verwerking van persoonsgegevens
+  voorwaarde:
+    vraag: privacy
+    in:
+    - basis
+    - bijzonder
+- id: nen7510
+  omschrijving: Zorggegevens (NEN 7510)
+  voorwaarde:
+    vraag: nen7510
+    in:
+    - ja
+- id: ai
+  omschrijving: Algoritme of AI-systeem
+  voorwaarde:
+    vraag: ai
+    in:
+    - ja-ondersteunend
+    - ja-besluitvormend
+- id: ai_besluit
+  omschrijving: AI-systeem dat (mede) besluit
+  voorwaarde:
+    vraag: ai
+    in:
+    - ja-besluitvormend
+- id: ai_besluit_overheid
+  omschrijving: Besluitvormend AI-systeem bij een BIO2-organisatie
+  voorwaarde:
+    alle:
+    - vraag: ai
+      in:
+      - ja-besluitvormend
+    - vraag: bio2
+      in:
+      - ja
+- id: abro
+  omschrijving: ABRO verplicht of vrijwillig van toepassing
+  voorwaarde:
+    vraag: abro
+    in:
+    - ja
+    - nee-ja
+- id: abro_tbb3
+  omschrijving: ABRO met TBB3 of hoger
+  voorwaarde:
+    alle:
+    - vraag: abro
+      in:
+      - ja
+      - nee-ja
+    - vraag: tbb
+      in:
+      - tbb3
+      - tbb2
+      - tbb1
+- id: cada
+  omschrijving: Bestuurlijke keuze om CADA-eisen op te nemen
+  voorwaarde:
+    vraag: cada
+    in:
+    - ja
+- id: n2
+  omschrijving: Borgingsniveau N2 of hoger
+  voorwaarde:
+    vraag: borgingsniveau
+    in:
+    - n2
+    - n3
+- id: n3
+  omschrijving: Borgingsniveau N3
+  voorwaarde:
+    vraag: borgingsniveau
+    in:
+    - n3

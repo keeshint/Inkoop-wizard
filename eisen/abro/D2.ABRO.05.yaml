@@ -1,0 +1,24 @@
+id: D2.ABRO.05
+titel: ABRO — VGB verplicht (TBB-3, TBB-2, TBB-1)
+domein: D2
+categorie: abro
+eis: >-
+  Alle betrokken medewerkers beschikken over een geldige Verklaring van Geen Bezwaar (VGB) voor zover
+  vereist door het TBB-niveau (TBB-3 en hoger). VGB-aanvraagprocedure start minimaal 6 maanden voor verwachte
+  startdatum.
+pve_tekst: >-
+  Opdrachtnemer zorgt dat alle betrokken medewerkers beschikken over een geldige VGB (Verklaring van Geen
+  Bezwaar). VGB-aanvraag minimaal 6 maanden vóór startdatum gestart. VGB-register bij opdrachtgever; vervaldatums
+  gemonitord.
+niveau: verplicht
+moscow: must
+activatie: abro_tbb3
+verificatie:
+  n1: N.v.t.
+  n2: N.v.t.
+  n3: N.v.t.
+bronnen:
+- ABRO2026:2.1.2
+- Wvo:algemeen
+grondslag_v05: ABRO 2026 §2.1.2 | Wet veiligheidsonderzoeken
+status: concept

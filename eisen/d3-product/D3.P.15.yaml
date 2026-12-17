@@ -1,0 +1,26 @@
+id: D3.P.15
+titel: Secure coding-standaard OWASP/SANS (maatwerk)
+domein: D3
+categorie: d3-product
+eis: >-
+  Specifiek voor maatwerk: het ontwikkelproces volgt aantoonbaar de OWASP Top 10 en SANS/CWE-richtlijnen.
+  SAST en DAST zijn geïntegreerd in de CI/CD-pipeline. Resultaten zijn beschikbaar op verzoek van de opdrachtgever.
+pve_tekst: >-
+  Opdrachtnemer volgt aantoonbaar OWASP Top 10 en SANS/CWE-richtlijnen. SAST en DAST geïntegreerd in CI/CD-pipeline.
+  Scan-resultaten beschikbaar op verzoek.
+niveau: normatief
+moscow: must
+activatie: always
+van_toepassing:
+  type:
+  - maatwerk
+  borging_min: n1
+verificatie:
+  n1: OWASP-naleving gedocumenteerd.
+  n2: SAST/DAST-resultaten beschikbaar; tooling aantoonbaar.
+  n3: Continue scanning in CI/CD; geen onopgeloste criticals bij oplevering.
+bronnen:
+- Cbb:11-lid-1
+- ISO27002:5.14
+grondslag_v05: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
+status: concept

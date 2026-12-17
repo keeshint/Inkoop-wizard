@@ -1,0 +1,25 @@
+id: D2.MIN.06
+titel: Exit-strategie en datavernietiging
+domein: D2
+categorie: minimum
+eis: >-
+  Het contract bevat een exit-strategie als vast onderdeel: procedure voor overdracht of export van data
+  in open formaat binnen 30 dagen, termijnen, maximaal kostendekkende overdrachtskosten, en afspraken
+  over vernietiging van data inclusief back-ups binnen 90 dagen, bevestigd via schriftelijk vernietigingscertificaat.
+pve_tekst: >-
+  Bij contractbeëindiging levert opdrachtnemer alle data in open formaat (CSV, JSON, XML) binnen 30 kalenderdagen.
+  Daarna vernietigt opdrachtnemer alle kopieën inclusief back-ups binnen 90 dagen en verstrekt een schriftelijk
+  vernietigingscertificaat.
+niveau: verplicht
+moscow: must
+activatie: always
+verificatie:
+  n1: Contractbepaling aanwezig; formaten gespecificeerd.
+  n2: Exit-procedure gedocumenteerd; vernietigingstermijnen contractueel.
+  n3: Exit-test uitgevoerd; vernietigingsprocedure gecertificeerd.
+bronnen:
+- Cbb:10-lid-2
+- BIO2:5.20.06
+- UV2024-2690:Bijlage-5.1.4-sub-h
+grondslag_v05: Cbb art. 10 lid 2 | BIO2 5.20.06 | UV 2024/2690 Bijlage 5.1.4 sub h
+status: concept

@@ -1,0 +1,25 @@
+# Bronnen uit AI-verordening (Verordening (EU) 2024/1689). Id = KADER:vindplaats; eisen verwijzen hiernaar.
+kader:
+  code: AIAct
+  naam: AI-verordening (Verordening (EU) 2024/1689)
+  soort: verordening
+  publicatie: EUR-Lex, Verordening (EU) 2024/1689
+items:
+- id: AIAct:9
+  vindplaats: art. 9
+- id: AIAct:10
+  vindplaats: art. 10
+- id: AIAct:13
+  vindplaats: art. 13
+- id: AIAct:14
+  vindplaats: art. 14
+- id: AIAct:16
+  vindplaats: art. 16
+- id: AIAct:26
+  vindplaats: art. 26
+- id: AIAct:43
+  vindplaats: art. 43
+- id: AIAct:48
+  vindplaats: art. 48
+- id: AIAct:71
+  vindplaats: art. 71

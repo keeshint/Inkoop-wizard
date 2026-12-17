@@ -1,0 +1,25 @@
+id: D2.ABRO.19
+titel: ABRO — AI-gebruik beperkt tot vertrouwd netwerk
+domein: D2
+categorie: abro
+eis: >-
+  Gebruik van AI-systemen is alleen toegestaan als het AI-systeem functioneert binnen het vertrouwde netwerk,
+  zonder koppeling naar onvertrouwde omgevingen. Data van verschillende rubriceringsniveaus wordt niet
+  gemengd in AI-systemen.
+pve_tekst: >-
+  Opdrachtnemer past AI-systemen alleen toe als deze volledig binnen het vertrouwde netwerk functioneren
+  zonder externe koppelingen. Data van verschillende rubriceringsniveaus worden niet gemengd. Schriftelijke
+  goedkeuring opdrachtgever vereist vóór inzet van AI-systemen.
+niveau: verplicht
+moscow: must
+activatie: abro
+verificatie:
+  n1: Verklaring AI-gebruik aanwezig.
+  n2: Architectuur AI-systemen gecontroleerd; netwerksegmentatie aantoonbaar.
+  n3: Onafhankelijke audit AI-inzet.
+bronnen:
+- ABRO2026:4.2.8
+- ABRO2026:4.2.9
+- ABRO2026:4.2.10
+grondslag_v05: ABRO 2026 §4.2.8 | §4.2.9 | §4.2.10
+status: concept

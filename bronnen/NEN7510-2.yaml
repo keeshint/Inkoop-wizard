@@ -1,0 +1,31 @@
+# Bronnen uit NEN 7510-2:2024. Id = KADER:vindplaats; eisen verwijzen hiernaar.
+kader:
+  code: NEN7510-2
+  naam: NEN 7510-2:2024
+  soort: norm
+  publicatie: NEN; alleen nummers
+items:
+- id: NEN7510-2:5.14
+  vindplaats: §5.14
+- id: NEN7510-2:5.15
+  vindplaats: §5.15
+- id: NEN7510-2:5.18
+  vindplaats: §5.18
+- id: NEN7510-2:5.19
+  vindplaats: §5.19
+- id: NEN7510-2:5.34
+  vindplaats: §5.34
+- id: NEN7510-2:5.35
+  vindplaats: §5.35
+- id: NEN7510-2:5.38
+  vindplaats: §5.38
+- id: NEN7510-2:5.39
+  vindplaats: §5.39
+- id: NEN7510-2:5.40
+  vindplaats: §5.40
+- id: NEN7510-2:5.42
+  vindplaats: §5.42
+- id: NEN7510-2:8.15
+  vindplaats: §8.15
+- id: NEN7510-2:8.35
+  vindplaats: §8.35

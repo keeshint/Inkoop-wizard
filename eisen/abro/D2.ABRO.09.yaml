@@ -1,0 +1,20 @@
+id: D2.ABRO.09
+titel: ABRO — MFA voor systemen die TBB verwerken
+domein: D2
+categorie: abro
+eis: >-
+  Multi-factor authenticatie is verplicht voor alle toegang tot systemen die Te Beschermen Belangen verwerken.
+pve_tekst: >-
+  Opdrachtnemer past MFA toe voor alle toegang tot systemen die TBB verwerken. Uitzonderingen vereisen
+  schriftelijke goedkeuring van opdrachtgever en NBIV.
+niveau: verplicht
+moscow: must
+activatie: abro
+verificatie:
+  n1: N.v.t.
+  n2: N.v.t.
+  n3: N.v.t.
+bronnen:
+- ABRO2026:4.3.1
+grondslag_v05: ABRO 2026 §4.3.1
+status: concept

@@ -1,0 +1,17 @@
+# Bronnen uit Cyber Resilience Act (Verordening (EU) 2024/2847). Id = KADER:vindplaats; eisen verwijzen hiernaar.
+kader:
+  code: CRA
+  naam: Cyber Resilience Act (Verordening (EU) 2024/2847)
+  soort: verordening
+  publicatie: EUR-Lex, Verordening (EU) 2024/2847
+items:
+- id: CRA:13
+  vindplaats: art. 13
+- id: CRA:13-lid-8
+  vindplaats: art. 13 lid 8
+- id: CRA:28
+  vindplaats: art. 28
+- id: CRA:Bijlage-I
+  vindplaats: Bijlage I
+- id: CRA:Bijlage-III-IV
+  vindplaats: Bijlage III/IV

@@ -1,0 +1,19 @@
+id: D1.01
+titel: Beleid leveranciersbeveiliging
+domein: D1
+categorie: d1-eigen-organisatie
+eis: >-
+  Stel beleid vast voor informatiebeveiliging in leveranciersrelaties, documenteer het aantoonbaar en
+  pas het toe bij elke inkoopopdracht.
+niveau: verplicht
+moscow: must
+activatie: always
+verificatie:
+  n1: Beleidsdocument aanwezig; datum en versie controleerbaar.
+  n2: Beleid intern gecommuniceerd; toepassing per opdracht gedocumenteerd.
+  n3: Beleid jaarlijks herzien; onafhankelijke toets op naleving; verbetermaatregelen geborgd.
+bronnen:
+- BIO2:5.19.01
+- ISO27002:5.19
+grondslag_v05: BIO2 5.19.01 OVM | ISO 27002:2022 §5.19
+status: concept

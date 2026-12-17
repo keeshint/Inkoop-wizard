@@ -1,0 +1,24 @@
+id: D2.P.06
+titel: Privacy — AES-256 at rest, TLS 1.2+ in transit
+domein: D2
+categorie: privacy
+eis: >-
+  Data at rest encrypted met minimaal AES-256. Sleutelbeheer via dedicated KMS, gescheiden van data-opslag.
+  Sleutelrotatie minimaal jaarlijks. Data in transit via TLS 1.2+. Verouderde protocollen uitgeschakeld.
+  Forward secrecy enabled.
+pve_tekst: >-
+  Data at rest: AES-256, sleutelbeheer via KMS, gescheiden van data. Sleutelrotatie minimaal jaarlijks.
+  Data in transit: TLS 1.2+, verouderde protocollen uitgeschakeld, forward secrecy enabled.
+niveau: verplicht
+moscow: must
+activatie: privacy
+verificatie:
+  n1: Encryptiebeleid aanwezig.
+  n2: Encryptie aantoonbaar via technische documentatie; KMS beschreven.
+  n3: Encryptie-audit via onafhankelijke derde; ISAE/SOC 2 Type II bevestigt controls.
+bronnen:
+- AVG:32-lid-1-sub-a
+- BIO2:8.24.01
+- BIO2:8.21.04
+grondslag_v05: AVG art. 32.1.a | BIO2 8.24.01 | BIO2 8.21.04
+status: concept

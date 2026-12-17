@@ -1,0 +1,27 @@
+id: D2.P.05
+titel: Privacy — MFA + RBAC + geen leverancier-toegang zonder toestemming
+domein: D2
+categorie: privacy
+eis: >-
+  Toegang tot persoonsgegevens vereist tweefactorauthenticatie (geen SMS). RBAC met least privilege; 4-ogen
+  principe bij: wijziging autorisaties, bulk-export, toegang bijzondere persoonsgegevens. Leverancier
+  heeft GEEN toegang tot persoonsgegevens zonder voorafgaande toestemming verwerkingsverantwoordelijke.
+  Alle leverancier-toegang volledig gelogd.
+pve_tekst: >-
+  Toegang tot persoonsgegevens via MFA (geen SMS). RBAC op least-privilege basis; 4-ogen bij autorisatiewijzigingen,
+  bulk-export en toegang bijzondere persoonsgegevens. Leverancier heeft geen toegang zonder voorafgaande
+  toestemming VVA. Alle leverancier-toegang gelogd en gerapporteerd.
+niveau: verplicht
+moscow: must
+activatie: privacy
+verificatie:
+  n1: MFA-verplichting aanwezig; RBAC gedocumenteerd.
+  n2: MFA en RBAC aantoonbaar; leverancier-toegangslog beschikbaar.
+  n3: 4-ogen technisch afgedwongen; leverancier-toegang real-time gemonitord.
+bronnen:
+- AVG:28-lid-3-sub-h
+- AVG:32-lid-1-sub-a
+- BIO2:5.18.01
+- BIO2:8.02.01
+grondslag_v05: AVG art. 28.3.h | AVG art. 32.1.a | BIO2 5.18.01 | BIO2 8.02.01
+status: concept

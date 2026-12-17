@@ -1,0 +1,25 @@
+id: D2.NEN.01
+titel: NCS 7510-certificering of gelijkwaardige zorginformatiebeveiliging
+domein: D2
+categorie: nen7510
+eis: >-
+  De leverancier beschikt over een geldige NCS 7510-certificering of een aantoonbaar gelijkwaardige verklaring
+  van informatiebeveiliging voor zorginformatiediensten, met een scope die de geleverde dienst volledig
+  dekt.
+pve_tekst: >-
+  Opdrachtnemer beschikt over een geldige NCS 7510-certificering of gelijkwaardige verklaring. Scope dekt
+  de geleverde zorginformatiedienst volledig. Certificaat jaarlijks vernieuwd en op verzoek overlegd.
+niveau: verplicht
+moscow: must
+activatie: nen7510
+verificatie:
+  n1: Certificaat aanwezig; scope gecontroleerd.
+  n2: Scope aantoonbaar dekkend; gekoppeld aan dienst.
+  n3: Jaarlijkse audit NCS 7510; kritische afwijkingen opgelost.
+bronnen:
+- Wkkgz:4
+- Begz:3
+- NEN7510-1:9.3
+- NCS7510:algemeen
+grondslag_v05: Wkkgz art. 4 | Begz art. 3 | NEN 7510-1 §9.3 | NCS 7510
+status: concept

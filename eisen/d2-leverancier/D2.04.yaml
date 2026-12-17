@@ -1,0 +1,28 @@
+id: D2.04
+titel: Kwetsbaarheidsbeheerproces (aantoonbaar, met termijnen)
+domein: D2
+categorie: d2-leverancier
+eis: >-
+  De leverancier beschikt over een aantoonbaar kwetsbaarheidsbeheerproces: gestructureerde ontdekking
+  (CVE-monitoring, responsible disclosure-beleid), registratie en risicoweging, en herstelplan met gedocumenteerde
+  termijnen. Vereiste termijnen: kritiek ≤7 dagen, hoog ≤30 dagen, midden ≤90 dagen. De leverancier rapporteert
+  jaarlijks over de uitvoering.
+pve_tekst: >-
+  Opdrachtnemer beschikt over een aantoonbaar kwetsbaarheidsbeheerproces. Herstelplan met gedocumenteerde
+  termijnen: kritiek ≤7 dagen, hoog ≤30 dagen, midden ≤90 dagen. Jaarlijkse rapportage over uitvoering
+  aan opdrachtgever.
+niveau: normatief
+moscow: must
+activatie: always
+van_toepassing:
+  borging_min: n2
+verificatie:
+  n1: N.v.t.
+  n2: Kwetsbaarheidsbeheerproces beschikbaar; termijnen aantoonbaar.
+  n3: CVD-programma operationeel; NCSC/CERT-koppelingen; jaarlijkse evaluatie.
+bronnen:
+- Cbb:10-lid-2
+- UV2024-2690:Bijlage-5.1.4-sub-f
+- ISO27002:5.20
+grondslag_v05: Cbb art. 10 lid 2 | UV 2024/2690 Bijlage 5.1.4 sub f | ISO 27002:2022 §5.20
+status: concept

@@ -1,0 +1,24 @@
+id: D2.P.07
+titel: Privacy — Logging toegang persoonsgegevens (WORM, 1 jaar)
+domein: D2
+categorie: privacy
+eis: >-
+  Logging alle toegang tot persoonsgegevens: gebruiker-ID, tijdstip, IP-adres/locatie, uitgevoerde actie,
+  betrokkene-ID. Logs immutable (WORM-storage), minimaal 1 jaar bewaard. Export naar verwerkingsverantwoordelijke
+  binnen 24 uur na verzoek.
+pve_tekst: >-
+  Alle toegang tot persoonsgegevens gelogd: gebruiker-ID, tijdstip, IP-adres, actie, betrokkene-ID. Logs
+  immutable, minimaal 1 jaar bewaard. Export naar VVA binnen 24 uur na verzoek.
+niveau: verplicht
+moscow: must
+activatie: privacy
+verificatie:
+  n1: Logbeleid aanwezig.
+  n2: Logging aantoonbaar; retentie en immutabiliteit gecontroleerd.
+  n3: SIEM-integratie; alerting op ongeautoriseerde toegang.
+bronnen:
+- AVG:32-lid-1-sub-d
+- AVG:28-lid-3-sub-h
+- BIO2:8.15.01
+grondslag_v05: AVG art. 32.1.d | AVG art. 28.3.h | BIO2 8.15.01
+status: concept

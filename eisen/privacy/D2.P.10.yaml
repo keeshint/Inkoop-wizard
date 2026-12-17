@@ -1,0 +1,22 @@
+id: D2.P.10
+titel: 'Privacy — Exit-strategie: export ≤30 dagen, vernietiging ≤90 dagen'
+domein: D2
+categorie: privacy
+eis: >-
+  Bij beëindiging contract: export persoonsgegevens in open formaat (JSON/CSV/XML) binnen 30 dagen. Vernietiging
+  alle persoonsgegevens inclusief back-ups binnen 90 dagen na export. Vernietigingscertificaat verstrekt.
+pve_tekst: >-
+  Bij contracteinde: export persoonsgegevens in open formaat (JSON/CSV/XML) ≤30 dagen. Vernietiging inclusief
+  back-ups ≤90 dagen. Schriftelijk vernietigingscertificaat verstrekt.
+niveau: verplicht
+moscow: must
+activatie: privacy
+verificatie:
+  n1: Exitprocedure aanwezig; formaten gespecificeerd.
+  n2: Export-functionaliteit gedemonstreerd bij acceptatietest.
+  n3: Exit-test uitgevoerd; vernietigingsprocedure gecertificeerd.
+bronnen:
+- AVG:28-lid-3-sub-g
+- BIO2:5.20.06
+grondslag_v05: AVG art. 28.3.g | BIO2 5.20.06
+status: concept

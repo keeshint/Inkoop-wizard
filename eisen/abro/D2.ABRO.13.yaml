@@ -1,0 +1,22 @@
+id: D2.ABRO.13
+titel: ABRO — Risicoanalyse per Bijzondere Opdracht
+domein: D2
+categorie: abro
+eis: >-
+  De opdrachtnemer voert een risicoanalyse uit specifiek voor de Bijzondere Opdracht. Beveiligingsmaatregelen
+  worden hierop gebaseerd.
+pve_tekst: >-
+  Opdrachtnemer voert een risicoanalyse uit specifiek voor de Bijzondere Opdracht vóór aanvang. Beveiligingsmaatregelen
+  worden gebaseerd op de uitkomst. Risicoanalyse beschikbaar voor opdrachtgever.
+niveau: verplicht
+moscow: must
+activatie: abro
+verificatie:
+  n1: Risicoanalyse aanwezig.
+  n2: Risicoanalyse beoordeeld; maatregelen aantoonbaar afgeleid.
+  n3: Onafhankelijke review risicoanalyse; actualisatie bij wijzigingen.
+bronnen:
+- ABRO2026:1.1.2
+- ABRO2026:1.1.3
+grondslag_v05: ABRO 2026 §1.1.2 | §1.1.3
+status: concept

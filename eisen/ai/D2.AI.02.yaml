@@ -1,0 +1,23 @@
+id: D2.AI.02
+titel: Documentatie EU AI Act-conformiteit bij hoogrisicosysteem
+domein: D2
+categorie: ai
+eis: >-
+  Indien het AI-systeem kwalificeert als hoogrisicosysteem, toont de leverancier de conformiteitsbeoordeling,
+  technische documentatie en CE-markering aan conform de AI Act.
+pve_tekst: >-
+  Opdrachtnemer toont, indien van toepassing, de conformiteitsbeoordeling, technische documentatie en
+  CE-markering van het AI-systeem aan conform de AI Act.
+niveau: verplicht
+moscow: must
+activatie: ai_besluit
+verificatie:
+  n1: Documentatie op verzoek beschikbaar.
+  n2: Documentatie vooraf overlegd en beoordeeld.
+  n3: Documentatie jaarlijks geactualiseerd en getoetst.
+bronnen:
+- AIAct:16
+- AIAct:43
+- AIAct:48
+grondslag_v05: AI Act art. 16, 43 en 48
+status: concept

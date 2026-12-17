@@ -1,0 +1,22 @@
+id: D2.AI.01
+titel: Medewerking aan audit van model, trainingsdata en risicobeheer
+domein: D2
+categorie: ai
+eis: >-
+  De leverancier verleent de opdrachtgever en, waar van toepassing, de toezichthouder inzage in en medewerking
+  bij het auditen van het AI-systeem, de gebruikte trainingsdata en het risicobeheersysteem.
+pve_tekst: >-
+  Opdrachtnemer verleent medewerking aan audits van het AI-systeem, de trainingsdata en het risicobeheersysteem,
+  op verzoek van opdrachtgever of toezichthouder.
+niveau: normatief
+moscow: should
+activatie: ai
+verificatie:
+  n1: Contractuele auditbepaling aanwezig.
+  n2: Auditprocedure gedocumenteerd en getest.
+  n3: Onafhankelijke audit jaarlijks uitgevoerd.
+bronnen:
+- AIAct:9
+- AIAct:26
+grondslag_v05: AI Act (Verordening (EU) 2024/1689) art. 9 en art. 26
+status: concept

@@ -1,18 +1,20 @@
 # Inkoop-wizard
 
-Open set niet-functionele eisen voor veilig inkopen door de overheid, met een wizard die per inkoop de passende eisen selecteert.
+Open set eisen voor veilig inkopen door de overheid, met een wizard die per inkoop de passende eisen selecteert.
 
-> **Status: concept.** De eisen in deze repository zijn voorbeelden en nog niet vastgesteld.
+> **Status: pilot.** Transparante proefomgeving voor projectleden. De inhoud is overgenomen uit ICO-wizard 1.5 (v05) en nog niet vastgesteld. Op termijn gaat het beheer naar het CIP, in opdracht van BZK.
 
-## Waarom open
-
-Overheden huren nu telkens opnieuw kennis in om een eigen eisenlijst samen te stellen. Een gedeelde, openbare set maakt zichtbaar waar elke eis vandaan komt, wie hem heeft voorgesteld en waarom hij is gewijzigd. Iedere overheidsorganisatie kan verbeteringen voorstellen vanuit de eigen praktijk.
+**Wizard:** https://keeshint.github.io/Inkoop-wizard/
 
 ## Wat de wizard doet
 
 De wizard ondersteunt stap 1 (initiatief en behoefte) en stap 2 (voorbereiden en selecteren) van een inkoop. Na contractering gebruiken organisaties hun eigen tooling voor contract- en leveranciersmanagement.
 
-Op basis van drie intakevragen (persoonsgegevens, risiconiveau, soort dienst) toont de wizard alleen de eisen die van toepassing zijn, ingedeeld naar:
+1. **Organisatiecontext**: BIO2, Cbw, persoonsgegevens, zorg, ABRO, soort product of dienst, inkoopvoorwaarden, AI.
+2. **TBB-classificatie**: alleen als de ABRO van toepassing is.
+3. **PLC-classificatie**: drie assen, negen vragen; levert borgingsniveau N1, N2 of N3.
+4. **Digitale soevereiniteit**: hosting, jurisdictie en de keuze voor CADA-eisen.
+5. **Eisen en export**: de eisen die van toepassing zijn, per domein, met MoSCoW, toepassingsafweging, verificatie per borgingsniveau en bronnen. Export als CSV of PDF; antwoorden opslaan en later weer laden.
 
 | Domein | Betekenis | Waar de eis terechtkomt |
 |---|---|---|
@@ -22,41 +24,62 @@ Op basis van drie intakevragen (persoonsgegevens, risiconiveau, soort dienst) to
 
 De wizard vervangt de eigen risicoanalyse niet.
 
-## Opbouw
+## Datamodel
+
+Alle inhoud staat in YAML-bestanden. Het build-script maakt er één JSON-bestand van voor de wizard.
 
 ```
-eisen/<kennisdomein>/<ID>.yaml   één bestand per eis
-vragen/intake.yaml               de intakevragen
-schema/                          JSON-schema's waaraan elke eis moet voldoen
-scripts/build.py                 controleert alles en bouwt docs/data/
-docs/index.html                  de wizard (GitHub Pages)
-.github/ISSUE_TEMPLATE/          formulieren voor voorstellen
-.github/workflows/               automatische controle en publicatie
+eisen/<categorie>/<id>.yaml    één bestand per eis (134)
+bronnen/<kader>.yaml           artikelen en maatregelen per kader (BIO2, Cbw, AVG, ABRO, ...)
+vragen/<n>-<stap>.yaml         de vragen per stap, met berekeningen voor TBB en borgingsniveau
+regels/activatie.yaml          wanneer een eis geldt
+model/categorieen.yaml         indeling van de eisen
+schema/                        JSON-schema per soort bestand
+scripts/build.py               controleert alles en bouwt docs/data/model.json
+docs/index.html                de wizard (GitHub Pages)
 ```
+
+### Relaties
+
+```
+eis ──activatie──▶ regel ──voorwaarde──▶ vraag (of afgeleide waarde: tbb, borgingsniveau)
+eis ──bronnen────▶ bron ──koppelingen──▶ bron in ander kader (bijv. BIO2 → ISO 27002)
+eis ──categorie──▶ categorie
+```
+
+Het build-script controleert elke relatie, zoals een database met foreign keys dat doet: een eis mag alleen naar bestaande bronnen, regels en categorieën verwijzen, en een regel alleen naar bestaande vragen en geldige antwoorden. Daarnaast maakt het een omgekeerde index, zodat de wizard per bron laat zien welke eisen eraan hangen (tabblad **Bronnen en relaties**).
 
 Een eis ziet er zo uit:
 
 ```yaml
-id: PRIV-D2-003
-titel: Melden van inbreuken in verband met persoonsgegevens
+id: D2.07
+titel: SOC 2 Type II aanvullend op ISO 27001 (cloud)
 domein: D2
-kennisdomein: privacy
-fase: [2]
-eis: De leverancier meldt een inbreuk ... binnen een contractueel vastgelegde termijn ...
-vraag: Binnen welke termijn meldt u een inbreuk ...?
-bronnen:
-  - kader: AVG
-    vindplaats: art. 33 lid 2
+categorie: d2-leverancier
+eis: De leverancier overlegt een actueel SOC 2 Type II-rapport ...
+niveau: normatief          # verplicht, normatief of aanbevolen
+moscow: must
+activatie: always          # regel-id uit regels/activatie.yaml
 van_toepassing:
-  persoonsgegevens: [basis, bijzonder]
+  borging_min: n3          # alleen bij borgingsniveau N3
+verificatie:
+  n1: N.v.t.
+  n2: N.v.t.
+  n3: Rapport ontvangen; scope en periode gecontroleerd; ...
+bronnen:
+- Cbb:10-lid-2
+- ISO27002:5.20
+grondslag_v05: Cbb art. 10 lid 2 | ISO 27002:2022 §5.20
 status: concept
 ```
 
-Het veld `van_toepassing` bepaalt wanneer een eis geldt. Een ontbrekend veld betekent: altijd. Zo krijgt een eenvoudige inkoop met laag risico minder eisen dan een kritieke dienst met bijzondere persoonsgegevens.
+## Bronteksten
+
+Teksten uit de BIO2, wetten en EU-verordeningen zijn openbaar gepubliceerd (Staatscourant, Staatsblad, EUR-Lex) en mogen in `bronnen/` worden opgenomen. Van ISO- en NEN-normen staan alleen de nummers in de repository, behalve voor zover de tekst via de BIO2 in de Staatscourant is gepubliceerd.
 
 ## Bijdragen
 
-Zie [CONTRIBUTING.md](CONTRIBUTING.md). Kort: via **Issues** kun je zonder Git-kennis een nieuwe eis of een wijziging voorstellen. In de wizard staat bij elke eis een link "Wijziging voorstellen".
+Zie [CONTRIBUTING.md](CONTRIBUTING.md). Via **Issues** kun je zonder Git-kennis een nieuwe eis of een wijziging voorstellen. In de wizard staat bij elke eis een link "Wijziging voorstellen".
 
 ## Lokaal werken
 
@@ -66,23 +89,15 @@ python scripts/build.py
 open docs/index.html
 ```
 
-Het build-script controleert elke eis tegen het schema, op dubbele codes en op de koppeling tussen code, bestandsnaam en domein. Bij een fout stopt het met een melding.
+## Publicatie en beheer
 
-## Publicatie
+Bij elke wijziging op `main` controleert GitHub Actions alle bestanden en publiceert de wizard op GitHub Pages. `main` is beschermd: wijzigingen lopen via een pull request en de controle moet slagen.
 
-Bij elke wijziging op `main` controleert GitHub Actions de eisen en publiceert de wizard op GitHub Pages. Eenmalig instellen: **Settings > Pages > Source: GitHub Actions**.
-
-## Beheer
-
-Wie eisen vaststelt en voorstellen samenvoegt, is nog niet besloten. Voorstel in bespreking:
-
-- **Eigenaar** stelt periodiek een versie vast, zodat een aanbesteding naar een vaste versie kan verwijzen.
-- **Beheerder** onderhoudt de repository en verwerkt voorstellen.
-- **Redactieraad** met vertegenwoordigers uit Rijk, gemeenten, provincies en waterschappen beoordeelt inhoudelijke wijzigingen.
+Voorstel voor beheer na de pilot: BZK als eigenaar stelt periodiek een versie vast, het CIP beheert de repository, en een redactieraad uit Rijk, gemeenten, provincies en waterschappen beoordeelt inhoudelijke wijzigingen.
 
 ## Licentie
 
 - **Code** (wizardpagina, build-script, schema's, workflow): [EUPL-1.2](LICENSE)
-- **Inhoud** (eisen en vragen in `eisen/` en `vragen/`): [CC BY 4.0](LICENSE-inhoud)
+- **Inhoud** (eisen, bronnen, vragen en regels): [CC BY 4.0](LICENSE-inhoud)
 
-Bij hergebruik van de eisen: vermeld de bron en geef aan of je iets hebt gewijzigd.
+Bij hergebruik van de inhoud: vermeld de bron en geef aan of je iets hebt gewijzigd.
