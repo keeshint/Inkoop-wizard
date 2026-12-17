@@ -3,6 +3,10 @@ description: Stel een wijziging voor in een bestaande eis.
 title: "Wijziging "
 labels: ["voorstel", "wijziging"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        **Let op: issues zijn openbaar.** Deel geen vertrouwelijke informatie, zoals namen van leveranciers in een lopende aanbesteding, details van incidenten of kwetsbaarheden, of persoonsgegevens. Een kwetsbaarheid in de wizard meld je vertrouwelijk, zie SECURITY.md.
   - type: input
     id: eis-id
     attributes:
