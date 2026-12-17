@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inkoop-wizard (concept)</title>
+<style>
+  :root { --navy:#162F65; --licht:#EEF2F8; --rand:#D0D7E2; --tekst:#1F2733; --grijs:#5A6475; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Calibri, sans-serif; color:var(--tekst); background:#fff; line-height:1.5; }
+  header { background:var(--navy); color:#fff; padding:20px 24px; }
+  header h1 { margin:0; font-size:1.4rem; }
+  header p { margin:4px 0 0; opacity:.85; font-size:.95rem; }
+  main { max-width:960px; margin:0 auto; padding:24px; }
+  .let-op { background:#FFF6E0; border:1px solid #F0D58A; padding:10px 14px; border-radius:6px; font-size:.92rem; margin-bottom:24px; }
+  fieldset { border:1px solid var(--rand); border-radius:8px; padding:16px 18px; margin:0 0 16px; }
+  legend { font-weight:600; padding:0 6px; }
+  .uitleg { color:var(--grijs); font-size:.9rem; margin:0 0 10px; }
+  label.optie { display:flex; gap:10px; align-items:flex-start; padding:6px 0; cursor:pointer; }
+  label.optie small { display:block; color:var(--grijs); }
+  button { font:inherit; border-radius:6px; padding:9px 16px; cursor:pointer; border:1px solid var(--navy); }
+  button.primair { background:var(--navy); color:#fff; }
+  button.primair:disabled { opacity:.4; cursor:not-allowed; }
+  button.secundair { background:#fff; color:var(--navy); }
+  .knoppen { display:flex; gap:10px; flex-wrap:wrap; margin:8px 0 24px; }
+  #resultaat { display:none; }
+  .samenvatting { background:var(--licht); border-radius:8px; padding:12px 16px; margin-bottom:20px; font-size:.95rem; }
+  h2 { color:var(--navy); font-size:1.2rem; margin:28px 0 4px; }
+  h2 + .uitleg { margin-bottom:12px; }
+  .eis { border:1px solid var(--rand); border-left:4px solid var(--navy); border-radius:6px; padding:14px 16px; margin-bottom:12px; }
+  .eis-kop { display:flex; justify-content:space-between; gap:12px; align-items:baseline; flex-wrap:wrap; }
+  .eis-kop h3 { margin:0; font-size:1.02rem; }
+  .code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size:.82rem; color:var(--grijs); }
+  .eis p { margin:8px 0; }
+  .label { font-weight:600; font-size:.85rem; color:var(--navy); display:block; margin-top:10px; }
+  .bron { font-size:.85rem; color:var(--grijs); }
+  .eis a { font-size:.85rem; color:var(--navy); }
+  .leeg { color:var(--grijs); font-style:italic; }
+  footer { max-width:960px; margin:0 auto; padding:16px 24px 40px; color:var(--grijs); font-size:.85rem; border-top:1px solid var(--rand); }
+  @media print {
+    header, .knoppen, #intake, .let-op, .eis a { display:none !important; }
+    #resultaat { display:block !important; }
+    .eis { break-inside:avoid; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Inkoop-wizard</h1>
+  <p>Niet-functionele eisen voor stap 1 (initiatief en behoefte) en stap 2 (voorbereiden en selecteren)</p>
+</header>
+
+<main>
+  <div class="let-op"><strong>Concept.</strong> De eisen zijn voorbeelden en nog niet vastgesteld; deze versie bevat alleen eisen voor privacy. De wizard vervangt je eigen risicoanalyse niet: gebruik de uitkomst daarvan om het risiconiveau te kiezen.</div>
+
+  <section id="intake">
+    <div id="vragen"></div>
+    <div class="knoppen">
+      <button class="primair" id="toon" disabled>Toon eisen</button>
+    </div>
+  </section>
+
+  <section id="resultaat">
+    <div class="samenvatting" id="samenvatting"></div>
+    <div class="knoppen">
+      <button class="secundair" id="csv">Download als CSV</button>
+      <button class="secundair" onclick="window.print()">Afdrukken of opslaan als PDF</button>
+      <button class="secundair" id="opnieuw">Antwoorden wijzigen</button>
+    </div>
+    <div id="eisen"></div>
+  </section>
+</main>
+
+<footer>
+  <span id="meta"></span> · Bron en wijzigingsvoorstellen: <a href="https://github.com/keeshint/Inkoop-wizard">github.com/keeshint/Inkoop-wizard</a>
+</footer>
+
+<script src="data/data.js"></script>
+<script>
+(function () {
+  const REPO = "https://github.com/keeshint/Inkoop-wizard";
+  const DOMEINEN = {
+    D1: ["D1: eigen organisatie", "Maatregelen die de organisatie zelf neemt. Deze gaan niet de aanbesteding in."],
+    D2: ["D2: leverancier als organisatie", "Eisen aan hoe de leverancier zijn werk doet. Deze gaan in het contract of de verwerkersovereenkomst."],
+    D3: ["D3: product of dienst", "Eisen aan wat het product of de dienst moet kunnen. Deze gaan in het programma van eisen."]
+  };
+  const data = window.WIZARD_DATA;
+  const antwoorden = {};
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+  if (!data) {
+    $("vragen").innerHTML = '<p class="leeg">Geen data gevonden. Draai eerst <code>python scripts/build.py</code>.</p>';
+    return;
+  }
+  $("meta").textContent = `Gebouwd op ${data.meta.gebouwd} · ${data.meta.aantal_eisen} eisen`;
+
+  // Intakevragen opbouwen
+  $("vragen").innerHTML = data.vragen.map(v => `
+    <fieldset>
+      <legend>${esc(v.vraag)}</legend>
+      ${v.toelichting ? `<p class="uitleg">${esc(v.toelichting)}</p>` : ""}
+      ${v.opties.map(o => `
+        <label class="optie">
+          <input type="radio" name="${esc(v.sleutel)}" value="${esc(o.waarde)}">
+          <span>${esc(o.label)}${o.toelichting ? `<small>${esc(o.toelichting)}</small>` : ""}</span>
+        </label>`).join("")}
+    </fieldset>`).join("");
+
+  $("vragen").addEventListener("change", (e) => {
+    antwoorden[e.target.name] = e.target.value;
+    $("toon").disabled = data.vragen.some(v => !antwoorden[v.sleutel]);
+  });
+
+  // Een eis geldt als elk veld in van_toepassing het gegeven antwoord bevat
+  const geldt = (eis) => Object.entries(eis.van_toepassing || {})
+    .every(([sleutel, waarden]) => waarden.includes(antwoorden[sleutel]));
+
+  const labelVan = (sleutel) => {
+    const v = data.vragen.find(x => x.sleutel === sleutel);
+    const o = v && v.opties.find(x => x.waarde === antwoorden[sleutel]);
+    return o ? o.label : antwoorden[sleutel];
+  };
+
+  let selectie = [];
+
+  function toon() {
+    selectie = data.eisen.filter(e => e.status !== "vervallen" && geldt(e));
+    $("samenvatting").innerHTML =
+      data.vragen.map(v => `<strong>${esc(v.vraag)}</strong> ${esc(labelVan(v.sleutel))}`).join("<br>") +
+      `<br><br>${selectie.length} van de ${data.eisen.length} eisen zijn van toepassing.`;
+
+    $("eisen").innerHTML = Object.keys(DOMEINEN).map(d => {
+      const lijst = selectie.filter(e => e.domein === d);
+      return `<h2>${DOMEINEN[d][0]}</h2><p class="uitleg">${DOMEINEN[d][1]}</p>` +
+        (lijst.length ? lijst.map(kaart).join("") : '<p class="leeg">Geen eisen van toepassing.</p>');
+    }).join("");
+
+    $("intake").style.display = "none";
+    $("resultaat").style.display = "block";
+    window.scrollTo(0, 0);
+  }
+
+  function kaart(e) {
+    const issue = `${REPO}/issues/new?template=eis-wijzigen.yml&title=${encodeURIComponent("Wijziging " + e.id)}&eis-id=${encodeURIComponent(e.id)}`;
+    return `<article class="eis">
+      <div class="eis-kop"><h3>${esc(e.titel)}</h3><span class="code">${esc(e.id)} · fase ${e.fase.join(", ")} · ${esc(e.status)}</span></div>
+      <p>${esc(e.eis)}</p>
+      ${e.vraag ? `<span class="label">Vraag aan de leverancier</span><p>${esc(e.vraag)}</p>` : ""}
+      ${e.toelichting ? `<span class="label">Toelichting</span><p>${esc(e.toelichting)}</p>` : ""}
+      ${e.verificatie ? `<span class="label">Verificatie</span><p>${e.verificatie.map(esc).join("; ")}</p>` : ""}
+      <p class="bron">Bron: ${e.bronnen.map(b => esc(b.kader + " " + b.vindplaats)).join("; ")}</p>
+      <a href="${issue}" target="_blank" rel="noopener">Wijziging voorstellen</a>
+    </article>`;
+  }
+
+  function csv() {
+    const kolommen = ["id", "domein", "titel", "eis", "vraag", "toelichting", "verificatie", "bronnen", "status"];
+    const cel = (w) => `"${String(w ?? "").replace(/"/g, '""')}"`;
+    const regels = [kolommen.join(";")].concat(selectie.map(e => [
+      e.id, e.domein, e.titel, e.eis, e.vraag, e.toelichting,
+      (e.verificatie || []).join(" | "),
+      e.bronnen.map(b => b.kader + " " + b.vindplaats).join(" | "),
+      e.status
+    ].map(cel).join(";")));
+    const blob = new Blob(["﻿" + regels.join("\r\n")], { type: "text/csv;charset=utf-8" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = `inkoop-wizard-eisen-${data.meta.gebouwd}.csv`;
+    a.click();
+    URL.revokeObjectURL(a.href);
+  }
+
+  $("toon").addEventListener("click", toon);
+  $("csv").addEventListener("click", csv);
+  $("opnieuw").addEventListener("click", () => {
+    $("resultaat").style.display = "none";
+    $("intake").style.display = "block";
+  });
+})();
+</script>
+</body>
+</html>

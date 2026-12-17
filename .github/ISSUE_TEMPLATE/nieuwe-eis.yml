@@ -1,0 +1,63 @@
+name: Nieuwe eis voorstellen
+description: Stel een nieuwe eis of maatregel voor. Je hebt geen kennis van Git nodig.
+title: "Nieuwe eis: "
+labels: ["voorstel", "nieuwe eis"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Beschrijf de eis als uitkomst (WAT), niet als implementatie (HOE). Een beheerder zet je voorstel om naar een YAML-bestand.
+  - type: dropdown
+    id: domein
+    attributes:
+      label: Domein
+      options:
+        - "D1: eigen organisatie"
+        - "D2: leverancier als organisatie"
+        - "D3: product of dienst"
+    validations:
+      required: true
+  - type: dropdown
+    id: kennisdomein
+    attributes:
+      label: Kennisdomein
+      options: [privacy, cybersecurity, continuiteit, architectuur, veilig-inkopen, ai]
+    validations:
+      required: true
+  - type: textarea
+    id: eis
+    attributes:
+      label: Eis
+      description: Wat moet er geregeld zijn?
+    validations:
+      required: true
+  - type: textarea
+    id: vraag
+    attributes:
+      label: Vraag aan de leverancier
+      description: Alleen bij D2 en D3.
+  - type: input
+    id: bron
+    attributes:
+      label: Bron
+      description: Wet, artikel of maatregel, bijvoorbeeld "AVG art. 28 lid 3".
+    validations:
+      required: true
+  - type: checkboxes
+    id: risico
+    attributes:
+      label: Bij welk risiconiveau geldt de eis?
+      options:
+        - label: Laag
+        - label: Midden
+        - label: Hoog
+  - type: textarea
+    id: onderbouwing
+    attributes:
+      label: Onderbouwing en praktijkervaring
+      description: Waarom is deze eis nodig? Uit welke aanbesteding of welk incident komt het voorstel?
+  - type: input
+    id: organisatie
+    attributes:
+      label: Organisatie en bestuurslaag
+      description: Bijvoorbeeld "gemeente, 450 fte". Niet verplicht.

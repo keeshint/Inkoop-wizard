@@ -1,0 +1,15 @@
+id: PRIV-D2-002
+titel: Inzet van subverwerkers
+domein: D2
+kennisdomein: privacy
+fase: [2]
+eis: De leverancier schakelt geen subverwerker in zonder voorafgaande schriftelijke toestemming van de opdrachtgever en legt dezelfde verplichtingen op aan elke subverwerker.
+vraag: Welke subverwerkers zet u in, in welk land verwerken zij gegevens en voor welk doel?
+verificatie:
+  - Actuele lijst van subverwerkers als bijlage bij de verwerkersovereenkomst
+bronnen:
+  - kader: AVG
+    vindplaats: art. 28 lid 2 en lid 4
+van_toepassing:
+  persoonsgegevens: [basis, bijzonder]
+status: concept

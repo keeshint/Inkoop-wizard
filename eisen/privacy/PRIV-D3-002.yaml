@@ -1,0 +1,15 @@
+id: PRIV-D3-002
+titel: Functies voor rechten van betrokkenen
+domein: D3
+kennisdomein: privacy
+fase: [2]
+eis: Het product biedt functies om per betrokkene persoonsgegevens op te zoeken, te exporteren, te corrigeren en te verwijderen.
+vraag: Hoe ondersteunt het product het opzoeken, exporteren, corrigeren en verwijderen van gegevens van één betrokkene?
+verificatie:
+  - Demonstratie tijdens de selectie
+bronnen:
+  - kader: AVG
+    vindplaats: art. 15 tot en met 17 en art. 20
+van_toepassing:
+  persoonsgegevens: [basis, bijzonder]
+status: concept

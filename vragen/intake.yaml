@@ -1,0 +1,41 @@
+# Intakevragen voor stap 1 (initiatief en behoefte) en stap 2 (voorbereiden en selecteren).
+# De antwoorden bepalen welke eisen de wizard toont (veld van_toepassing in de eisen).
+vragen:
+  - sleutel: persoonsgegevens
+    vraag: Verwerkt de dienst persoonsgegevens?
+    toelichting: Bijzondere persoonsgegevens zijn de categorieën uit AVG artikel 9, zoals gezondheid of etnische afkomst. Het BSN valt onder UAVG artikel 46 en is geen bijzonder persoonsgegeven.
+    opties:
+      - waarde: nee
+        label: Nee
+      - waarde: basis
+        label: Ja, gewone persoonsgegevens
+      - waarde: bijzonder
+        label: Ja, ook bijzondere persoonsgegevens
+
+  - sleutel: risico
+    vraag: Wat is het risiconiveau van deze inkoop?
+    toelichting: Gebruik de uitkomst van je eigen risicoanalyse of BIA. De wizard vervangt die analyse niet.
+    opties:
+      - waarde: laag
+        label: Laag
+        toelichting: Beperkte gevolgen bij uitval of lek, eenvoudig te vervangen.
+      - waarde: midden
+        label: Midden
+        toelichting: Merkbare gevolgen voor dienstverlening of betrokkenen.
+      - waarde: hoog
+        label: Hoog
+        toelichting: Ernstige gevolgen; kritiek proces of grote groep betrokkenen.
+
+  - sleutel: dienst
+    vraag: Wat koop je in?
+    opties:
+      - waarde: saas
+        label: Clouddienst (SaaS)
+      - waarde: maatwerk
+        label: Maatwerksoftware
+      - waarde: cots
+        label: Standaardsoftware (on-premises)
+      - waarde: iaas
+        label: Infrastructuur (IaaS/PaaS)
+      - waarde: managed
+        label: Beheerdienst (managed service)

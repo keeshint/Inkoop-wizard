@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/keeshint/Inkoop-wizard/schema/eis.schema.json",
+  "title": "Inkoopeis",
+  "description": "Eén eis of maatregel in de Inkoop-wizard. Eén YAML-bestand per eis.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "titel", "domein", "kennisdomein", "fase", "eis", "bronnen", "status"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Z]{2,6}-D[123]-[0-9]{3}$",
+      "description": "Unieke code: KENNISDOMEIN-DOMEIN-NUMMER, bijvoorbeeld PRIV-D2-001."
+    },
+    "titel": { "type": "string", "minLength": 3, "maxLength": 100 },
+    "domein": {
+      "enum": ["D1", "D2", "D3"],
+      "description": "D1 = eigen organisatie, D2 = leverancier als organisatie, D3 = product of dienst."
+    },
+    "kennisdomein": {
+      "enum": ["privacy", "cybersecurity", "continuiteit", "architectuur", "veilig-inkopen", "ai"]
+    },
+    "fase": {
+      "type": "array",
+      "items": { "enum": [1, 2] },
+      "minItems": 1,
+      "uniqueItems": true,
+      "description": "1 = initiatief en behoefte, 2 = voorbereiden en selecteren."
+    },
+    "eis": {
+      "type": "string",
+      "minLength": 10,
+      "description": "De eis als uitkomst (WAT), niet de implementatie (HOE)."
+    },
+    "vraag": {
+      "type": "string",
+      "description": "Vraag aan de leverancier in de aanbesteding. Alleen bij D2 en D3."
+    },
+    "toelichting": { "type": "string" },
+    "verificatie": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Hoe wordt aangetoond dat aan de eis is voldaan."
+    },
+    "bronnen": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["kader", "vindplaats"],
+        "properties": {
+          "kader": { "type": "string", "description": "Bijvoorbeeld AVG, Cbw, BIO2." },
+          "vindplaats": { "type": "string", "description": "Artikel, lid of maatregelnummer." }
+        }
+      }
+    },
+    "van_toepassing": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Wanneer de eis geldt. Een ontbrekend veld betekent: altijd.",
+      "properties": {
+        "persoonsgegevens": { "type": "array", "items": { "enum": ["nee", "basis", "bijzonder"] }, "minItems": 1 },
+        "risico": { "type": "array", "items": { "enum": ["laag", "midden", "hoog"] }, "minItems": 1 },
+        "dienst": { "type": "array", "items": { "enum": ["saas", "maatwerk", "cots", "iaas", "managed"] }, "minItems": 1 }
+      }
+    },
+    "status": { "enum": ["concept", "vastgesteld", "vervallen"] }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "domein": { "const": "D1" } } },
+      "then": { "not": { "required": ["vraag"] } }
+    }
+  ]
+}

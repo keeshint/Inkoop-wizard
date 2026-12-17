@@ -1,0 +1,37 @@
+name: Bestaande eis wijzigen
+description: Stel een wijziging voor in een bestaande eis.
+title: "Wijziging "
+labels: ["voorstel", "wijziging"]
+body:
+  - type: input
+    id: eis-id
+    attributes:
+      label: Code van de eis
+      placeholder: PRIV-D2-001
+    validations:
+      required: true
+  - type: dropdown
+    id: soort
+    attributes:
+      label: Soort wijziging
+      options:
+        - Tekst verduidelijken
+        - Bron corrigeren of aanvullen
+        - Toepasbaarheid aanpassen (risiconiveau, soort dienst)
+        - Eis laten vervallen
+        - Anders
+    validations:
+      required: true
+  - type: textarea
+    id: voorstel
+    attributes:
+      label: Voorstel
+      description: Wat moet er anders?
+    validations:
+      required: true
+  - type: textarea
+    id: onderbouwing
+    attributes:
+      label: Onderbouwing en praktijkervaring
+    validations:
+      required: true

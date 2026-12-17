@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/keeshint/Inkoop-wizard/schema/vragen.schema.json",
+  "title": "Intakevragen",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["vragen"],
+  "properties": {
+    "vragen": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["sleutel", "vraag", "opties"],
+        "properties": {
+          "sleutel": { "enum": ["persoonsgegevens", "risico", "dienst"] },
+          "vraag": { "type": "string" },
+          "toelichting": { "type": "string" },
+          "opties": {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["waarde", "label"],
+              "properties": {
+                "waarde": { "type": "string" },
+                "label": { "type": "string" },
+                "toelichting": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
