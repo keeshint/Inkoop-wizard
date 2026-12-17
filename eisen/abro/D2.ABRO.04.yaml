@@ -11,6 +11,9 @@ pve_tekst: >-
 niveau: verplicht
 moscow: must
 activatie: abro
+van_toepassing:
+  tbb:
+  - tbb4
 verificatie:
   n1: N.v.t.
   n2: N.v.t.

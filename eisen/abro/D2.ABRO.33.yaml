@@ -16,6 +16,10 @@ van_toepassing:
   - saas
   - iaas
   - managed
+  tbb:
+  - tbb3
+  - tbb2
+  - tbb1
 verificatie:
   n1: N.v.t.
   n2: N.v.t.

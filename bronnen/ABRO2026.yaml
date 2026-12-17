@@ -1,155 +1,3562 @@
-# Bronnen uit Algemene Beveiligingseisen Rijksoverheidsopdrachten 2026. Id = KADER:vindplaats; eisen verwijzen hiernaar.
-kader:
-  code: ABRO2026
-  naam: Algemene Beveiligingseisen Rijksoverheidsopdrachten 2026
-  soort: regeling
-  publicatie: Staatscourant
+# ABRO 2026, volledig uit de Staatscourant (2025 nr. 42214), gemaakt met scripts/import_abro.py.
+# niveaus: tbb4 = Dep. VERTROUWELIJK, tbb3 = Stg. CONFIDENTIEEL, tbb2 = Stg. GEHEIM, tbb1 = Stg. ZEER GEHEIM.
+kader: {code: ABRO2026, naam: Algemene Beveiligingseisen voor Rijksoverheidsopdrachten 2026, soort: regeling,
+  publicatie: Staatscourant 2025 nr. 42214 (9 december 2025), volledig: true}
 items:
+- id: ABRO2026:1.1
+  vindplaats: §1.1
+  titel: Inrichten van de beveiligingsorganisatie
+  hoofdstuk: 1. Bestuur en organisatie
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.1.1
+  vindplaats: §1.1.1
+  ouder: ABRO2026:1.1
+  tekst: >-
+    Opdrachtnemer beschikt over een door het Hoogste bestuursorgaan van de Opdrachtnemer bekrachtigd integraal
+    beveiligingsbeleid dat organisatorische, personele, fysieke en cybersecurityaspecten beschrijft. Dit
+    beleid kent geen belemmeringen om te kunnen voldoen aan de vanuit ABRO 2026 vereiste maatregelen.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:1.1.2
   vindplaats: §1.1.2
+  ouder: ABRO2026:1.1
+  tekst: >-
+    Opdrachtnemer voert een Risicoanalyse uit voor de Bijzondere Opdracht(en) en neemt daarbij de resultaten
+    van de door Opdrachtgever uitgevoerde Risicoanalyse mee. De Risicoanalyse wordt minimaal jaarlijks
+    door Opdrachtnemer geëvalueerd en indien nodig herzien. Hierin is ten minste: – uitgewerkt met welke
+    soort dreigingen Opdrachtnemer rekening moet houden bij het uitvoeren van de Bijzondere Opdracht(en);
+    – geïdentificeerd, geanalyseerd en geëvalueerd welke risico’s van toepassing zijn op het uitvoeren
+    van de Bijzondere Opdracht(en) inclusief het Te Beschermen Belang.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:1.1.3
   vindplaats: §1.1.3
+  ouder: ABRO2026:1.1
+  tekst: >-
+    Opdrachtnemer heeft een risicomanagementproces vastgesteld en geïmplementeerd in relatie tot de Bijzondere
+    Opdracht(en) en het Te Beschermen Belang.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:1.1.4
   vindplaats: §1.1.4
+  ouder: ABRO2026:1.1
+  tekst: >-
+    Opdrachtnemer draagt een medewerker aan voor de rol van Beveiligingsfunctionaris bij NBIV conform
+    formulier ’Aanstelling Beveiligingsfunctionaris’. Na goedkeuring wordt de Beveiligingsfunctionaris
+    benoemd door NBIV. Afhankelijk van de aard en omvang van de Bijzondere Opdracht(en), het aantal betrokken
+    locaties en specialismen kunnen zo nodig één of meerdere sub-Beveiligingsfunctionarissen worden benoemd.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.1.5
+  vindplaats: §1.1.5
+  ouder: ABRO2026:1.1
+  tekst: >-
+    Afhankelijk van de aard en omvang van de Bijzondere Opdracht(en), kan Opdrachtnemer een medewerker
+    aandragen voor de rol van Cyber-Beveiligingsfunctionaris bij NBIV conform formulier ’Aanstelling Beveiligingsfunctionaris’.
+    Na goedkeuring wordt de Cyber-Beveiligingsfunctionaris benoemd door NBIV. Zo nodig kunnen één of meerdere
+    sub-Cyber-Beveiligingsfunctionarissen worden benoemd, zie ook bijlage 2.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.1.6
+  vindplaats: §1.1.6
+  ouder: ABRO2026:1.1
+  tekst: >-
+    De Beveiligingsfunctionaris fungeert als primair contactpersoon voor NBIV. De Beveiligingsfunctionaris:
+    – is in loondienst van het betreffende bedrijf; – heeft een directe rapportagelijn met het Hoogste
+    bestuursorgaan van Opdrachtnemer; – beschikt over voldoende mandaat, senioriteit, uitvoeringsvermogen
+    en controle over relevante uitvoerende medewerkers om zonder tussenkomst van superieuren de verantwoordelijkheden
+    uit te voeren; – beschikt over een VOG of een VGB op het hoogst geldende Rubriceringsniveau van de
+    Bijzondere Opdracht(en).
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.1.7
+  vindplaats: §1.1.7
+  ouder: ABRO2026:1.1
+  tekst: >-
+    Indien bij de Bijzondere Opdracht gebruik wordt gemaakt van Cryptografische beveiligingsoplossingen
+    draagt Opdrachtnemer een medewerker aan voor de rol van Cryptobeheerder bij NBIV conform formulier
+    ’Aanstelling Cryptobeheerder’. Na goedkeuring wordt de Cryptobeheerder benoemd door NBIV. Zo nodig
+    kunnen meerdere Cryptobeheerders worden benoemd, zie ook bijlage 3.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:1.1.8
   vindplaats: §1.1.8
+  ouder: ABRO2026:1.1
+  tekst: >-
+    Opdrachtnemer beschikt over een Beveiligingsplan opgesteld door de Beveiligingsfunctionaris, conform
+    bijlage 1. Het Beveiligingsplan is goedgekeurd door het Hoogste bestuursorgaan van Opdrachtnemer,
+    geaccordeerd door NBIV en eenduidig geïmplementeerd.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.1.9
+  vindplaats: §1.1.9
+  ouder: ABRO2026:1.1
+  tekst: >-
+    Het Beveiligingsplan is alleen toegankelijk voor Geautoriseerde Medewerkers en bij het opstellen en
+    behandelen van het Beveiligingsplan zijn maatregelen getroffen om de Integriteit en Vertrouwelijkheid
+    te waarborgen, waaronder het toepassen van ’Need-to-Be’ en ’Need-to-Know’.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.1.10
+  vindplaats: §1.1.10
+  ouder: ABRO2026:1.1
+  tekst: >-
+    Opdrachtnemer voert op verzoek van NBIV voor het verkrijgen van een ABRO-Verklaring een Zelfinspectie
+    uit met behulp van de zelfinspectielijst om in te schatten in welke mate Opdrachtnemer voldoet aan
+    de op grond van ABRO 2026 vereiste maatregelen en verstrekt deze aan NBIV.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.1.11
+  vindplaats: §1.1.11
+  ouder: ABRO2026:1.1
+  tekst: >-
+    Opdrachtnemer overlegt zo snel als mogelijk en uiterlijk binnen 48 uur na een daartoe strekkend verzoek
+    van NBIV een actuele registratie van Bedrijfsmiddelen die worden gebruikt voor de Bijzondere Opdracht(en).
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.1.12
+  vindplaats: §1.1.12
+  ouder: ABRO2026:1.1
+  tekst: >-
+    Minimaal jaarlijks en op verzoek van NBIV verstrekt de Beveiligingsfunctionaris een overzicht aan
+    NBIV met alle door de Opdrachtnemer gebruikte externe IP-adressen, Internet Service Provider(s) en
+    domeinnamen, conform formulier ‘IP-adressen en domeinnamen’.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.1.13
+  vindplaats: §1.1.13
+  ouder: ABRO2026:1.1
+  tekst: >-
+    Opdrachtnemer heeft bij het inrichten van beveiligingsmaatregelen rekening gehouden met vigerende
+    wetgeving om te zorgen dat het welzijn en de veiligheid van medewerkers niet in het geding komt. Indien
+    vigerende wetgeving, zoals de Arbowet, maakt dat bepaalde beveiligingsmaatregelen niet volledig kunnen
+    worden geïmplementeerd, heeft Opdrachtnemer in afstemming met NBIV passende mitigerende maatregelen
+    genomen.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.1.14
+  vindplaats: §1.1.14
+  ouder: ABRO2026:1.1
+  tekst: >-
+    Opdrachtnemer geeft volledige medewerking bij nalevingscontroles en onderzoeken in relatie tot de
+    Bijzondere Opdracht bij Opdrachtnemer door NBIV.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.1.15
+  vindplaats: §1.1.15
+  ouder: ABRO2026:1.1
+  tekst: >-
+    Toegang tot een Te Beschermen Belang of Systeem uit hoofde van controles of audits door anderen dan
+    wettelijke toezichthouders of andere bij wet gemandateerde instanties, is vooraf goedgekeurd door
+    NBIV.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.1.16
+  vindplaats: §1.1.16
+  ouder: ABRO2026:1.1
+  tekst: >-
+    In het geval van controles, audits en onderzoeken in relatie tot de Bijzondere Opdracht door derden
+    (zoals NAVO, EU of ESA), stemt Opdrachtnemer op voorhand af met NBIV.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.1.17
+  vindplaats: §1.1.17
+  ouder: ABRO2026:1.1
+  tekst: >-
+    Bij beëindiging van de Bijzondere Opdracht dient Opdrachtnemer alle door Opdrachtgever verstrekte
+    of tijdens de Bijzondere Opdracht gegenereerde Te Beschermen Belangen te retourneren conform een met
+    Opdrachtgever vastgesteld proces, tenzij Opdrachtgever in afstemming met NBIV, voorafgaand schriftelijk
+    goedkeuring heeft verleend het Te Beschermen Belang te vernietigen middels goedgekeurde procedures
+    en methodes.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:1.2
   vindplaats: §1.2
+  titel: Beveiligingsfunctionaris
+  hoofdstuk: 1. Bestuur en organisatie
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.2.1
+  vindplaats: §1.2.1
+  ouder: ABRO2026:1.2
+  tekst: >-
+    De Beveiligingsfunctionaris is ten minste verantwoordelijk voor de taken zoals beschreven in bijlage
+    2.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.2.2
+  vindplaats: §1.2.2
+  ouder: ABRO2026:1.2
+  tekst: >-
+    De Beveiligingsfunctionaris is belast met de dagelijkse zorg voor de beveiliging, oefent toezicht
+    uit en voert jaarlijks een Zelfinspectie uit met behulp van de zelfinspectielijst. De resultaten en
+    de opvolging van bevindingen zijn schriftelijk vastgelegd en gerapporteerd aan het Hoogste bestuursorgaan
+    van Opdrachtnemer.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:1.2.3
   vindplaats: §1.2.3
+  ouder: ABRO2026:1.2
+  tekst: >-
+    De Beveiligingsfunctionaris toetst jaarlijks en bij wijzigingen het Beveiligingsplan en onderliggende
+    beveiligingsmaatregelen aan de praktijk. Hierbij wordt ten minste gebruik gemaakt van de zelfinspectielijst.
+    De resultaten hiervan zijn schriftelijk vastgelegd en gerapporteerd aan het Hoogste bestuursorgaan
+    van Opdrachtnemer, met afschrift aan NBIV. Bij wijzigingen wordt het Beveiligingsplan geactualiseerd.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.2.4
+  vindplaats: §1.2.4
+  ouder: ABRO2026:1.2
+  tekst: >-
+    Wijzigingen van beveiligingsmaatregelen of (beleids)wijzigingen die invloed hebben op de beveiligingsmaatregelen
+    in het kader van de Bijzondere Opdracht(en) zijn goedgekeurd door NBIV en opgenomen in het Beveiligingsplan.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.2.5
+  vindplaats: §1.2.5
+  ouder: ABRO2026:1.2
+  tekst: >-
+    Wijzigingen in beveiligingsmaatregelen, bijvoorbeeld naar aanleiding van een gewijzigd dreigingsbeeld
+    of een Beveiligingsincident, zijn vastgelegd in het Beveiligingsplan binnen de door NBIV gestelde
+    termijn.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.2.6
+  vindplaats: §1.2.6
+  ouder: ABRO2026:1.2
+  tekst: >-
+    De Beveiligingsfunctionaris houdt een actuele registratie bij van alle medewerkers met een VGB, VOG
+    en ondertekende Geheimhoudingsverklaring(en).
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.2.7
+  vindplaats: §1.2.7
+  ouder: ABRO2026:1.2
+  tekst: >-
+    De Beveiligingsfunctionaris beschikt over een actueel overzicht van alle Te Beschermen Belangen die
+    in beheer zijn van Opdrachtnemer.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.2.8
+  vindplaats: §1.2.8
+  ouder: ABRO2026:1.2
+  tekst: >-
+    De Beveiligingsfunctionaris houdt een actuele registratie bij van wie werkzaamheden aan de Bijzondere
+    Opdracht heeft uitgevoerd of wie toegang heeft tot een Te Beschermen Belang.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:1.2.9
+  vindplaats: §1.2.9
+  ouder: ABRO2026:1.2
+  tekst: >-
+    De Beveiligingsfunctionaris houdt een actuele registratie bij van wie welke Bijzondere Informatie
+    in zijn bezit heeft.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.3
+  vindplaats: §1.3
+  titel: Zeggenschap en bedrijfsstructuur
+  hoofdstuk: 1. Bestuur en organisatie
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:1.3.1
   vindplaats: §1.3.1
+  ouder: ABRO2026:1.3
+  tekst: >-
+    Opdrachtnemer heeft ten behoeve van de ABRO-Verklaring een verklaring van eigendom, Zeggenschap en
+    bedrijfsstructuur opgesteld conform formulier ’Verklaring van eigendom, Zeggenschap en bedrijfsstructuur’
+    en verstrekt aan NBIV.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:1.3.2
   vindplaats: §1.3.2
+  ouder: ABRO2026:1.3
+  tekst: >-
+    Opdrachtnemer legt elke voorgenomen wijziging in eigendom, Zeggenschap (inclusief bestuurders), bedrijfsstructuur
+    of aandeelhouderschap (inclusief wijzigingen naar aanleiding van voorgenomen (her)financiering) van
+    Opdrachtnemer onmiddellijk conform formulier ’Wijziging van eigendom, Zeggenschap en bedrijfsstructuur’
+    schriftelijk ter goedkeuring voor aan NBIV, zodanig dat NBIV de voorgenomen wijziging tijdig kan beoordelen.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:1.3.3
   vindplaats: §1.3.3
+  ouder: ABRO2026:1.3
+  tekst: >-
+    Opdrachtnemer meldt elke voorgenomen samenwerking met buitenlandse bedrijven of overheden onmiddellijk
+    schriftelijk aan NBIV.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.3.4
+  vindplaats: §1.3.4
+  ouder: ABRO2026:1.3
+  tekst: >-
+    Opdrachtnemer meldt elk van de volgende gebeurtenissen onmiddellijk conform formulier ’Wijziging van
+    eigendom, Zeggenschap en bedrijfsstructuur’ schriftelijk aan NBIV: voorgenomen splitsing, strategische
+    samenwerking, Uitbesteding, sourcing, fusie, verandering in Significante invloed, dreigende gedeeltelijke
+    of volledige overname (inclusief binding en ’non-binding offers’), bedrijfsbeëindiging, surseance
+    van betaling of faillissement.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:1.3.5
   vindplaats: §1.3.5
+  ouder: ABRO2026:1.3
+  tekst: >-
+    Managementbeslissingen aangaande voorgenomen splitsing, strategische samenwerking, Uitbesteding, sourcing,
+    fusie, veranderingen in Significante invloed en dreigende gedeeltelijke of volledige overname (inclusief
+    binding en ’non-binding offers’) worden onmiddellijk conform formulier ’Wijziging van eigendom, Zeggenschap
+    en bedrijfsstructuur’ schriftelijk ter goedkeuring voorgelegd aan NBIV, zodanig dat NBIV de voorgenomen
+    wijziging tijdig kan beoordelen.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.3.6
+  vindplaats: §1.3.6
+  ouder: ABRO2026:1.3
+  tekst: >-
+    Opdrachtnemer meldt elke voorgenomen wijziging van bedrijfsactiviteiten, locaties of veranderende
+    omgevingsfactoren rond bestaande locaties die (in)direct betrekking hebben op een Bijzondere Opdracht,
+    onmiddellijk schriftelijk aan NBIV conform formulier ’Wijziging van eigendom, Zeggenschap en bedrijfsstructuur’.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.3.7
+  vindplaats: §1.3.7
+  ouder: ABRO2026:1.3
+  tekst: >-
+    Het verplaatsen van een Te Beschermen Belang of werkzaamheden in het kader van een Bijzondere Opdracht
+    anders dan opgenomen in het Beveiligingsplan, gebeurt alleen na schriftelijke goedkeuring van NBIV
+    en in afstemming met Opdrachtgever.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.3.8
+  vindplaats: §1.3.8
+  ouder: ABRO2026:1.3
+  tekst: >-
+    Opdrachtnemer verschaft duidelijkheid bij welk (onderdeel van het) bedrijf en op welke locatie de
+    Bijzondere Opdracht wordt belegd en streeft maximaal naar onderbrenging van alle Bijzondere Opdrachten
+    bij één duidelijk herkenbaar en juridisch en organisatorisch af te schermen (onderdeel van het) bedrijf.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.3.9
+  vindplaats: §1.3.9
+  ouder: ABRO2026:1.3
+  tekst: >-
+    Opdrachtgever kan op basis van een Risicoanalyse, in afstemming met NBIV vaststellen dat er additionele
+    risico’s zijn waarvoor aanvullende beveiligingsmaatregelen moeten worden getroffen door Opdrachtnemer.
+    Voorbeelden van aanvullende beveiligingsmaatregelen zijn verplichte verwerking of behandeling op Nederlands
+    grondgebied door een in Nederland gevestigde rechtspersoon.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.4
+  vindplaats: §1.4
+  titel: Rubricering en aanvullende beveiligingsafspraken
+  hoofdstuk: 1. Bestuur en organisatie
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.4.1
+  vindplaats: §1.4.1
+  ouder: ABRO2026:1.4
+  tekst: >-
+    Opdrachtnemer beschikt over een actueel, door Opdrachtgever ingevuld en geaccordeerd, opdrachtspecifiek
+    overzicht van Te Beschermen Belangen, zie bijlage 4.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.4.2
+  vindplaats: §1.4.2
+  ouder: ABRO2026:1.4
+  tekst: >-
+    Indien de Bijzondere Opdracht met een buitenlandse Opdrachtgever aanvullende of afwijkende specifieke
+    beveiligingsmaatregelen vereist, beschikt Opdrachtnemer over een actuele Project Security Instruction
+    (PSI) of Security Aspect Letter (SAL).
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:1.4.3
   vindplaats: §1.4.3
+  ouder: ABRO2026:1.4
+  tekst: >-
+    E-mailverkeer tussen Opdrachtgever en Opdrachtnemer is, ook wanneer het geen Bijzondere Informatie
+    bevat, zodanig beveiligd (zoals middels Forced TLS) dat de Vertrouwelijkheid en Integriteit gewaarborgd
+    is.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.4.4
+  vindplaats: §1.4.4
+  ouder: ABRO2026:1.4
+  tekst: >-
+    Opdrachtnemer treft maatregelen om te waarborgen dat Bijzondere Informatie met verschillende Rubriceringsdomeinen
+    en -niveaus gescheiden wordt verwerkt en opgeslagen.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.4.5
+  vindplaats: §1.4.5
+  ouder: ABRO2026:1.4
+  tekst: >-
+    Voorafgaand aan het genereren van informatie in het kader van de Bijzondere Opdracht waarop redelijkerwijs
+    een Rubricering van toepassing is, doet de Beveiligingsfunctionaris een verzoek tot Rubricering aan
+    Opdrachtgever. Na vaststelling door Opdrachtgever wordt deze informatie als zodanig gegenereerd, geregistreerd
+    en behandeld door Opdrachtnemer.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.4.6
+  vindplaats: §1.4.6
+  ouder: ABRO2026:1.4
+  tekst: >-
+    In geval van onvoorziene situaties, bijvoorbeeld door een gewijzigd dreigingsbeeld, nieuwe aanvalsmethodieken,
+    uitvoering van meerdere Bijzondere Opdrachten op een locatie of Systeem, of kennisaggregatie, kunnen
+    binnen redelijke grenzen additionele organisatorische, personele, fysieke of Cyber beveiligingsmaatregelen
+    worden voorgeschreven. Opdrachtnemer geeft invulling aan deze beveiligingsmaatregelen.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.5
+  vindplaats: §1.5
+  titel: Onderaannemers en (toe)leveranciers
+  hoofdstuk: 1. Bestuur en organisatie
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:1.5.1
   vindplaats: §1.5.1
+  ouder: ABRO2026:1.5
+  tekst: >-
+    Opdrachtnemer legt voorgenomen Uitbesteding van werkzaamheden in het kader van een Bijzondere Opdracht
+    aan een Onderaannemer vooraf ter goedkeuring voor aan de Opdrachtgever en NBIV conform formulier ’Aanvraag
+    Onderaannemer’.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.5.2
+  vindplaats: §1.5.2
+  ouder: ABRO2026:1.5
+  tekst: >-
+    Opdrachtnemer heeft in afstemming met Opdrachtgever en NBIV een opdrachtspecifiek overzicht van Te
+    Beschermen Belangen voor elke bij de Bijzondere Opdracht betrokken Onderaannemer en eventuele achterliggende
+    Onderaannemers opgesteld, zodanig dat voor Opdrachtgever en NBIV inzichtelijk is welke Onderaannemer
+    toegang heeft tot welke Te Beschermen Belangen, zie ook bijlage 4.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:1.5.3
   vindplaats: §1.5.3
+  ouder: ABRO2026:1.5
+  tekst: >-
+    Na goedkeuring van Opdrachtgever en NBIV tot Uitbesteding heeft Opdrachtnemer in het contract met
+    Onderaannemer die op enigerwijze in aanraking komen met een Te Beschermen Belang de vigerende ABRO
+    bedongen.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.5.4
+  vindplaats: §1.5.4
+  ouder: ABRO2026:1.5
+  tekst: >-
+    Na toestemming van NBIV op basis van een door een Buitenlandse partner verstrekte Facility Security
+    Clearance, heeft Opdrachtnemer in het contract met de buitenlandse Onderaannemer(s) de in het betrokken
+    land geldende beveiligingseisen bedongen. Een overzicht van Te Beschermen Belangen is hierbij verstrekt
+    aan NBIV.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.5.5
+  vindplaats: §1.5.5
+  ouder: ABRO2026:1.5
+  tekst: >-
+    Opdrachtnemer bepaalt in afstemming met Opdrachtgever op basis van een Risicoanalyse of de door (Toe)leverancier(s)
+    geleverde producten en/of diensten een risico vormen voor de Bijzondere Opdracht. Indien dit het geval
+    is wordt de (Toe)leverancier als Onderaannemer aangemerkt en heeft Opdrachtnemer de vigerende ABRO
+    contractueel bedongen.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:1.5.6
   vindplaats: §1.5.6
+  ouder: ABRO2026:1.5
+  tekst: >-
+    Opdrachtnemer draagt de verantwoordelijkheid voor het voldoen aan de eisen uit ABRO 2026 door Onderaannemer(s).
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.5.7
+  vindplaats: §1.5.7
+  ouder: ABRO2026:1.5
+  tekst: >-
+    Opdrachtnemer heeft een proces vastgesteld en geïmplementeerd om veranderingen in en naleving van
+    gemaakte beveiligingsafspraken met Onderaannemer(s) doorlopend te beheren, controleren en te evalueren.
+    In geval van geconstateerde tekortkomingen die invloed hebben op een Te Beschermen Belang informeert
+    Opdrachtnemer NBIV conform de Incident Response Procedure.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.5.8
+  vindplaats: §1.5.8
+  ouder: ABRO2026:1.5
+  tekst: >-
+    Wanneer binnen een samenwerkingsverband met andere bedrijven wordt gewerkt aan de Bijzondere Opdracht
+    zijn de werkzaamheden aan een Te Beschermen Belang zoveel mogelijk gecentraliseerd.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.5.9
+  vindplaats: §1.5.9
+  ouder: ABRO2026:1.5
+  tekst: >-
+    Opdrachtnemer verstrekt een overzicht aan NBIV van de gehele keten van Onderaannemer(s) en (Toe)leverancier(s)
+    en de landen waarin zij gevestigd zijn voor alle bedrijfsactiviteiten die van toepassing zijn op de
+    Bijzondere Opdracht(en) en werkzaamheden die raken aan een Te Beschermen Belang.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.5.10
+  vindplaats: §1.5.10
+  ouder: ABRO2026:1.5
+  tekst: >-
+    Wanneer een Te Beschermen Belang wordt ondergebracht bij een door Opdrachtnemer gekozen Escrow Agent,
+    is de vigerende ABRO contractueel bedongen en beschikt de Escrow Agent over een ABRO-Verklaring voor
+    de Bijzondere Opdracht voordat een Te Beschermen Belang wordt overgedragen.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.6
+  vindplaats: §1.6
+  titel: Opnamen en publicaties
+  hoofdstuk: 1. Bestuur en organisatie
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:1.6.1
   vindplaats: §1.6.1
+  ouder: ABRO2026:1.6
+  tekst: >-
+    Opdrachtnemer maakt het bestaan van, of opgedane kennis tijdens, de Bijzondere Opdracht op geen enkele
+    wijze bekend buiten de geautoriseerde personen of organisaties. Dit geldt voor alle informatie waarvan
+    Opdrachtnemer het vertrouwelijk karakter kent of redelijkerwijs kan vermoeden. Enkel na voorafgaand,
+    uitdrukkelijk en schriftelijke goedkeuring van Opdrachtgever of organisatie aan wie de informatie
+    toebehoort, mag over de Bijzondere Opdracht buiten de geautoriseerde personen of organisaties worden
+    gecommuniceerd.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.6.2
+  vindplaats: §1.6.2
+  ouder: ABRO2026:1.6
+  tekst: >-
+    Het maken van Opnamen van een Te Beschermen Belang en/of het Compartiment, anders dan noodzakelijk
+    voor het uitvoeren van de Bijzondere Opdracht, is niet toegestaan. Tenzij in afstemming met NBIV voorafgaande
+    schriftelijke goedkeuring van Opdrachtgever is verkregen.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.6.3
+  vindplaats: §1.6.3
+  ouder: ABRO2026:1.6
+  tekst: >-
+    Opdrachtnemer maakt contactgegevens van en afspraken met NBIV op geen enkele wijze (publiekelijk)
+    bekend.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.7
+  vindplaats: §1.7
+  titel: Beveiligingsincidenten
+  hoofdstuk: 1. Bestuur en organisatie
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:1.7.1
   vindplaats: §1.7.1
+  ouder: ABRO2026:1.7
+  tekst: >-
+    Opdrachtnemer heeft een Incident Response Procedure vastgesteld en geïmplementeerd voor het afhandelen
+    en evalueren van Beveiligingsincidenten. Deze is bekend bij alle medewerkers die werken aan of toegang
+    hebben tot een Te Beschermen Belang.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.7.2
+  vindplaats: §1.7.2
+  ouder: ABRO2026:1.7
+  tekst: >-
+    In geval van een geconstateerde Compromittatie van een Te Beschermen Belang wordt de Beveiligingsfunctionaris
+    onmiddellijk geïnformeerd.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:1.7.3
   vindplaats: §1.7.3
+  ouder: ABRO2026:1.7
+  tekst: >-
+    Beveiligingsincidenten worden na constatering geverifieerd en direct aan NBIV gemeld conform formulier
+    ‘Melding Beveiligingsincident’.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:1.7.4
   vindplaats: §1.7.4
+  ouder: ABRO2026:1.7
+  tekst: >-
+    Gegevens ten aanzien van toegang tot en inzicht in een Te Beschermen Belang zijn vastgelegd en worden
+    3 maanden bewaard om achteraf onderzoek naar vermoede Beveiligingsincidenten mogelijk te maken.
+  niveaus: [tbb4, tbb3]
+- id: ABRO2026:1.7.5
+  vindplaats: §1.7.5
+  ouder: ABRO2026:1.7
+  tekst: >-
+    Gegevens ten aanzien van toegang tot en inzicht in een Te Beschermen Belang zijn vastgelegd en worden
+    6 maanden bewaard om achteraf onderzoek naar vermoede Beveiligingsincidenten mogelijk te maken.
+  niveaus: [tbb2, tbb1]
+- id: ABRO2026:1.7.6
+  vindplaats: §1.7.6
+  ouder: ABRO2026:1.7
+  tekst: >-
+    Alle beschikbare informatie die direct gerelateerd is aan een Beveiligingsincident wordt bewaard voor
+    een periode die na Melding in afstemming met NBIV wordt bepaald.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.7.7
+  vindplaats: §1.7.7
+  ouder: ABRO2026:1.7
+  tekst: >-
+    Er is een evaluatiemechanisme gedefinieerd waarmee men specifieke lessen identificeert, bijvoorbeeld
+    naar aanleiding van een Beveiligingsincident, en waar nodig deze verwerkt in het beveiligingsbeleid
+    en implementeert.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.7.8
+  vindplaats: §1.7.8
+  ouder: ABRO2026:1.7
+  tekst: >-
+    In geval van grove nalatigheid of bewuste Compromittatie van een Te Beschermen Belang door een medewerker
+    informeert de Beveiligingsfunctionaris NBIV direct.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:1.7.9
+  vindplaats: §1.7.9
+  ouder: ABRO2026:1.7
+  tekst: >-
+    Opdrachtnemer heeft in haar beveiligingsbeleid vastgelegd hoe wordt omgegaan met medewerkers die bewust
+    of onbewust een Beveiligingsincident veroorzaken, welke disciplinaire maatregelen mogelijk zijn en
+    dat in het geval van strafbare feiten aangifte wordt gedaan.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:2.1
+  vindplaats: §2.1
+  titel: Veiligheidsonderzoek, VGB en VOG
+  hoofdstuk: 2. Personeel
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:2.1.1
   vindplaats: §2.1.1
+  ouder: ABRO2026:2.1
+  tekst: >-
+    Betrokken Medewerkers beschikken over een VOG op basis van het door Opdrachtgever vastgestelde screeningsprofiel
+    voor het uitvoeren van de betreffende functie. Een VOG is niet ouder dan de door Opdrachtgever gestelde
+    termijn.
+  niveaus: [tbb4]
 - id: ABRO2026:2.1.2
   vindplaats: §2.1.2
+  ouder: ABRO2026:2.1
+  tekst: >-
+    Betrokken Medewerkers beschikken over een geldige VGB voor het vervullen van een Vertrouwensfunctie
+    op het door Opdrachtgever vastgesteld niveau. Een VGB is niet ouder dan 5 jaar.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:2.1.3
+  vindplaats: §2.1.3
+  ouder: ABRO2026:2.1
+  tekst: >-
+    Opdrachtnemer houdt een actuele registratie bij van de Bijzondere Opdracht(en) en de Betrokken Medewerker(s)
+    met daarbij de VOG of VGB en afgiftedatum.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:2.1.4
+  vindplaats: §2.1.4
+  ouder: ABRO2026:2.1
+  tekst: >-
+    Indien bij een internationale opdracht nationaliteitseisen worden vastgesteld door Opdrachtgever,
+    worden deze door Opdrachtnemer nageleefd.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:2.1.5
+  vindplaats: §2.1.5
+  ouder: ABRO2026:2.1
+  tekst: >-
+    Opdrachtnemer heeft in afstemming met NBIV vastgesteld of er medewerkers zijn die voor de uitvoering
+    van hun functie beschikken over Buitengewone bevoegdheden of toegangsrechten (bijvoorbeeld Beheerders)
+    en daarmee een bovengemiddeld risico vormen voor een Te Beschermen Belang.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:2.1.6
+  vindplaats: §2.1.6
+  ouder: ABRO2026:2.1
+  tekst: >-
+    Voor Betrokken Medewerkers met Buitengewone bevoegdheden oftoegangsrechten, zoals Beheerders, facilitair
+    medewerkers, servicedeskmedewerkers en securityanalisten, heeft Opdrachtnemer in afstemming met Opdrachtgever
+    en NBIV additionele beveiligingsmaatregelen getroffen.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:2.1.7
+  vindplaats: §2.1.7
+  ouder: ABRO2026:2.1
+  tekst: >-
+    Indien Opdrachtgever periodieke vernieuwing van een VOG van Betrokken Medewerkers vereist, vraagt
+    de Beveiligingsfunctionaris minimaal 1 maand voor het verstrijken van de afgesproken termijn een nieuw
+    VOG aan.
+  niveaus: [tbb4]
+- id: ABRO2026:2.1.8
+  vindplaats: §2.1.8
+  ouder: ABRO2026:2.1
+  tekst: >-
+    Ten minste 3 maanden voor het verstrijken van de termijn voor hernieuwd onderzoek van een VGB van
+    Betrokken Medewerkers vraagt de Beveiligingsfunctionaris een hernieuwd Veiligheidsonderzoek aan.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:2.2
+  vindplaats: §2.2
+  titel: Geheimhoudingsverklaring
+  hoofdstuk: 2. Personeel
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:2.2.1
   vindplaats: §2.2.1
+  ouder: ABRO2026:2.2
+  tekst: >-
+    Betrokken Medewerkers hebben een Geheimhoudingsverklaring ondertekend conform formulier ’Geheimhoudingsverklaring’.
+    Deze verklaringen worden bewaard door de Beveiligingsfunctionaris en op verzoek worden specifieke
+    Geheimhoudingsverklaringen verstrekt aan NBIV.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:2.2.2
+  vindplaats: §2.2.2
+  ouder: ABRO2026:2.2
+  tekst: >-
+    De Cryptobeheerder is als Vertrouwensfunctionaris aangemerkt en heeft een Geheimhoudingsverklaring
+    getekend conform formulier ’Geheimhoudingsverklaring Cryptobeheerder’. Deze verklaring wordt bewaard
+    door de Beveiligingsfunctionaris en op verzoek worden specifieke verklaringen verstrekt aan NBIV.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:2.3
+  vindplaats: §2.3
+  titel: Ontheffing uit een Vertrouwensfunctie
+  hoofdstuk: 2. Personeel
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:2.3.1
+  vindplaats: §2.3.1
+  ouder: ABRO2026:2.3
+  tekst: >-
+    Wanneer een medewerker door Opdrachtnemer ontheven wordt als Vertrouwensfunctionaris meldt de Beveiligingsfunctionaris
+    dit aan NBIV. Dit gebeurt bijvoorbeeld bij of gelijktijdig met de volgende aanleidingen: – functiewijziging
+    van een Vertrouwensfunctionaris; – ontslag van een Vertrouwensfunctionaris; – intrekken van de VGB;
+    – overtreding van beveiligingsregels door een Vertrouwensfunctionaris.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:2.3.2
+  vindplaats: §2.3.2
+  ouder: ABRO2026:2.3
+  tekst: >-
+    De Beveiligingsfunctionaris heeft aan de medewerker een toelichting gegeven op de ontheffingsverklaring,
+    de VOG en VGB-registratie bijgewerkt, en zeker gesteld dat de medewerker geen toegang meer heeft tot
+    of beschikt over een Te Beschermen Belang. Bij ontheffing uit een Vertrouwensfunctie ontvangt NBIV
+    van de Beveiligingsfunctionaris een door de medewerker getekende ontheffingsverklaring conform formulier
+    ’Ontheffing uit Vertrouwensfunctie’.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:2.3.3
+  vindplaats: §2.3.3
+  ouder: ABRO2026:2.3
+  tekst: >-
+    Er is een procedure voor veranderingen op personeelsvlak (o.a. verandering of beëindiging van functie
+    of dienstverband) of in de contractuele relatie tussen Opdrachtnemer en Opdrachtgever. Deze omvat
+    minimaal: – het intrekken van toegangsrechten; – het innemen van ICT-bedrijfsmiddelen; – de verantwoordelijkheden
+    en taken met betrekking tot beveiliging van de Bijzondere Opdracht die ook na de beëindiging van het
+    dienstverband van kracht blijven, zoals bijvoorbeeld de geheimhouding; – hoe uitgevoerde handelingen
+    naar aanleiding van de verandering of beëindiging worden vastgelegd.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:2.4
+  vindplaats: §2.4
+  titel: Wijziging van de beveiligingsorganisatie
+  hoofdstuk: 2. Personeel
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:2.4.1
+  vindplaats: §2.4.1
+  ouder: ABRO2026:2.4
+  tekst: >-
+    Opdrachtnemer verleent medewerking bij het ontheffen van een (Cyber-)Beveiligingsfunctionaris of Cryptobeheerder
+    op aangeven van NBIV. Dit gebeurt bijvoorbeeld bij of gelijktijdig met de volgende aanleidingen: –
+    overtreding van beveiligingsregels of -beleid; – handelen in strijd met ABRO 2026; – geen uitvoering
+    geven aan instructies van NBIV; – niet naleven van wetgeving aangaande de Bijzondere Opdracht.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:2.4.2
+  vindplaats: §2.4.2
+  ouder: ABRO2026:2.4
+  tekst: >-
+    Bij ontheffing van de (Cyber-)Beveiligingsfunctionaris ontvangt NBIV een door de medewerker getekende
+    ontheffingsverklaring conform formulier ’Ontheffing Beveiligingsfunctionaris’.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:2.4.3
+  vindplaats: §2.4.3
+  ouder: ABRO2026:2.4
+  tekst: >-
+    Bij ontheffing van de Cryptobeheerder ontvangt NBIV een door de medewerker getekende ontheffingsverklaring
+    conform formulier ’Ontheffing Cryptobeheerder’.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:2.5
+  vindplaats: §2.5
+  titel: Training en bewustzijn
+  hoofdstuk: 2. Personeel
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:2.5.1
   vindplaats: §2.5.1
+  ouder: ABRO2026:2.5
+  tekst: >-
+    Betrokken Medewerkers doorlopen aantoonbaar, voorafgaand aan werkzaamheden aan een nieuwe Bijzondere
+    Opdracht en daarna minimaal jaarlijks de relevante training(en). Hierin worden de beleidsregels en
+    procedures uitgelegd voor het behandelen van een Te Beschermen Belang en worden relevante dreigingen
+    besproken.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:2.5.2
+  vindplaats: §2.5.2
+  ouder: ABRO2026:2.5
+  tekst: >-
+    Opdrachtnemer informeert aantoonbaar alle Betrokken Medewerkers minimaal jaarlijks dat zij zwakke
+    plekken in de beveiliging direct melden bij de Beveiligingsfunctionaris.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:2.5.3
+  vindplaats: §2.5.3
+  ouder: ABRO2026:2.5
+  tekst: >-
+    Minimaal jaarlijks worden Betrokken Medewerkers en intern Beveiligingspersoneel getraind in het uitvoeren
+    van beveiligingsmaatregelen.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:2.5.4
+  vindplaats: §2.5.4
+  ouder: ABRO2026:2.5
+  tekst: >-
+    De Beveiligingsfunctionaris toetst minimaal jaarlijks in samenwerking met relevante Betrokken Medewerkers
+    en intern Beveiligingspersoneel de werking van beveiligingsmaatregelen in de praktijk aan de hand
+    van realistische scenario’s voor Compromittatie, zowel gericht op potentiële externe als interne dreigingen.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:2.5.5
+  vindplaats: §2.5.5
+  ouder: ABRO2026:2.5
+  tekst: >-
+    De Beveiligingsfunctionaris heeft iedere Vertrouwensfunctionaris gewezen op de verantwoordelijkheden
+    die voortvloeien uit het bekleden van een Vertrouwensfunctie.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:2.5.6
+  vindplaats: §2.5.6
+  ouder: ABRO2026:2.5
+  tekst: >-
+    De Beveiligingsfunctionaris heeft iedere Vertrouwensfunctionaris gewezen op mogelijke aanleidingen
+    voor een hernieuwd Veiligheidsonderzoek en adviseert om in het geval dat zo’n aanleiding zich voordoet
+    hier Melding van te doen.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:2.5.7
+  vindplaats: §2.5.7
+  ouder: ABRO2026:2.5
+  tekst: >-
+    De Beveiligingsfunctionaris geeft individueel advies en begeleiding aan Betrokken Medewerkers die
+    werken aan een Bijzondere Opdracht bijvoorbeeld over het hebben van buitenlandse contacten of zakelijke
+    reizen naar een Risicoland.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:2.5.8
+  vindplaats: §2.5.8
+  ouder: ABRO2026:2.5
+  tekst: >-
+    Binnen een Compartiment wordt gewerkt met de Clear Desk en Clear Screen principes. Een Te Beschermen
+    Belang wordt nooit onbeheerd achtergelaten en een Compact Te Beschermen Belang wordt na gebruik opgeborgen.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:2.6
+  vindplaats: §2.6
+  titel: Reizen naar het buitenland
+  hoofdstuk: 2. Personeel
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:2.6.1
+  vindplaats: §2.6.1
+  ouder: ABRO2026:2.6
+  tekst: >-
+    Bij een zakelijke reis van een Vertrouwensfunctionaris naar een Risicoland meldt de Beveiligingsfunctionaris
+    dit bij NBIV conform formulier ’Melding bezoek Risicoland’.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:2.6.2
+  vindplaats: §2.6.2
+  ouder: ABRO2026:2.6
+  tekst: >-
+    Indien voor een zakelijke reis in het kader van de Bijzondere Opdracht een Request for Visit (RfV)
+    benodigd is, dient de Vertrouwensfunctionaris tijdig via de Beveiligingsfunctionaris een RfV ter goedkeuring
+    in bij NBIV. Zonder goedgekeurde RfV kan de reis niet plaatsvinden.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:2.6.3
+  vindplaats: §2.6.3
+  ouder: ABRO2026:2.6
+  tekst: >-
+    De Beveiligingsfunctionaris brieft en debrieft de Vertrouwensfunctionaris ten aanzien van de zakelijke
+    reis naar een Risicoland. Van de debriefing wordt een verslag opgesteld en op verzoek overhandigd
+    aan NBIV.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:2.6.4
+  vindplaats: §2.6.4
+  ouder: ABRO2026:2.6
+  tekst: >-
+    Bij een zakelijke reis van een Betrokken Medewerker naar een Risicoland wordt gebruik gemaakt van
+    dedicated Mobiele apparatuur die alleen voor deze reis wordt ingezet en na terugkomst wordt gewist.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:3.1
   vindplaats: §3.1
+  titel: Organisatorische maatregelen
+  hoofdstuk: 3. Fysiek
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:3.1.1
+  vindplaats: §3.1.1
+  ouder: ABRO2026:3.1
+  tekst: >-
+    Opdrachtnemer neemt in zijn Risicoanalyse voor de Bijzondere Opdracht(en) mee welke methoden en hulpmiddelen
+    potentiële daders tot hun beschikking hebben om het Te Beschermen Belang fysiek te compromitteren.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:3.1.2
+  vindplaats: §3.1.2
+  ouder: ABRO2026:3.1
+  tekst: >-
+    Opdrachtnemer heeft in afstemming met NBIV op basis van de Risicoanalyse het vereiste Beveiligingsrendement
+    vastgesteld. Op basis van het Beveiligingsrendement en de Interventietijd zijn de benodigde (Organisatorische-,
+    Bouwkundige-, Elektronische-, Reactieve-) maatregelen getroffen om het benodigde vertragende effect
+    (Uitsteltijd) te realiseren. Hiervoor is gebruikgemaakt van NEN-normering zoals genoemd in bijlage
+    6.1.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:3.1.3
+  vindplaats: §3.1.3
+  ouder: ABRO2026:3.1
+  tekst: >-
+    De maatregelen in relatie tot de Interventietijd waarborgen aantoonbaar (middels gecertificeerde componenten)
+    dat Interventie maximaal 120 minuten na Compromittatie van een Te Beschermen Belang plaatsvindt.
+  niveaus: [tbb3]
+- id: ABRO2026:3.1.4
+  vindplaats: §3.1.4
+  ouder: ABRO2026:3.1
+  tekst: >-
+    De maatregelen in relatie tot de Interventietijd waarborgen aantoonbaar (middels gecertificeerde componenten)
+    dat Interventie eerder plaatsvindt dan Compromittatie van een Te Beschermen Belang (een positief Beveiligingsrendement).
+  niveaus: [tbb2, tbb1]
+- id: ABRO2026:3.1.5
+  vindplaats: §3.1.5
+  ouder: ABRO2026:3.1
+  tekst: >-
+    Detecterende maatregelen zorgen ervoor dat Compromittatie van een Te Beschermen Belang of pogingen
+    daartoe binnen de vereiste tijd worden gedetecteerd om het Beveiligingsrendement te realiseren, zie
+    ook bijlage 5.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:3.1.6
+  vindplaats: §3.1.6
+  ouder: ABRO2026:3.1
+  tekst: >-
+    De fysieke beveiligingsmaatregelen zijn volgens een schillenstructuur opgebouwd met toepassing van
+    ’Need-to-Know’ en ’Need-to-Be’ principes.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:3.1.7
+  vindplaats: §3.1.7
+  ouder: ABRO2026:3.1
+  tekst: >-
+    Toegang tot een Compartiment met een Te Beschermen Belang is geregistreerd om te waarborgen dat alleen
+    Geautoriseerde Medewerkers toegang hebben.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:3.1.8
   vindplaats: §3.1.8
+  ouder: ABRO2026:3.1
+  tekst: >-
+    In de toegangsregistratie voor een Compartiment is minimaal de naam van de persoon, de datum en het
+    tijdstip van aankomst en vertrek vastgelegd. In geval van niet digitale registratie is deze voorzien
+    van een handtekening.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:3.1.9
+  vindplaats: §3.1.9
+  ouder: ABRO2026:3.1
+  tekst: >-
+    Toegang tot een Compartiment vereist Multi-factor authenticatie.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.1.10
+  vindplaats: §3.1.10
+  ouder: ABRO2026:3.1
+  tekst: >-
+    Alleen Geautoriseerde Medewerkers hebben zelfstandig toegang tot een Compartiment.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:3.1.11
+  vindplaats: §3.1.11
+  ouder: ABRO2026:3.1
+  tekst: >-
+    Medewerkers hebben uitsluitend toegang tot een Te Beschermen Belang na Autorisatie door de Beveiligingsfunctionaris.
+    Geautoriseerde Medewerkers beschikken over een VOG of indien vereist een geldige VGB van het voorgeschreven
+    niveau.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:3.1.12
+  vindplaats: §3.1.12
+  ouder: ABRO2026:3.1
+  tekst: >-
+    In het geval dat een Bezoeker toegang krijgt tot een Compartiment: – is het bezoek in het directe
+    belang van de Bijzondere Opdracht; – is de Bezoeker vooraf aangemeld bij de Beveiligingsfunctionaris;
+    – wordt vooraf de identiteit van de Bezoeker vastgesteld; – is de Bezoeker geregistreerd waarbij ten
+    minste de naam van de Bezoeker en de datum en het tijdstip van aankomst en vertrek is vastgelegd;
+    – wordt de Bezoeker gedurende het gehele bezoek onafgebroken begeleid door een Geautoriseerde Medewerker;
+    – draagt de Bezoeker een duidelijk herkenbare en zichtbare bezoekerspas; – zijn de aanwezige medewerkers
+    vooraf geïnformeerd. De medewerkers nemen hierop maatregelen om Compromittatie te voorkomen.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:3.1.13
+  vindplaats: §3.1.13
+  ouder: ABRO2026:3.1
+  tekst: >-
+    Toegangsregistratie tot een Compartiment wordt minimaal 6 maanden bewaard en op verzoek verstrekt
+    aan NBIV.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:3.1.14
+  vindplaats: §3.1.14
+  ouder: ABRO2026:3.1
+  tekst: >-
+    Binnen een Compartiment wordt de toegangspas zichtbaar gedragen. Op de pas staat ten minste de naam
+    van de persoon.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:3.1.15
+  vindplaats: §3.1.15
+  ouder: ABRO2026:3.1
+  tekst: >-
+    De voorgenomen toegang tot een Compartiment door een Bezoeker is minimaal 5 werkdagen voor het bezoek
+    ter goedkeuring aan NBIV voorgelegd middels formulier ’Autorisatie Bezoeker’.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.1.16
+  vindplaats: §3.1.16
+  ouder: ABRO2026:3.1
+  tekst: >-
+    Aan de buitenzijde van het Compartiment zijn de beveiligingsinstructies bevestigd die van toepassing
+    zijn voor het Compartiment.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.1.17
+  vindplaats: §3.1.17
+  ouder: ABRO2026:3.1
+  tekst: >-
+    Voor de uitgifte van Fysieke toegangsauthenticatiemiddelen voor een Compartiment geldt: – bij de uitgifte
+    van Fysieke toegangsauthenticatiemiddelen wordt gecontroleerd of de ontvangende medewerker over de
+    juiste Autorisatie beschikt; – de uitgifte van Fysieke toegangsauthenticatiemiddelen wordt geregistreerd;
+    – de registratie wordt minimaal jaarlijks geactualiseerd.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:3.1.18
+  vindplaats: §3.1.18
+  ouder: ABRO2026:3.1
+  tekst: >-
+    Bij het gebruik van Biometrie is de gebruikte apparatuur voorzien van beveiligingsmaatregelen om ongeautoriseerde
+    fysieke toegang tot de inhoud van de apparatuur, het aanpassen en het verwisselen van de apparatuur
+    te voorkomen.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:3.1.19
+  vindplaats: §3.1.19
+  ouder: ABRO2026:3.1
+  tekst: >-
+    Bij het gebruik van Biometrische apparatuur zijn Cryptografische beveiligingsoplossingen toegepast
+    om de authenticiteit, Integriteit en Vertrouwelijkheid van Biometrische informatie te waarborgen.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:3.1.20
+  vindplaats: §3.1.20
+  ouder: ABRO2026:3.1
+  tekst: >-
+    Bij het gebruik van Biometrie is de gebruikte apparatuur aantoonbaar bestand tegen bekende methoden
+    om Biometrische apparatuur te misleiden of te omzeilen.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:3.1.21
+  vindplaats: §3.1.21
+  ouder: ABRO2026:3.1
+  tekst: >-
+    Fysieke toegangsauthenticatiemiddelen zijn conform relevante NEN-normeringen gecertificeerd, zie ook
+    bijlage 6.1.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.1.22
+  vindplaats: §3.1.22
+  ouder: ABRO2026:3.1
+  tekst: >-
+    Fysieke sleutels en reservesleutels welke toegang geven tot een Compartiment blijven te allen tijde
+    op het terrein van Opdrachtnemer en worden alleen achtergelaten in een daartoe bestemd Opbergmiddel.
+    Reservesleutels worden nooit in hetzelfde Opbergmiddel bewaard als het origineel.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.1.23
+  vindplaats: §3.1.23
+  ouder: ABRO2026:3.1
+  tekst: >-
+    Fysieke toegangsauthenticatiemiddelen, cijfercombinaties en Certificaten worden beheerd door de Beveiligingsfunctionaris.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.1.24
+  vindplaats: §3.1.24
+  ouder: ABRO2026:3.1
+  tekst: >-
+    Fysieke toegangsauthenticatiemiddelen en cijfercombinaties voor Compartimenten en Opbergmiddelen zijn,
+    wanneer niet in gebruik, opgeborgen in een Opbergmiddel conform bijlage 6.1.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.1.25
+  vindplaats: §3.1.25
+  ouder: ABRO2026:3.1
+  tekst: >-
+    Cijfercombinaties van sloten van Opbergmiddelen worden minimaal iedere 6 maanden gewijzigd en onmiddellijk
+    gewijzigd indien: – een nieuw Opbergmiddel of slot in gebruik wordt genomen; – de Autorisatie van
+    een medewerker die de cijfercombinatie kent wordt ingetrokken of gewijzigd; – er onderhoud heeft plaatsgevonden
+    aan het slot; – het vermoeden bestaat of vaststaat dat Compromittatie heeft plaatsgevonden. Bij het
+    herzien van de cijfercombinatie wordt geen eerder gebruikte combinatie gekozen.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.1.26
+  vindplaats: §3.1.26
+  ouder: ABRO2026:3.1
+  tekst: >-
+    Het verlies of diefstal van een Fysieke toegangsauthenticatiemiddel wordt behandeld als een Beveiligingsincident.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:3.1.27
+  vindplaats: §3.1.27
+  ouder: ABRO2026:3.1
+  tekst: >-
+    Fysieke apparatuur, beveiligingscomponenten en Beveiligingssystemen worden beheerd en onderhouden
+    om ze blijvend te laten functioneren.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:3.1.28
+  vindplaats: §3.1.28
+  ouder: ABRO2026:3.1
+  tekst: >-
+    Wanneer voor het beheer en onderhoud van fysieke apparatuur, beveiligingscomponenten of Beveiligingssystemen
+    gebruik wordt gemaakt van Cloudoplossingen, is de leverancier van deze Cloudoplossing aangemeld als
+    onderaannemer bij NBIV.
+  niveaus: [tbb4]
+- id: ABRO2026:3.1.29
+  vindplaats: §3.1.29
+  ouder: ABRO2026:3.1
+  tekst: >-
+    Voor het beheer en onderhoud van fysieke apparatuur, beveiligingscomponenten of Beveiligingssystemen
+    wordt geen gebruik gemaakt van Cloudoplossingen.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.1.30
+  vindplaats: §3.1.30
+  ouder: ABRO2026:3.1
+  tekst: >-
+    Beveiligingspersoneel heeft de beschikking over alarmeringsmiddelen.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.1.31
+  vindplaats: §3.1.31
+  ouder: ABRO2026:3.1
+  tekst: >-
+    Bij het verlaten van een Compartiment door de laatste medewerker wordt een sluitronde gemaakt, waarbij
+    ten minste gecontroleerd wordt of: – het Opbergmiddel, het Compartiment en zo mogelijk de etage en/of
+    het gebouw is afgesloten; – ramen en deuren zijn afgesloten; – er geen personen meer aanwezig zijn;
+    – de verzegeling van nooddeuren intact is; – eventuele beveiligingsmaatregelen zijn geactiveerd (bijvoorbeeld
+    een Indringer Detectie en Signalering Systeem, IDSS). De sluitprocedure is opgenomen in het Beveiligingsplan.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:3.1.32
+  vindplaats: §3.1.32
+  ouder: ABRO2026:3.1
+  tekst: >-
+    Een Verboden Plaats moet voldoen aan de TBB 1 beveiligingseisen op alle beveiligingsgebieden (organisatorisch,
+    fysiek en cybersecurity).
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.1.33
+  vindplaats: §3.1.33
+  ouder: ABRO2026:3.1
+  tekst: >-
+    De Beveiligingsfunctionaris onderhoudt contact met de gemeente en lokale politie om op de hoogte te
+    zijn van relevante lokale ontwikkelingen en eventuele dreigingen die de beveiliging van een Te Beschermen
+    Belang aangaan. Indien nodig treft de Beveiligingsfunctionaris additionele maatregelen.
+  niveaus: [tbb3, tbb2, tbb1]
 - id: ABRO2026:3.2
   vindplaats: §3.2
+  titel: Bouwkundige maatregelen
+  hoofdstuk: 3. Fysiek
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:3.2.1
+  vindplaats: §3.2.1
+  ouder: ABRO2026:3.2
+  tekst: >-
+    Een Compact Te Beschermen Belang is opgeslagen in een afsluitbaar Opbergmiddel dat voldoet aan de
+    normering gesteld in bijlage 6.1.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:3.2.2
+  vindplaats: §3.2.2
+  ouder: ABRO2026:3.2
+  tekst: >-
+    Een Te Beschermen Belang is geplaatst in een Compartiment.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:3.2.3
+  vindplaats: §3.2.3
+  ouder: ABRO2026:3.2
+  tekst: >-
+    De specificaties van een Opbergmiddel en/of Compartiment dat gebruikt wordt voor de opslag van een
+    (Compact) Te Beschermen Belang zijn afgestemd met NBIV.
+  niveaus: [tbb1]
+- id: ABRO2026:3.2.4
+  vindplaats: §3.2.4
+  ouder: ABRO2026:3.2
+  tekst: >-
+    Een Compartiment waarin een Te Beschermen Belang is opgeborgen, is afgesloten met een gecertificeerd
+    mechanisme, waardoor ongeautoriseerde toegang niet mogelijk is zonder sporen van braak, zie bijlage
+    6.1.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.2.5
+  vindplaats: §3.2.5
+  ouder: ABRO2026:3.2
+  tekst: >-
+    Toegangsdeuren tot een Compartiment zijn aan de binnenzijde voorzien van een deurdranger en een elektronisch
+    en akoestisch alarm dat afgaat wanneer een deur langer openstaat dan noodzakelijk.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.2.6
+  vindplaats: §3.2.6
+  ouder: ABRO2026:3.2
+  tekst: >-
+    Nooddeuren in een Compartiment zijn alleen naar buiten toe te openen. Tevens zijn nooddeuren verzegeld,
+    voorzien van een elektronisch en akoestisch alarm en bij opening vindt alarmering plaats.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.2.7
+  vindplaats: §3.2.7
+  ouder: ABRO2026:3.2
+  tekst: >-
+    Opbergmiddelen tot 1000 kilogram zijn verankerd.
+  niveaus: [tbb3]
+- id: ABRO2026:3.2.8
+  vindplaats: §3.2.8
+  ouder: ABRO2026:3.2
+  tekst: >-
+    Opbergmiddelen tot 1000 kilogram zijn Chemisch verankerd.
+  niveaus: [tbb2, tbb1]
+- id: ABRO2026:3.2.9
+  vindplaats: §3.2.9
+  ouder: ABRO2026:3.2
+  tekst: >-
+    Bevestigingspunten van Opbergmiddelen die van buitenaf bereikbaar zijn, zijn fysiek beveiligd.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.2.10
+  vindplaats: §3.2.10
+  ouder: ABRO2026:3.2
+  tekst: >-
+    Opbergmiddelen zijn voorzien van Multi-factor authenticatie.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.2.11
+  vindplaats: §3.2.11
+  ouder: ABRO2026:3.2
+  tekst: >-
+    Er is Beveiligingsverlichting toegepast rondom het gebouw en/of terrein met een Te Beschermen Belang.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.2.12
+  vindplaats: §3.2.12
+  ouder: ABRO2026:3.2
+  tekst: >-
+    Bij de aanleg van infrastructuur, zoals bestrating, begroeiing of watergangen, is rekening gehouden
+    met inbraakpreventie.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.2.13
+  vindplaats: §3.2.13
+  ouder: ABRO2026:3.2
+  tekst: >-
+    Een Compartiment is op alle vlakken voorzien van inkijkbeperkende maatregelen.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.2.14
+  vindplaats: §3.2.14
+  ouder: ABRO2026:3.2
+  tekst: >-
+    Het gebouw waarin zich een Te Beschermen Belang bevindt, is tegen opklimmen beveiligd. Losse opklimmogelijkheden
+    zoals (afval) containers en ladders zijn verwijderd. Hemelwaterafvoeren, lage muren e.d. zijn van
+    opklimbeveiliging voorzien.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.3
+  vindplaats: §3.3
+  titel: Elektronische maatregelen
+  hoofdstuk: 3. Fysiek
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:3.3.1
+  vindplaats: §3.3.1
+  ouder: ABRO2026:3.3
+  tekst: >-
+    Beveiligingssystemen ten behoeve van het beveiligen van de Bijzondere Opdracht mogen niet voortkomen
+    uit een land dat een Offensief cyberprogramma tegen Nederlandse belangen heeft.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:3.3.2
+  vindplaats: §3.3.2
+  ouder: ABRO2026:3.3
+  tekst: >-
+    Beveiligingssystemen zijn geïnstalleerd conform normeringen gesteld in bijlage 6.1. Onderhoud en controle
+    vinden minimaal jaarlijks plaats door een gecertificeerd bedrijf (bijvoorbeeld BORG-certificaat).
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.3.3
+  vindplaats: §3.3.3
+  ouder: ABRO2026:3.3
+  tekst: >-
+    Beveiligingssystemen staan onder detectie zodat ongeautoriseerde toegang, sabotage of pogingen daartoe
+    leiden tot alarmering en Interventie binnen de vereiste tijd om het benodigde Beveiligingsrendement
+    te realiseren.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.3.4
+  vindplaats: §3.3.4
+  ouder: ABRO2026:3.3
+  tekst: >-
+    Systeemklokken van Beveiligingssystemen maken gebruik van dezelfde tijdsynchronisatie en zijn zodanig
+    beveiligd tegen wijzigingen dat deze niet onopgemerkt aangepast of gemanipuleerd kunnen worden.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.3.5
+  vindplaats: §3.3.5
+  ouder: ABRO2026:3.3
+  tekst: >-
+    Een Beveiligingssysteem is niet gekoppeld aan een centraal gebouwbeheersysteem of andere Systemen
+    die het mogelijk maken een beveiligingssysteem op afstand te beheren.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.3.6
+  vindplaats: §3.3.6
+  ouder: ABRO2026:3.3
+  tekst: >-
+    Draadloze verbindingsmogelijkheden van Beveiligingssystemen zijn uitgeschakeld en alle componenten
+    zijn beveiligd tegen digitale (Cyber) Compromittatie.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.3.7
+  vindplaats: §3.3.7
+  ouder: ABRO2026:3.3
+  tekst: >-
+    Beveiligingssystemen, inclusief achterliggende beheersystemen, zijn alleen verbonden via een dedicated
+    en afgeschermd beheernetwerk.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.3.8
+  vindplaats: §3.3.8
+  ouder: ABRO2026:3.3
+  tekst: >-
+    Bewegingsmelders zijn voorzien van anti-masking maatregelen.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.3.9
+  vindplaats: §3.3.9
+  ouder: ABRO2026:3.3
+  tekst: >-
+    Buiten een Compartiment zijn voorzieningen getroffen conform bijlage 6.1 om personen visueel te herkennen
+    voordat zij het Compartiment betreden.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.3.10
+  vindplaats: §3.3.10
+  ouder: ABRO2026:3.3
+  tekst: >-
+    Camerabeelden worden 28 dagen bewaard. Camerabeelden gerelateerd aan een (mogelijk) Beveiligingsincident
+    worden zolang als nodig voor het onderzoek en de afhandeling van het Beveiligingsincident bewaard.
+    In afstemming met NBIV en Opdrachtgever kan worden besloten om de camerabeelden langer te bewaren.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.3.11
+  vindplaats: §3.3.11
+  ouder: ABRO2026:3.3
+  tekst: >-
+    De toegang tot een Compartiment is beveiligd door middel van een elektronisch of mechanisch toegangsbeheersysteem.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.3.12
+  vindplaats: §3.3.12
+  ouder: ABRO2026:3.3
+  tekst: >-
+    Waar een Elektronisch Toegangsbeheersysteem (ETS) wordt gebruikt, zijn maatregelen getroffen om situaties
+    te detecteren waar toegang ’onder dwang’ is verleend.
+  niveaus: [tbb2, tbb1]
+- id: ABRO2026:3.3.13
+  vindplaats: §3.3.13
+  ouder: ABRO2026:3.3
+  tekst: >-
+    Een ETS is uitgerust met een Anti Pass Back Systeem.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.3.14
+  vindplaats: §3.3.14
+  ouder: ABRO2026:3.3
+  tekst: >-
+    Een ETS is voorzien van Logging, waarbij geldt dat de logs minimaal 6 maanden worden bewaard. De logs
+    worden maandelijks door de Beveiligingsfunctionaris gecontroleerd op opvallende afwijkingen.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.3.15
+  vindplaats: §3.3.15
+  ouder: ABRO2026:3.3
+  tekst: >-
+    Een ETS is zodanig uitgevoerd dat wanneer het Systeem uitschakelt of uitvalt, alle toegangen tot het
+    Compartiment worden afgesloten en/of afgesloten blijven.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.3.16
+  vindplaats: §3.3.16
+  ouder: ABRO2026:3.3
+  tekst: >-
+    Een Compartiment beschikt over een noodknopbediening of mechanische paniekontgrendeling voor calamiteiten.
+    De procedure rondom het gebruik hiervan is beschreven in het Beveiligingsplan.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.3.17
+  vindplaats: §3.3.17
+  ouder: ABRO2026:3.3
+  tekst: >-
+    Een Te Beschermen Belang staat onder detectie van een IDSS. Het IDSS kan geïnstalleerd zijn op het
+    Compartiment, het Opbergmiddel of het Te Beschermen Belang zelf.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.3.18
+  vindplaats: §3.3.18
+  ouder: ABRO2026:3.3
+  tekst: >-
+    IDSS-onderdelen zijn zodanig geplaatst dat Compromittatie van een Te Beschermen Belang of pogingen
+    daartoe worden ontdekt en een alarm genereren.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.3.19
+  vindplaats: §3.3.19
+  ouder: ABRO2026:3.3
+  tekst: >-
+    Het Compartiment met een Te Beschermen Belang is binnen het IDSS als aparte zone opgenomen. Deze zone
+    is actief wanneer er geen Geautoriseerde Medewerker is in de betreffende ruimte.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.3.20
+  vindplaats: §3.3.20
+  ouder: ABRO2026:3.3
+  tekst: >-
+    Het IDSS is altijd geactiveerd, tenzij Geautoriseerde Medewerkers aanwezig zijn in het Compartiment.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.3.21
+  vindplaats: §3.3.21
+  ouder: ABRO2026:3.3
+  tekst: >-
+    Het deactiveren van een IDSS is alleen mogelijk door een daartoe aangewezen persoon middels Multi-factor
+    authenticatie.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.3.22
+  vindplaats: §3.3.22
+  ouder: ABRO2026:3.3
+  tekst: >-
+    Het IDSS functioneert te allen tijde en onder alle (klimatologische) omstandigheden.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.3.23
+  vindplaats: §3.3.23
+  ouder: ABRO2026:3.3
+  tekst: >-
+    Doormelding van een IDSS alarm voldoet aan normeringen gesteld in bijlage 6.1.
+  niveaus: [tbb3, tbb2]
+- id: ABRO2026:3.3.24
+  vindplaats: §3.3.24
+  ouder: ABRO2026:3.3
+  tekst: >-
+    Doormelding van een IDSS alarm is in afstemming met NBIV vastgesteld.
+  niveaus: [tbb1]
+- id: ABRO2026:3.3.25
+  vindplaats: §3.3.25
+  ouder: ABRO2026:3.3
+  tekst: >-
+    Het IDSS beschikt over een gegarandeerde stroomvoorziening die het functioneren garandeert tot ten
+    minste de maximale Interventietijd.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.3.26
+  vindplaats: §3.3.26
+  ouder: ABRO2026:3.3
+  tekst: >-
+    Het IDSS signaleert en registreert uitval van de stroomvoorziening van een IDSS. Bij stroomuitval
+    wordt gehandeld alsof het een alarmering betreft.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.3.27
+  vindplaats: §3.3.27
+  ouder: ABRO2026:3.3
+  tekst: >-
+    Alleen elektronische apparatuur die strikt noodzakelijk is voor het uitvoeren van de werkzaamheden
+    is toegestaan in een Compartiment. Het goedkeuren van elektronische apparatuur in een Compartiment
+    geschiedt op basis van een Risicoanalyse. Hierbij is elektronische apparatuur afkomstig uit een land
+    met een Offensief cyberprogramma uitgesloten. Een lijst van de apparatuur en de bijbehorende Risicoanalyse
+    is vooraf in afstemming met NBIV goedgekeurd door Opdrachtgever, en opgenomen in het Beveiligingsplan.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.3.28
+  vindplaats: §3.3.28
+  ouder: ABRO2026:3.3
+  tekst: >-
+    Er zijn (procedurele) maatregelen getroffen om elektronische apparatuur die niet strikt noodzakelijk
+    is voor het uitvoeren van werkzaamheden buiten het Compartiment te houden.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.3.29
+  vindplaats: §3.3.29
+  ouder: ABRO2026:3.3
+  tekst: >-
+    Elektronische apparatuur van toepassing in de beveiliging of het gebouwbeheer (waaronder GBS en connected
+    devices (IoT)) worden beschouwd als Systeem en zijn alleen toegestaan in een Compartiment wanneer
+    deze op het voor de Bijzondere Opdracht vastgestelde beveiligingsniveau zijn beveiligd.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:3.3.30
+  vindplaats: §3.3.30
+  ouder: ABRO2026:3.3
+  tekst: >-
+    In een Compartiment zijn geen camera’s, smart devices, microfoons of andere apparatuur met een opnameof
+    communicatiefunctionaliteit aanwezig.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.3.31
+  vindplaats: §3.3.31
+  ouder: ABRO2026:3.3
+  tekst: >-
+    Voorafgaand aan de ingebruikname van een Compartiment en bij toevoeging of wijziging van Middelen
+    is, in afstemming met NBIV, een Elektronisch veiligheidsonderzoek (EVO) en Geluidsdempingsmeting uitgevoerd.
+    Eventuele maatregelen zijn voorafgaand aan implementatie afgestemd met NBIV.
+  niveaus: [tbb2, tbb1]
+- id: ABRO2026:3.3.32
+  vindplaats: §3.3.32
+  ouder: ABRO2026:3.3
+  tekst: >-
+    Voorafgaand aan de ingebruikname van een Compartiment en bij toevoeging of wijziging van Middelen
+    zijn, in afstemming met NBIV, TEMPEST-maatregelen getroffen. De instructies voor de benodigde maatregelen
+    zijn bij NBIV op te vragen.
+  niveaus: [tbb3]
+- id: ABRO2026:3.3.33
+  vindplaats: §3.3.33
+  ouder: ABRO2026:3.3
+  tekst: >-
+    Voorafgaand aan de ingebruikname van een Compartiment en bij toevoeging of wijziging van Middelen
+    is, in afstemming met NBIV, een Zoneringsmeting (TEMPEST) uitgevoerd. Eventuele maatregelen zijn voorafgaand
+    aan implementatie afgestemd met NBIV. De instructies voor de benodigde maatregelen zijn op te vragen
+    via NBIV.
+  niveaus: [tbb2, tbb1]
+- id: ABRO2026:3.4
+  vindplaats: §3.4
+  titel: Reactieve maatregelen
+  hoofdstuk: 3. Fysiek
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:3.4.1
+  vindplaats: §3.4.1
+  ouder: ABRO2026:3.4
+  tekst: >-
+    Alarmeringen uit een IDSS en ETS moeten leiden tot Interventie binnen de vereiste tijd om het vastgestelde
+    Beveiligingsrendement te realiseren.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.4.2
+  vindplaats: §3.4.2
+  ouder: ABRO2026:3.4
+  tekst: >-
+    Interventie vindt plaats door daartoe aangewezen en opgeleid Beveiligingspersoneel.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.4.3
+  vindplaats: §3.4.3
+  ouder: ABRO2026:3.4
+  tekst: >-
+    Bij een (technische) storing worden mitigerende beveiligingsmaatregelen getroffen om het Beveiligingsrendement
+    te waarborgen.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.4.4
+  vindplaats: §3.4.4
+  ouder: ABRO2026:3.4
+  tekst: >-
+    Alarmverificatie vindt initieel aan de buitenzijde van het Compartiment plaats. Hierbij zijn alle
+    toegangen, gevelopeningen, daken e.d. gecontroleerd.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.4.5
+  vindplaats: §3.4.5
+  ouder: ABRO2026:3.4
+  tekst: >-
+    Medewerkers of Beveiligingspersoneel dat alarmverificatie uitvoert, heeft ten tijde van de alarmverificatie
+    niet de beschikking over Fysieke toegangsauthenticatiemiddelen die toegang geven tot het Te Beschermen
+    Belang.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.4.6
+  vindplaats: §3.4.6
+  ouder: ABRO2026:3.4
+  tekst: >-
+    Een PAC beschikt over een justitiële erkenning en voldoet aan de normeringen gesteld in bijlage 6.1.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.4.7
+  vindplaats: §3.4.7
+  ouder: ABRO2026:3.4
+  tekst: >-
+    Een BAC wordt beveiligd als een Compartiment op TBB 4 niveau.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.4.8
+  vindplaats: §3.4.8
+  ouder: ABRO2026:3.4
+  tekst: >-
+    Na een alarm of Melding controleert de Beveiligingsfunctionaris het betreffende Te Beschermen Belang
+    en neemt indien nodig maatregelen om het vereiste Beveiligingsrendement te herstellen.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:3.5
+  vindplaats: §3.5
+  titel: Transport en verzenden algemeen
+  hoofdstuk: 3. Fysiek
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:3.5.1
+  vindplaats: §3.5.1
+  ouder: ABRO2026:3.5
+  tekst: >-
+    Een Te Beschermen Belang wordt uitsluitend buiten het Compartiment gebracht als dit voor de voortgang
+    van de werkzaamheden absoluut noodzakelijk is.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:3.5.2
+  vindplaats: §3.5.2
+  ouder: ABRO2026:3.5
+  tekst: >-
+    Een Te Beschermen Belang en gerelateerde apparatuur, informatie en software van Opdrachtnemer die
+    gebruikt wordt bij een Bijzondere Opdracht verlaten het Compartiment van Opdrachtnemer niet zonder
+    vooraf gegeven toestemming van de Beveiligingsfunctionaris.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:3.5.3
+  vindplaats: §3.5.3
+  ouder: ABRO2026:3.5
+  tekst: >-
+    De Beveiligingsfunctionaris beschrijft in het Beveiligingsplan op welke wijze om wordt gegaan met
+    het Transport en Verzenden van een Te Beschermen Belang in het kader van de Bijzondere Opdracht conform
+    bijlage 7. Dit wordt in afstemming met NBIV ter goedkeuring voorgelegd aan Opdrachtgever.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:3.5.4
+  vindplaats: §3.5.4
+  ouder: ABRO2026:3.5
+  tekst: >-
+    Voorafgaand aan een Transport of Verzenden van een Te Beschermen Belang wordt door de Beveiligingsfunctionaris
+    vastgesteld dat de ontvangende partij het Te Beschermen Belang conform het vastgestelde beveiligingsniveau
+    kan behandelen en geautoriseerd is om te beschikken over het Te Beschermen Belang.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:3.6
+  vindplaats: §3.6
+  titel: Fysiek Verzenden
+  hoofdstuk: 3. Fysiek
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:3.6.1
+  vindplaats: §3.6.1
+  ouder: ABRO2026:3.6
+  tekst: >-
+    Voorafgaand aan Verzenden wordt het Te Beschermen Belang verpakt zodat de inhoud niet zichtbaar, niet
+    kenbaar en inbreuk detecteerbaar is.
+  niveaus: [tbb4]
+- id: ABRO2026:3.6.2
+  vindplaats: §3.6.2
+  ouder: ABRO2026:3.6
+  tekst: >-
+    Verzenden van een Te Beschermen Belang is uitsluitend toegestaan wanneer dit aangetekend wordt verzonden
+    met track en trace nummer en met onmiddellijke ontvangstbevestiging.
+  niveaus: [tbb4]
+- id: ABRO2026:3.6.3
+  vindplaats: §3.6.3
+  ouder: ABRO2026:3.6
+  tekst: >-
+    Verzenden van een Te Beschermen Belang per post is niet toegestaan.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.7
+  vindplaats: §3.7
+  titel: Fysiek Transport Te Beschermen Belangen
+  hoofdstuk: 3. Fysiek
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:3.7.1
+  vindplaats: §3.7.1
+  ouder: ABRO2026:3.7
+  tekst: >-
+    Het fysiek Transport van een Te Beschermen Belang (zoals goederen en materieel) wordt uitgevoerd conform
+    de door Opdrachtgever vastgestelde beveiligingsmaatregelen.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:3.8
+  vindplaats: §3.8
+  titel: Fysiek Transport Bijzondere Informatie
+  hoofdstuk: 3. Fysiek
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:3.8.1
+  vindplaats: §3.8.1
+  ouder: ABRO2026:3.8
+  tekst: >-
+    Voorafgaand aan Transport van Bijzondere Informatie wordt een transportplan opgesteld conform formulier
+    ’Transportplan’ en ter goedkeuring voorgelegd aan NBIV.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.8.2
+  vindplaats: §3.8.2
+  ouder: ABRO2026:3.8
+  tekst: >-
+    Het transportplan voor Transport van Bijzondere Informatie buiten Nederland wordt tenminste 10 werkdagen
+    voorafgaand aan Transport in afstemming met NBIV ter goedkeuring voorgelegd aan de Opdrachtgever.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.8.3
+  vindplaats: §3.8.3
+  ouder: ABRO2026:3.8
+  tekst: >-
+    Bijzondere Informatie wordt getransporteerd in een afsluitbaar Transportmiddel waardoor de inhoud
+    niet zichtbaar, niet kenbaar en inbreuk detecteerbaar is.
+  niveaus: [tbb4]
+- id: ABRO2026:3.8.4
+  vindplaats: §3.8.4
+  ouder: ABRO2026:3.8
+  tekst: >-
+    Bijzondere Informatie wordt getransporteerd in een door de Opdrachtgever vooraf goedgekeurd Transportmiddel.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.8.5
+  vindplaats: §3.8.5
+  ouder: ABRO2026:3.8
+  tekst: >-
+    Transport van Bijzondere Informatie gaat zonder onnodige en ongeplande onderbrekingen. De Bijzondere
+    Informatie blijft onder toezicht.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.8.6
+  vindplaats: §3.8.6
+  ouder: ABRO2026:3.8
+  tekst: >-
+    Transport van Bijzondere Informatie vindt op één van onderstaande manieren plaats: – handcarried,
+    al dan niet met eigen vervoer, door een Geautoriseerde Medewerker; – door een koeriersbedrijf.
+  niveaus: [tbb4]
+- id: ABRO2026:3.8.7
+  vindplaats: §3.8.7
+  ouder: ABRO2026:3.8
+  tekst: >-
+    Transport van Bijzondere Informatie vindt op één van onderstaande manieren plaats: – handcarried,
+    al dan niet met eigen vervoer, door een Geautoriseerde Medewerker; – door een Opdrachtgever goedgekeurd
+    koeriersbedrijf: – het koeriersbedrijf is aangemeld als Onderaannemer.
+  niveaus: [tbb3]
+- id: ABRO2026:3.8.8
+  vindplaats: §3.8.8
+  ouder: ABRO2026:3.8
+  tekst: >-
+    Transport van Bijzondere Informatie vindt op één van onderstaande manieren plaats: – handcarried,
+    al dan niet met eigen vervoer, door ten minste twee Geautoriseerde Medewerkers; – door een Opdrachtgever
+    goedgekeurd koeriersbedrijf; – het koeriersbedrijf is aangemeld als Onderaannemer.
+  niveaus: [tbb2]
+- id: ABRO2026:3.8.9
+  vindplaats: §3.8.9
+  ouder: ABRO2026:3.8
+  tekst: >-
+    Transport van Bijzondere Informatie geschiedt uitsluitend in afstemming met, en na voorafgaande goedkeuring
+    van Opdrachtgever.
+  niveaus: [tbb1]
+- id: ABRO2026:3.9
+  vindplaats: §3.9
+  titel: Fysieke opslag, verwerken, ontwikkelen en vernietigen
+  hoofdstuk: 3. Fysiek
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:3.9.1
+  vindplaats: §3.9.1
+  ouder: ABRO2026:3.9
+  tekst: >-
+    Door de Opdrachtnemer in ontvangst of in beheer genomen Te Beschermen Belang wordt opgenomen in een
+    actuele registratie, met daarin de locatie, uitgifte, inname en herkomst van het Te Beschermen Belang.
+    Deze registratie wordt beheerd door de Beveiligingsfunctionaris en is te allen tijde direct opvraagbaar
+    door NBIV.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.9.2
+  vindplaats: §3.9.2
+  ouder: ABRO2026:3.9
+  tekst: >-
+    Gegevensdragers waarop Bijzondere Informatie wordt verwerkt of opgeslagen, zijn voorzien van een kenmerk
+    (labeling) conform bijlage 8, waarbij verschillende Rubriceringsdomeinen en -niveaus duidelijk te
+    onderscheiden zijn.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:3.9.3
+  vindplaats: §3.9.3
+  ouder: ABRO2026:3.9
+  tekst: >-
+    De reproductie van Bijzondere Informatie geschiedt alleen met goedkeuring van Opdrachtgever.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.9.4
+  vindplaats: §3.9.4
+  ouder: ABRO2026:3.9
+  tekst: >-
+    Er zijn niet meer reproducties gemaakt dan noodzakelijk voor de uitvoering van de Bijzondere Opdracht.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:3.9.5
+  vindplaats: §3.9.5
+  ouder: ABRO2026:3.9
+  tekst: >-
+    Reproducties kennen dezelfde Rubricering als het origineel, ook als slechts delen van het origineel
+    zijn gebruikt.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:3.9.6
+  vindplaats: §3.9.6
+  ouder: ABRO2026:3.9
+  tekst: >-
+    Bijzondere Informatie en daarvan gemaakte reproducties zijn geregistreerd en voorzien van een uniek
+    exemplaarnummer.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.9.7
+  vindplaats: §3.9.7
+  ouder: ABRO2026:3.9
+  tekst: >-
+    Het maken van reproducties is voorbehouden aan daartoe aangewezen Geautoriseerde Medewerkers die ook
+    verantwoordelijk zijn voor de registratie hiervan.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.9.8
+  vindplaats: §3.9.8
+  ouder: ABRO2026:3.9
+  tekst: >-
+    Beveiligingsmaatregelen voor reproductiemiddelen worden in afstemming met NBIV vastgesteld.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:3.9.9
+  vindplaats: §3.9.9
+  ouder: ABRO2026:3.9
+  tekst: >-
+    Het vernietigen van Bijzondere Informatie geschiedt na toestemming van Opdrachtgever conform de in
+    bijlage 8 gespecificeerde vernietigingsmethode door een Geautoriseerde Medewerker.
+  niveaus: [tbb4]
+- id: ABRO2026:3.9.10
+  vindplaats: §3.9.10
+  ouder: ABRO2026:3.9
+  tekst: >-
+    Het vernietigen van Bijzondere Informatie geschiedt na toestemming van Opdrachtgever conform de in
+    bijlage 8 gespecificeerde vernietigingsmethode door een Geautoriseerde Medewerker en onder toezicht
+    van een tweede Geautoriseerde Medewerker.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.9.11
+  vindplaats: §3.9.11
+  ouder: ABRO2026:3.9
+  tekst: >-
+    Van de vernietiging wordt door de Beveiligingsfunctionaris een bevestiging van vernietiging opgemaakt
+    conform formulier ’Bevestiging van vernietiging’.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:3.9.12
+  vindplaats: §3.9.12
+  ouder: ABRO2026:3.9
+  tekst: >-
+    De Opdrachtnemer stelt in overleg met Opdrachtgever een Noodvernietigingsplan op. Het Noodvernietigingsplan
+    wordt opgenomen in het Beveiligingsplan en bevat procedures en instructies met betrekking tot de vernietiging
+    van een Te Beschermen Belang in een noodsituatie.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:4.1
+  vindplaats: §4.1
+  titel: Beheer van ICT-bedrijfsmiddelen
+  hoofdstuk: 4. Cyber
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.1.1
+  vindplaats: §4.1.1
+  ouder: ABRO2026:4.1
+  tekst: >-
+    Door de Opdrachtnemer in ontvangst of in beheer genomen digitale Bijzondere Informatie wordt opgenomen
+    in een actuele registratie, met daarin de locatie, uitgifte, inname en herkomst van de Bijzondere
+    Informatie. Deze registratie wordt beheerd door de (Cyber-)Beveiligingsfunctionaris en is te allen
+    tijde direct opvraagbaar door NBIV.
+  niveaus: [tbb3, tbb2, tbb1]
 - id: ABRO2026:4.1.2
   vindplaats: §4.1.2
+  ouder: ABRO2026:4.1
+  tekst: >-
+    ICT-bedrijfsmiddelen en de bijbehorende software, processen en gegevensverzamelingen worden bijgehouden
+    in een registratie, voorzien van een eigenaar, een Beheerder, de gerelateerde Bijzondere Opdracht
+    en de onderlinge relatie met andere onderdelen van de registratie, waaronder de overdracht van data.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:4.1.3
   vindplaats: §4.1.3
+  ouder: ABRO2026:4.1
+  tekst: >-
+    Systeemen netwerkcomponenten gerelateerd aan een Bijzondere Opdracht worden bijgehouden in een gedetailleerd
+    netwerkdiagram.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:4.1.4
   vindplaats: §4.1.4
+  ouder: ABRO2026:4.1
+  tekst: >-
+    Systemen waar Bijzondere Informatie op wordt verwerkt en opgeslagen worden alleen ingezet binnen het
+    deel van de IT-infrastructuur dat ingericht is voor het betreffende Rubriceringsdomein en -niveau.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.1.5
+  vindplaats: §4.1.5
+  ouder: ABRO2026:4.1
+  tekst: >-
+    Het gebruik van een KVM-switch om te schakelen tussen Systemen van verschillende Rubriceringsniveaus
+    is alleen toegestaan wanneer dit binnen eenzelfde Rubriceringsdomein is en gebruik wordt gemaakt van
+    Goedgekeurde Middelen.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.1.6
+  vindplaats: §4.1.6
+  ouder: ABRO2026:4.1
+  tekst: >-
+    Voor het beheer en onderhoud van fysieke apparatuur, beveiligingscomponenten of Beveiligingssystemen
+    wordt geen gebruik gemaakt van Cloudoplossingen.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.1.7
+  vindplaats: §4.1.7
+  ouder: ABRO2026:4.1
+  tekst: >-
+    Het hergebruik van ICT-bedrijfsmiddelen voor de uitvoering van een Bijzondere Opdracht is toegestaan
+    onder de volgende voorwaarden: – het ICT-bedrijfsmiddel is eerder gebruikt voor eenzelfde Rubriceringsdomein
+    en -niveau; – het ICT-bedrijfsmiddel is gewist voor het gebruik door middel van Goedgekeurde Middelen.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:4.1.8
+  vindplaats: §4.1.8
+  ouder: ABRO2026:4.1
+  tekst: >-
+    Verwijderbare gegevensdragers worden voor gebruik gecontroleerd met een speciaal voor dit doel ingerichte
+    Scrubber conform bijlage 10.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.1.9
+  vindplaats: §4.1.9
+  ouder: ABRO2026:4.1
+  tekst: >-
+    Voor het verwijderen van ICT-bedrijfsmiddelen zijn procedures opgesteld, welke door NBIV zijn goedgekeurd.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.1.10
+  vindplaats: §4.1.10
+  ouder: ABRO2026:4.1
+  tekst: >-
+    Na beëindigen van de Bijzondere Opdracht of bij het afvoeren van (defecte) hardware worden deze met
+    Goedgekeurde Middelen en een door NBIV goedgekeurde procedure gewist. Indien wissen niet (volledig)
+    mogelijk is, worden de (defecte) hardware conform de in bijlage 8 gespecificeerde methoden vernietigd.
+  niveaus: [tbb4]
+- id: ABRO2026:4.1.11
+  vindplaats: §4.1.11
+  ouder: ABRO2026:4.1
+  tekst: >-
+    Na beëindigen van de Bijzondere Opdracht of bij het afvoeren van (defecte) hardware worden deze conform
+    de in bijlage 8 gespecificeerde methoden vernietigd. Er wordt hierbij een bevestiging van vernietiging
+    opgesteld conform formulier ’Bevestiging van vernietiging’ en op verzoek verstrekt aan Opdrachtgever
+    en/of NBIV.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:4.2
+  vindplaats: §4.2
+  titel: Data classificatie en verwerking
+  hoofdstuk: 4. Cyber
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.2.1
+  vindplaats: §4.2.1
+  ouder: ABRO2026:4.2
+  tekst: >-
+    Voorafgaand aan de overdracht of uitwisseling van Bijzondere Informatie is door de Beveiligingsfunctionaris
+    vastgesteld dat de ontvangende partij de Bijzondere Informatie conform het vastgestelde beveiligingsniveau
+    kan behandelen en geautoriseerd is om te beschikken over de Bijzondere Informatie.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.2.2
+  vindplaats: §4.2.2
+  ouder: ABRO2026:4.2
+  tekst: >-
+    Verwijderbare gegevensdragers worden alleen gebruikt als onderdeel van een vastgestelde procedure
+    voor data-uitwisseling. Voor deze procedure is onder andere vastgelegd welke specifieke Verwijderbare
+    gegevensdrager gebruikt wordt en op welke wijze deze beveiligd, bewaard, gewist of vernietigd dient
+    te worden.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.2.3
+  vindplaats: §4.2.3
+  ouder: ABRO2026:4.2
+  tekst: >-
+    Verwijderbare gegevensdragers zijn voorzien van een fysiek label conform bijlage 8 op basis van de
+    hoogste Rubricering van hetgeen opgeslagen is op de betreffende Verwijderbare gegevensdrager.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:4.2.4
   vindplaats: §4.2.4
+  ouder: ABRO2026:4.2
+  tekst: >-
+    Gegevensdragers waar Bijzondere Informatie op staat, zijn versleuteld door Goedgekeurde Middelen.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.2.5
+  vindplaats: §4.2.5
+  ouder: ABRO2026:4.2
+  tekst: >-
+    Voor het wissen van (Verwijderbare) Gegevensdragers, waar Bijzondere Informatie op staat, wordt alleen
+    gebruikgemaakt van Goedgekeurde Middelen.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:4.2.6
   vindplaats: §4.2.6
+  ouder: ABRO2026:4.2
+  tekst: >-
+    Data Leak Prevention (DLP) maatregelen zijn geïmplementeerd in Systemen, Netwerken en andere apparaten
+    waarop of waarmee Bijzondere Informatie wordt gegenereerd, verwerkt of opgeslagen ter voorkoming van
+    het onbedoeld delen (bijvoorbeeld per e-mail) van Bijzondere Informatie.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.2.7
+  vindplaats: §4.2.7
+  ouder: ABRO2026:4.2
+  tekst: >-
+    Bijzondere Informatie van NAVO en EU wordt, indien vastgesteld door Opdrachtgever, verwerkt op een
+    daartoe geaccrediteerd Systeem.
+  niveaus: [tbb3, tbb2, tbb1]
 - id: ABRO2026:4.2.8
   vindplaats: §4.2.8
+  ouder: ABRO2026:4.2
+  tekst: >-
+    Het gebruik van Artificial Intelligence (AI) systemen is alleen toegestaan wanneer deze voldoen aan
+    de eisen voor de betreffende TBB-categorie en na goedkeuring van Opdrachtgever.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:4.2.9
   vindplaats: §4.2.9
+  ouder: ABRO2026:4.2
+  tekst: >-
+    Bij het gebruik van AI systemen is data van verschillende Rubriceringsdomeinen, -niveaus of Opdrachtgevers
+    te allen tijde gescheiden.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:4.2.10
   vindplaats: §4.2.10
+  ouder: ABRO2026:4.2
+  tekst: >-
+    AI systemen functioneren volledig binnen het Vertrouwde Netwerk en hebben geen koppelingen met onvertrouwde
+    Netwerken of Systemen.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.2.11
+  vindplaats: §4.2.11
+  ouder: ABRO2026:4.2
+  tekst: >-
+    Bij het beëindigen van een Bijzondere Opdracht wordt alle (trainings)data, gegenereerde uitkomsten
+    en ontwikkelde AI modellen die op basis van Bijzondere Informatie tot stand zijn gekomen of herleidbaar
+    zijn tot Bijzondere Informatie, overhandigd of vernietigd in afstemming met NBIV, tenzij anders overeengekomen
+    met Opdrachtgever.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.3
+  vindplaats: §4.3
+  titel: Identificatie en authenticatie
+  hoofdstuk: 4. Cyber
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:4.3.1
   vindplaats: §4.3.1
+  ouder: ABRO2026:4.3
+  tekst: >-
+    Regels omtrent het gebruik van ICT-bedrijfsmiddelen (inclusief het gebruik van wachtwoorden) zijn
+    vastgesteld, gedocumenteerd en ter kennis gesteld aan Gebruikers.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.3.2
+  vindplaats: §4.3.2
+  ouder: ABRO2026:4.3
+  tekst: >-
+    Toegang tot een Systeem is beperkt tot daartoe geautoriseerde Gebruikers. Dit wordt voorafgaand aan
+    en tijdens een gebruikerssessie geautomatiseerd afgedwongen door het Systeem.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.3.3
+  vindplaats: §4.3.3
+  ouder: ABRO2026:4.3
+  tekst: >-
+    Authenticatiegegevens van Gebruikers worden bijgehouden in een actuele registratie, op basis waarvan
+    de Gebruikers worden geïdentificeerd en geautoriseerd.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:4.3.4
   vindplaats: §4.3.4
+  ouder: ABRO2026:4.3
+  tekst: >-
+    Op basis van een Risicoanalyse is bepaald waar en op welke wijze functiescheiding wordt toegepast
+    en welke toegangsrechten worden toegekend. De risicoafweging, resultaten en maatregelen zijn opgenomen
+    in een autorisatiematrix in het Beveiligingsplan.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.3.5
+  vindplaats: §4.3.5
+  ouder: ABRO2026:4.3
+  tekst: >-
+    Een account bevat geen indicatie van het privilegeniveau van de Gebruiker.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.3.6
+  vindplaats: §4.3.6
+  ouder: ABRO2026:4.3
+  tekst: >-
+    Bij de uitgifte van een authenticatiemiddel is de identiteit van de Gebruiker en het recht van de
+    Gebruiker op het betreffende authenticatiemiddel vastgesteld.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.3.7
+  vindplaats: §4.3.7
+  ouder: ABRO2026:4.3
+  tekst: >-
+    Accounts worden voorzien van Rechten die noodzakelijk zijn voor de uitvoering van de taken van de
+    Gebruiker (’Need-to-Know’, ’Need-to-Use’). Bij het toekennen van Rechten wordt ten minste onderscheid
+    gemaakt tussen leesen schrijfrechten en de applicaties en commando’s waar een Gebruiker toegang tot
+    heeft.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.3.8
+  vindplaats: §4.3.8
+  ouder: ABRO2026:4.3
+  tekst: >-
+    De Rechten van een Gebruiker omvatten niet een gehele cyclus van handelingen in een kritiek Systeem
+    voor de beveiliging of uitvoering van de Bijzondere Opdracht.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:4.3.9
   vindplaats: §4.3.9
+  ouder: ABRO2026:4.3
+  tekst: >-
+    Beheerdersrechten zijn beperkt tot Beheerdersaccounts. Beheeractiviteiten worden alleen uitgevoerd
+    vanaf Beheerdersaccounts.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.3.10
+  vindplaats: §4.3.10
+  ouder: ABRO2026:4.3
+  tekst: >-
+    Algemene gebruikersactiviteiten, zoals het gebruik van bedrijfsapplicaties, e-mail en internet, worden
+    alleen uitgevoerd vanaf een Gebruikersaccount.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:4.3.11
   vindplaats: §4.3.11
+  ouder: ABRO2026:4.3
+  tekst: >-
+    Rechten van Beheerders worden aan een beperkte groep toegekend middels een Privileged Access Management
+    (PAM) oplossing. Hiervan wordt een registratie bijgehouden.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.3.12
+  vindplaats: §4.3.12
+  ouder: ABRO2026:4.3
+  tekst: >-
+    Toegekende Rechten van Beheerdersaccounts worden periodiek, minimaal driemaandelijks, geëvalueerd.
+  niveaus: [tbb4, tbb3]
+- id: ABRO2026:4.3.13
+  vindplaats: §4.3.13
+  ouder: ABRO2026:4.3
+  tekst: >-
+    Toegekende Rechten van Beheerdersaccounts worden periodiek, minimaal maandelijks, geëvalueerd.
+  niveaus: [tbb2, tbb1]
+- id: ABRO2026:4.3.14
+  vindplaats: §4.3.14
+  ouder: ABRO2026:4.3
+  tekst: >-
+    Activiteiten vanaf een Beheerdersaccount zijn gelogd en herleidbaar naar een individu.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.3.15
+  vindplaats: §4.3.15
+  ouder: ABRO2026:4.3
+  tekst: >-
+    Alleen daartoe geautoriseerde Beheerders kunnen functies en software (de)installeren of (de)activeren.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.3.16
+  vindplaats: §4.3.16
+  ouder: ABRO2026:4.3
+  tekst: >-
+    Serviceaccounts worden bijgehouden in een actuele registratie, voorzien van eigenaar, doel en datum
+    waarop het Serviceaccount voor het laatst is beoordeeld. De noodzaak van een Serviceaccount wordt
+    minimaal ieder kwartaal beoordeeld.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.3.17
+  vindplaats: §4.3.17
+  ouder: ABRO2026:4.3
+  tekst: >-
+    Systeemprocessen worden uitgevoerd door unieke Serviceaccounts, die niet gekoppeld zijn aan een individu.
+    IT-beheer houdt onder toezicht van de (Cyber-) Beveiligingsfunctionaris een actuele registratie bij
+    van de Serviceaccounts en de bijbehorende Rechten.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.3.18
+  vindplaats: §4.3.18
+  ouder: ABRO2026:4.3
+  tekst: >-
+    Indien het gebruik van een Serviceaccount noodzakelijk is voor de functionaliteit van een Systeem,
+    dient deze uitzondering door NBIV vooraf goedgekeurd te worden. Bij het gebruik van een Serviceaccount
+    gelden de volgende voorwaarden: – er wordt geen persoonlijke of niet-werkgerelateerde informatie verwerkt;
+    – benodigde externe toegang van een Serviceaccount is gedocumenteerd in het Beveiligingsplan; – een
+    Serviceaccount kan niet worden gebruikt om in te loggen op een Systeem; – een Serviceaccount wordt
+    niet via externe toegang gebruikt.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.3.19
+  vindplaats: §4.3.19
+  ouder: ABRO2026:4.3
+  tekst: >-
+    Standaard of automatisch gecreëerde accounts en andere vooraf geconfigureerde accounts worden van
+    een nieuw wachtwoord voorzien en uitgeschakeld door een Beheerder onder toezicht van de (Cyber-)Beveiligingsfunctionaris.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.3.20
+  vindplaats: §4.3.20
+  ouder: ABRO2026:4.3
+  tekst: >-
+    Er is een noodof ’breakglass’ account die enkel toegankelijk is door middel van een ’enveloppenprocedure’.
+    Voor de procedure is vastgelegd hoe een wachtwoord wordt vrijgegeven, wie hiervoor toestemming geeft,
+    hoe het gebruik ervan geregistreerd wordt en dat het wachtwoord na gebruik gewijzigd wordt. Bij gebruik
+    van deze accounts volgt er direct (automatische) alarmering en wordt de (Cyber-)Beveiligingsfunctionaris
+    geïnformeerd. Het gebruik wordt geregistreerd door de (Cyber-)Beveiligingsfunctionaris.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.3.21
+  vindplaats: §4.3.21
+  ouder: ABRO2026:4.3
+  tekst: >-
+    Rechten van Gebruikers worden periodiek, minimaal halfjaarlijks, geëvalueerd.
+  niveaus: [tbb4]
+- id: ABRO2026:4.3.22
+  vindplaats: §4.3.22
+  ouder: ABRO2026:4.3
+  tekst: >-
+    Rechten van Gebruikers worden periodiek, minimaal driemaandelijks, geëvalueerd.
+  niveaus: [tbb3, tbb2]
+- id: ABRO2026:4.3.23
+  vindplaats: §4.3.23
+  ouder: ABRO2026:4.3
+  tekst: >-
+    Rechten van Gebruikers worden periodiek, minimaal maandelijks, geëvalueerd.
+  niveaus: [tbb1]
+- id: ABRO2026:4.3.24
+  vindplaats: §4.3.24
+  ouder: ABRO2026:4.3
+  tekst: >-
+    Accounts die 40 dagen niet zijn gebruikt, worden automatisch geblokkeerd.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.3.25
+  vindplaats: §4.3.25
+  ouder: ABRO2026:4.3
+  tekst: >-
+    Als een Gebruiker vijfmaal een verkeerd wachtwoord invoert, wordt het Gebruikersaccount geblokkeerd.
+  niveaus: [tbb4]
+- id: ABRO2026:4.3.26
+  vindplaats: §4.3.26
+  ouder: ABRO2026:4.3
+  tekst: >-
+    Als een Gebruiker driemaal een verkeerd wachtwoord invoert, wordt het Gebruikersaccount geblokkeerd.
+  niveaus: [tbb3, tbb2, tbb1]
 - id: ABRO2026:4.3.27
   vindplaats: §4.3.27
+  ouder: ABRO2026:4.3
+  tekst: >-
+    Als een Beheerder driemaal een verkeerd wachtwoord invoert wordt het Beheerdersaccount geblokkeerd.
+    Het Beheerdersaccount wordt pas na goedkeuring van de (Cyber-)Beveiligingsfunctionaris vrijgegeven.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.3.28
+  vindplaats: §4.3.28
+  ouder: ABRO2026:4.3
+  tekst: >-
+    Een geblokkeerd account wordt gedeblokkeerd volgens een door de (Cyber-)Beveiligingsfunctionaris goedgekeurde
+    procedure.
+  niveaus: [tbb4]
+- id: ABRO2026:4.3.29
+  vindplaats: §4.3.29
+  ouder: ABRO2026:4.3
+  tekst: >-
+    Een geblokkeerd account mag alleen worden gedeblokkeerd na goedkeuring van de (Cyber-)Beveiligingsfunctionaris.
+  niveaus: [tbb3, tbb2, tbb1]
 - id: ABRO2026:4.3.30
   vindplaats: §4.3.30
+  ouder: ABRO2026:4.3
+  tekst: >-
+    Wachtwoorden voldoen minimaal aan de volgende kenmerken: – wachtwoorden bestaan uit minimaal 15 karakters;
+    – duidelijke patronen (bijvoorbeeld ’1234’ en ’qaz’) zijn uitgesloten; – het wachtwoord bevat ten
+    minste 3 van de volgende categorieën: hoofdletters, kleine letters, getallen en leestekens.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.3.31
+  vindplaats: §4.3.31
+  ouder: ABRO2026:4.3
+  tekst: >-
+    Ten aanzien van het gebruik van wachtwoorden geldt: – minimaal jaarlijks wordt een nieuw wachtwoord
+    ingesteld; – initiële wachtwoorden en wachtwoorden die zijn gereset hebben een maximale geldigheidsduur
+    van 24 uur en dienen bij het eerste gebruik gewijzigd te worden; – initiële wachtwoorden en wachtwoorden
+    die zijn gereset zijn uniek en worden niet hergebruikt; – initiële wachtwoorden voldoen aan alle reguliere
+    vereisten voor wachtwoorden; – wachtwoorden worden op een veilige manier uitgegeven, waarbij ten minste
+    de identiteit van de Gebruiker en het recht van de Gebruiker op het authenticatiemiddel is gecontroleerd;
+    – wachtwoorden worden niet via hetzelfde kanaal als het Gebruikersaccount verstrekt.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.3.32
+  vindplaats: §4.3.32
+  ouder: ABRO2026:4.3
+  tekst: >-
+    De regels omtrent het gebruik van een Te Beschermen Belang en ICT-bedrijfsmiddelen (inclusief het
+    gebruik van wachtwoorden), omvatten minimaal het volgende: – wachtwoorden worden niet opgeschreven;
+    – Gebruikers delen hun wachtwoord nooit met anderen; – een wachtwoord wordt onmiddellijk gewijzigd
+    indien het vermoeden bestaat dat het bekend is geworden aan een ander persoon; – wachtwoorden worden
+    niet hergebruikt; – wachtwoorden worden niet gebruikt in automatische inlogprocedures (bijv. opgeslagen
+    onder een functietoets of in een macro).
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.3.33
+  vindplaats: §4.3.33
+  ouder: ABRO2026:4.3
+  tekst: >-
+    Om in te loggen op een Gebruikersaccount wordt gebruikgemaakt van persoonsgebonden Multi-factor authenticatie,
+    waarbij SMS niet als een factor geldt.
+  niveaus: [tbb4]
+- id: ABRO2026:4.3.34
+  vindplaats: §4.3.34
+  ouder: ABRO2026:4.3
+  tekst: >-
+    Om in te loggen op een Gebruikersaccount wordt gebruikgemaakt van persoonsgebonden Multi-factor authenticatie,
+    waarvan één van de factoren een Hardware token is en waarbij SMS niet als een factor geldt.
+  niveaus: [tbb3, tbb2, tbb1]
 - id: ABRO2026:4.3.35
   vindplaats: §4.3.35
+  ouder: ABRO2026:4.3
+  tekst: >-
+    Om in te loggen op een Beheerdersaccount wordt gebruikgemaakt van persoonsgebonden Multi-factor authenticatie,
+    waarvan één van de factoren een Hardware token is en waarbij SMS niet als een factor geldt.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.3.36
+  vindplaats: §4.3.36
+  ouder: ABRO2026:4.3
+  tekst: >-
+    Bij het gebruik van Biometrie als authenticatiefactor voor Multifactor authenticatie is Authenticatie
+    op basis van een pincode als alternatieve mogelijkheid uitgesloten.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.3.37
+  vindplaats: §4.3.37
+  ouder: ABRO2026:4.3
+  tekst: >-
+    Indien Hardware tokens, Biometrische toepassingen of Multi-factor authenticatie worden gebruikt, kunnen
+    deze niet worden uitgeschakeld door Gebruikers. De (Cyber-)Beveiligingsfunctionaris houdt een actuele
+    registratie bij van gebruikte Hardware tokens.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.3.38
+  vindplaats: §4.3.38
+  ouder: ABRO2026:4.3
+  tekst: >-
+    Voorafgaand aan het gebruik van een Systeem wordt een Melding aan de Gebruiker getoond dat alleen
+    geautoriseerd gebruik is toegestaan voor de expliciet door de organisatie vastgestelde doeleinden.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.3.39
+  vindplaats: §4.3.39
+  ouder: ABRO2026:4.3
+  tekst: >-
+    Een account kan maximaal drie actieve werkplekken (sessies) hebben.
+  niveaus: [tbb4]
+- id: ABRO2026:4.3.40
+  vindplaats: §4.3.40
+  ouder: ABRO2026:4.3
+  tekst: >-
+    Een account kan maximaal één actieve werkplek (sessie) hebben.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:4.3.41
+  vindplaats: §4.3.41
+  ouder: ABRO2026:4.3
+  tekst: >-
+    Indien er een operationele noodzaak is voor het gebruik van een groepsaccount, dient deze uitzondering
+    door NBIV vooraf goedgekeurd te zijn. Bij het gebruik van een groepsaccount gelden de volgende voorwaarden:
+    – de (Cyber-)Beveiligingsfunctionaris verleent toestemming voor het gebruik; – het gebruik van een
+    groepsaccount is te herleiden naar een individu; – het is niet mogelijk om via externe toegang gebruik
+    te maken van een groepsaccount; – het is niet mogelijk om toegang te hebben tot externe Systemen (bijvoorbeeld
+    het internet) met behulp van een groepsaccount; – het is niet mogelijk om persoonlijke of niet-werkgerelateerde
+    informatie te verwerken met behulp van een groepsaccount.
+  niveaus: [tbb4]
+- id: ABRO2026:4.3.42
+  vindplaats: §4.3.42
+  ouder: ABRO2026:4.3
+  tekst: >-
+    Het gebruik van groepsaccounts is niet toegestaan.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:4.3.43
+  vindplaats: §4.3.43
+  ouder: ABRO2026:4.3
+  tekst: >-
+    Het wachtwoord wordt niet getoond op het scherm tijdens het invoeren en er wordt geen informatie getoond
+    die herleidbaar is tot de Authenticatiegegevens.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.3.44
+  vindplaats: §4.3.44
+  ouder: ABRO2026:4.3
+  tekst: >-
+    Gebruikers kunnen zelf hun wachtwoord kiezen en wijzigen. Hierbij geldt ten minste het volgende: –
+    voordat een Gebruiker zijn wachtwoord kan wijzigen, wordt de Gebruiker opnieuw geauthentiseerd; –
+    ter voorkoming van typefouten in het nieuw gekozen wachtwoord is een bevestigingsprocedure van toepassing.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.3.45
+  vindplaats: §4.3.45
+  ouder: ABRO2026:4.3
+  tekst: >-
+    Wachtwoorden worden niet in originele vorm (plain text) opgeslagen of verstuurd, tenzij het wordt
+    gebruikt ten behoeve van een ’enveloppenprocedure’.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.3.46
+  vindplaats: §4.3.46
+  ouder: ABRO2026:4.3
+  tekst: >-
+    Bij een succesvolle aanmelding wordt de datum en tijd van de voorgaande aanmelding of aanmeldpoging
+    aan de Gebruiker getoond.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:4.4
+  vindplaats: §4.4
+  titel: Configuratiemanagement
+  hoofdstuk: 4. Cyber
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:4.4.1
   vindplaats: §4.4.1
+  ouder: ABRO2026:4.4
+  tekst: >-
+    Alle functionaliteit van hardware en software (zoals instellingen, netwerkpoorten, USB-poorten, diensten,
+    accounts, systeemhulpmiddelen) die niet vereist zijn voor de Bijzondere Opdracht, zijn uitgeschakeld.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.4.2
+  vindplaats: §4.4.2
+  ouder: ABRO2026:4.4
+  tekst: >-
+    Op basis van een Risicoanalyse kan wanneer strikt noodzakelijk voor de uitvoering van de Bijzondere
+    Opdracht met goedkeuring van de (Cyber-)Beveiligingsfunctionaris een uitzondering worden gemaakt voor
+    het inschakelen van functionaliteiten van hardware en software, zoals bijvoorbeeld Gegevensdragers.
+    De (Cyber- )Beveiligingsfunctionaris houdt een actuele registratie bij van deze uitzonderingen.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.4.3
+  vindplaats: §4.4.3
+  ouder: ABRO2026:4.4
+  tekst: >-
+    Van alle apparatuur die gebruikt wordt in het kader van de Bijzondere Opdracht of die zich binnen
+    het Compartiment bevindt, zijn alle componenten voor Draadloze communicatie (zoals Wi-Fi, Bluetooth,
+    NFC en 5G) en alle camera’s en microfoons verwijderd of hardwarematig onklaar gemaakt. Indien specifieke
+    functionaliteit noodzakelijk is voor de uitvoering van een Bijzondere Opdracht kan een uitzondering
+    gemaakt worden. Uitzonderingen zijn vooraf goedgekeurd door NBIV.
+  niveaus: [tbb3, tbb2, tbb1]
 - id: ABRO2026:4.4.4
   vindplaats: §4.4.4
+  ouder: ABRO2026:4.4
+  tekst: >-
+    Hardening is toegepast op hardware en software, inclusief authenticatieprotocollen en -mechanismen,
+    in lijn met de door de fabrikant voorgeschreven en aanbevolen beveiligingsmaatregelen, aangevuld op
+    basis van recente marktstandaarden.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.4.5
+  vindplaats: §4.4.5
+  ouder: ABRO2026:4.4
+  tekst: >-
+    Het interne en externe dataverkeer wordt op basis van een Risicoanalyse beperkt tot de noodzakelijke
+    protocollen en sessies.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.4.6
+  vindplaats: §4.4.6
+  ouder: ABRO2026:4.4
+  tekst: >-
+    Software, servers, gebruikers-, netwerken opslagapparatuur worden middels een vastgesteld proces voorzien
+    van veilige configuraties. Deze configuraties zijn vastgelegd, worden minimaal jaarlijks beoordeeld
+    en waar nodig aangepast en op verzoek gedeeld met NBIV.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.4.7
+  vindplaats: §4.4.7
+  ouder: ABRO2026:4.4
+  tekst: >-
+    Een mechanisme controleert de instellingen van informatiebeveiligingsfuncties (zoals securitysoftware)
+    op het Koppelvlak tussen verschillende Netwerken op ongeautoriseerde wijzigingen.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.4.8
+  vindplaats: §4.4.8
+  ouder: ABRO2026:4.4
+  tekst: >-
+    De instellingen van logmechanismen zijn zodanig beschermd dat deze niet onopgemerkt aangepast of gemanipuleerd
+    kunnen worden. Wijzigingen worden gecontroleerd middels het vier-ogen principe.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.4.9
+  vindplaats: §4.4.9
+  ouder: ABRO2026:4.4
+  tekst: >-
+    Systeemklokken maken gebruik van dezelfde tijdsynchronisatie en zijn zodanig beveiligd tegen wijzigingen
+    dat deze niet onopgemerkt aangepast of gemanipuleerd kunnen worden.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:4.4.10
   vindplaats: §4.4.10
+  ouder: ABRO2026:4.4
+  tekst: >-
+    Er wordt alleen door de (Toe)leverancier actief onderhouden hardware en software gebruikt.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.4.11
+  vindplaats: §4.4.11
+  ouder: ABRO2026:4.4
+  tekst: >-
+    Systeemdocumentatie is, wanneer deze gevoelige informatie bevat over beveiligingsmaatregelen van een
+    Te Beschermen Belang die zich op het Systeem bevindt, op hetzelfde niveau beveiligd als het Te Beschermen
+    Belang.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.4.12
+  vindplaats: §4.4.12
+  ouder: ABRO2026:4.4
+  tekst: >-
+    Ten behoeve van het uitvoeren van beheertaken zijn systeemconfiguraties, met inbegrip van hardware,
+    software, diensten, Netwerken en beveiliging, gedocumenteerd.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.5
+  vindplaats: §4.5
+  titel: Netwerkbeveiliging
+  hoofdstuk: 4. Cyber
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.5.1
+  vindplaats: §4.5.1
+  ouder: ABRO2026:4.5
+  tekst: >-
+    Netwerken, Systemen en applicaties worden gemonitord en beheerd zodat aanvallen, storingen en/of fouten
+    ontdekt en hersteld kunnen worden en de Beschikbaarheid niet onder het afgesproken minimum niveau
+    komt. Dit minimum is opgenomen in het Beveiligingsplan.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.5.2
+  vindplaats: §4.5.2
+  ouder: ABRO2026:4.5
+  tekst: >-
+    Continue real-time Monitoring en Logging van al het inkomende en uitgaande netwerkverkeer en netwerkkoppelingen
+    zijn ingericht, waarbij wordt gelet op afwijkingen van het normaalbeeld en waar nodig (geautomatiseerd)
+    wordt ingegrepen.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.5.3
+  vindplaats: §4.5.3
+  ouder: ABRO2026:4.5
+  tekst: >-
+    Alle Draadloze communicatie wordt behandeld als Externe (netwerk) koppeling.
+  niveaus: [tbb4]
+- id: ABRO2026:4.5.4
+  vindplaats: §4.5.4
+  ouder: ABRO2026:4.5
+  tekst: >-
+    Het gebruik van Draadloze communicatie is niet toegestaan.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:4.5.5
+  vindplaats: §4.5.5
+  ouder: ABRO2026:4.5
+  tekst: >-
+    In geval van een Externe (netwerk) koppeling is een DMZ toegepast.
+  niveaus: [tbb4]
+- id: ABRO2026:4.5.6
+  vindplaats: §4.5.6
+  ouder: ABRO2026:4.5
+  tekst: >-
+    Voor inen uitgaand dataverkeer van en naar een onvertrouwde omgeving, zowel intern als extern, zijn
+    beveiligingsmaatregelen getroffen zoals een DMZ,Proxy-server en/of sandbox.
+  niveaus: [tbb4]
+- id: ABRO2026:4.5.7
+  vindplaats: §4.5.7
+  ouder: ABRO2026:4.5
+  tekst: >-
+    Alle beveiligingsmechanismes maken gebruik van actuele indicatoren, zoals virusdefinities en Signatures.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:4.5.8
   vindplaats: §4.5.8
+  ouder: ABRO2026:4.5
+  tekst: >-
+    Beveiligingsmechanismes ten behoeve van de Bijzondere Opdracht mogen niet voortkomen uit een land
+    dat een Offensief cyberprogramma tegen de Nederlandse belangen heeft.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:4.5.9
   vindplaats: §4.5.9
+  ouder: ABRO2026:4.5
+  tekst: >-
+    Minimaal jaarlijks worden de geïmplementeerde beveiligingsmaatregelen op een Koppelvlak getest op
+    de werking. Bevindingen worden opgevolgd en gedocumenteerd.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:4.5.10
   vindplaats: §4.5.10
+  ouder: ABRO2026:4.5
+  tekst: >-
+    Minimaal elke 6 maanden worden de geïmplementeerde beveiligingsmechanismen van Netwerken, Systemen
+    en applicaties gecontroleerd op de werking. Bevindingen worden opgevolgd en gedocumenteerd.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:4.5.11
+  vindplaats: §4.5.11
+  ouder: ABRO2026:4.5
+  tekst: >-
+    Toegang op afstand tot een Te Beschermen Belang (via een remote inlogvoorziening) vindt alleen plaats
+    middels Goedgekeurde Middelen en door NBIV goedgekeurde procedures. De gebruikte apparatuur voldoet
+    aan de relevante beveiligingseisen voor het betreffende Rubriceringsniveau.
+  niveaus: [tbb4]
+- id: ABRO2026:4.5.12
+  vindplaats: §4.5.12
+  ouder: ABRO2026:4.5
+  tekst: >-
+    In Koppelvlakken met externe of onvertrouwde Netwerken zijn maatregelen getroffen om mogelijke aanvallen
+    die de Betrouwbaarheid van de informatievoorziening negatief beïnvloeden (bijvoorbeeld (D)DoS-aanvallen)
+    te signaleren en hierop te reageren.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.5.13
+  vindplaats: §4.5.13
+  ouder: ABRO2026:4.5
+  tekst: >-
+    Systemen die voor hun functionaliteit gebruikmaken van een verbinding met een externe dienst (zoals
+    licentieservers en Device Management oplossingen) zijn vooraf goedgekeurd door NBIV. Hierbij zijn
+    mechanismes geïmplementeerd om: – data-uitwisseling tot het strikt noodzakelijke te beperken; – te
+    voorkomen dat (informatie die herleidbaar is tot) Bijzondere Informatie, Vertrouwensfuncties en unieke
+    kenmerken van de Technische infrastructuur het Vertrouwde Netwerk verlaat; – alle interacties met
+    een externe dienst te monitoren, te loggen en frequent te evalueren om verdachte activiteiten vroegtijdig
+    te detecteren.
+  niveaus: [tbb4]
+- id: ABRO2026:4.5.14
+  vindplaats: §4.5.14
+  ouder: ABRO2026:4.5
+  tekst: >-
+    Netwerken zijn voorzien van beheersmaatregelen voor routering gebaseerd op mechanismen ter verificatie
+    van bronen bestemmingsadressen.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.5.15
+  vindplaats: §4.5.15
+  ouder: ABRO2026:4.5
+  tekst: >-
+    Er zijn technische maatregelen getroffen om te voorkomen dat interne netwerkadressen naar buiten toe
+    routeren, zoals het toepassen van Outbound Traffic Filtering.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:4.5.16
   vindplaats: §4.5.16
+  ouder: ABRO2026:4.5
+  tekst: >-
+    Bijzondere Informatie wordt alleen verzonden over een onvertrouwde verbinding wanneer de Bijzondere
+    Informatie versleuteld is door middel van Goedgekeurde Middelen.
+  niveaus: [tbb4, tbb3]
+- id: ABRO2026:4.5.17
+  vindplaats: §4.5.17
+  ouder: ABRO2026:4.5
+  tekst: >-
+    Technische en procedurele maatregelen zijn getroffen om te waarborgen dat alleen geïdentificeerde
+    en geauthentiseerde apparatuur kan worden verbonden met het Netwerk. Wanneer onbekende apparatuur
+    wordt aangesloten vindt er alarmering plaats.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.5.18
+  vindplaats: §4.5.18
+  ouder: ABRO2026:4.5
+  tekst: >-
+    TOR (The Onion Router)/Darknet verkeer is geblokkeerd.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.5.19
+  vindplaats: §4.5.19
+  ouder: ABRO2026:4.5
+  tekst: >-
+    Op verzoek van NBIV wordt door Opdrachtnemer medewerking verleend aan: – het plaatsen van een detectiemiddel;
+    – het monitoren van netwerkverkeer en hosts door gebruik van een detectiemiddel; – het uitvoeren en
+    aanleveren van specifieke Logging verzoeken voor de lokaleen Cloud omgevingen (inclusief telemetrie);
+    – het installeren van host based detectie; – het gebruik maken van een door de Rijksoverheid geleverde
+    DNS-dienst.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:4.5.20
   vindplaats: §4.5.20
+  ouder: ABRO2026:4.5
+  tekst: >-
+    De gebruikte versleutelingsprotocollen zijn de meest recente conform (inter)nationale beveiligingsstandaarden.
+    Nieuw gepubliceerde standaarden dienen binnen de minimaal haalbare termijn geïmplementeerd te worden.
+    Aansluitvoorwaarden van Opdrachtgever prevaleren en afwijkingen worden gemeld aan NBIV.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.5.21
+  vindplaats: §4.5.21
+  ouder: ABRO2026:4.5
+  tekst: >-
+    Netwerken voor verschillende Rubriceringsdomeinen zijn gescheiden en toegang is beveiligd middels
+    Goedgekeurde Middelen.
+  niveaus: [tbb4]
+- id: ABRO2026:4.5.22
+  vindplaats: §4.5.22
+  ouder: ABRO2026:4.5
+  tekst: >-
+    Netwerken voor verschillende Rubriceringsdomeinen zijn fysiek gescheiden en toegang is beveiligd middels
+    Goedgekeurde Middelen.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:4.5.23
+  vindplaats: §4.5.23
+  ouder: ABRO2026:4.5
+  tekst: >-
+    Internationale Netwerkkoppelingen maken gebruik van door NBIV goedgekeurde producten en procedures.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.5.24
+  vindplaats: §4.5.24
+  ouder: ABRO2026:4.5
+  tekst: >-
+    Netwerken van eenzelfde juridische entiteit waarop een Te Beschermen Belang is opgeslagen zijn alleen
+    gekoppeld middels Goedgekeurde Middelen en door NBIV goedgekeurde procedures.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.5.25
+  vindplaats: §4.5.25
+  ouder: ABRO2026:4.5
+  tekst: >-
+    Netwerken van verschillende juridische entiteiten waarop een Te Beschermen Belang is opgeslagen zijn
+    alleen gekoppeld na goedkeuring van Opdrachtgever. Alle entiteiten beschikken over de vereiste ABRO-Verklaring,
+    de koppeling maakt gebruik van Goedgekeurde Middelen en door NBIV goedgekeurde procedures, en er is
+    voldaan aan de aansluitvoorwaarden van de betreffende Netwerken.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.5.26
+  vindplaats: §4.5.26
+  ouder: ABRO2026:4.5
+  tekst: >-
+    Bij Koppelvlakken tussen Netwerken van verschillende Rubriceringsniveaus is informatie-uitwisseling
+    alleen mogelijk van een Netwerk met een lager Rubriceringsniveau naar een Netwerk met een hoger Rubriceringsniveau.
+    De koppeling maakt gebruik van Goedgekeurde Middelen. Uitgewisselde informatie wordt behandeld conform
+    het Rubriceringsniveau van het Segment waarop de informatie zich bevindt.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.5.27
+  vindplaats: §4.5.27
+  ouder: ABRO2026:4.5
+  tekst: >-
+    Bij Koppelvlakken tussen Netwerken van verschillende Rubriceringsniveaus is informatie-uitwisseling
+    van een Netwerk met een hoger Rubriceringsniveau naar een Netwerk met een lager Rubriceringsniveau
+    niet mogelijk.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:4.5.28
+  vindplaats: §4.5.28
+  ouder: ABRO2026:4.5
+  tekst: >-
+    Ontsluiting van een Te Beschermen Belang op een Netwerk tussen verschillende locaties van de Opdrachtnemer
+    (WAN) is niet toegestaan.
+  niveaus: [tbb1]
 - id: ABRO2026:4.5.29
   vindplaats: §4.5.29
+  ouder: ABRO2026:4.5
+  tekst: >-
+    De Technische infrastructuur is ingedeeld in Segmenten. Opdrachtnemer draagt zorg dat binnen één Segment
+    alleen Bijzondere Informatie wordt verwerkt van hetzelfde Rubriceringsdomein en -niveau. Opdrachtnemer
+    evalueert dit minimaal jaarlijks en herziet Segmenten indien nodig.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.5.30
+  vindplaats: §4.5.30
+  ouder: ABRO2026:4.5
+  tekst: >-
+    Elk Segment heeft een gedefinieerd Rubriceringsdomein en -niveau. Bij Koppelvlakken tussen Segmenten
+    vindt controle plaats op protocol, inhoud en richting van de communicatie.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.5.31
+  vindplaats: §4.5.31
+  ouder: ABRO2026:4.5
+  tekst: >-
+    Segmenten zijn alleen ingericht met voorzieningen die strikt noodzakelijk zijn voor de functionaliteit.
+    Beheer en audit van Segmenten vindt plaats vanuit een logisch gescheiden Segment.
+  niveaus: [tbb4]
+- id: ABRO2026:4.5.32
+  vindplaats: §4.5.32
+  ouder: ABRO2026:4.5
+  tekst: >-
+    Segmenten zijn alleen ingericht met voorzieningen die strikt noodzakelijk zijn voor de functionaliteit.
+    Beheer en audit van Segmenten vindt plaats vanuit een Segment.
+  niveaus: [tbb3, tbb2, tbb1]
 - id: ABRO2026:4.5.33
   vindplaats: §4.5.33
+  ouder: ABRO2026:4.5
+  tekst: >-
+    Segmentering is toegepast om groepen van Systemen, diensten en Gebruikers te scheiden in het Netwerk.
+    Bijvoorbeeld door middel van een firewall of DMZ.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.5.34
+  vindplaats: §4.5.34
+  ouder: ABRO2026:4.5
+  tekst: >-
+    Bij de toepassing van Virtualisatie in het kader van de Bijzondere Opdracht wordt een Risicoanalyse
+    uitgevoerd door de (Cyber-) Beveiligingsfunctionaris en een Beheerder. Hierbij gelden ten minste de
+    volgende voorwaarden: – beveiligingsfunctionaliteiten draaien op fysiek gescheiden virtualisatieplatforms;
+    – alleen systeemcomponenten met hetzelfde Rubriceringsdomein en -niveau worden gecombineerd; – het
+    ontwerp en de implementatie zijn vooraf goedgekeurd door NBIV; – de management interface is enkel
+    bereikbaar vanuit het beheersegment; – het Virtualisatie platform is gehardend conform de instructie
+    van de leverancier.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.5.35
+  vindplaats: §4.5.35
+  ouder: ABRO2026:4.5
+  tekst: >-
+    Het toepassen van VLAN’s is alleen toegestaan in Netwerken met hetzelfde Rubriceringsdomein en -niveau.
+    Het ontwerp en de implementatie zijn vooraf goedgekeurd door NBIV. Hierbij gelden ten minste de volgende
+    voorwaarden: – een firewall wordt gebruikt om ongewenst verkeer te filteren; – marktstandaarden voor
+    de configuratie van VLAN’s zijn toegepast; – netwerkpoorten worden statisch of op basis van een certificaat
+    toegewezen aan een VLAN.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.6
+  vindplaats: §4.6
+  titel: Endpoint beveiliging
+  hoofdstuk: 4. Cyber
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.6.1
+  vindplaats: §4.6.1
+  ouder: ABRO2026:4.6
+  tekst: >-
+    Voorzieningen voor Toegang op afstand zijn zo ingericht dat op het werkstation of Mobiel apparaat
+    geen enkele informatie vanuit een Vertrouwde Netwerk wordt opgeslagen (Zero footprint). Het werkstation
+    of Mobiel apparaat is versleuteld met een binnen het Systeem beschikbare harde schijf encryptie module,
+    waarbij gebruikt wordt gemaakt van Firmware TPM, Secure boot en Pre-boot authentication.
+  niveaus: [tbb4]
+- id: ABRO2026:4.6.2
+  vindplaats: §4.6.2
+  ouder: ABRO2026:4.6
+  tekst: >-
+    Voorzieningen voor Toegang op afstand zijn zo ingericht dat mogelijke Malware vanaf het werkstation
+    of Mobiele apparaat niet in het deel terecht kan komen waar Bijzondere Informatie is opgeslagen.
+  niveaus: [tbb4]
+- id: ABRO2026:4.6.3
+  vindplaats: §4.6.3
+  ouder: ABRO2026:4.6
+  tekst: >-
+    Het is niet mogelijk ongeautoriseerde software of scripts te installeren of uit te voeren op een werkstation
+    of Mobiele apparatuur. Dit wordt technisch afgedwongen, waarbij afwijkingen worden gedetecteerd en
+    opgevolgd. Uitzonderingen worden schriftelijk goedgekeurd en geregistreerd door de (Cyber- )Beveiligingsfunctionaris.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.6.4
+  vindplaats: §4.6.4
+  ouder: ABRO2026:4.6
+  tekst: >-
+    Indien een Gebruiker ingelogd is op een werkplek(sessie), dan vindt het overnemen van de werkplek(sessie)
+    door een Beheerder alleen plaats na toestemming van de Gebruiker. Er is een mogelijkheid om overname
+    van de werkplek(sessie) zelf te beëindigen en er verschijnt een Melding dat de werkplek(sessie) is
+    beëindigd. De Gebruiker houdt toezicht dat de Beheerder niet kennisneemt van een Te Beschermen Belang.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.6.5
+  vindplaats: §4.6.5
+  ouder: ABRO2026:4.6
+  tekst: >-
+    Apparaten die toegang geven tot een Te Beschermen Belang zijn, voorafgaand aan de toegang, geautomatiseerd
+    gecontroleerd op naleving van een vooraf gedefinieerd beveiligingsbeleid.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.6.6
+  vindplaats: §4.6.6
+  ouder: ABRO2026:4.6
+  tekst: >-
+    Een werkplek (sessie) wordt na 10 minuten inactiviteit automatisch vergrendeld (Clear Screen).
+  niveaus: [tbb4, tbb3]
+- id: ABRO2026:4.6.7
+  vindplaats: §4.6.7
+  ouder: ABRO2026:4.6
+  tekst: >-
+    Een werkplek (sessie) wordt na 5 minuten inactiviteit automatisch vergrendeld (Clear Screen).
+  niveaus: [tbb2, tbb1]
+- id: ABRO2026:4.6.8
+  vindplaats: §4.6.8
+  ouder: ABRO2026:4.6
+  tekst: >-
+    Bij het gebruik van een Hardware token wordt de werkplek (sessie) automatisch vergrendeld bij het
+    verwijderen van de Hardware token.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.6.9
+  vindplaats: §4.6.9
+  ouder: ABRO2026:4.6
+  tekst: >-
+    Voor het uitzetten/uitstellen van de automatische vergrendeling op een werkplek (sessie) gelden de
+    volgende voorwaarden: – automatische vergrendeling is alleen uitgezet of uitgesteld wanneer er een
+    operationele noodzaak is; – voordat automatische vergrendeling wordt uitgezet of uitgesteld, is hiervoor
+    toestemming verleend door de (Cyber- )Beveiligingsfunctionaris; – de (Cyber-)Beveiligingsfunctionaris
+    onderhoudt een actuele registratie van de werkplek (sessie) waar dit het geval is en de noodzaak waarom
+    toestemming is gegeven; – iedere toestemming wordt jaarlijks geëvalueerd.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.6.10
+  vindplaats: §4.6.10
+  ouder: ABRO2026:4.6
+  tekst: >-
+    Anti-Malware software scant periodiek, minimaal dagelijks, Systemen en voert directe scans uit op
+    bestanden, e-mails en overige informatie wanneer deze worden gedownload, geopend, opgeslagen of uitgevoerd.
+    Gevonden Malware wordt in quarantaine geplaatst.
+  niveaus: [tbb4]
+- id: ABRO2026:4.6.11
+  vindplaats: §4.6.11
+  ouder: ABRO2026:4.6
+  tekst: >-
+    Anti-Malware software scant periodiek, minimaal dagelijks, Systemen en voert directe scans uit op
+    bestanden en overige informatie wanneer deze worden geopend, opgeslagen of uitgevoerd. Gevonden Malware
+    wordt in quarantaine geplaatst.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:4.6.12
+  vindplaats: §4.6.12
+  ouder: ABRO2026:4.6
+  tekst: >-
+    De update voor de detectiedefinities vindt minimaal dagelijks plaats. Indien hiervoor gebruik wordt
+    gemaakt van online/Cloud gebaseerde anti-Malware services dan wordt dit vooraf ter goedkeuring voorgelegd
+    aan NBIV en beschreven in het Beveiligingsplan.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.7
+  vindplaats: §4.7
+  titel: Beheer van mobiele apparatuur
+  hoofdstuk: 4. Cyber
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.7.1
+  vindplaats: §4.7.1
+  ouder: ABRO2026:4.7
+  tekst: >-
+    Een Te Beschermen Belang wordt alleen opgeslagen of verwerkt op Mobiele apparatuur voor zover dit
+    strikt noodzakelijk is voor de Bijzondere Opdracht, waarbij: – voor de versleuteling gebruikt wordt
+    gemaakt van Goedgekeurde Middelen; – alleen de strikt noodzakelijke hoeveelheid informatie is opgeslagen;
+    – de betreffende Mobiele apparatuur alleen wordt gebruikt waar en wanneer kennisname door ongeautoriseerde
+    personen niet mogelijk is; – er wordt voldaan aan de relevante beveiligingseisen voor het betreffende
+    Rubriceringsniveau.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.7.2
+  vindplaats: §4.7.2
+  ouder: ABRO2026:4.7
+  tekst: >-
+    Mobiele apparatuur buiten het Compartiment bevat geen kenmerken die direct herleidbaar zijn tot Opdrachtgever
+    of Opdrachtnemer (zowel fysiek op de Mobiele apparatuur als weergegeven op het scherm van de Mobiele
+    apparatuur).
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.7.3
+  vindplaats: §4.7.3
+  ouder: ABRO2026:4.7
+  tekst: >-
+    Mobiele apparatuur waarop een Te Beschermen Belang wordt gegenereerd, is opgeslagen of wordt verwerkt,
+    maakt alleen gebruik van een Externe koppeling wanneer deze is goedgekeurd door NBIV.
+  niveaus: [tbb4]
+- id: ABRO2026:4.7.4
+  vindplaats: §4.7.4
+  ouder: ABRO2026:4.7
+  tekst: >-
+    Bij Toegang op afstand wordt al het verkeer van en naar de apparatuur gerouteerd over een versleutelde
+    verbinding middels Goedgekeurde Middelen. Op basis van een Risicoanalyse kan met voorafgaande goedkeuring
+    van NBIV een uitzondering worden gemaakt, bijvoorbeeld ten behoeve van Mobile Device Management, updates
+    of het wissen van data.
+  niveaus: [tbb4]
+- id: ABRO2026:4.7.5
+  vindplaats: §4.7.5
+  ouder: ABRO2026:4.7
+  tekst: >-
+    Voor het gebruik van Mobiele apparatuur en Toegang op afstand zijn gebruiksinstructies opgesteld.
+  niveaus: [tbb4]
+- id: ABRO2026:4.7.6
+  vindplaats: §4.7.6
+  ouder: ABRO2026:4.7
+  tekst: >-
+    Na verlies of diefstal van Mobiele apparatuur wordt de communicatiemogelijkheid met de centrale applicaties
+    afgesloten, het authenticatiemechanisme gereset en bijbehorende Certificaten direct ingetrokken. De
+    data wordt zo snel mogelijk op afstand gewist.
+  niveaus: [tbb4]
+- id: ABRO2026:4.7.7
+  vindplaats: §4.7.7
+  ouder: ABRO2026:4.7
+  tekst: >-
+    Indien Mobiele apparatuur zich buiten het Compartiment bevindt, wordt deze, bij geen gebruik, binnen
+    2 minuten vergrendeld.
+  niveaus: [tbb4]
+- id: ABRO2026:4.7.8
+  vindplaats: §4.7.8
+  ouder: ABRO2026:4.7
+  tekst: >-
+    Inkijkbeperkende maatregelen (bijv. screenfilters) zijn toegepast voor Mobiele Apparatuur die zich
+    buiten het Compartiment bevindt.
+  niveaus: [tbb4]
+- id: ABRO2026:4.7.9
+  vindplaats: §4.7.9
+  ouder: ABRO2026:4.7
+  tekst: >-
+    Inkijkbeperkende maatregelen (bijv. screenfilters) zijn toegepast op alle apparatuur.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:4.8
+  vindplaats: §4.8
+  titel: Cryptografie
+  hoofdstuk: 4. Cyber
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:4.8.1
   vindplaats: §4.8.1
+  ouder: ABRO2026:4.8
+  tekst: >-
+    Cryptografische beveiligingsoplossingen zijn ingericht en worden beheerd conform de via NBIV verkregen
+    documentatie. Daarnaast worden de volgende adviezen en voorwaarden opgevolgd en gedocumenteerd in
+    het Beveiligingsplan: – de aansluitvoorwaarden van de Opdrachtgever; – het inzetadvies, zoals verkregen
+    via NBIV; – adviezen van de fabrikant. Voor zover deze met elkaar in tegenspraak zijn, prevaleren
+    de aansluitvoorwaarden boven het inzetadvies, welke prevaleert boven de adviezen van de fabrikant.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.8.2
+  vindplaats: §4.8.2
+  ouder: ABRO2026:4.8
+  tekst: >-
+    Het proces, de rollen, functionarissen en hun verantwoordelijkheden ten aanzien van het beheer van
+    Cryptografische beveiligingsoplossingen zijn vastgelegd in het cryptografiebeleid (RASCI), als onderdeel
+    van het Beveiligingsplan.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.8.3
+  vindplaats: §4.8.3
+  ouder: ABRO2026:4.8
+  tekst: >-
+    Indien Opdrachtnemer cryptografische sleutels krijgt aangeleverd via de Nationale Distributie Autoriteit
+    of Opdrachtgever, zijn er ten minste twee Cryptobeheerders aangesteld, tenzij met NBIV anders is overeengekomen.
+    De Cryptobeheerder voert de taken uit zoals beschreven in bijlage 3.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.8.4
+  vindplaats: §4.8.4
+  ouder: ABRO2026:4.8
+  tekst: >-
+    De geldigheidsduur van cryptografische sleutels is bepaald door de leverancier of het inzetadvies
+    en is vastgelegd in het cryptografiebeleid, als onderdeel van het Beveiligingsplan.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:4.8.5
   vindplaats: §4.8.5
+  ouder: ABRO2026:4.8
+  tekst: >-
+    Het beheer van Cryptografische beveiligingsoplossingen vindt plaats middels het vier-ogen principe.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.8.6
+  vindplaats: §4.8.6
+  ouder: ABRO2026:4.8
+  tekst: >-
+    Voor het beheer van Cryptografische beveiligingsoplossingen zijn Beheerders opgeleid en zijn beheerdersinstructies
+    aan Beheerders overhandigd.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.8.7
+  vindplaats: §4.8.7
+  ouder: ABRO2026:4.8
+  tekst: >-
+    Voor het gebruik van Cryptografische beveiligingsoplossingen zijn gebruikersinstructies aan Gebruikers
+    overhandigd.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.8.8
+  vindplaats: §4.8.8
+  ouder: ABRO2026:4.8
+  tekst: >-
+    Gebruikers van Cryptografische beveiligingsoplossingen zijn hiertoe opgeleid door Opdrachtnemer.
+  niveaus: [tbb3, tbb2, tbb1]
 - id: ABRO2026:4.8.9
   vindplaats: §4.8.9
+  ouder: ABRO2026:4.8
+  tekst: >-
+    Cryptografische beveiligingsoplossingen worden alleen toegepast als gebruik gemaakt wordt van Goedgekeurde
+    Middelen.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.8.10
+  vindplaats: §4.8.10
+  ouder: ABRO2026:4.8
+  tekst: >-
+    Er is vastgesteld aan welke overeenkomsten, wetten en voorschriften (zoals exportrestricties) Cryptografische
+    beveiligingsoplossingen moeten voldoen. Dit is vastgelegd in het Beveiligingsplan. De Beveiligingsfunctionaris
+    houdt hier toezicht op.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.8.11
+  vindplaats: §4.8.11
+  ouder: ABRO2026:4.8
+  tekst: >-
+    Cryptografische sleutels, apparatuur en documentatie worden tijdens de gehele levensduur op minimaal
+    hetzelfde niveau beveiligd als de Te Beschermen Belangen die versleuteld worden met de betreffende
+    sleutel, tenzij het inzetadvies anders voorschrijft.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.8.12
+  vindplaats: §4.8.12
+  ouder: ABRO2026:4.8
+  tekst: >-
+    Cryptografische sleutels die zijn verlopen worden niet gebruikt en worden vernietigd of behandeld
+    conform het inzetadvies. Verlopen sleutels waarvoor geen inzetadvies beschikbaar is, worden in afstemming
+    met NBIV vernietigd of behandeld.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.8.13
+  vindplaats: §4.8.13
+  ouder: ABRO2026:4.8
+  tekst: >-
+    Van alle cryptografische sleutels die zijn of worden gebruikt, wordt een actuele registratie bijgehouden
+    door de Cryptobeheerder. De registratie is voorzien van de ontvanger, de locatie, het gebruik en de
+    vernietiging van de sleutels conform de voorwaarden van de eigenaar van de sleutel.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.8.14
+  vindplaats: §4.8.14
+  ouder: ABRO2026:4.8
+  tekst: >-
+    Voorafgaand aan het inladen van een nieuwe cryptografische sleutel worden Cryptografische beveiligingsoplossingen
+    gecontroleerd op Compromittatie, zoals beschreven in de beheerdersinstructie. Denk hierbij aan het
+    controleren van fysieke zegels, Logging en software validatie. Er is een registratie bijgehouden door
+    de Cryptobeheerder of, indien deze niet is aangesteld, door de (Cyber-)Beveiligingsfunctionaris.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.8.15
+  vindplaats: §4.8.15
+  ouder: ABRO2026:4.8
+  tekst: >-
+    Een procedure is vastgesteld voor het omgaan met (mogelijk) gecompromitteerde Cryptografische beveiligingsoplossingen.
+    Bij Compromittatie wordt dit direct gemeld bij de eigenaar van de sleutel en NBIV.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.8.16
+  vindplaats: §4.8.16
+  ouder: ABRO2026:4.8
+  tekst: >-
+    Beheer van Cryptografische beveiligingsoplossingen vindt plaats vanuit een beheersegment zonder toegang
+    tot externe of onvertrouwde Netwerken met uitzondering van bestandsversleuteling middels Goedgekeurde
+    Middelen.
+  niveaus: [tbb4]
+- id: ABRO2026:4.8.17
+  vindplaats: §4.8.17
+  ouder: ABRO2026:4.8
+  tekst: >-
+    Beheer van Cryptografische beveiligingsoplossingen vindt plaats vanuit een beheersegment dat specifiek
+    voor dit doeleinde is ingericht conform het Rubriceringsniveau.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:4.8.18
+  vindplaats: §4.8.18
+  ouder: ABRO2026:4.8
+  tekst: >-
+    Voor de gehele life cycle van digitale Certificaten die binnen de organisatie worden gebruikt voor
+    IT-voorzieningen ten behoeve van een Bijzondere Opdracht is een procedure vastgesteld.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.8.19
+  vindplaats: §4.8.19
+  ouder: ABRO2026:4.8
+  tekst: >-
+    Een extern controleerbaar Certificaat is verstrekt door een daartoe gecertificeerde Leverancier (zoals
+    WebTrust of ETSI).
+  niveaus: [tbb4]
+- id: ABRO2026:4.8.20
+  vindplaats: §4.8.20
+  ouder: ABRO2026:4.8
+  tekst: >-
+    Een Root Certificate Authority-sleutel is opgeslagen in een standalone Hardware Security Module (HSM)
+    die voldoet aan FIPS 140-3.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.8.21
+  vindplaats: §4.8.21
+  ouder: ABRO2026:4.8
+  tekst: >-
+    Een HSM waarop een Root Certificate Authority-sleutel is opgeslagen is fysiek minimaal beveiligd op
+    het beveiligingsniveau dat geldt voor TBB 3. Hierbij is Need-to-Know en Need-to-Be strikt toegepast.
+  niveaus: [tbb4]
+- id: ABRO2026:4.8.22
+  vindplaats: §4.8.22
+  ouder: ABRO2026:4.8
+  tekst: >-
+    Een HSM waarop een Root Certificate Authority-sleutel is opgeslagen is fysiek minimaal beveiligd op
+    het beveiligingsniveau van de Bijzondere Opdracht. Hierbij is Need-to-Know en Need-to-Be strikt toegepast.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:4.9
+  vindplaats: §4.9
+  titel: Fysieke- en omgevingsbeveiliging
+  hoofdstuk: 4. Cyber
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.9.1
+  vindplaats: §4.9.1
+  ouder: ABRO2026:4.9
+  tekst: >-
+    Apparatuur en bekabeling is zo geplaatst en beschermd dat risico’s van schade en storing van buitenaf
+    zijn teruggebracht tot een aanvaardbaar niveau, op basis van een Risicoanalyse.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.9.2
+  vindplaats: §4.9.2
+  ouder: ABRO2026:4.9
+  tekst: >-
+    Ter voorkoming van geleiding en emissie dienen niet gebruikte spanningsof databekabeling of losse
+    metaalgeleiders te worden verwijderd.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:4.9.3
+  vindplaats: §4.9.3
+  ouder: ABRO2026:4.9
+  tekst: >-
+    Printers maken standaard gebruik van een ’beveiligd afdrukken’ functie (bijvoorbeeld door middel van
+    pincodeverificatie).
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.9.4
+  vindplaats: §4.9.4
+  ouder: ABRO2026:4.9
+  tekst: >-
+    Alle Bijzondere Informatie die zich buiten het daarvoor bestemde fysieke Compartiment bevindt, is
+    versleuteld door middel van Goedgekeurde Middelen.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.10
+  vindplaats: §4.10
+  titel: Kwetsbaarheden- en patchmanagement
+  hoofdstuk: 4. Cyber
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:4.10.1
   vindplaats: §4.10.1
+  ouder: ABRO2026:4.10
+  tekst: >-
+    Een proces is ingericht voor het identificeren en Mitigeren van technische kwetsbaarheden. Dit omvat
+    o.a. detectie van technische kwetsbaarheden (minimaal ieder kwartaal) en periodieke Penetratietests
+    (minimaal jaarlijks). De resultaten hiervan worden op verzoek gedeeld met NBIV. Penetratietests zijn
+    enkel van toepassing op Netwerken met een verbinding naar een ander (extern) Netwerk.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.10.2
+  vindplaats: §4.10.2
+  ouder: ABRO2026:4.10
+  tekst: >-
+    Een proces is ingericht om nieuwe updates en Patches tijdig te identificeren en door te voeren. Het
+    doorvoeren van een update of Patch vindt plaats na controle.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:4.10.3
   vindplaats: §4.10.3
+  ouder: ABRO2026:4.10
+  tekst: >-
+    Kritieke updates en Patches worden zo spoedig mogelijk doorgevoerd.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:4.10.4
   vindplaats: §4.10.4
+  ouder: ABRO2026:4.10
+  tekst: >-
+    Indien een kwetsbaarheid bekend is met een CVSS score van 4.0 of hoger voor een Systeem met een Externe
+    koppeling, dan wordt de Externe koppeling met het Systeem in overleg met Opdrachtgever verbroken en
+    het Systeem buiten gebruik gesteld tot de kwetsbaarheid gepatcht of aantoonbaar gemitigeerd is. Opdrachtnemer
+    informeert NBIV hierover gedurende dit proces.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.11
+  vindplaats: §4.11
+  titel: Wijzigingenbeheer
+  hoofdstuk: 4. Cyber
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.11.1
+  vindplaats: §4.11.1
+  ouder: ABRO2026:4.11
+  tekst: >-
+    Wijzigingen aan een Te Beschermen Belang verlopen via een vastgesteld wijzigingsbeheerproces waarmee
+    wijzigingen herleidbaar zijn en mogelijke negatieve effecten inzichtelijk gemaakt kunnen worden. Het
+    doorvoeren van wijzigingen geschiedt enkel met voorafgaande goedkeuring van de (Cyber- )Beveiligingsfunctionaris.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.11.2
+  vindplaats: §4.11.2
+  ouder: ABRO2026:4.11
+  tekst: >-
+    Wijzigingen aan de configuratie van Systemen worden alleen doorgevoerd na aantoonbare controle en
+    acceptatie van een andere daartoe aangewezen Geautoriseerde Medewerker. Van de acceptatie is een log
+    bijgehouden.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.12
+  vindplaats: §4.12
+  titel: Onderhoud
+  hoofdstuk: 4. Cyber
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.12.1
+  vindplaats: §4.12.1
+  ouder: ABRO2026:4.12
+  tekst: >-
+    Apparatuur, software en Gegevensdragers worden geïnstalleerd, gebruikt en onderhouden conform de voorschriften
+    van de fabrikant, voor zover dit niet conflicteert met en past binnen het gebruik en onderhoudsplan
+    van Opdrachtnemer. Afwijkingen dienen gemeld te worden bij NBIV.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.12.2
+  vindplaats: §4.12.2
+  ouder: ABRO2026:4.12
+  tekst: >-
+    Procedures (inclusief rollen en verantwoordelijkheden) voor het beheer van de IT-voorzieningen waarin
+    Bijzondere Informatie wordt verwerkt (o.a. ten aanzien van back-up en herstel, afhandelen van fouten
+    en noodprocedures) zijn vastgesteld en beschikbaar gesteld aan Beheerders en worden minimaal jaarlijks
+    geëvalueerd en waar nodig aangepast.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.12.3
+  vindplaats: §4.12.3
+  ouder: ABRO2026:4.12
+  tekst: >-
+    Beheer op afstand van Systemen is beperkt tot situaties waarin dit strikt noodzakelijk is en gebeurt
+    aan de hand van een vastgestelde procedure via een verbinding die enkel kan worden geactiveerd door
+    een Geautoriseerde Medewerker.
+  niveaus: [tbb4]
+- id: ABRO2026:4.12.4
+  vindplaats: §4.12.4
+  ouder: ABRO2026:4.12
+  tekst: >-
+    Voor Onderhoud en Beheer op afstand worden enkel Goedgekeurde Middelen gebruikt.
+  niveaus: [tbb4]
+- id: ABRO2026:4.12.5
+  vindplaats: §4.12.5
+  ouder: ABRO2026:4.12
+  tekst: >-
+    Toegang voor Onderhoud op afstand door een (Toe)leverancier gebeurt enkel op basis van een wijzigingsverzoek
+    of storingsmelding met voorafgaande goedkeuring van de (Cyber- )Beveiligingsfunctionaris. Hiervan
+    wordt een actuele registratie bijgehouden.
+  niveaus: [tbb4]
+- id: ABRO2026:4.12.6
+  vindplaats: §4.12.6
+  ouder: ABRO2026:4.12
+  tekst: >-
+    Onderhoud en beheer op afstand van Systemen is niet toegestaan.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:4.12.7
+  vindplaats: §4.12.7
+  ouder: ABRO2026:4.12
+  tekst: >-
+    Onderhoud aan Netwerkapparatuur of apparatuur waarvan de datadrager niet te verwijderen is, vindt
+    uitsluitend plaats op locatie van Opdrachtnemer met toepassing van door NBIV goedgekeurde procedures.
+    De procedures ten aanzien van onderhoud zijn als bijlage opgenomen in het Beveiligingsplan.
+  niveaus: [tbb4]
+- id: ABRO2026:4.12.8
+  vindplaats: §4.12.8
+  ouder: ABRO2026:4.12
+  tekst: >-
+    Onderhoud aan apparatuur vindt uitsluitend plaats op locatie van Opdrachtnemer met toepassing van
+    door NBIV goedgekeurde procedures. De procedures ten aanzien van onderhoud zijn als bijlage opgenomen
+    in het Beveiligingsplan.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:4.13
+  vindplaats: §4.13
+  titel: Monitoring en logging
+  hoofdstuk: 4. Cyber
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:4.13.1
   vindplaats: §4.13.1
+  ouder: ABRO2026:4.13
+  tekst: >-
+    Systeemen gebruikersactiviteiten worden minimaal gelogd conform de richtlijnen van de JSCU Logging-essentials.
+    Op basis van een Risicoanalyse is vastgesteld welke aanvullende Logging noodzakelijk is. Deze logbestanden
+    zijn minimaal 6 maanden beschikbaar.
+  niveaus: [tbb4]
+- id: ABRO2026:4.13.2
+  vindplaats: §4.13.2
+  ouder: ABRO2026:4.13
+  tekst: >-
+    Systeemen gebruikersactiviteiten worden minimaal gelogd conform de richtlijnen van de JSCU Logging-essentials.
+    Op basis van een Risicoanalyse is vastgesteld welke aanvullende Logging noodzakelijk is. Deze logbestanden
+    zijn minimaal 12 maanden beschikbaar.
+  niveaus: [tbb3, tbb2, tbb1]
 - id: ABRO2026:4.13.3
   vindplaats: §4.13.3
+  ouder: ABRO2026:4.13
+  tekst: >-
+    Activiteiten van Gebruikers binnen Systemen zijn herleidbaar tot een individu.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:4.13.4
   vindplaats: §4.13.4
+  ouder: ABRO2026:4.13
+  tekst: >-
+    Er zijn maatregelen getroffen (zoals IDS, Intrusion Prevention System (IPS) en Security Information
+    & Event Management (SIEM)) om afwijkingen van het normbeeld (anomalies) en ongebruikelijke creaties,
+    aanwezigheid en/of beëindiging van processen te detecteren en te onderzoeken op dreigingen.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:4.13.5
   vindplaats: §4.13.5
+  ouder: ABRO2026:4.13
+  tekst: >-
+    Op basis van vastgestelde drempelwaardes of use cases voor (gelogde) systeemactiviteiten wordt automatisch
+    gealarmeerd.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.13.6
+  vindplaats: §4.13.6
+  ouder: ABRO2026:4.13
+  tekst: >-
+    De capaciteit en Beschikbaarheid van een logserver wordt gemonitord, waarbij overschrijding van een
+    grenswaarde leidt tot automatische alarmering.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.13.7
+  vindplaats: §4.13.7
+  ouder: ABRO2026:4.13
+  tekst: >-
+    Logbestanden worden alleen geraadpleegd door een daartoe geautoriseerde Gebruiker. De toegang is beperkt
+    tot leesrechten.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.13.8
+  vindplaats: §4.13.8
+  ouder: ABRO2026:4.13
+  tekst: >-
+    Logbestanden zijn zodanig beschermd dat deze niet aangepast of gemanipuleerd kunnen worden. Het (automatisch)
+    overschrijven of verwijderen van logbestanden wordt gelogd in een nieuw aangelegde log.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.13.9
+  vindplaats: §4.13.9
+  ouder: ABRO2026:4.13
+  tekst: >-
+    Loggegevens over een (vermoed) Beveiligingsincident worden zolang als nodig voor het onderzoek en
+    de afhandeling van het Beveiligingsincident bewaard en op verzoek verstrekt aan NBIV.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.13.10
+  vindplaats: §4.13.10
+  ouder: ABRO2026:4.13
+  tekst: >-
+    Loggegevens waaruit Bijzondere Informatie of informatie over het Te Beschermen Belang is af te leiden,
+    zijn beveiligd op hetzelfde beveiligingsniveau als het Te Beschermen Belang waarop zij betrekking
+    hebben.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.14
+  vindplaats: §4.14
+  titel: Bedrijfscontinuïteit en herstel
+  hoofdstuk: 4. Cyber
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.14.1
+  vindplaats: §4.14.1
+  ouder: ABRO2026:4.14
+  tekst: >-
+    Technische en procedurele maatregelen zijn getroffen en opgenomen in het Beveiligingsplan om het contractueel
+    overeengekomen niveau van Beschikbaarheid (RTO en RPO) te waarborgen.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.14.2
+  vindplaats: §4.14.2
+  ouder: ABRO2026:4.14
+  tekst: >-
+    Er zijn voorzieningen ingesteld om voortdurend de Beschikbaarheid van de componenten die betrokken
+    zijn bij de verwerking en opslag van Bijzondere Informatie te monitoren. Op basis van voorspellende
+    analyses van het gebruik worden tijdig maatregelen genomen om de capaciteit indien nodig uit te breiden.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.14.3
+  vindplaats: §4.14.3
+  ouder: ABRO2026:4.14
+  tekst: >-
+    Er zijn beperkingen opgelegd aan Gebruikers en Systemen ten aanzien van het gebruik van gemeenschappelijke
+    Middelen, zodat een enkele Gebruiker (of Systeem) de Beschikbaarheid van Systemen voor andere Gebruikers
+    (of Systemen) niet in gevaar kan brengen.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:4.14.4
   vindplaats: §4.14.4
+  ouder: ABRO2026:4.14
+  tekst: >-
+    Procedures voor back-up van Bijzondere Informatie en voor herinrichting en foutherstel van verwerkingen
+    (recovery) zijn gedocumenteerd en worden minimaal elke 6 maanden getest. Deze procedures zijn gebaseerd
+    op het soort gegevens (bestanden, databases, enz.), de maximaal toegestane periode waarover gegevens
+    verloren mogen raken (RPO) en de maximaal toelaatbare hersteltijd (RTO).
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.14.5
+  vindplaats: §4.14.5
+  ouder: ABRO2026:4.14
+  tekst: >-
+    Back-upactiviteiten en de locatie van Gegevensdragers waarop de back-ups staan worden geregistreerd
+    en beschreven in het Beveiligingsplan.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:4.14.6
   vindplaats: §4.14.6
+  ouder: ABRO2026:4.14
+  tekst: >-
+    Back-ups worden bewaard op een locatie die zodanig is gekozen dat een Beveiligingsincident op de oorspronkelijke
+    locatie niet leidt tot schade aan de back-ups.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:4.14.7
   vindplaats: §4.14.7
+  ouder: ABRO2026:4.14
+  tekst: >-
+    Back-ups worden minimaal 1 jaar en maximaal voor de duur van de Bijzondere Opdracht bewaard. Bij beëindiging
+    van de Bijzondere Opdracht worden deze vernietigd middels een door NBIV goedgekeurde procedure. Een
+    bevestiging van vernietiging wordt opgesteld, gedeeld met NBIV en gearchiveerd conform formulier ’Bevestiging
+    van vernietiging’.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:4.14.8
   vindplaats: §4.14.8
+  ouder: ABRO2026:4.14
+  tekst: >-
+    Back-ups worden behandeld conform hetzelfde beveiligingsniveau als het Systeem waarop de originele
+    data staat.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.15
+  vindplaats: §4.15
+  titel: Ontwikkeling en acquisitie
+  hoofdstuk: 4. Cyber
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:4.15.1
   vindplaats: §4.15.1
+  ouder: ABRO2026:4.15
+  tekst: >-
+    Het (laten) ontwikkelen van software verloopt via een gedocumenteerde Secure Software Development
+    Life Cycle (SSDLC) methodiek waarbij: – gebruik wordt gemaakt van een gestandaardiseerd proces (zoals
+    een code repository) op basis van best practices; – ontwikkelaars bekend zijn met relevante secure
+    coding practices; – secure development een expliciet onderdeel is van alle stappen in de methodiek;
+    – zo veel mogelijk gebruik wordt gemaakt van software om fouten en kwetsbaarheden vroegtijdig te ondervangen.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.15.2
+  vindplaats: §4.15.2
+  ouder: ABRO2026:4.15
+  tekst: >-
+    Ontwikkel-, Test-, Acceptatieen Productieomgevingen zijn logisch gescheiden. De Systemen en applicaties
+    in deze omgevingen beïnvloeden Systemen en applicaties in andere omgevingen niet.
+  niveaus: [tbb4]
+- id: ABRO2026:4.15.3
+  vindplaats: §4.15.3
+  ouder: ABRO2026:4.15
+  tekst: >-
+    Ontwikkel-, Testen Acceptatieomgevingen zijn fysiek gescheiden van Productieomgevingen. De Systemen
+    en applicaties in deze omgevingen beïnvloeden Systemen en applicaties in andere omgevingen niet.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:4.15.4
+  vindplaats: §4.15.4
+  ouder: ABRO2026:4.15
+  tekst: >-
+    Ontwikkel-, Test-, Acceptatieen Productieomgevingen worden op hetzelfde Rubriceringsniveau beveiligd
+    als de Bijzondere Informatie.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.15.5
+  vindplaats: §4.15.5
+  ouder: ABRO2026:4.15
+  tekst: >-
+    Gebruikers hebben gescheiden Gebruiksaccounts voor Ontwikkel-, Test-, Acceptatieen Productiesystemen
+    om het risico van fouten te verminderen. Het moet duidelijk zichtbaar zijn in welk Systeem gewerkt
+    wordt.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.15.6
+  vindplaats: §4.15.6
+  ouder: ABRO2026:4.15
+  tekst: >-
+    Digitale experimenteerof laboratoriumomgevingen zijn fysiek gescheiden van de andere omgevingen.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.15.7
+  vindplaats: §4.15.7
+  ouder: ABRO2026:4.15
+  tekst: >-
+    Overdracht tussen Ontwikkel-, Test-, Acceptatieen Productieomgeving vindt plaats conform een vastgestelde
+    procedure. Deze procedure is door NBIV goedgekeurd.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.15.8
+  vindplaats: §4.15.8
+  ouder: ABRO2026:4.15
+  tekst: >-
+    Software wordt pas geïnstalleerd op een Productieomgeving nadat een formele testen acceptatieprocedure
+    is doorlopen.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.15.9
+  vindplaats: §4.15.9
+  ouder: ABRO2026:4.15
+  tekst: >-
+    Van acceptatietesten wordt een log bijgehouden.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.15.10
+  vindplaats: §4.15.10
+  ouder: ABRO2026:4.15
+  tekst: >-
+    Software wordt pas geïnstalleerd op een Productieomgeving als er een rollbackstrategie is geformuleerd
+    en getest.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.15.11
+  vindplaats: §4.15.11
+  ouder: ABRO2026:4.15
+  tekst: >-
+    Binnenkomende software (zowel op fysieke media als gedownload) is gecontroleerd op ongeautoriseerde
+    wijzigingen (integriteitscontrole) aan de hand van een door de (Toe)leverancier via een gescheiden
+    kanaal geleverde checksum, Certificaat of Software Bill of Materials (SBOM).
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.15.12
+  vindplaats: §4.15.12
+  ouder: ABRO2026:4.15
+  tekst: >-
+    In de ontwerpfase van projecten als onderdeel van de Bijzondere Opdracht worden Risicoanalyses uitgevoerd
+    en worden maatregelen gedefinieerd. Ook bij wijzigingen in het projectontwerp worden beveiligingsconsequenties
+    meegenomen en gedocumenteerd. Jaarlijks en bij wijzigingen wordt gecontroleerd of de beveiligingsrisico’s
+    en maatregelen nog actueel zijn.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.15.13
+  vindplaats: §4.15.13
+  ouder: ABRO2026:4.15
+  tekst: >-
+    De invoer van gegevens wordt minimaal gecontroleerd op grenswaarden, ongeldige tekens, onvolledigheid,
+    format en inconsistentie.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.15.14
+  vindplaats: §4.15.14
+  ouder: ABRO2026:4.15
+  tekst: >-
+    Het Systeem bevat functies waarmee kan worden vastgesteld of gegevens correct (juist en volledig)
+    verwerkt zijn.
+  niveaus: [tbb4]
+- id: ABRO2026:4.15.15
+  vindplaats: §4.15.15
+  ouder: ABRO2026:4.15
+  tekst: >-
+    Het Systeem bevat een geautomatiseerde controle op transactieen verwerkingsfouten waarmee vastgesteld
+    kan worden of gegevens juist en volledig verwerkt zijn.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:4.15.16
+  vindplaats: §4.15.16
+  ouder: ABRO2026:4.15
+  tekst: >-
+    De uitvoerfuncties van programma’s maken het mogelijk om de volledigheid en juistheid van de gegevens
+    te kunnen vaststellen.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:4.15.17
   vindplaats: §4.15.17
+  ouder: ABRO2026:4.15
+  tekst: >-
+    De beveiliging van Systemen wordt getest aan de hand van tevoren vastgestelde acceptatiecriteria.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.15.18
+  vindplaats: §4.15.18
+  ouder: ABRO2026:4.15
+  tekst: >-
+    Testgegevens en testaccounts worden verwijderd voordat Systemen en/of componenten in productie worden
+    genomen.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.15.19
+  vindplaats: §4.15.19
+  ouder: ABRO2026:4.15
+  tekst: >-
+    Acceptatie van Systemen of software vindt plaats nadat vastgesteld is dat de ABRO 2026 eisen zijn
+    geïmplementeerd.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.15.20
+  vindplaats: §4.15.20
+  ouder: ABRO2026:4.15
+  tekst: >-
+    Bij het gebruik van Externe Code Libraries in het kader van de Bijzondere Opdracht heeft Opdrachtnemer
+    de kwaliteit en integriteit onafhankelijk geverifieerd en de rapportage hiervan gedeeld met Opdrachtgever.
+    Een Software Bill of Materials wordt op verzoek verstrekt aan NBIV.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.15.21
+  vindplaats: §4.15.21
+  ouder: ABRO2026:4.15
+  tekst: >-
+    Er zijn maatregelen getroffen om de Broncode welke is ontwikkeld of wordt gebruikt in het kader van
+    de Bijzondere Opdracht, tegen onbedoelde wijzigingen te beschermen.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:4.15.22
   vindplaats: §4.15.22
+  ouder: ABRO2026:4.15
+  tekst: >-
+    Alleen Geautoriseerde medewerkers hebben toegang tot de Broncode, wanneer deze is ontwikkeld of specifiek
+    wordt gebruikt in het kader van een Bijzondere Opdracht.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:4.15.23
+  vindplaats: §4.15.23
+  ouder: ABRO2026:4.15
+  tekst: >-
+    Broncode ontwikkeld ten behoeve van de Bijzondere Opdracht wordt nooit opgeslagen door middel van
+    een Cloudoplossing.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:5.1
+  vindplaats: §5.1
+  titel: Algemeen
+  hoofdstuk: 5. Cloud
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
 - id: ABRO2026:5.1.1
   vindplaats: §5.1.1
+  ouder: ABRO2026:5.1
+  tekst: >-
+    Het gebruik van een Public Cloud-dienst (computing, opslag, transport) is niet toegestaan.
+  niveaus: [tbb3, tbb2, tbb1]
+- id: ABRO2026:5.1.2
+  vindplaats: §5.1.2
+  ouder: ABRO2026:5.1
+  tekst: >-
+    Het gebruik van een Public Cloud-dienst (computing, opslag, transport) voor Bijzondere Informatie
+    van de NAVO, EU of ESA is niet toegestaan zonder voorafgaande goedkeuring van NBIV.
+  niveaus: [tbb4, tbb3, tbb2, tbb1]
+- id: ABRO2026:5.1.3
+  vindplaats: §5.1.3
+  ouder: ABRO2026:5.1
+  tekst: >-
+    CSP is niet gelieerd aan, niet gevestigd in, noch voert beheerwerkzaamheden uit in een land dat een
+    Offensief cyberprogramma tegen Nederlandse belangen heeft.
+  niveaus: [tbb4]
+- id: ABRO2026:5.1.4
+  vindplaats: §5.1.4
+  ouder: ABRO2026:5.1
+  tekst: >-
+    Data van Opdrachtgever (inclusief Metadata en telemetrie) blijven at-rest, in-transit en in-use binnen
+    Nederland of, indien goedgekeurd door Opdrachtgever, het grondgebied van de Europese Economische Ruimte
+    (EER).
+  niveaus: [tbb4]
+- id: ABRO2026:5.1.5
+  vindplaats: §5.1.5
+  ouder: ABRO2026:5.1
+  tekst: >-
+    Beheer en onderhoud van de Cloud-dienst en -infrastructuur in het kader van de Bijzondere Opdracht
+    vindt plaats binnen het grondgebied van de EER.
+  niveaus: [tbb4]
+- id: ABRO2026:5.1.6
+  vindplaats: §5.1.6
+  ouder: ABRO2026:5.1
+  tekst: >-
+    Opdrachtnemer voldoet aan de voor Cloud-diensten relevante eisen uit ABRO 2026 hoofdstuk 3 en 4 zoals
+    vermeld in bijlage 11.
+  niveaus: [tbb4]
+- id: ABRO2026:5.2
+  vindplaats: §5.2
+  titel: Governance
+  hoofdstuk: 5. Cloud
+  niveaus: [tbb4]
 - id: ABRO2026:5.2.1
   vindplaats: §5.2.1
+  ouder: ABRO2026:5.2
+  tekst: >-
+    Opdrachtnemer heeft een Risicoanalyse uitgevoerd op het gebruik van de Cloud-dienst op basis van de
+    resultaten van de door Opdrachtgever uitgevoerde Risicoanalyse en relevante dreigingen inclusief statelijke
+    actoren. Deze Risicoanalyse is in afstemming met NBIV goedgekeurd door Opdrachtgever en opgenomen
+    in het Beveiligingsplan.
+  niveaus: [tbb4]
 - id: ABRO2026:5.2.2
   vindplaats: §5.2.2
+  ouder: ABRO2026:5.2
+  tekst: >-
+    CSP beschikt gedurende de gehele contractperiode over een SOC2 type 2 verklaring op basis van alle
+    trusted services criteria of een door NBIV als gelijkwaardig beoordeelde Assuranceverklaring, voor
+    de volledige scope van de werkzaamheden. Deze verklaring is verstrekt aan NBIV.
+  niveaus: [tbb4]
 - id: ABRO2026:5.2.3
   vindplaats: §5.2.3
+  ouder: ABRO2026:5.2
+  tekst: >-
+    CSP heeft op basis van de meest recente CSA Cloud Control Matrix (CCM) maatregelen geïmplementeerd
+    en kan opzet, bestaan en werking aantonen, of heeft op basis van een door Opdrachtgever goedgekeurde
+    Risicoanalyse onderbouwd waarom een of meerdere controls niet van toepassing zijn. Dit is opgenomen
+    in het Beveiligingsplan. Wijzigingen hierin worden direct gemeld bij NBIV.
+  niveaus: [tbb4]
+- id: ABRO2026:5.2.4
+  vindplaats: §5.2.4
+  ouder: ABRO2026:5.2
+  tekst: >-
+    Wijzigingen in een voor de Bijzondere Opdracht relevante Assuranceverklaring of wijzigingen van maatregelen
+    die raken aan de CSA CCM controls worden voorafgaand aan implementatie ter goedkeuring voorgelegd
+    aan NBIV.
+  niveaus: [tbb4]
+- id: ABRO2026:5.2.5
+  vindplaats: §5.2.5
+  ouder: ABRO2026:5.2
+  tekst: >-
+    CSP heeft een opdracht specifiek Cloud-beveiligingshoofdstuk opgenomen in het Beveiligingsplan waarin
+    is vastgelegd: – hoe de CSACCM controls geïmplementeerd zijn en waar eventuele afwijkingen zijn van
+    de controls; – welke aanvullende maatregelen van toepassing zijn op basis van de Risicoanalyse. Aanvullende
+    maatregelen zijn vastgesteld in afstemming met NBIV en goedgekeurd door Opdrachtgever.
+  niveaus: [tbb4]
+- id: ABRO2026:5.3
+  vindplaats: §5.3
+  titel: Inrichten beveiligingsmaatregelen
+  hoofdstuk: 5. Cloud
+  niveaus: [tbb4]
+- id: ABRO2026:5.3.1
+  vindplaats: §5.3.1
+  ouder: ABRO2026:5.3
+  tekst: >-
+    CSP heeft een opdrachtspecifieke architectuur verstrekt aan NBIV waarin ten minste is gespecificeerd:
+    – welke IT-services, functionaliteit en bedrijfsprocessen van toepassing zijn; – op welke locaties
+    (ondersteunende) werkzaamheden, computing, opslag en transport plaatsvinden; – welke infrastructuur,
+    netwerken systeemcomponenten worden gebruikt voor de ontwikkeling en de werking van de clouddienst(en);
+    – of, en zo ja welke, IT-functies door de CSP zijn toegewezen of uitbesteed aan (Toe)leveranciers.
+  niveaus: [tbb4]
+- id: ABRO2026:5.3.2
+  vindplaats: §5.3.2
+  ouder: ABRO2026:5.3
+  tekst: >-
+    De verdeling van rollen en verantwoordelijkheden tussen CSP en Opdrachtgever voor de implementatie
+    en uitvoering van de beveiligingsmaatregelen die van toepassing zijn op de Cloud-dienst zijn vastgelegd
+    in een SLA en DAP. Een afschrift hiervan is opgenomen in het Beveiligingsplan.
+  niveaus: [tbb4]
+- id: ABRO2026:5.3.3
+  vindplaats: §5.3.3
+  ouder: ABRO2026:5.3
+  tekst: >-
+    CSP heeft op basis van de Risicoanalyse, indien van toepassing, in afstemming met NBIV additionele
+    Monitoring en Logging ingeregeld, gericht op detectie van statelijke actoren.
+  niveaus: [tbb4]
+- id: ABRO2026:5.3.4
+  vindplaats: §5.3.4
+  ouder: ABRO2026:5.3
+  tekst: >-
+    CSP richt de Cloud-dienst en -infrastructuur in volgens het concept Secure by default.
+  niveaus: [tbb4]
+- id: ABRO2026:5.4
+  vindplaats: §5.4
+  titel: Cryptografie en sleutelbeheer
+  hoofdstuk: 5. Cloud
+  niveaus: [tbb4]
 - id: ABRO2026:5.4.1
   vindplaats: §5.4.1
+  ouder: ABRO2026:5.4
+  tekst: >-
+    CSP ondersteunt sleutelbeheer dat volledig wordt uitgevoerd door Opdrachtgever, of ondersteunt dat
+    Opdrachtgever op basis van een met NBIV afgestemde Risicoanalyse een derde partij met ABRO-Verklaring
+    kan inschakelen, niet zijnde de CSP.
+  niveaus: [tbb4]
 - id: ABRO2026:5.4.2
   vindplaats: §5.4.2
+  ouder: ABRO2026:5.4
+  tekst: >-
+    Data van Opdrachtgever at-rest en in-transit is versleuteld conform de meest recente markstandaarden.
+  niveaus: [tbb4]
+- id: ABRO2026:5.5
+  vindplaats: §5.5
+  titel: Compliance
+  hoofdstuk: 5. Cloud
+  niveaus: [tbb4]
+- id: ABRO2026:5.5.1
+  vindplaats: §5.5.1
+  ouder: ABRO2026:5.5
+  tekst: >-
+    CSP geeft volledige medewerking bij nalevingscontroles en onderzoeken in relatie tot de Bijzondere
+    Opdracht door Opdrachtgever of NBIV, al dan niet uitgevoerd door een gecertificeerde derde partij.
+  niveaus: [tbb4]
+- id: ABRO2026:5.5.2
+  vindplaats: §5.5.2
+  ouder: ABRO2026:5.5
+  tekst: >-
+    CSP heeft en verstrekt procedures voor de afhandeling van onderzoeksvragen van overheidsinstanties
+    die toegang tot Tenants of gegevens van Opdrachtgever vereisen. De procedures omvatten minimaal: -
+    verificatie van de rechtsgrond van de onderzoeksvraag; - naar vermogen Opdrachtgever en NBIV informeren
+    over de onderzoeksvraag en betrekken bij de afhandeling ervan; - mogelijkheden voor Opdrachtgever
+    om in beroep te gaan tegen de onderzoeksvraag.
+  niveaus: [tbb4]
 - id: ABRO2026:5.5.3
   vindplaats: §5.5.3
+  ouder: ABRO2026:5.5
+  tekst: >-
+    CSP heeft maatregelen getroffen en processen ingeregeld om invulling te geven aan de exit-strategie
+    van Opdrachtgever en daaruit volgende bepalingen, zoals opgenomen in het contract met Opdrachtgever.
+  niveaus: [tbb4]

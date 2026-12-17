@@ -17,6 +17,8 @@ van_toepassing:
   - saas
   - iaas
   - managed
+  tbb:
+  - tbb4
 verificatie:
   n1: Encryptiebeleid aanwezig; BYOK-ondersteuning bevestigd.
   n2: Encryptieconfiguratie en sleutelbeheer technisch gecontroleerd.
