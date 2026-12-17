@@ -31,11 +31,14 @@ Alle inhoud staat in YAML-bestanden. Het build-script maakt er één JSON-bestan
 ```
 eisen/<categorie>/<id>.yaml    één bestand per eis (134)
 bronnen/<kader>.yaml           artikelen en maatregelen per kader (BIO2, Cbw, AVG, ABRO, ...)
+                               ABRO2026.yaml bevat de volledige ABRO 2026 met de TBB-niveaus per eis
 vragen/<n>-<stap>.yaml         de vragen per stap, met berekeningen voor TBB en borgingsniveau
 regels/activatie.yaml          wanneer een eis geldt
 model/categorieen.yaml         indeling van de eisen
+model/abro-reikwijdte.yaml     welke ABRO-hoofdstukken gelden per aard van de opdracht (ABRO p. 3 en bijlage 11)
 schema/                        JSON-schema per soort bestand
 scripts/build.py               controleert alles en bouwt docs/data/model.json
+scripts/import_abro.py         leest de ABRO 2026 opnieuw in uit de pdf van de Staatscourant
 docs/index.html                de wizard (GitHub Pages)
 ```
 

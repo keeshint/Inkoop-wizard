@@ -1,0 +1,62 @@
+stap: 3
+titel: Reikwijdte ABRO
+toelichting: >-
+  Welke hoofdstukken van de ABRO 2026 gelden, hangt af van de aard van de Bijzondere Opdracht (ABRO 2026,
+  paragraaf 5 van de inleiding, en bijlage 11). NBIV stelt dit vooraf definitief vast; de wizard geeft een indicatie.
+tonen_als:
+  vraag: abro
+  in:
+  - ja
+  - nee-ja
+vragen:
+- sleutel: abro_soort
+  code: R1
+  vraag: Wat is de aard van de Bijzondere Opdracht?
+  meerkeuze: true
+  toelichting: Meerdere antwoorden zijn mogelijk, bijvoorbeeld digitale opslag bij de opdrachtnemer in combinatie met een clouddienst.
+  opties:
+  - waarde: ats
+    label: Access-to-site
+    toelichting: Werkzaamheden vinden enkel plaats op locatie van de opdrachtgever. Hoofdstuk 1 en 2.
+  - waarde: fysiek
+    label: Fysieke opslag
+    toelichting: Fysieke opslag en verwerking van een Te Beschermen Belang op locatie van de opdrachtnemer. Hoofdstuk 1 tot en met 3.
+  - waarde: digitaal
+    label: Digitale opslag
+    toelichting: Digitale opslag en verwerking van Bijzondere Informatie in de digitale omgeving van de opdrachtnemer. Hoofdstuk 1 tot en met 4.
+  - waarde: csp
+    label: Clouddienst, opdrachtnemer is de cloudleverancier
+    toelichting: Hoofdstuk 1, 2 en 5, plus de eisen uit hoofdstuk 3 en 4 die bijlage 11 noemt.
+  - waarde: csp_oa
+    label: Clouddienst via een onderaannemer
+    toelichting: Voor de opdrachtnemer hoofdstuk 1 tot en met 4; voor de cloudleverancier als onderaannemer hoofdstuk 1, 2 en 5 plus bijlage 11.
+- sleutel: abro_sleutels
+  code: R2
+  vraag: Beheert de cloudleverancier de cryptografische sleutels?
+  toelichting: Zo ja, dan geldt paragraaf 4.8 Cryptografie ook voor de clouddienst (bijlage 11).
+  tonen_als:
+    vraag: abro_soort
+    in:
+    - csp
+  opties:
+  - waarde: ja
+    label: Ja
+  - waarde: nee
+    label: Nee
+  - waarde: onbekend
+    label: Nog onbekend
+- sleutel: abro_endpoints
+  code: R3
+  vraag: Beheert de opdrachtgever de werkstations en mobiele apparatuur waarmee de clouddienst wordt gebruikt?
+  toelichting: Zo nee, dan gelden paragraaf 4.6 Endpoint beveiliging en 4.7 Beheer van mobiele apparatuur ook voor de clouddienst (bijlage 11).
+  tonen_als:
+    vraag: abro_soort
+    in:
+    - csp
+  opties:
+  - waarde: ja
+    label: Ja
+  - waarde: nee
+    label: Nee
+  - waarde: onbekend
+    label: Nog onbekend

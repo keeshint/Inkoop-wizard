@@ -770,6 +770,106 @@
   },
   {
    "stap": 3,
+   "titel": "Reikwijdte ABRO",
+   "toelichting": "Welke hoofdstukken van de ABRO 2026 gelden, hangt af van de aard van de Bijzondere Opdracht (ABRO 2026, paragraaf 5 van de inleiding, en bijlage 11). NBIV stelt dit vooraf definitief vast; de wizard geeft een indicatie.",
+   "tonen_als": {
+    "vraag": "abro",
+    "in": [
+     "ja",
+     "nee-ja"
+    ]
+   },
+   "vragen": [
+    {
+     "sleutel": "abro_soort",
+     "code": "R1",
+     "vraag": "Wat is de aard van de Bijzondere Opdracht?",
+     "meerkeuze": true,
+     "toelichting": "Meerdere antwoorden zijn mogelijk, bijvoorbeeld digitale opslag bij de opdrachtnemer in combinatie met een clouddienst.",
+     "opties": [
+      {
+       "waarde": "ats",
+       "label": "Access-to-site",
+       "toelichting": "Werkzaamheden vinden enkel plaats op locatie van de opdrachtgever. Hoofdstuk 1 en 2."
+      },
+      {
+       "waarde": "fysiek",
+       "label": "Fysieke opslag",
+       "toelichting": "Fysieke opslag en verwerking van een Te Beschermen Belang op locatie van de opdrachtnemer. Hoofdstuk 1 tot en met 3."
+      },
+      {
+       "waarde": "digitaal",
+       "label": "Digitale opslag",
+       "toelichting": "Digitale opslag en verwerking van Bijzondere Informatie in de digitale omgeving van de opdrachtnemer. Hoofdstuk 1 tot en met 4."
+      },
+      {
+       "waarde": "csp",
+       "label": "Clouddienst, opdrachtnemer is de cloudleverancier",
+       "toelichting": "Hoofdstuk 1, 2 en 5, plus de eisen uit hoofdstuk 3 en 4 die bijlage 11 noemt."
+      },
+      {
+       "waarde": "csp_oa",
+       "label": "Clouddienst via een onderaannemer",
+       "toelichting": "Voor de opdrachtnemer hoofdstuk 1 tot en met 4; voor de cloudleverancier als onderaannemer hoofdstuk 1, 2 en 5 plus bijlage 11."
+      }
+     ]
+    },
+    {
+     "sleutel": "abro_sleutels",
+     "code": "R2",
+     "vraag": "Beheert de cloudleverancier de cryptografische sleutels?",
+     "toelichting": "Zo ja, dan geldt paragraaf 4.8 Cryptografie ook voor de clouddienst (bijlage 11).",
+     "tonen_als": {
+      "vraag": "abro_soort",
+      "in": [
+       "csp"
+      ]
+     },
+     "opties": [
+      {
+       "waarde": "ja",
+       "label": "Ja"
+      },
+      {
+       "waarde": "nee",
+       "label": "Nee"
+      },
+      {
+       "waarde": "onbekend",
+       "label": "Nog onbekend"
+      }
+     ]
+    },
+    {
+     "sleutel": "abro_endpoints",
+     "code": "R3",
+     "vraag": "Beheert de opdrachtgever de werkstations en mobiele apparatuur waarmee de clouddienst wordt gebruikt?",
+     "toelichting": "Zo nee, dan gelden paragraaf 4.6 Endpoint beveiliging en 4.7 Beheer van mobiele apparatuur ook voor de clouddienst (bijlage 11).",
+     "tonen_als": {
+      "vraag": "abro_soort",
+      "in": [
+       "csp"
+      ]
+     },
+     "opties": [
+      {
+       "waarde": "ja",
+       "label": "Ja"
+      },
+      {
+       "waarde": "nee",
+       "label": "Nee"
+      },
+      {
+       "waarde": "onbekend",
+       "label": "Nog onbekend"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "stap": 4,
    "titel": "PLC-classificatie (borgingsniveau)",
    "toelichting": "Drie assen (IBD PLC-model), negen vragen. De score van een as is de hoogste score van de drie vragen. Opgeteld (laag 0, midden 1, hoog 2): 0 tot 1 geeft N1, 2 tot 3 geeft N2, 4 tot 6 geeft N3.",
    "berekening": {
@@ -1006,7 +1106,7 @@
    ]
   },
   {
-   "stap": 4,
+   "stap": 5,
    "titel": "Digitale soevereiniteit",
    "toelichting": "CADA is nog niet formeel in werking in Nederland. Opnemen van CADA-eisen is een bestuurlijke keuze, relevant bij hosting buiten de EU of bij een leverancier onder niet-EU-jurisdictie.",
    "vragen": [
@@ -3496,7 +3596,7 @@
    "id": "ABRO2026:3.3.30",
    "vindplaats": "§3.3.30",
    "ouder": "ABRO2026:3.3",
-   "tekst": "In een Compartiment zijn geen camera’s, smart devices, microfoons of andere apparatuur met een opnameof communicatiefunctionaliteit aanwezig.",
+   "tekst": "In een Compartiment zijn geen camera’s, smart devices, microfoons of andere apparatuur met een opname- of communicatiefunctionaliteit aanwezig.",
    "niveaus": [
     "tbb3",
     "tbb2",
@@ -4094,7 +4194,7 @@
    "id": "ABRO2026:4.1.3",
    "vindplaats": "§4.1.3",
    "ouder": "ABRO2026:4.1",
-   "tekst": "Systeemen netwerkcomponenten gerelateerd aan een Bijzondere Opdracht worden bijgehouden in een gedetailleerd netwerkdiagram.",
+   "tekst": "Systeem- en netwerkcomponenten gerelateerd aan een Bijzondere Opdracht worden bijgehouden in een gedetailleerd netwerkdiagram.",
    "niveaus": [
     "tbb4",
     "tbb3",
@@ -4452,7 +4552,7 @@
    "id": "ABRO2026:4.3.7",
    "vindplaats": "§4.3.7",
    "ouder": "ABRO2026:4.3",
-   "tekst": "Accounts worden voorzien van Rechten die noodzakelijk zijn voor de uitvoering van de taken van de Gebruiker (’Need-to-Know’, ’Need-to-Use’). Bij het toekennen van Rechten wordt ten minste onderscheid gemaakt tussen leesen schrijfrechten en de applicaties en commando’s waar een Gebruiker toegang tot heeft.",
+   "tekst": "Accounts worden voorzien van Rechten die noodzakelijk zijn voor de uitvoering van de taken van de Gebruiker (’Need-to-Know’, ’Need-to-Use’). Bij het toekennen van Rechten wordt ten minste onderscheid gemaakt tussen lees- en schrijfrechten en de applicaties en commando’s waar een Gebruiker toegang tot heeft.",
    "niveaus": [
     "tbb4",
     "tbb3",
@@ -4617,7 +4717,7 @@
    "id": "ABRO2026:4.3.20",
    "vindplaats": "§4.3.20",
    "ouder": "ABRO2026:4.3",
-   "tekst": "Er is een noodof ’breakglass’ account die enkel toegankelijk is door middel van een ’enveloppenprocedure’. Voor de procedure is vastgelegd hoe een wachtwoord wordt vrijgegeven, wie hiervoor toestemming geeft, hoe het gebruik ervan geregistreerd wordt en dat het wachtwoord na gebruik gewijzigd wordt. Bij gebruik van deze accounts volgt er direct (automatische) alarmering en wordt de (Cyber-)Beveiligingsfunctionaris geïnformeerd. Het gebruik wordt geregistreerd door de (Cyber-)Beveiligingsfunctionaris.",
+   "tekst": "Er is een nood- of ’breakglass’ account die enkel toegankelijk is door middel van een ’enveloppenprocedure’. Voor de procedure is vastgelegd hoe een wachtwoord wordt vrijgegeven, wie hiervoor toestemming geeft, hoe het gebruik ervan geregistreerd wordt en dat het wachtwoord na gebruik gewijzigd wordt. Bij gebruik van deze accounts volgt er direct (automatische) alarmering en wordt de (Cyber-)Beveiligingsfunctionaris geïnformeerd. Het gebruik wordt geregistreerd door de (Cyber-)Beveiligingsfunctionaris.",
    "niveaus": [
     "tbb4",
     "tbb3",
@@ -5016,7 +5116,7 @@
    "id": "ABRO2026:4.4.6",
    "vindplaats": "§4.4.6",
    "ouder": "ABRO2026:4.4",
-   "tekst": "Software, servers, gebruikers-, netwerken opslagapparatuur worden middels een vastgesteld proces voorzien van veilige configuraties. Deze configuraties zijn vastgelegd, worden minimaal jaarlijks beoordeeld en waar nodig aangepast en op verzoek gedeeld met NBIV.",
+   "tekst": "Software, servers, gebruikers-, netwerk- en opslagapparatuur worden middels een vastgesteld proces voorzien van veilige configuraties. Deze configuraties zijn vastgelegd, worden minimaal jaarlijks beoordeeld en waar nodig aangepast en op verzoek gedeeld met NBIV.",
    "niveaus": [
     "tbb4",
     "tbb3",
@@ -5178,7 +5278,7 @@
    "id": "ABRO2026:4.5.6",
    "vindplaats": "§4.5.6",
    "ouder": "ABRO2026:4.5",
-   "tekst": "Voor inen uitgaand dataverkeer van en naar een onvertrouwde omgeving, zowel intern als extern, zijn beveiligingsmaatregelen getroffen zoals een DMZ,Proxy-server en/of sandbox.",
+   "tekst": "Voor in- en uitgaand dataverkeer van en naar een onvertrouwde omgeving, zowel intern als extern, zijn beveiligingsmaatregelen getroffen zoals een DMZ,Proxy-server en/of sandbox.",
    "niveaus": [
     "tbb4"
    ],
@@ -5272,7 +5372,7 @@
    "id": "ABRO2026:4.5.14",
    "vindplaats": "§4.5.14",
    "ouder": "ABRO2026:4.5",
-   "tekst": "Netwerken zijn voorzien van beheersmaatregelen voor routering gebaseerd op mechanismen ter verificatie van bronen bestemmingsadressen.",
+   "tekst": "Netwerken zijn voorzien van beheersmaatregelen voor routering gebaseerd op mechanismen ter verificatie van bron- en bestemmingsadressen.",
    "niveaus": [
     "tbb4",
     "tbb3",
@@ -5335,7 +5435,7 @@
    "id": "ABRO2026:4.5.19",
    "vindplaats": "§4.5.19",
    "ouder": "ABRO2026:4.5",
-   "tekst": "Op verzoek van NBIV wordt door Opdrachtnemer medewerking verleend aan: – het plaatsen van een detectiemiddel; – het monitoren van netwerkverkeer en hosts door gebruik van een detectiemiddel; – het uitvoeren en aanleveren van specifieke Logging verzoeken voor de lokaleen Cloud omgevingen (inclusief telemetrie); – het installeren van host based detectie; – het gebruik maken van een door de Rijksoverheid geleverde DNS-dienst.",
+   "tekst": "Op verzoek van NBIV wordt door Opdrachtnemer medewerking verleend aan: – het plaatsen van een detectiemiddel; – het monitoren van netwerkverkeer en hosts door gebruik van een detectiemiddel; – het uitvoeren en aanleveren van specifieke Logging verzoeken voor de lokale- en Cloud omgevingen (inclusief telemetrie); – het installeren van host based detectie; – het gebruik maken van een door de Rijksoverheid geleverde DNS-dienst.",
    "niveaus": [
     "tbb4",
     "tbb3",
@@ -6123,7 +6223,7 @@
    "id": "ABRO2026:4.9.2",
    "vindplaats": "§4.9.2",
    "ouder": "ABRO2026:4.9",
-   "tekst": "Ter voorkoming van geleiding en emissie dienen niet gebruikte spanningsof databekabeling of losse metaalgeleiders te worden verwijderd.",
+   "tekst": "Ter voorkoming van geleiding en emissie dienen niet gebruikte spannings- of databekabeling of losse metaalgeleiders te worden verwijderd.",
    "niveaus": [
     "tbb3",
     "tbb2",
@@ -6381,7 +6481,7 @@
    "id": "ABRO2026:4.13.1",
    "vindplaats": "§4.13.1",
    "ouder": "ABRO2026:4.13",
-   "tekst": "Systeemen gebruikersactiviteiten worden minimaal gelogd conform de richtlijnen van de JSCU Logging-essentials. Op basis van een Risicoanalyse is vastgesteld welke aanvullende Logging noodzakelijk is. Deze logbestanden zijn minimaal 6 maanden beschikbaar.",
+   "tekst": "Systeem- en gebruikersactiviteiten worden minimaal gelogd conform de richtlijnen van de JSCU Logging-essentials. Op basis van een Risicoanalyse is vastgesteld welke aanvullende Logging noodzakelijk is. Deze logbestanden zijn minimaal 6 maanden beschikbaar.",
    "niveaus": [
     "tbb4"
    ],
@@ -6391,7 +6491,7 @@
    "id": "ABRO2026:4.13.2",
    "vindplaats": "§4.13.2",
    "ouder": "ABRO2026:4.13",
-   "tekst": "Systeemen gebruikersactiviteiten worden minimaal gelogd conform de richtlijnen van de JSCU Logging-essentials. Op basis van een Risicoanalyse is vastgesteld welke aanvullende Logging noodzakelijk is. Deze logbestanden zijn minimaal 12 maanden beschikbaar.",
+   "tekst": "Systeem- en gebruikersactiviteiten worden minimaal gelogd conform de richtlijnen van de JSCU Logging-essentials. Op basis van een Risicoanalyse is vastgesteld welke aanvullende Logging noodzakelijk is. Deze logbestanden zijn minimaal 12 maanden beschikbaar.",
    "niveaus": [
     "tbb3",
     "tbb2",
@@ -6650,7 +6750,7 @@
    "id": "ABRO2026:4.15.2",
    "vindplaats": "§4.15.2",
    "ouder": "ABRO2026:4.15",
-   "tekst": "Ontwikkel-, Test-, Acceptatieen Productieomgevingen zijn logisch gescheiden. De Systemen en applicaties in deze omgevingen beïnvloeden Systemen en applicaties in andere omgevingen niet.",
+   "tekst": "Ontwikkel-, Test-, Acceptatie- en Productieomgevingen zijn logisch gescheiden. De Systemen en applicaties in deze omgevingen beïnvloeden Systemen en applicaties in andere omgevingen niet.",
    "niveaus": [
     "tbb4"
    ],
@@ -6660,7 +6760,7 @@
    "id": "ABRO2026:4.15.3",
    "vindplaats": "§4.15.3",
    "ouder": "ABRO2026:4.15",
-   "tekst": "Ontwikkel-, Testen Acceptatieomgevingen zijn fysiek gescheiden van Productieomgevingen. De Systemen en applicaties in deze omgevingen beïnvloeden Systemen en applicaties in andere omgevingen niet.",
+   "tekst": "Ontwikkel-, Test- en Acceptatieomgevingen zijn fysiek gescheiden van Productieomgevingen. De Systemen en applicaties in deze omgevingen beïnvloeden Systemen en applicaties in andere omgevingen niet.",
    "niveaus": [
     "tbb3",
     "tbb2",
@@ -6672,7 +6772,7 @@
    "id": "ABRO2026:4.15.4",
    "vindplaats": "§4.15.4",
    "ouder": "ABRO2026:4.15",
-   "tekst": "Ontwikkel-, Test-, Acceptatieen Productieomgevingen worden op hetzelfde Rubriceringsniveau beveiligd als de Bijzondere Informatie.",
+   "tekst": "Ontwikkel-, Test-, Acceptatie- en Productieomgevingen worden op hetzelfde Rubriceringsniveau beveiligd als de Bijzondere Informatie.",
    "niveaus": [
     "tbb4",
     "tbb3",
@@ -6685,7 +6785,7 @@
    "id": "ABRO2026:4.15.5",
    "vindplaats": "§4.15.5",
    "ouder": "ABRO2026:4.15",
-   "tekst": "Gebruikers hebben gescheiden Gebruiksaccounts voor Ontwikkel-, Test-, Acceptatieen Productiesystemen om het risico van fouten te verminderen. Het moet duidelijk zichtbaar zijn in welk Systeem gewerkt wordt.",
+   "tekst": "Gebruikers hebben gescheiden Gebruiksaccounts voor Ontwikkel-, Test-, Acceptatie- en Productiesystemen om het risico van fouten te verminderen. Het moet duidelijk zichtbaar zijn in welk Systeem gewerkt wordt.",
    "niveaus": [
     "tbb4",
     "tbb3",
@@ -6698,7 +6798,7 @@
    "id": "ABRO2026:4.15.6",
    "vindplaats": "§4.15.6",
    "ouder": "ABRO2026:4.15",
-   "tekst": "Digitale experimenteerof laboratoriumomgevingen zijn fysiek gescheiden van de andere omgevingen.",
+   "tekst": "Digitale experimenteer- of laboratoriumomgevingen zijn fysiek gescheiden van de andere omgevingen.",
    "niveaus": [
     "tbb4",
     "tbb3",
@@ -6711,7 +6811,7 @@
    "id": "ABRO2026:4.15.7",
    "vindplaats": "§4.15.7",
    "ouder": "ABRO2026:4.15",
-   "tekst": "Overdracht tussen Ontwikkel-, Test-, Acceptatieen Productieomgeving vindt plaats conform een vastgestelde procedure. Deze procedure is door NBIV goedgekeurd.",
+   "tekst": "Overdracht tussen Ontwikkel-, Test-, Acceptatie- en Productieomgeving vindt plaats conform een vastgestelde procedure. Deze procedure is door NBIV goedgekeurd.",
    "niveaus": [
     "tbb4",
     "tbb3",
@@ -6724,7 +6824,7 @@
    "id": "ABRO2026:4.15.8",
    "vindplaats": "§4.15.8",
    "ouder": "ABRO2026:4.15",
-   "tekst": "Software wordt pas geïnstalleerd op een Productieomgeving nadat een formele testen acceptatieprocedure is doorlopen.",
+   "tekst": "Software wordt pas geïnstalleerd op een Productieomgeving nadat een formele test- en acceptatieprocedure is doorlopen.",
    "niveaus": [
     "tbb4",
     "tbb3",
@@ -6812,7 +6912,7 @@
    "id": "ABRO2026:4.15.15",
    "vindplaats": "§4.15.15",
    "ouder": "ABRO2026:4.15",
-   "tekst": "Het Systeem bevat een geautomatiseerde controle op transactieen verwerkingsfouten waarmee vastgesteld kan worden of gegevens juist en volledig verwerkt zijn.",
+   "tekst": "Het Systeem bevat een geautomatiseerde controle op transactie- en verwerkingsfouten waarmee vastgesteld kan worden of gegevens juist en volledig verwerkt zijn.",
    "niveaus": [
     "tbb3",
     "tbb2",
@@ -7076,7 +7176,7 @@
    "id": "ABRO2026:5.3.1",
    "vindplaats": "§5.3.1",
    "ouder": "ABRO2026:5.3",
-   "tekst": "CSP heeft een opdrachtspecifieke architectuur verstrekt aan NBIV waarin ten minste is gespecificeerd: – welke IT-services, functionaliteit en bedrijfsprocessen van toepassing zijn; – op welke locaties (ondersteunende) werkzaamheden, computing, opslag en transport plaatsvinden; – welke infrastructuur, netwerken systeemcomponenten worden gebruikt voor de ontwikkeling en de werking van de clouddienst(en); – of, en zo ja welke, IT-functies door de CSP zijn toegewezen of uitbesteed aan (Toe)leveranciers.",
+   "tekst": "CSP heeft een opdrachtspecifieke architectuur verstrekt aan NBIV waarin ten minste is gespecificeerd: – welke IT-services, functionaliteit en bedrijfsprocessen van toepassing zijn; – op welke locaties (ondersteunende) werkzaamheden, computing, opslag en transport plaatsvinden; – welke infrastructuur, netwerk- en systeemcomponenten worden gebruikt voor de ontwikkeling en de werking van de clouddienst(en); – of, en zo ja welke, IT-functies door de CSP zijn toegewezen of uitbesteed aan (Toe)leveranciers.",
    "niveaus": [
     "tbb4"
    ],
@@ -11923,5 +12023,86 @@
   "BIO2:5.35.02": [
    "D2.P.11"
   ]
+ },
+ "abro_reikwijdte": {
+  "soorten": {
+   "ats": {
+    "hoofdstukken": [
+     1,
+     2
+    ]
+   },
+   "fysiek": {
+    "hoofdstukken": [
+     1,
+     2,
+     3
+    ]
+   },
+   "digitaal": {
+    "hoofdstukken": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "csp": {
+    "hoofdstukken": [
+     1,
+     2,
+     5
+    ],
+    "gedeeltelijk": [
+     3,
+     4
+    ]
+   },
+   "csp_oa": {
+    "hoofdstukken": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  "gedeeltelijk": {
+   "vindplaats": "ABRO 2026, bijlage 11",
+   "eisen": [
+    "ABRO2026:3.1.10",
+    "ABRO2026:3.1.11",
+    "ABRO2026:3.1.12",
+    "ABRO2026:3.1.13",
+    "ABRO2026:4.5.20",
+    "ABRO2026:4.13.8",
+    "ABRO2026:4.13.9",
+    "ABRO2026:4.15.20"
+   ],
+   "voorwaardelijk": [
+    {
+     "paragrafen": [
+      "ABRO2026:4.8"
+     ],
+     "vraag": "abro_sleutels",
+     "geldt_bij": [
+      "ja"
+     ],
+     "toelichting": "Geldt wanneer de cloudleverancier verantwoordelijk is voor sleutelbeheer."
+    },
+    {
+     "paragrafen": [
+      "ABRO2026:4.6",
+      "ABRO2026:4.7"
+     ],
+     "vraag": "abro_endpoints",
+     "geldt_bij": [
+      "nee"
+     ],
+     "toelichting": "Geldt wanneer de opdrachtgever de werkstations of mobiele apparatuur niet zelf beheert."
+    }
+   ]
+  }
  }
 }

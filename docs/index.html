@@ -64,7 +64,19 @@
   th, td { text-align:left; border-bottom:1px solid var(--rand); padding:6px 8px; vertical-align:top; }
   th { background:var(--licht); }
   footer { max-width:1000px; margin:0 auto; padding:14px 24px 40px; color:var(--grijs); font-size:.85rem; border-top:1px solid var(--rand); }
-  @media print { header nav, .knoppen, .stappen, .let-op, .noprint { display:none !important; } .eis { break-inside:avoid; } }
+  dialog#start { max-width:760px; width:calc(100% - 32px); border:0; border-radius:10px; padding:0; box-shadow:0 20px 60px rgba(0,0,0,.35); }
+  dialog#start::backdrop { background:rgba(22,47,101,.55); }
+  dialog#start .kop { background:var(--navy); color:#fff; padding:16px 22px; }
+  dialog#start .kop h2 { color:#fff; margin:0; }
+  dialog#start .inhoud { padding:6px 22px; max-height:62vh; overflow:auto; font-size:.92rem; }
+  dialog#start .inhoud h3 { margin:16px 0 6px; }
+  dialog#start .voet { padding:12px 22px; border-top:1px solid var(--rand); display:flex; justify-content:flex-end; }
+  .velden { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:4px 18px; }
+  .velden label { font-size:.88rem; font-weight:600; color:var(--navy); }
+  .velden input, .velden select { width:100%; margin:2px 0 10px; }
+  table.kv th { width:34%; }
+  .verplicht-teken { color:var(--rood); }
+  @media print { header nav, .knoppen, .stappen, .let-op, .noprint, dialog { display:none !important; } .eis { break-inside:avoid; } details > summary { list-style:none; } }
 </style>
 </head>
 <body>
@@ -76,6 +88,7 @@
   <nav>
     <button id="nav-wizard" class="actief">Wizard</button>
     <button id="nav-bronnen">Bronnen en relaties</button>
+    <button id="nav-over">Over deze wizard</button>
   </nav>
 </header>
 
@@ -84,6 +97,12 @@
   <div id="wizard"></div>
   <div id="bronnen" hidden></div>
 </main>
+
+<dialog id="start" aria-labelledby="start-titel">
+  <div class="kop"><h2 id="start-titel">Inkoop-wizard: lees dit eerst</h2></div>
+  <div class="inhoud" id="start-inhoud"></div>
+  <div class="voet"><button class="primair" id="start-ok">OK, ik heb dit gelezen</button></div>
+</dialog>
 
 <footer><span id="meta"></span> · Bron en wijzigingsvoorstellen: <a href="https://github.com/keeshint/Inkoop-wizard">github.com/keeshint/Inkoop-wizard</a></footer>
 
@@ -108,8 +127,31 @@
   const catLabel = Object.fromEntries(D.categorieen.map(c => [c.id, c.label]));
 
   // ---------- toestand ----------
-  let T = { a: {}, org: "", onderwerp: "", handmatig: "", handmatigTbb: "", keuze: {}, stap: 0 };
-  try { const s = localStorage.getItem(OPSLAG); if (s) T = Object.assign(T, JSON.parse(s)); } catch (e) {}
+  const vandaag = () => new Date().toISOString().slice(0, 10);
+  const leegProject = () => ({ invuller: "", datum: vandaag(), projectnaam: "", soort_inkoop: "", organisatie: "", afdeling: "" });
+  let T = { p: leegProject(), a: {}, handmatig: "", handmatigTbb: "", keuze: {}, stap: 0 };
+  function normaliseer(x) {
+    const n = Object.assign({ p: leegProject(), a: {}, handmatig: "", handmatigTbb: "", keuze: {}, stap: 0 }, x);
+    n.p = Object.assign(leegProject(), n.p || {});
+    if (x && x.org && !n.p.organisatie) n.p.organisatie = x.org;          // oude opslag
+    if (x && x.onderwerp && !n.p.projectnaam) n.p.projectnaam = x.onderwerp;
+    delete n.org; delete n.onderwerp;
+    return n;
+  }
+  try { const s = localStorage.getItem(OPSLAG); if (s) T = normaliseer(JSON.parse(s)); } catch (e) {}
+
+  // ---------- projectgegevens ----------
+  const PROJECTVELDEN = [
+    { k: "invuller", label: "Naam invuller", type: "text" },
+    { k: "datum", label: "Datum", type: "date" },
+    { k: "projectnaam", label: "Projectnaam", type: "text" },
+    { k: "soort_inkoop", label: "Soort inkoop", type: "select", opties: [
+      "Europese aanbesteding", "Nationale aanbesteding", "Meervoudig onderhandse procedure", "Enkelvoudig onderhandse procedure",
+      "Nadere opdracht binnen raamovereenkomst of DAS", "Wijziging of verlenging van bestaand contract", "Anders"] },
+    { k: "organisatie", label: "Organisatienaam", type: "text" },
+    { k: "afdeling", label: "Afdelingsnaam", type: "text" }
+  ];
+  const projectKlaar = () => PROJECTVELDEN.every(v => String(T.p[v.k] || "").trim());
   const bewaar = () => { try { localStorage.setItem(OPSLAG, JSON.stringify(T)); } catch (e) {} };
 
   // ---------- berekeningen ----------
@@ -149,9 +191,39 @@
     if (vw.altijd) return true;
     if (vw.alle) return vw.alle.every(x => voldoet(x, w));
     if (vw.een_van) return vw.een_van.some(x => voldoet(x, w));
-    if (vw.vraag) return vw.in.includes(w[vw.vraag]);
+    if (vw.vraag) { const a = w[vw.vraag]; return Array.isArray(a) ? a.some(x => vw.in.includes(x)) : vw.in.includes(a); }
     return false;
   }
+  // ABRO-reikwijdte: per ABRO-item 'must', 'should' of afwezig; null als de aard van de opdracht nog niet bekend is
+  const ABRO_ITEMS = Object.values(D.bronnen).filter(b => b.kader === "ABRO2026" && b.ouder);
+  const hoofdstukVan = (id) => parseInt(id.split(":")[1], 10);
+  function abroStatus(w) {
+    w = w || waarden();
+    const soort = w.abro_soort; const R = D.abro_reikwijdte;
+    if (!R || !Array.isArray(soort) || !soort.length) return null;
+    const st = {}; const zet = (id, v) => { if (st[id] !== "must") st[id] = v; };
+    const deels = new Set();
+    for (const s of soort) { const r = R.soorten[s] || {}; (r.gedeeltelijk || []).forEach(h => deels.add(h)); }
+    for (const b of ABRO_ITEMS) {
+      const h = hoofdstukVan(b.id);
+      if (soort.some(s => (R.soorten[s].hoofdstukken || []).includes(h))) zet(b.id, "must");
+    }
+    if (deels.size) {
+      R.gedeeltelijk.eisen.forEach(id => zet(id, "must"));
+      for (const v of R.gedeeltelijk.voorwaardelijk) {
+        const ant = w[v.vraag];
+        const uitkomst = v.geldt_bij.includes(ant) ? "must" : (!ant || ant === "onbekend") ? "should" : null;
+        if (!uitkomst) continue;
+        ABRO_ITEMS.filter(b => v.paragrafen.includes(b.ouder)).forEach(b => zet(b.id, uitkomst));
+      }
+    }
+    return st;
+  }
+  function abroInReikwijdte(id, st) {
+    if (st[id]) return true;
+    return ABRO_ITEMS.some(b => b.ouder === id && st[b.id]);   // verwijzing naar een hele paragraaf
+  }
+
   function actief(e, w) {
     if (!voldoet(regels[e.activatie].voorwaarde, w)) return false;
     const vt = e.van_toepassing || {};
@@ -159,23 +231,30 @@
     const ord = { n1: 1, n2: 2, n3: 3 };
     if (vt.borging_min && w.borgingsniveau && ord[w.borgingsniveau] < ord[vt.borging_min]) return false;
     if (vt.tbb && w.tbb && w.tbb !== "geen" && !vt.tbb.includes(w.tbb)) return false;
+    if (e.categorie === "abro") {
+      const st = abroStatus(w); const refs = e.bronnen.filter(b => b.startsWith("ABRO2026:"));
+      if (st && refs.length && !refs.some(r => abroInReikwijdte(r, st))) return false;
+    }
     return e.status !== "vervallen";
   }
 
   // ---------- stappen ----------
-  const zichtbareStappen = () => D.stappen.filter(s => voldoet(s.tonen_als)).concat([{ stap: 99, titel: "Eisen en export", resultaat: true }]);
+  const zichtbareStappen = () => [{ stap: 0, titel: "Projectgegevens", project: true }].concat(D.stappen.filter(s => voldoet(s.tonen_als)), [{ stap: 99, titel: "Eisen en export", resultaat: true }]);
   const zichtbareVragen = (st) => st.vragen.filter(q => voldoet(q.tonen_als));
   function stapKlaar(st) {
     if (st.resultaat) return true;
+    if (st.project) return projectKlaar();
     if (st.berekening && st.berekening.soort === "tbb_hoogste") return true;
     if (st.berekening && st.berekening.soort === "plc") return !!(T.handmatig || plc().niveau);
-    return zichtbareVragen(st).every(q => T.a[q.sleutel]);
+    return zichtbareVragen(st).every(q => q.meerkeuze ? (T.a[q.sleutel] || []).length : T.a[q.sleutel]);
   }
 
   function vraagHtml(q) {
     return `<fieldset><legend><span class="code">${esc(q.code)}</span>${esc(q.vraag)}</legend>
       ${q.toelichting ? `<p class="uitleg">${esc(q.toelichting)}</p>` : ""}
-      <div class="opties">${q.opties.map(o => `<label title="${esc(o.toelichting || "")}"><input type="radio" name="${esc(q.sleutel)}" value="${esc(o.waarde)}" ${T.a[q.sleutel] === o.waarde ? "checked" : ""}>${esc(o.label)}</label>`).join("")}</div>
+      ${q.meerkeuze
+        ? `<div class="opties" style="flex-direction:column">${q.opties.map(o => `<label><input type="checkbox" data-meer="${esc(q.sleutel)}" value="${esc(o.waarde)}" ${(T.a[q.sleutel] || []).includes(o.waarde) ? "checked" : ""}>${esc(o.label)}${o.toelichting ? `<span class="mono" style="display:block;margin-left:22px">${esc(o.toelichting)}</span>` : ""}</label>`).join("")}</div>`
+        : `<div class="opties">${q.opties.map(o => `<label title="${esc(o.toelichting || "")}"><input type="radio" name="${esc(q.sleutel)}" value="${esc(o.waarde)}" ${T.a[q.sleutel] === o.waarde ? "checked" : ""}>${esc(o.label)}</label>`).join("")}</div>`}
     </fieldset>`;
   }
 
@@ -185,9 +264,15 @@
     const st = stappen[T.stap];
     let h = `<div class="stappen">${stappen.map((s, i) => `<span class="${i === T.stap ? "actief" : i < T.stap ? "klaar" : ""}">${i + 1}. ${esc(s.titel)}</span>`).join("")}</div>`;
     if (st.resultaat) h += resultaatHtml();
-    else {
+    else if (st.project) {
+      h += `<h2>Projectgegevens</h2><p class="uitleg">Deze gegevens komen bovenaan in de PDF en in de CSV-export. Alle velden zijn verplicht. De gegevens blijven in deze browser; de wizard verstuurt niets.</p>
+        <div class="velden">${PROJECTVELDEN.map(v => `<div><label for="p-${v.k}">${esc(v.label)} <span class="verplicht-teken">*</span></label>
+          ${v.type === "select"
+            ? `<select id="p-${v.k}" data-project="${v.k}"><option value="">Kies...</option>${v.opties.map(o => `<option ${T.p[v.k] === o ? "selected" : ""}>${esc(o)}</option>`).join("")}</select>`
+            : `<input type="${v.type}" id="p-${v.k}" data-project="${v.k}" value="${esc(T.p[v.k])}">`}</div>`).join("")}</div>
+        <div class="knoppen"><button id="terug" disabled>Vorige</button><button class="primair" id="verder" ${projectKlaar() ? "" : "disabled"}>Volgende</button></div>`;
+    } else {
       h += `<h2>${esc(st.titel)}</h2>${st.toelichting ? `<p class="uitleg">${esc(st.toelichting)}</p>` : ""}`;
-      if (st.stap === 1) h += `<input type="text" id="org" placeholder="Organisatie" value="${esc(T.org)}"><input type="text" id="onderwerp" placeholder="Inkoopobject of onderwerp" value="${esc(T.onderwerp)}">`;
       if (st.assen) {
         const p = plc(); const sc = ["laag", "midden", "hoog"];
         h += st.assen.map((a, i) => `<div class="as"><h4>As ${i + 1}: ${esc(a.titel)} ${p.assen[i] !== null ? `<span class="tag ${["aanbevolen","normatief","verplicht"][p.assen[i]]}">${sc[p.assen[i]]}</span>` : ""}</h4>
@@ -202,7 +287,7 @@
           const ber = tbbBerekend();
           h += `<div class="uitkomst"><strong>TBB-niveau:</strong> ${esc(n ? n.label : "")}${T.handmatigTbb && T.handmatigTbb !== ber ? ` <em>(handmatig; berekend: ${esc(ber)})</em>` : ""}
             <div class="rij">Handmatig vaststellen (bijvoorbeeld op basis van de rubricering): <select id="handmatigTbb"><option value="">berekend niveau gebruiken</option>${st.niveaus.map(x => `<option value="${x.waarde}" ${T.handmatigTbb === x.waarde ? "selected" : ""}>${esc(x.label)}</option>`).join("")}</select></div>
-            <p class="uitleg" style="margin:8px 0 0">Bij TBB4 tot en met TBB1 toont de laatste stap ook de volledige ABRO 2026-eisenset voor dat niveau.</p></div>`;
+            <p class="uitleg" style="margin:8px 0 0">Bij TBB4 tot en met TBB1 toont de laatste stap ook de ABRO 2026-eisen voor dat niveau, binnen de reikwijdte uit de volgende stap.</p></div>`;
         }
       }
       h += `<div class="knoppen"><button id="terug" ${T.stap === 0 ? "disabled" : ""}>Vorige</button><button class="primair" id="verder" ${stapKlaar(st) ? "" : "disabled"}>Volgende</button></div>`;
@@ -214,22 +299,62 @@
   function abroSet(w) {
     w = w || waarden();
     if (!regels.abro || !voldoet(regels.abro.voorwaarde, w) || !w.tbb || w.tbb === "geen") return null;
-    return Object.values(D.bronnen).filter(b => b.kader === "ABRO2026" && b.ouder && (b.niveaus || []).includes(w.tbb));
+    const st = abroStatus(w);
+    return ABRO_ITEMS.filter(b => (b.niveaus || []).includes(w.tbb) && (!st || st[b.id]))
+      .map(b => Object.assign({}, b, { moscow: st ? st[b.id] : "must" }));
+  }
+  function abroReikwijdteTekst(w) {
+    const q = vraagDef("abro_soort"); const s = w.abro_soort;
+    if (!q || !Array.isArray(s) || !s.length) return "nog niet bepaald (alle hoofdstukken)";
+    return s.map(x => (q.opties.find(o => o.waarde === x) || {}).label || x).join("; ");
   }
   function abroHtml(w) {
     const set = abroSet(w); if (!set) return "";
     const nivLabel = (D.stappen.find(s => s.berekening && s.berekening.soort === "tbb_hoogste").niveaus.find(x => x.waarde === w.tbb) || {}).label || w.tbb;
     const perHfd = {};
     for (const b of set) { const par = D.bronnen[b.ouder]; (perHfd[par.hoofdstuk] ||= {})[b.ouder] ||= []; perHfd[par.hoofdstuk][b.ouder].push(b); }
-    let h = `<h3>ABRO 2026: volledige eisenset voor ${esc(nivLabel)} (${set.length})</h3>
-      <p class="uitleg">De ABRO-eisen gelden voor de opdrachtnemer en worden in de aanbesteding integraal van toepassing verklaard. Bron: ${esc(D.kaders.ABRO2026.publicatie)}. Een vinkje betekent dat een ICO-eis hierboven de ABRO-eis uitwerkt.</p>`;
+    const nShould = set.filter(b => b.moscow === "should").length;
+    let h = `<h3>ABRO 2026: eisenset voor ${esc(nivLabel)} (${set.length})</h3>
+      <p class="uitleg">Reikwijdte: ${esc(abroReikwijdteTekst(w))}. De ABRO-eisen gelden voor de opdrachtnemer. NBIV stelt de hoofdstukken definitief vast. Bron: ${esc(D.kaders.ABRO2026.publicatie)}. Een vinkje betekent dat een ICO-eis hierboven de ABRO-eis uitwerkt.${nShould ? ` <strong>${nShould} eisen staan op should</strong>: of ze gelden, hangt af van een voorwaarde uit bijlage 11 die nog onbekend is.` : ""}</p>`;
     for (const [hfd, pars] of Object.entries(perHfd)) {
       const n = Object.values(pars).reduce((a, l) => a + l.length, 0);
       h += `<details><summary><strong>${esc(hfd)}</strong> (${n})</summary>${Object.entries(pars).map(([pid, items]) => `
         <p class="label" style="margin-top:10px">${esc(D.bronnen[pid].vindplaats)} ${esc(D.bronnen[pid].titel)}</p>
-        <table>${items.map(b => { const ico = (D.eisen_per_bron[b.id] || []); return `<tr><td style="width:70px" class="mono">${esc(b.vindplaats)}</td><td>${esc(b.tekst)}</td><td style="width:110px" class="mono">${ico.length ? "✓ " + ico.map(esc).join(", ") : ""}</td></tr>`; }).join("")}</table>`).join("")}</details>`;
+        <table>${items.map(b => { const ico = (D.eisen_per_bron[b.id] || []); return `<tr><td style="width:70px" class="mono">${esc(b.vindplaats)}</td><td>${esc(b.tekst)}</td><td style="width:60px"><span class="tag ${b.moscow === "must" ? "verplicht" : "normatief"}">${b.moscow}</span></td><td style="width:110px" class="mono">${ico.length ? "✓ " + ico.map(esc).join(", ") : ""}</td></tr>`; }).join("")}</table>`).join("")}</details>`;
     }
     return h;
+  }
+
+  function vraagDef(sleutel) { for (const st of D.stappen) { const q = st.vragen.find(x => x.sleutel === sleutel); if (q) return q; } return null; }
+  function antwoordLabel(q) {
+    const a = T.a[q.sleutel]; const lab = (x) => (q.opties.find(o => o.waarde === x) || {}).label || x;
+    return Array.isArray(a) ? a.map(lab).join("; ") : a ? lab(a) : "";
+  }
+  function niveauLabel(soort, waarde) {
+    const st = D.stappen.find(s => s.berekening && s.berekening.soort === soort);
+    return ((st && st.niveaus.find(n => n.waarde === waarde)) || {}).label || waarde || "";
+  }
+  // rijen [stap, code, vraag, antwoord] van alle beantwoorde, zichtbare vragen plus de afgeleide uitkomsten
+  function keuzeRijen() {
+    const w = waarden(); const rijen = [];
+    for (const st of D.stappen.filter(s => voldoet(s.tonen_als))) {
+      for (const q of zichtbareVragen(st)) if (antwoordLabel(q)) rijen.push([st.titel, q.code, q.vraag, antwoordLabel(q)]);
+      if (st.berekening && st.berekening.soort === "tbb_hoogste")
+        rijen.push([st.titel, "", "Uitkomst TBB-niveau", niveauLabel("tbb_hoogste", w.tbb) + (T.handmatigTbb && T.handmatigTbb !== tbbBerekend() ? ` (handmatig vastgesteld; berekend: ${niveauLabel("tbb_hoogste", tbbBerekend())})` : "")]);
+      if (st.berekening && st.berekening.soort === "plc") {
+        const p = plc().niveau;
+        rijen.push([st.titel, "", "Uitkomst borgingsniveau", niveauLabel("plc", w.borgingsniveau) + (T.handmatig && T.handmatig !== p ? ` (handmatig vastgesteld; berekend: ${niveauLabel("plc", p) || "onvolledig"})` : "")]);
+      }
+    }
+    return rijen;
+  }
+  function kopHtml() {
+    const kv = PROJECTVELDEN.map(v => `<tr><th>${esc(v.label)}</th><td>${esc(v.k === "datum" && T.p.datum ? new Date(T.p.datum + "T12:00").toLocaleDateString("nl-NL", { day: "numeric", month: "long", year: "numeric" }) : T.p[v.k])}</td></tr>`).join("");
+    const rijen = keuzeRijen();
+    return `<h3>Projectgegevens</h3><table class="kv">${kv}</table>
+      <h3>Gemaakte keuzes</h3><table><tr><th style="width:18%">Stap</th><th style="width:6%">Code</th><th>Vraag</th><th style="width:30%">Antwoord</th></tr>
+      ${rijen.map(r => `<tr><td>${esc(r[0])}</td><td class="mono">${esc(r[1])}</td><td>${esc(r[2])}</td><td><strong>${esc(r[3])}</strong></td></tr>`).join("")}</table>
+      <p class="uitleg" style="margin-top:6px">Wizardversie: data gebouwd op ${esc(D.meta.gebouwd)}.</p>`;
   }
 
   function selectie() {
@@ -243,7 +368,12 @@
     const w = waarden(); const sel = selectie();
     const aan = sel.filter(toegepast);
     const niv = w.borgingsniveau || "n1";
-    let h = `<h2>Eisen voor ${esc(T.onderwerp || "deze inkoop")}${T.org ? " · " + esc(T.org) : ""}</h2>
+    let h = `<h2>Eisen voor ${esc(T.p.projectnaam || "deze inkoop")}${T.p.organisatie ? " · " + esc(T.p.organisatie) : ""}</h2>
+      <div class="knoppen noprint"><button id="terug">Antwoorden wijzigen</button><span>
+        <button id="csv">Download CSV</button> <button id="pdf">Afdrukken of PDF</button>
+        <button id="bewaar">Antwoorden opslaan</button> <label class="noprint" style="font-size:.85rem">Antwoorden laden <input type="file" id="laad" accept=".json"></label></span></div>
+      ${kopHtml()}
+      <h3>Eisenset</h3>
       <div class="samenvatting">
         <div><b>${sel.length}</b>van toepassing (van ${D.eisen.length})</div>
         <div><b>${aan.filter(e => (keuze(e).moscow || e.moscow) === "must").length}</b>must</div>
@@ -253,13 +383,10 @@
         <div><b>${w.tbb ? w.tbb.toUpperCase() : "-"}</b>TBB${w.tbb && TBB_KORT[w.tbb] ? " (" + TBB_KORT[w.tbb] + ")" : ""}</div>
         ${abroSet(w) ? `<div><b>${abroSet(w).length}</b>ABRO-eisen (volledig)</div>` : ""}
       </div>
-      <div class="knoppen noprint"><button id="terug">Antwoorden wijzigen</button><span>
-        <button id="csv">Download CSV</button> <button onclick="window.print()">Afdrukken of PDF</button>
-        <button id="bewaar">Antwoorden opslaan</button> <label class="noprint" style="font-size:.85rem">Antwoorden laden <input type="file" id="laad" accept=".json"></label></span></div>
       <p class="uitleg">Verplichte eisen gelden altijd. Normatieve eisen kun je met motivering buiten toepassing laten. De verificatie hoort bij borgingsniveau ${niv.toUpperCase()}.</p>`;
     for (const d of Object.keys(DOMEINEN)) {
       const lijst = sel.filter(e => e.domein === d);
-      h += `<h3>${DOMEINEN[d][0]} (${lijst.length})</h3><p class="uitleg">${DOMEINEN[d][1]}</p>`;
+      h += `<h3 style="font-size:.98rem">${DOMEINEN[d][0]} (${lijst.length})</h3><p class="uitleg">${DOMEINEN[d][1]}</p>`;
       if (!lijst.length) { h += '<p class="leeg">Geen eisen van toepassing.</p>'; continue; }
       h += lijst.map(e => kaart(e, niv)).join("");
     }
@@ -318,24 +445,30 @@
     const w = waarden(); const niv = w.borgingsniveau || "n1";
     const kol = ["id", "domein", "categorie", "titel", "eis", "pve_tekst", "niveau", "moscow", "toepassen", "motivering", "verificatie", "bronnen"];
     const cel = (x) => `"${String(x ?? "").replace(/"/g, '""')}"`;
-    const regelsCsv = [kol.join(";")].concat(selectie().map(e => {
+    const regelsCsv = ["Projectgegevens"].concat(PROJECTVELDEN.map(v => [v.label, T.p[v.k]].map(cel).join(";")),
+      ["", "Gemaakte keuzes", ["stap", "code", "vraag", "antwoord"].join(";")], keuzeRijen().map(r => r.map(cel).join(";")),
+      ["", "Eisenset", kol.join(";")]).concat(selectie().map(e => {
       const k = keuze(e);
       return [e.id, e.domein, catLabel[e.categorie], e.titel, e.eis, e.pve_tekst, e.niveau, k.moscow || e.moscow,
         toegepast(e) ? "ja" : "nee", k.motivering, e.verificatie[niv], e.bronnen.map(bronLabel).join(" | ")].map(cel).join(";");
     }));
     for (const b of abroSet(w) || []) {
-      regelsCsv.push(["ABRO " + b.vindplaats, "D2", "ABRO 2026 (volledig, " + (TBB_KORT[w.tbb] || w.tbb) + ")", D.bronnen[b.ouder].titel, b.tekst, "", "verplicht", "must", "ja", "", "", "ABRO 2026 " + b.vindplaats].map(cel).join(";"));
+      regelsCsv.push(["ABRO " + b.vindplaats, "D2", "ABRO 2026 (volledig, " + (TBB_KORT[w.tbb] || w.tbb) + ")", D.bronnen[b.ouder].titel, b.tekst, "", "verplicht", b.moscow, b.moscow === "must" ? "ja" : "nog vaststellen", b.moscow === "should" ? "Voorwaarde uit ABRO 2026 bijlage 11 nog onbekend" : "", "", "ABRO 2026 " + b.vindplaats].map(cel).join(";"));
     }
-    download(new Blob(["\ufeff" + regelsCsv.join("\r\n")], { type: "text/csv;charset=utf-8" }), `inkoop-wizard-${D.meta.gebouwd}.csv`);
+    download(new Blob(["\ufeff" + regelsCsv.join("\r\n")], { type: "text/csv;charset=utf-8" }), `inkoop-wizard-${bestandsnaam()}.csv`);
   }
+  function bestandsnaam() { return ((T.p.projectnaam || "export").replace(/[^\p{L}\p{N} ._-]/gu, "").trim().replace(/\s+/g, "-") || "export") + "-" + (T.p.datum || vandaag()); }
   function download(blob, naam) { const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = naam; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); }
 
   // ---------- events ----------
   function koppel() {
     const w = $("wizard");
     w.querySelectorAll("input[type=radio]").forEach(r => r.addEventListener("change", () => { T.a[r.name] = r.value; bewaar(); render(); }));
-    const o = $("org"); if (o) o.addEventListener("input", () => { T.org = o.value; bewaar(); });
-    const on = $("onderwerp"); if (on) on.addEventListener("input", () => { T.onderwerp = on.value; bewaar(); });
+    w.querySelectorAll("input[data-meer]").forEach(c => c.addEventListener("change", () => {
+      const k = c.dataset.meer; const lijst = new Set(T.a[k] || []); c.checked ? lijst.add(c.value) : lijst.delete(c.value);
+      const q = vraagDef(k); T.a[k] = q.opties.map(o => o.waarde).filter(x => lijst.has(x)); bewaar(); render(); }));
+    w.querySelectorAll("[data-project]").forEach(i => i.addEventListener(i.tagName === "SELECT" ? "change" : "input", () => {
+      T.p[i.dataset.project] = i.value; bewaar(); const v = $("verder"); if (v) v.disabled = !projectKlaar(); }));
     const hm = $("handmatig"); if (hm) hm.addEventListener("change", () => { T.handmatig = hm.value; bewaar(); render(); });
     const ht = $("handmatigTbb"); if (ht) ht.addEventListener("change", () => { T.handmatigTbb = ht.value; bewaar(); render(); });
     const t = $("terug"); if (t) t.addEventListener("click", () => { T.stap = Math.max(0, T.stap - 1); bewaar(); render(); window.scrollTo(0, 0); });
@@ -345,12 +478,55 @@
     w.querySelectorAll("[data-motivering]").forEach(i => i.addEventListener("change", () => { (T.keuze[i.dataset.motivering] ||= {}).motivering = i.value; bewaar(); }));
     w.querySelectorAll("[data-bron]").forEach(b => b.addEventListener("click", () => toon("bronnen", b.dataset.bron)));
     const c = $("csv"); if (c) c.addEventListener("click", csv);
-    const bw = $("bewaar"); if (bw) bw.addEventListener("click", () => download(new Blob([JSON.stringify(T, null, 1)], { type: "application/json" }), "inkoop-wizard-antwoorden.json"));
-    const ld = $("laad"); if (ld) ld.addEventListener("change", async () => { try { T = Object.assign({ a: {}, keuze: {} }, JSON.parse(await ld.files[0].text())); bewaar(); render(); } catch (e) { alert("Dit bestand kan niet worden gelezen."); } });
+    const pd = $("pdf"); if (pd) pd.addEventListener("click", () => window.print());
+    const bw = $("bewaar"); if (bw) bw.addEventListener("click", () => download(new Blob([JSON.stringify(T, null, 1)], { type: "application/json" }), `inkoop-wizard-${bestandsnaam()}.json`));
+    const ld = $("laad"); if (ld) ld.addEventListener("change", async () => { try { T = normaliseer(JSON.parse(await ld.files[0].text())); bewaar(); render(); } catch (e) { alert("Dit bestand kan niet worden gelezen."); } });
   }
+  // ---------- startvenster ----------
+  function startInhoud() {
+    const kaders = Object.values(D.kaders).map(k => `<li>${esc(k.naam)}${k.publicatie ? ` <span class="mono">(${esc(k.publicatie)})</span>` : ""}</li>`).join("");
+    return `
+      <h3>Disclaimer</h3>
+      <p>Dit is een <strong>pilot</strong>. De inhoud is overgenomen uit de ICO-wizard 1.5 (versie v05) en is nog niet vastgesteld door een beheerder. Verwijzingen naar de BIO2 en andere kaders worden nog getoetst aan de vastgestelde teksten. De wizard is een hulpmiddel en geen juridisch advies. Hij vervangt de eigen risicoanalyse, de afweging van de inkoper en de vaststelling door bijvoorbeeld NBIV niet. Controleer de uitkomst altijd voordat u eisen in een aanbesteding opneemt.</p>
+      <p>Uw antwoorden blijven in deze browser (lokale opslag). De wizard verstuurt geen gegevens.</p>
+      <h3>Doel</h3>
+      <p>De wizard helpt bij het opstellen van informatiebeveiligingseisen in de eerste twee stappen van een inkoop: de behoeftestelling en het programma van eisen. Op basis van uw antwoorden selecteert hij de eisen die wettelijk of normatief van toepassing zijn, met de bron per eis.</p>
+      <h3>Niveaus</h3>
+      <ul>
+        <li><strong>Verplicht, normatief, aanbevolen.</strong> Verplichte eisen volgen uit wet- of regelgeving en gelden altijd. Normatieve eisen kunt u met motivering buiten toepassing laten. Aanbevolen eisen zijn goede praktijk.</li>
+        <li><strong>MoSCoW.</strong> Per eis kunt u must, should, could of won't kiezen voor het programma van eisen.</li>
+        <li><strong>Borgingsniveau N1 tot en met N3.</strong> Volgt uit de PLC-classificatie en bepaalt hoe zwaar de verificatie bij de leverancier is.</li>
+        <li><strong>TBB-niveau (ABRO 2026).</strong> TBB4 Departementaal VERTROUWELIJK, TBB3 Stg. CONFIDENTIEEL, TBB2 Stg. GEHEIM, TBB1 Stg. ZEER GEHEIM. Het niveau en de aard van de opdracht bepalen welke ABRO-eisen gelden. Eisen met een open bolletje uit bijlage 11 waarvan de voorwaarde nog onbekend is, staan op should.</li>
+        <li><strong>Domeinen.</strong> D1 eigen organisatie, D2 de leverancier als organisatie, D3 het product of de dienst.</li>
+      </ul>
+      <h3>Bronnen</h3>
+      <p>De eisen verwijzen naar deze kaders. Onder "Bronnen en relaties" ziet u per artikel of maatregel welke eisen eraan hangen.</p>
+      <ul>${kaders}</ul>
+      <h3>Gebruik</h3>
+      <ol>
+        <li>Vul de projectgegevens in.</li>
+        <li>Beantwoord de vragen per stap. Afhankelijk van uw antwoorden verschijnen extra stappen, zoals de TBB-classificatie en de reikwijdte van de ABRO.</li>
+        <li>Bekijk de eisenset. Pas per eis zo nodig MoSCoW aan, of laat een normatieve eis met motivering buiten toepassing.</li>
+        <li>Exporteer naar CSV of PDF. Bovenaan staan de projectgegevens en uw keuzes, daarna de eisen.</li>
+        <li>Sla uw antwoorden op als bestand om later verder te gaan of ze te delen.</li>
+      </ol>
+      <p>Fout gezien of een voorstel? Gebruik "Wijziging voorstellen" bij een eis of ga naar <a href="${REPO}" target="_blank" rel="noopener">${REPO.replace("https://", "")}</a>.</p>`;
+  }
+  const dlg = $("start");
+  function openStart() { $("start-inhoud").innerHTML = startInhoud(); if (dlg.showModal) dlg.showModal(); else dlg.setAttribute("open", ""); $("start-ok").focus(); }
+  dlg.addEventListener("cancel", (ev) => ev.preventDefault());   // alleen sluiten via OK
+  $("start-ok").addEventListener("click", () => dlg.close ? dlg.close() : dlg.removeAttribute("open"));
+  $("nav-over").addEventListener("click", openStart);
+
+  // bij afdrukken alle ingeklapte onderdelen openen
+  let dichtVoorPrint = [];
+  window.addEventListener("beforeprint", () => { dichtVoorPrint = [...document.querySelectorAll("#wizard details:not([open])")]; dichtVoorPrint.forEach(d => d.open = true); });
+  window.addEventListener("afterprint", () => { dichtVoorPrint.forEach(d => d.open = false); dichtVoorPrint = []; });
+
   $("nav-wizard").addEventListener("click", () => toon("wizard"));
   $("nav-bronnen").addEventListener("click", () => toon("bronnen"));
   render();
+  openStart();
 })();
 </script>
 </body>

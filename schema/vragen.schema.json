@@ -26,6 +26,7 @@
         "code": { "type": "string" },
         "vraag": { "type": "string" },
         "toelichting": { "type": "string" },
+        "meerkeuze": { "type": "boolean" },
         "tonen_als": { "$ref": "#/$defs/voorwaarde" },
         "opties": { "type": "array", "minItems": 2, "items": { "$ref": "#/$defs/optie" } }
       } } }

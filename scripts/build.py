@@ -3,7 +3,7 @@
 Gebruik:  python scripts/build.py
 Uitvoer:  docs/data/model.json en docs/data/data.js
 Controleert per bestand het schema en daarna de verwijzingen tussen de tabellen:
-  eis -> categorie, eis -> activatieregel, eis -> bronnen,
+  eis -> categorie, eis -> activatieregel, eis -> bronnen, ABRO-reikwijdte -> vragen en bronnen,
   regel/tonen_als -> vraag en geldige antwoordwaarden, bron -> gekoppelde bronnen.
 Stopt met foutcode 1 bij een fout. Waarschuwingen (bijv. ongebruikte bronnen) stoppen de build niet.
 """
@@ -146,6 +146,23 @@ def main():
                 fouten.append(f"{rel}: onbekende bron {b}")
         eisen.append(e)
 
+    # --- reikwijdte ABRO
+    rw = yaml.safe_load((ROOT / "model/abro-reikwijdte.yaml").read_text(encoding="utf-8"))
+    for soort in rw["soorten"]:
+        if soort not in sleutels.get("abro_soort", []):
+            fouten.append(f"model/abro-reikwijdte.yaml: '{soort}' is geen antwoord op abro_soort")
+    for soort in sleutels.get("abro_soort", []):
+        if soort not in rw["soorten"]:
+            fouten.append(f"model/abro-reikwijdte.yaml: antwoord '{soort}' op abro_soort ontbreekt")
+    for b in rw["gedeeltelijk"]["eisen"] + [p for v in rw["gedeeltelijk"]["voorwaardelijk"] for p in v["paragrafen"]]:
+        if b not in bronnen:
+            fouten.append(f"model/abro-reikwijdte.yaml: onbekende bron {b}")
+    for v in rw["gedeeltelijk"]["voorwaardelijk"]:
+        if v["vraag"] not in sleutels:
+            fouten.append(f"model/abro-reikwijdte.yaml: onbekende vraag {v['vraag']}")
+        elif any(x not in sleutels[v["vraag"]] for x in v["geldt_bij"]):
+            fouten.append(f"model/abro-reikwijdte.yaml: ongeldig antwoord in geldt_bij voor {v['vraag']}")
+
     gebruikt = {b for e in eisen for b in e.get("bronnen", [])}
     for bid in bronnen:
         if kaders[bronnen[bid]["kader"]].get("volledig"):
@@ -181,6 +198,7 @@ def main():
         "bronnen": bronnen,
         "eisen": eisen,
         "eisen_per_bron": per_bron,
+        "abro_reikwijdte": rw,
     }
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "model.json").write_text(json.dumps(model, ensure_ascii=False, indent=1), encoding="utf-8")

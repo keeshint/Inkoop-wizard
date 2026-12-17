@@ -58,7 +58,7 @@ def lees_tabellen(tekst):
     uit = []
     for r in rows:
         t = " ".join(r["regels"])
-        t = re.sub(r"(\w)- ([a-zà-ÿ])", r"\1\2", t)      # afbreking midden in een woord
+        t = re.sub(r"(\w)- (?!(?:en|of|tot|en/of)\b)([a-zà-ÿ])", r"\1\2", t)  # afbreking midden in een woord; "in- en uitgang" blijft staan
         t = re.sub(r"(\w)- ([A-Z])", r"\1-\2", t)        # samenstelling met hoofdletter
         uit.append({"id": r["id"], "hoofdstuk": r["hfd"], "paragraaf": r["par"],
                     "tekst": re.sub(r"\s+", " ", t).strip(),

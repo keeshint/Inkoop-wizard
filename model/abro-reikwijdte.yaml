@@ -1,0 +1,33 @@
+# Reikwijdte van de ABRO 2026 per aard van de Bijzondere Opdracht.
+# Bron: ABRO 2026 (Stcrt. 2025, 42214), tabel in paragraaf 5 van de inleiding (p. 3), hoofdstuk 5 (p. 34-35) en bijlage 11.
+# In de tabel staat bij Clouddienst een open bolletje voor H3 en H4. De ABRO definieert dat teken niet;
+# p. 35 en bijlage 11 laten zien dat dan alleen een benoemde subset uit H3 en H4 geldt. Zie 'gedeeltelijk'.
+#
+# status van een ABRO-eis in de wizard:
+#   must    eis geldt (gesloten bolletje, of subset uit bijlage 11, of voorwaarde van bijlage 11 is vervuld)
+#   should  voorwaarde uit bijlage 11 is nog onbekend; vaststellen met opdrachtgever en NBIV
+soorten:
+  ats:
+    hoofdstukken: [1, 2]
+  fysiek:
+    hoofdstukken: [1, 2, 3]
+  digitaal:
+    hoofdstukken: [1, 2, 3, 4]
+  csp:
+    hoofdstukken: [1, 2, 5]
+    gedeeltelijk: [3, 4]
+  csp_oa:
+    hoofdstukken: [1, 2, 3, 4, 5]
+gedeeltelijk:
+  vindplaats: ABRO 2026, bijlage 11
+  eisen: [ABRO2026:3.1.10, ABRO2026:3.1.11, ABRO2026:3.1.12, ABRO2026:3.1.13,
+          ABRO2026:4.5.20, ABRO2026:4.13.8, ABRO2026:4.13.9, ABRO2026:4.15.20]
+  voorwaardelijk:
+  - paragrafen: [ABRO2026:4.8]
+    vraag: abro_sleutels
+    geldt_bij: [ja]
+    toelichting: Geldt wanneer de cloudleverancier verantwoordelijk is voor sleutelbeheer.
+  - paragrafen: [ABRO2026:4.6, ABRO2026:4.7]
+    vraag: abro_endpoints
+    geldt_bij: [nee]
+    toelichting: Geldt wanneer de opdrachtgever de werkstations of mobiele apparatuur niet zelf beheert.
