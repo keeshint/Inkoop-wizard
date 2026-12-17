@@ -1,0 +1,25 @@
+id: D2.ABRO.25
+titel: ABRO — NBV-gecertificeerde cryptografie voor TBB
+domein: D2
+categorie: abro
+eis: >-
+  Cryptografische beveiligingsoplossingen zijn NBV-gecertificeerd of voldoen aan door NBIV goedgekeurde
+  standaarden. Cryptografisch sleutelbeheer volgt het vier-ogenprincipe. Verlopen sleutels worden niet
+  hergebruikt.
+pve_tekst: >-
+  Opdrachtnemer past uitsluitend NBV-gecertificeerde cryptografische beveiligingsoplossingen toe of door
+  NBIV goedgekeurde alternatieven. Sleutelbeheer via vier-ogenprincipe. Verlopen sleutels vernietigd.
+  Cryptobeheerder aangemeld bij NBIV.
+niveau: verplicht
+moscow: must
+activatie: abro
+verificatie:
+  n1: Lijst cryptooplossingen aanwezig.
+  n2: NBV-certificering of NBIV-goedkeuring geverifieerd.
+  n3: Audit sleutelbeheerproces.
+bronnen:
+- ABRO2026:4.8.1
+- ABRO2026:4.8.5
+- ABRO2026:4.8.9
+grondslag_v05: ABRO 2026 §4.8.1 | §4.8.5 | §4.8.9
+status: concept

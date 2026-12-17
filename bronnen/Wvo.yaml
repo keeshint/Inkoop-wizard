@@ -1,0 +1,9 @@
+# Bronnen uit Wet veiligheidsonderzoeken. Id = KADER:vindplaats; eisen verwijzen hiernaar.
+kader:
+  code: Wvo
+  naam: Wet veiligheidsonderzoeken
+  soort: wet
+  publicatie: wetten.overheid.nl
+items:
+- id: Wvo:algemeen
+  vindplaats: algemeen

@@ -1,0 +1,29 @@
+id: D3.S.05
+titel: Dataportabiliteit — export open formaat zonder lock-in
+domein: D3
+categorie: d3-dienst
+eis: >-
+  Bij beëindiging of op verzoek verstrekt de leverancier een volledige export van alle data in een open,
+  gedocumenteerd formaat (JSON, XML, CSV of sector-specifieke open standaard). Export is technisch getest
+  vóór contractbeëindiging. Geen extra kosten voor export bij contracteinde.
+pve_tekst: >-
+  Opdrachtnemer biedt volledige export van alle data in open formaat (JSON, XML, CSV). Export is testbaar
+  vóór contracteinde. Geen extra kosten. Export volledig inclusief metadata en historische data.
+niveau: normatief
+moscow: must
+activatie: always
+van_toepassing:
+  type:
+  - saas
+  - managed
+  borging_min: n1
+verificatie:
+  n1: Export-functionaliteit aanwezig; formaat gespecificeerd.
+  n2: Export-functionaliteit gedemonstreerd bij acceptatietest.
+  n3: Jaarlijkse export-test door opdrachtgever; volledigheid gevalideerd.
+bronnen:
+- UV2024-2690:Bijlage-5.1.4-sub-h
+- Cbb:11-lid-1
+- ISO27002:5.14
+grondslag_v05: UV 2024/2690 Bijlage 5.1.4 sub h | Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
+status: concept

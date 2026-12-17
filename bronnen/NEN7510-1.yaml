@@ -1,0 +1,9 @@
+# Bronnen uit NEN 7510-1:2024. Id = KADER:vindplaats; eisen verwijzen hiernaar.
+kader:
+  code: NEN7510-1
+  naam: NEN 7510-1:2024
+  soort: norm
+  publicatie: NEN; alleen nummers
+items:
+- id: NEN7510-1:9.3
+  vindplaats: §9.3

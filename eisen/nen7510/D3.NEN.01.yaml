@@ -1,0 +1,26 @@
+id: D3.NEN.01
+titel: NEN 7510 — Analyse informatiebeveiligingeisen zorgsystemen
+domein: D3
+categorie: nen7510
+eis: >-
+  Het product is ontworpen op basis van een analyse van specifieke informatiebeveiligingeisen voor gezondheidszorgsystemen
+  conform NEN 7510-2 §5.38.
+pve_tekst: >-
+  Het zorginformatiesysteem is ontworpen en gedocumenteerd op basis van een analyse van gezondheidszorgspecifieke
+  informatiebeveiligingeisen conform NEN 7510-2 §5.38. Analyserapport beschikbaar voor opdrachtgever.
+niveau: normatief
+moscow: should
+activatie: nen7510
+van_toepassing:
+  type:
+  - cots
+  - maatwerk
+verificatie:
+  n1: Beveiligingsanalyse aanwezig.
+  n2: Dekking NEN 7510-2 §5.38 beoordeeld.
+  n3: Onafhankelijke beoordeling beveiligingsanalyse.
+bronnen:
+- NEN7510-2:5.38
+- Cbw:21-lid-3-sub-a
+grondslag_v05: NEN 7510-2:2024 §5.38 | Cbw art. 21.3.a
+status: concept

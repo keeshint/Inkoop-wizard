@@ -1,0 +1,29 @@
+id: D3.SN.05
+titel: NCS 7510-auditscope dekkend voor geleverde zorginformatiedienst
+domein: D3
+categorie: nen7510
+eis: >-
+  De leverancier toont periodiek, minimaal jaarlijks, aan dat de NCS 7510-auditscope de geleverde zorginformatiedienst
+  volledig dekt. Herbevestiging vindt plaats bij significante wijzigingen in de dienst.
+pve_tekst: >-
+  Opdrachtnemer toont jaarlijks aan dat de NCS 7510-auditscope de geleverde zorginformatiedienst volledig
+  dekt. Herbevestiging bij significante wijzigingen.
+niveau: verplicht
+moscow: must
+activatie: nen7510
+van_toepassing:
+  type:
+  - saas
+  - iaas
+  - managed
+verificatie:
+  n1: Scope-verklaring aanwezig.
+  n2: NCS 7510-rapport scope gecontroleerd; volledigheid beoordeeld.
+  n3: Jaarlijkse scopebevestiging; afwijkingen direct gerapporteerd.
+bronnen:
+- Wkkgz:4
+- Begz:3
+- NEN7510-1:9.3
+- NCS7510:algemeen
+grondslag_v05: Wkkgz art. 4 | Begz art. 3 | NEN 7510-1 §9.3 | NCS 7510
+status: concept

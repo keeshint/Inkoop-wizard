@@ -1,0 +1,29 @@
+id: D2.MIN.07
+titel: Ketenbeveiliging — eisen doorleggen naar toeleveranciers
+domein: D2
+categorie: minimum
+eis: >-
+  De informatiebeveiligingseisen in de overeenkomst zijn aantoonbaar van toepassing op de gehele toeleveringsketen
+  van de leverancier. De leverancier bevestigt jaarlijks dat sub-leveranciers aantoonbaar voldoen aan
+  equivalente eisen.
+pve_tekst: >-
+  Opdrachtnemer garandeert dat de beveiligingseisen in dit contract ook van toepassing zijn op sub-leveranciers
+  die een materiële rol spelen in de dienstverlening. Jaarlijkse bevestiging via certificaten, contracten
+  of auditmateriaal.
+niveau: verplicht
+moscow: must
+activatie: always
+verificatie:
+  n1: Contractbepaling aanwezig.
+  n2: Bewijsdocument ketenverantwoordelijkheid overlegd.
+  n3: Auditrecht inclusief sub-leveranciers; jaarlijkse ketentoets.
+bronnen:
+- Cbw:21-lid-4
+- Cbb:10-lid-2
+- BIO2:5.21.02
+- BIO2:5.21.03
+- BIO2:5.21.04
+- UV2024-2690:Bijlage-5.1.4-sub-g
+grondslag_v05: Cbw art. 21(4) | Cbb art. 10 lid 2 | BIO2 5.21.02–5.21.04 | UV 2024/2690 Bijlage 5.1.4
+  sub g
+status: concept

@@ -1,0 +1,24 @@
+id: D2.NEN.02
+titel: Verwerkersovereenkomst afgestemd op Wkkgz en Begz
+domein: D2
+categorie: nen7510
+eis: >-
+  De verwerkersovereenkomst is afgestemd op de Wet kwaliteit, klachten en geschillen zorg (Wkkgz) en het
+  Besluit elektronische gegevensverwerking door zorgaanbieders (Begz), inclusief specifieke verwerkingseisen
+  voor patiëntgegevens, logverplichtingen en meldprocedures.
+pve_tekst: >-
+  VWO is afgestemd op Wkkgz en Begz: verwerkingseisen patiëntgegevens, logverplichtingen en meldprocedures
+  inclusief IGJ-meldprotocol zijn als bijlage opgenomen.
+niveau: verplicht
+moscow: must
+activatie: nen7510
+verificatie:
+  n1: VWO met Wkkgz/Begz-addendum aanwezig.
+  n2: Addendum gereviewed door FG; alle verplichte elementen aanwezig.
+  n3: VWO-audit jaarlijks; afdwingbaarheid getoetst.
+bronnen:
+- AVG:28
+- Wkkgz:11
+- NEN7510-2:5.19
+grondslag_v05: AVG art. 28 | Wkkgz art. 11 | NEN 7510-2 §5.19
+status: concept

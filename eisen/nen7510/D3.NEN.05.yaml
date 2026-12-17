@@ -1,0 +1,28 @@
+id: D3.NEN.05
+titel: NEN 7510 — Zero trust-beginselen in zorgsysteemarchitectuur
+domein: D3
+categorie: nen7510
+eis: >-
+  De architectuur van het zorginformatiesysteem past zero trust-beginselen toe: verifieer altijd, ga nooit
+  uit van vertrouwen op basis van netwerklokatie conform NEN 7510-2 §8.35.
+pve_tekst: >-
+  Het zorginformatiesysteem is architectureel gebouwd op zero trust-beginselen: continu verifiëren van
+  identiteit en apparaatstatus, ongeacht netwerklokatie. Zero trust-architectuurkeuzes zijn gedocumenteerd.
+niveau: normatief
+moscow: should
+activatie: nen7510
+van_toepassing:
+  type:
+  - cots
+  - maatwerk
+  borging_min: n2
+verificatie:
+  n1: Zero trust-architectuurdocument aanwezig.
+  n2: Technische implementatie gecontroleerd; IAM en microsegmentatie aantoonbaar.
+  n3: Onafhankelijke architectuurreview zero trust.
+bronnen:
+- NEN7510-2:8.35
+- Cbw:21-lid-3-sub-j
+- Cbb:15
+grondslag_v05: NEN 7510-2:2024 §8.35 | Cbw art. 21.3.j | Cbb art. 15
+status: concept

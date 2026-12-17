@@ -1,0 +1,24 @@
+id: D2.NEN.06
+titel: Procedure rechten betrokkenen (inzage, rectificatie, verwijdering)
+domein: D2
+categorie: nen7510
+eis: >-
+  Het systeem of de dienst bevat functionaliteit of een gedocumenteerde procedure voor het honoreren van
+  rechten van betrokkenen: inzage (art. 15), correctie (art. 16) en verwijdering (art. 17) van patiëntgegevens
+  conform AVG en Wkkgz art. 7.
+pve_tekst: >-
+  Opdrachtnemer biedt functionaliteit of gedocumenteerde procedure voor inzage (art. 15), rectificatie
+  (art. 16) en verwijdering (art. 17) van patiëntgegevens. Reactietermijn inzageverzoek maximaal 1 maand.
+niveau: normatief
+moscow: must
+activatie: nen7510
+verificatie:
+  n1: Procedure gedocumenteerd.
+  n2: Procedure getest; reactietermijnen aantoonbaar.
+  n3: Functionaliteit in product aanwezig; audit trail beschikbaar.
+bronnen:
+- AVG:15-17
+- Wkkgz:7
+- NEN7510-2:5.34
+grondslag_v05: AVG art. 15–17 | Wkkgz art. 7 | NEN 7510-2 §5.34
+status: concept

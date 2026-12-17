@@ -1,0 +1,15 @@
+# Bronnen uit Wet kwaliteit, klachten en geschillen zorg. Id = KADER:vindplaats; eisen verwijzen hiernaar.
+kader:
+  code: Wkkgz
+  naam: Wet kwaliteit, klachten en geschillen zorg
+  soort: wet
+  publicatie: wetten.overheid.nl
+items:
+- id: Wkkgz:4
+  vindplaats: art. 4
+- id: Wkkgz:7
+  vindplaats: art. 7
+- id: Wkkgz:11
+  vindplaats: art. 11
+- id: Wkkgz:24
+  vindplaats: art. 24

@@ -1,0 +1,29 @@
+id: D3.S.07
+titel: RBAC met fijnmazig rechtenmodel
+domein: D3
+categorie: d3-dienst
+eis: >-
+  De dienst beschikt over rolgebaseerd toegangsbeheer (RBAC) met een fijnmazig rechtenmodel. Rollen zijn
+  door de opdrachtgever zelf te beheren. Rechtenwijzigingen zijn volledig gelogd. Toegangsreviews worden
+  ondersteund door rapportagefunctionaliteit.
+pve_tekst: >-
+  Opdrachtnemer levert dienst met RBAC op least-privilege basis. Rollen door opdrachtgever zelf beheersbaar.
+  Rechtenwijzigingen volledig gelogd. Rapportagefunctionaliteit voor toegangsreviews aanwezig.
+niveau: normatief
+moscow: must
+activatie: always
+van_toepassing:
+  type:
+  - saas
+  - iaas
+  - managed
+  borging_min: n2
+verificatie:
+  n1: N.v.t.
+  n2: RBAC-documentatie aanwezig; rechtenmodel gecontroleerd.
+  n3: Toegangsreviews kwartaals; niet-gebruikte rechten automatisch gesignaleerd.
+bronnen:
+- Cbb:11-lid-1
+- ISO27002:5.14
+grondslag_v05: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
+status: concept

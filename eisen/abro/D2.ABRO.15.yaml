@@ -1,0 +1,21 @@
+id: D2.ABRO.15
+titel: ABRO — Versleuteld e-mailverkeer tussen opdrachtgever en opdrachtnemer
+domein: D2
+categorie: abro
+eis: >-
+  E-mailverkeer tussen opdrachtgever en opdrachtnemer is versleuteld, ook als de inhoud zelf geen gerubriceerde
+  informatie bevat.
+pve_tekst: >-
+  Opdrachtnemer implementeert versleuteling van e-mailverkeer met opdrachtgever (ook niet-gerubriceerd).
+  Gebruikte encryptiestandaarden worden bij contractsluiting opgegeven.
+niveau: normatief
+moscow: should
+activatie: abro
+verificatie:
+  n1: Verklaring encryptie e-mail aanwezig.
+  n2: Technische configuratie gecontroleerd.
+  n3: Jaarlijkse test versleuteling communicatiekanalen.
+bronnen:
+- ABRO2026:1.4.3
+grondslag_v05: ABRO 2026 §1.4.3
+status: concept

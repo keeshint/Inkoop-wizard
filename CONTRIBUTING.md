@@ -1,5 +1,7 @@
 # Bijdragen aan de Inkoop-wizard
 
+> Issues en pull requests zijn openbaar. Deel geen vertrouwelijke informatie, zoals gegevens over een lopende aanbesteding, incidenten bij een leverancier of persoonsgegevens.
+
 ## Zonder Git-kennis
 
 1. Ga naar **Issues > New issue**.
@@ -11,29 +13,33 @@ Vanuit de wizard opent de link "Wijziging voorstellen" het formulier met de code
 ## Met Git
 
 1. Maak een branch.
-2. Voeg een YAML-bestand toe of wijzig er een in `eisen/<kennisdomein>/`. De bestandsnaam is gelijk aan het `id`.
+2. Pas een bestand aan of voeg er een toe (zie hieronder).
 3. Draai `python scripts/build.py` en los eventuele fouten op.
-4. Open een pull request en verwijs naar het bijbehorende issue.
+4. Open een pull request en verwijs naar het bijbehorende issue. De controle moet slagen voordat de wijziging kan worden samengevoegd.
+
+### Waar staat wat
+
+| Wat | Bestand |
+|---|---|
+| Een eis | `eisen/<categorie>/<id>.yaml` |
+| Een artikel of maatregel | `bronnen/<kader>.yaml` |
+| Een vraag in de wizard | `vragen/<n>-<stap>.yaml` |
+| Wanneer een eis geldt | `regels/activatie.yaml` |
+
+Een nieuwe bron voeg je eerst toe in `bronnen/`, daarna kan een eis ernaar verwijzen. Een nieuwe vraag die een eis activeert, krijgt een regel in `regels/activatie.yaml`.
 
 ## Schrijfregels voor eisen
 
-- **WAT, niet HOE.** Beschrijf de uitkomst. "De leverancier levert alle gegevens in een open formaat aan" in plaats van een specifiek product of certificaat voor te schrijven.
+- **WAT, niet HOE.** Beschrijf de uitkomst, niet een specifiek product of certificaat.
 - **Juiste domein.** Een maatregel van de eigen organisatie (D1) gaat niet naar de leverancier. Eis niet dat een leverancier "voldoet aan de BIO2": de BIO2 is het kader van de overheidsorganisatie zelf.
-- **Bron verplicht.** Elke eis verwijst naar wet, artikel of maatregel. Bij BIO2-verwijzingen de vastgestelde BIO2-tekst als bron gebruiken.
-- **Proportioneel.** Gebruik `van_toepassing` om aan te geven bij welk risiconiveau of welke soort dienst een eis geldt.
-- **Geen normtekst kopiëren.** Verwijs naar ISO-normen met het nummer; de tekst zelf is auteursrechtelijk beschermd.
+- **Bron verplicht.** Elke eis verwijst naar minimaal één bron. Bij BIO2-verwijzingen de vastgestelde BIO2-tekst als bron gebruiken.
+- **Proportioneel.** Gebruik `activatie` en `van_toepassing` (soort dienst, minimaal borgingsniveau) om aan te geven wanneer een eis geldt.
+- **Verificatie per niveau.** Geef voor N1, N2 en N3 aan hoe de eis wordt aangetoond.
 
 ## Codes
 
-`KENNISDOMEIN-DOMEIN-NUMMER`, bijvoorbeeld `PRIV-D2-003`.
+Eisen: `<domein>[.<cluster>].<nummer>`, bijvoorbeeld `D1.03`, `D2.ABRO.12`, `D3.P.04`. De code begint altijd met het domein.
 
-| Kennisdomein | Prefix |
-|---|---|
-| privacy | PRIV |
-| cybersecurity | CYB |
-| continuiteit | CONT |
-| architectuur | ARCH |
-| veilig-inkopen | INK |
-| ai | AI |
+Bronnen: `<kader>:<vindplaats>`, bijvoorbeeld `BIO2:5.19.01`, `AVG:28-lid-3-sub-g`, `ABRO2026:4.3.11`.
 
 Een vervallen eis krijgt `status: vervallen` en blijft bestaan, zodat oude verwijzingen herleidbaar blijven. Codes worden niet hergebruikt.

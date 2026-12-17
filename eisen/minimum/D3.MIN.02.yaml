@@ -1,0 +1,24 @@
+id: D3.MIN.02
+titel: Patchbeleid gedocumenteerde termijnen (kritiek ≤7d, hoog ≤30d)
+domein: D3
+categorie: minimum
+eis: >-
+  De leverancier beschikt over een gedocumenteerd patchbeleid: kritieke beveiligingsupdates binnen 7 kalenderdagen,
+  hoge binnen 30 dagen na CVE-publicatie. De leverancier informeert de opdrachtgever actief bij kritieke
+  patches die de geleverde installatie raken.
+pve_tekst: >-
+  Opdrachtnemer brengt kritieke beveiligingsupdates (CVSS ≥9.0) binnen 7 kalenderdagen uit, hoge (CVSS
+  7.0–8.9) binnen 30 dagen na CVE-publicatie. Releasenotes vermelden welke CVEs zijn opgelost.
+niveau: verplicht
+moscow: must
+activatie: always
+verificatie:
+  n1: Patchbeleid aanwezig; termijnen contractueel.
+  n2: Update-log beschikbaar; CVE-tracering aantoonbaar.
+  n3: Geautomatiseerde CVE-monitoring; SLA-boete bij overschrijding.
+bronnen:
+- CRA:Bijlage-I
+- Cbb:11-lid-1
+- ISO27002:5.14
+grondslag_v05: CRA Bijlage I | Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
+status: concept

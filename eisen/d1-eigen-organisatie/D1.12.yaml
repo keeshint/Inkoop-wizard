@@ -1,0 +1,26 @@
+id: D1.12
+titel: CSP-beleid bij cloud-inkoop
+domein: D1
+categorie: d1-eigen-organisatie
+eis: >-
+  Stel beleid op voor het inventariseren, classificeren, selecteren en managen van Cloud Service Providers;
+  herzien minimaal driejaarlijks; leg ontbindingsgronden bij significante wijzigingen contractueel vast.
+niveau: verplicht
+moscow: must
+activatie: always
+van_toepassing:
+  type:
+  - saas
+  - iaas
+  - managed
+verificatie:
+  n1: CSP-beleid aanwezig; selectiecriteria gedocumenteerd.
+  n2: Beleid herzien; selectieproces aantoonbaar gevolgd; afwijkingen gemotiveerd.
+  n3: >-
+    Beleid onafhankelijk getoetst; CSP-register actueel; exit-drempelwaarden gedefinieerd en periodiek
+    beoordeeld.
+bronnen:
+- BIO2:5.23.01
+- ISO27002:5.23
+grondslag_v05: BIO2 5.23.01 OVM | ISO 27002:2022 §5.23
+status: concept

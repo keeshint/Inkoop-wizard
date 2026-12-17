@@ -1,0 +1,22 @@
+id: D2.ABRO.18
+titel: ABRO — Dataversleuteling en DLP op gegevensdragers
+domein: D2
+categorie: abro
+eis: >-
+  Gegevensdragers waarop Bijzondere Informatie staat, zijn versleuteld met goedgekeurde middelen. Data
+  Leak Prevention (DLP) maatregelen zijn geïmplementeerd.
+pve_tekst: >-
+  Opdrachtnemer versleutelt gegevensdragers met Bijzondere Informatie met goedgekeurde middelen (conform
+  NBIV-richtlijnen). DLP-maatregelen implementeren op systemen, netwerken en apparatuur.
+niveau: verplicht
+moscow: must
+activatie: abro
+verificatie:
+  n1: Verklaring encryptie aanwezig.
+  n2: DLP-configuratie gecontroleerd; versleuteling aantoonbaar.
+  n3: Technische audit versleuteling en DLP.
+bronnen:
+- ABRO2026:4.2.4
+- ABRO2026:4.2.6
+grondslag_v05: ABRO 2026 §4.2.4 | §4.2.6
+status: concept

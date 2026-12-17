@@ -1,0 +1,30 @@
+id: D3.P.08
+titel: Ondersteuningsperiode minimaal 5 jaar (CRA)
+domein: D3
+categorie: d3-product
+eis: >-
+  De leverancier garandeert beveiligingsupdates voor de aangeboden productversie gedurende minimaal 5
+  jaar na levering (CRA art. 13 lid 8). De end-of-life datum is vooraf schriftelijk vastgesteld. Verlening
+  van ondersteuning is contractueel te bedingen.
+pve_tekst: >-
+  Opdrachtnemer garandeert beveiligingsupdates voor minimaal 5 jaar na levering (CRA art. 13 lid 8). End-of-life
+  datum vooraf schriftelijk vastgesteld. Verlening ondersteuning contractueel bedingbaar.
+niveau: normatief
+moscow: must
+activatie: always
+van_toepassing:
+  type:
+  - cots
+  - maatwerk
+  - ot
+  borging_min: n2
+verificatie:
+  n1: N.v.t.
+  n2: Ondersteuningsperiode contractueel; EoL-datum vastgelegd.
+  n3: Productlevenscyclus gedocumenteerd; mijlpalen bewaakt.
+bronnen:
+- CRA:13-lid-8
+- Cbb:11-lid-1
+- ISO27002:5.14
+grondslag_v05: CRA art. 13 lid 8 | Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
+status: concept

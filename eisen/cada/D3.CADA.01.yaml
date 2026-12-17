@@ -1,0 +1,24 @@
+id: D3.CADA.01
+titel: CADA — Data technisch uitsluitend in EU (L1)
+domein: D3
+categorie: cada
+eis: >-
+  Het product verwerkt en slaat data technisch uitsluitend op in EU-locaties; replicatie, back-ups en
+  disaster recovery vinden uitsluitend in de EU plaats. Jurisdictierisico (CLOUD Act, FISA) is beoordeeld
+  en contractueel geadresseerd.
+pve_tekst: >-
+  Opdrachtnemer garandeert technisch en contractueel dat alle dataverwerking, opslag, back-up en replicatie
+  uitsluitend in de EU plaatsvindt. Jurisdictierisico-beoordeling (CLOUD Act, FISA) aanwezig bij contractsluiting.
+niveau: normatief
+moscow: must
+activatie: cada
+verificatie:
+  n1: EU-locatie technisch aantoonbaar.
+  n2: Sub-verwerkers eveneens EU-only; locaties opgegeven.
+  n3: Onafhankelijke audit op technische locatie-naleving.
+bronnen:
+- CADA:4
+- AVG:44-49
+- Besluit:algemeen
+grondslag_v05: CADA art. 4 | AVG art. 44–49 | bestuurlijk soevereiniteitsbesluit
+status: concept

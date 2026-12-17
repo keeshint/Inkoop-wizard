@@ -1,0 +1,9 @@
+# Bronnen uit Bestuurlijk soevereiniteitsbesluit. Id = KADER:vindplaats; eisen verwijzen hiernaar.
+kader:
+  code: Besluit
+  naam: Bestuurlijk soevereiniteitsbesluit
+  soort: intern
+  publicatie: Besluit van de eigen organisatie
+items:
+- id: Besluit:algemeen
+  vindplaats: algemeen

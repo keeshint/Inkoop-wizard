@@ -1,0 +1,23 @@
+id: D2.ABRO.11
+titel: ABRO — Uitbesteding vooraf goedgekeurd door opdrachtgever en NBIV
+domein: D2
+categorie: abro
+eis: >-
+  Voorgenomen uitbesteding aan onderaannemers wordt vooraf goedgekeurd door de opdrachtgever en NBIV.
+  ABRO-eisen worden contractueel doorgelegd aan de onderaannemer; de opdrachtnemer blijft eindverantwoordelijk.
+pve_tekst: >-
+  Voorgenomen uitbesteding vereist voorafgaande goedkeuring van opdrachtgever en NBIV. ABRO-eisen worden
+  contractueel doorgelegd aan onderaannemers. Opdrachtnemer blijft eindverantwoordelijk.
+niveau: verplicht
+moscow: must
+activatie: abro
+verificatie:
+  n1: N.v.t.
+  n2: N.v.t.
+  n3: N.v.t.
+bronnen:
+- ABRO2026:1.5.1
+- ABRO2026:1.5.3
+- ABRO2026:1.5.6
+grondslag_v05: ABRO 2026 §1.5.1 | §1.5.3 | §1.5.6
+status: concept

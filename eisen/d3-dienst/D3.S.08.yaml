@@ -1,0 +1,28 @@
+id: D3.S.08
+titel: Encryptie in transit (TLS 1.2+, Forced)
+domein: D3
+categorie: d3-dienst
+eis: >-
+  Alle communicatie met de dienst verloopt via TLS 1.2 of hoger (Forced TLS). Forward secrecy is ingeschakeld.
+  Verouderde protocollen zijn uitgeschakeld.
+pve_tekst: >-
+  Alle communicatie met de dienst via Forced TLS 1.2+. Forward secrecy ingeschakeld. Verouderde protocollen
+  uitgeschakeld. TLS-configuratie aantoonbaar.
+niveau: verplicht
+moscow: must
+activatie: always
+van_toepassing:
+  type:
+  - saas
+  - iaas
+  - managed
+  borging_min: n2
+verificatie:
+  n1: N.v.t.
+  n2: TLS-configuratie gedocumenteerd; jaarlijkse verificatie.
+  n3: Geautomatiseerde TLS-monitoring; downgrade-bescherming actief.
+bronnen:
+- Cbb:11-lid-1
+- ISO27002:5.14
+grondslag_v05: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
+status: concept

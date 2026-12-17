@@ -1,0 +1,23 @@
+id: D2.P.01
+titel: Privacy — BIV-classificatie verwerking gedocumenteerd
+domein: D2
+categorie: privacy
+eis: >-
+  De verwerker documenteert de BIV-classificatie van deze verwerking en past beveiligingsmaatregelen toe
+  conform het vastgestelde niveau.
+pve_tekst: >-
+  Opdrachtnemer documenteert de BIV-classificatie van de verwerking en past beveiligingsmaatregelen toe
+  conform dat niveau. Classificatie beschikbaar voor opdrachtgever.
+niveau: normatief
+moscow: must
+activatie: privacy
+verificatie:
+  n1: Classificatie aanwezig.
+  n2: Classificatie beoordeeld; maatregelen gecheckt op aansluiting.
+  n3: Classificatie jaarlijks herzien; DPIA aanwezig voor hoog-risico verwerkingen.
+bronnen:
+- AVG:32-lid-1
+- BIO2:5.08.01
+- BIO2:5.12.01
+grondslag_v05: AVG art. 32.1 | BIO2 5.08.01 | BIO2 5.12.01
+status: concept

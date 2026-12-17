@@ -1,0 +1,29 @@
+id: D3.S.09
+titel: Encryptie data at rest (AES-256)
+domein: D3
+categorie: d3-dienst
+eis: >-
+  Gegevens worden versleuteld opgeslagen (AES-256 of gelijkwaardig). Sleutelbeheer is gescheiden van de
+  versleutelde data. Op verzoek biedt de leverancier klant-beheerde sleutels aan (BYOK). Sleutelrotatie
+  is mogelijk zonder dataverlies.
+pve_tekst: >-
+  Data at rest versleuteld met AES-256. Sleutelbeheer gescheiden van data. Sleutelrotatie zonder dataverlies
+  mogelijk. BYOK beschikbaar op verzoek.
+niveau: normatief
+moscow: must
+activatie: always
+van_toepassing:
+  type:
+  - saas
+  - iaas
+  - managed
+  borging_min: n2
+verificatie:
+  n1: N.v.t.
+  n2: Encryptie-documentatie aanwezig; sleutelbeheerbeleid aanwezig.
+  n3: BYOK geïmplementeerd; sleutelrotatie gedocumenteerd en getest.
+bronnen:
+- Cbb:11-lid-1
+- ISO27002:5.14
+grondslag_v05: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
+status: concept

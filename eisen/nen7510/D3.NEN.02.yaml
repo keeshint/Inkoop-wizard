@@ -1,0 +1,27 @@
+id: D3.NEN.02
+titel: NEN 7510 — Unieke identificatie van zorgontvangers in het systeem
+domein: D3
+categorie: nen7510
+eis: >-
+  Het zorginformatiesysteem identificeert zorgontvangers op een unieke, ondubbelzinnige wijze conform
+  NEN 7510-2 §5.39.
+pve_tekst: >-
+  Het zorginformatiesysteem identificeert zorgontvangers uniek en ondubbelzinnig. Verwisseling van patiëntidentiteiten
+  is door technische maatregelen voorkomen. Identificatiemechanisme gedocumenteerd in productdocumentatie.
+niveau: verplicht
+moscow: must
+activatie: nen7510
+van_toepassing:
+  type:
+  - cots
+  - maatwerk
+verificatie:
+  n1: Productdocumentatie bevestigt unieke identificatie.
+  n2: Functionele test unieke identificatie uitgevoerd.
+  n3: Onafhankelijke beveiligingstest patiëntidentificatie.
+bronnen:
+- NEN7510-2:5.39
+- Cbw:21-lid-3-sub-i
+- Cbb:15
+grondslag_v05: NEN 7510-2:2024 §5.39 | Cbw art. 21.3.i | Cbb art. 15
+status: concept

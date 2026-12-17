@@ -1,0 +1,31 @@
+id: D2.10
+titel: Sub-processorbeleid (cloud)
+domein: D2
+categorie: d2-leverancier
+eis: >-
+  De leverancier handhaaft een actueel overzicht van sub-verwerkers conform artikel 28 AVG. Wijzigingen
+  worden minimaal 30 dagen vooraf schriftelijk gemeld. Zonder expliciete schriftelijke instemming zet
+  de leverancier geen nieuwe sub-verwerkers in die toegang hebben tot de data van de opdrachtgever.
+pve_tekst: >-
+  Opdrachtnemer handhaaft een actueel overzicht van sub-verwerkers (AVG art. 28). Wijzigingen minimaal
+  30 dagen vooraf schriftelijk melden. Geen nieuwe sub-verwerkers met toegang tot data opdrachtgever zonder
+  expliciete schriftelijke instemming.
+niveau: normatief
+moscow: must
+activatie: always
+van_toepassing:
+  type:
+  - saas
+  - iaas
+  borging_min: n1
+verificatie:
+  n1: Overzicht sub-verwerkers beschikbaar; meldproces contractueel.
+  n2: Meldproces getest; instemming-procedure gedocumenteerd.
+  n3: Sub-verwerkersovereenkomsten beschikbaar voor audit.
+bronnen:
+- AVG:28
+- Cbb:10-lid-2
+- BIO2:5.20.01
+- ISO27002:5.20
+grondslag_v05: AVG art. 28 | Cbb art. 10 lid 2 | BIO2 5.20.01 | ISO 27002:2022 §5.20
+status: concept

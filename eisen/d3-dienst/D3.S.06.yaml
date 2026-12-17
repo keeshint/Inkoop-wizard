@@ -1,0 +1,30 @@
+id: D3.S.06
+titel: MFA verplicht voor beheerders en eindgebruikers (afdwingbaar)
+domein: D3
+categorie: d3-dienst
+eis: >-
+  MFA is verplicht voor alle toegang tot de dienst: beheerders, functioneel beheerders en eindgebruikers.
+  MFA is centraal afdwingbaar. Beheeraccess door de leverancier is eveneens via MFA beveiligd en gelogd
+  voor de opdrachtgever.
+pve_tekst: >-
+  MFA verplicht voor alle toegang tot de dienst (beheerders, functioneel beheerders, eindgebruikers).
+  MFA centraal afdwingbaar. Beheeraccess door leverancier via MFA beveiligd en gelogd.
+niveau: normatief
+moscow: must
+activatie: always
+van_toepassing:
+  type:
+  - saas
+  - iaas
+  - managed
+  borging_min: n2
+verificatie:
+  n1: N.v.t.
+  n2: MFA-verplichting aanwezig; centrale afdwinging gedemonstreerd.
+  n3: >-
+    MFA voor alle accounts verplicht; leverancier-toegang gelogd en beschikbaar voor opdrachtgever.
+bronnen:
+- Cbb:11-lid-1
+- ISO27002:5.14
+grondslag_v05: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
+status: concept

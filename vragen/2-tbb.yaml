@@ -1,0 +1,163 @@
+stap: 2
+titel: TBB-classificatie
+toelichting: Alleen bij ABRO. Het TBB-niveau is het hoogste niveau (laagste nummer) over alle criteria.
+tonen_als:
+  vraag: abro
+  in:
+  - ja
+  - nee-ja
+berekening:
+  soort: tbb_hoogste
+  uitkomst: tbb
+niveaus:
+- waarde: geen
+  label: Geen (onder drempel)
+- waarde: tbb4
+  label: 'TBB4: Dep.V (laagste)'
+- waarde: tbb3
+  label: 'TBB3: Stg. CONFIDENTIEEL'
+- waarde: tbb2
+  label: 'TBB2: Stg. GEHEIM'
+- waarde: tbb1
+  label: 'TBB1: Stg. ZEER GEHEIM (hoogste)'
+vragen:
+- sleutel: tbb_01
+  code: '1'
+  vraag: Politieke schade
+  opties:
+  - waarde: geen
+    label: Geen / niet van toepassing
+  - waarde: tbb4
+    label: 'TBB4: Schade voor een bewindspersoon'
+  - waarde: tbb3
+    label: 'TBB3: Aftreden bewindspersoon'
+  - waarde: tbb2
+    label: 'TBB2: Aftreden kabinet'
+  - waarde: tbb1
+    label: 'TBB1: Parlementaire crisis / aantasting staatsfunctie'
+- sleutel: tbb_02
+  code: '2'
+  vraag: Imagoschade
+  opties:
+  - waarde: geen
+    label: Geen / niet van toepassing
+  - waarde: tbb4
+    label: 'TBB4: Verlies publiek respect'
+  - waarde: tbb3
+    label: 'TBB3: Publieke verontwaardiging'
+  - waarde: tbb2
+    label: 'TBB2: Verlies aan vertrouwen'
+  - waarde: tbb1
+    label: 'TBB1: Structureel verlies vertrouwen in overheid'
+- sleutel: tbb_03
+  code: '3'
+  vraag: Diplomatieke schade
+  opties:
+  - waarde: geen
+    label: Geen / niet van toepassing
+  - waarde: tbb4
+    label: 'TBB4: Herstel mogelijk via ambtelijke opschaling'
+  - waarde: tbb3
+    label: 'TBB3: Politieke opschaling vereist'
+  - waarde: tbb2
+    label: 'TBB2: Externe bemiddeling nodig'
+  - waarde: tbb1
+    label: 'TBB1: Langdurige schade bondgenootschappelijke relaties; risico gewapend conflict'
+- sleutel: tbb_04
+  code: '4'
+  vraag: Schade vitale processen
+  opties:
+  - waarde: geen
+    label: Geen invloed
+  - waarde: tbb4
+    label: 'TBB4: Verlies zekerheid continuïteit'
+  - waarde: tbb3
+    label: 'TBB3: Tijdelijk verlies continuïteit vitaal proces'
+  - waarde: tbb2
+    label: 'TBB2: Langdurig verlies continuïteit'
+  - waarde: tbb1
+    label: 'TBB1: Blijvende uitval vitaal proces'
+- sleutel: tbb_05
+  code: '5'
+  vraag: Letselschade
+  opties:
+  - waarde: geen
+    label: Geen
+  - waarde: tbb4
+    label: 'TBB4: Individuele gewonde'
+  - waarde: tbb3
+    label: 'TBB3: Individueel dodelijk slachtoffer of zeer ernstig gewonde'
+  - waarde: tbb2
+    label: 'TBB2: Meerdere doden of ernstig gewonden'
+  - waarde: tbb1
+    label: 'TBB1: Groepen doden'
+- sleutel: tbb_06
+  code: '6'
+  vraag: Rubriceringsniveau (VIR-BI)
+  opties:
+  - waarde: geen
+    label: Ongerubriceerd — geen marking
+  - waarde: tbb4
+    label: 'TBB4: Departementaal Vertrouwelijk (Dep.V) of merking'
+  - waarde: tbb3
+    label: 'TBB3: Stg. CONFIDENTIEEL'
+  - waarde: tbb2
+    label: 'TBB2: Stg. GEHEIM'
+  - waarde: tbb1
+    label: 'TBB1: Stg. ZEER GEHEIM'
+- sleutel: tbb_07
+  code: '7'
+  vraag: NAVO/EU-rubricering
+  opties:
+  - waarde: geen
+    label: Niet van toepassing
+  - waarde: tbb4
+    label: 'TBB4: NATO/EU RESTRICTED'
+  - waarde: tbb3
+    label: 'TBB3: NATO/EU CONFIDENTIAL'
+  - waarde: tbb2
+    label: 'TBB2: NATO/EU SECRET'
+  - waarde: tbb1
+    label: 'TBB1: COSMIC TOP SECRET / EU TOP SECRET'
+- sleutel: tbb_08
+  code: '8'
+  vraag: Financiële schade — economie/staat
+  opties:
+  - waarde: geen
+    label: < €50 miljoen
+  - waarde: tbb4
+    label: 'TBB4: > €50 miljoen'
+  - waarde: tbb3
+    label: 'TBB3: > €500 miljoen'
+  - waarde: tbb2
+    label: 'TBB2: > €5 miljard'
+  - waarde: tbb1
+    label: 'TBB1: > €50 miljard'
+- sleutel: tbb_09
+  code: '9'
+  vraag: Financiële schade — misbruik bedrijfsinformatie
+  opties:
+  - waarde: geen
+    label: < €1 miljoen
+  - waarde: tbb4
+    label: 'TBB4: > €1 miljoen'
+  - waarde: tbb3
+    label: 'TBB3: > €5 miljoen'
+  - waarde: tbb2
+    label: 'TBB2: > €500 miljoen'
+  - waarde: tbb1
+    label: 'TBB1: > €5 miljard'
+- sleutel: tbb_10
+  code: '10'
+  vraag: Betrouwbaarheidseisen IT-systemen (BIV)
+  opties:
+  - waarde: geen
+    label: Alle aspecten Zeer Laag (ZL)
+  - waarde: tbb4
+    label: 'TBB4: Één of meer aspecten tot en met Hoog'
+  - waarde: tbb3
+    label: 'TBB3: Één aspect Zeer Hoog'
+  - waarde: tbb2
+    label: 'TBB2: Meerdere aspecten Zeer Hoog'
+  - waarde: tbb1
+    label: 'TBB1: Alle aspecten Zeer Hoog'

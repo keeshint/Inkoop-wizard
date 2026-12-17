@@ -1,38 +1,33 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/keeshint/Inkoop-wizard/schema/vragen.schema.json",
-  "title": "Intakevragen",
+  "title": "Vragen van één stap",
   "type": "object",
   "additionalProperties": false,
-  "required": ["vragen"],
+  "required": ["stap", "titel", "vragen"],
+  "$defs": {
+    "optie": { "type": "object", "additionalProperties": false, "required": ["waarde", "label"],
+      "properties": { "waarde": { "type": "string" }, "label": { "type": "string" }, "toelichting": { "type": "string" } } },
+    "voorwaarde": { "type": "object" }
+  },
   "properties": {
-    "vragen": {
-      "type": "array",
-      "minItems": 1,
-      "items": {
-        "type": "object",
-        "additionalProperties": false,
-        "required": ["sleutel", "vraag", "opties"],
-        "properties": {
-          "sleutel": { "enum": ["persoonsgegevens", "risico", "dienst"] },
-          "vraag": { "type": "string" },
-          "toelichting": { "type": "string" },
-          "opties": {
-            "type": "array",
-            "minItems": 2,
-            "items": {
-              "type": "object",
-              "additionalProperties": false,
-              "required": ["waarde", "label"],
-              "properties": {
-                "waarde": { "type": "string" },
-                "label": { "type": "string" },
-                "toelichting": { "type": "string" }
-              }
-            }
-          }
-        }
-      }
-    }
+    "stap": { "type": "integer", "minimum": 1 },
+    "titel": { "type": "string" },
+    "toelichting": { "type": "string" },
+    "tonen_als": { "$ref": "#/$defs/voorwaarde" },
+    "berekening": { "type": "object", "required": ["soort", "uitkomst"],
+      "properties": { "soort": { "enum": ["tbb_hoogste", "plc"] }, "uitkomst": { "type": "string" } } },
+    "niveaus": { "type": "array", "items": { "$ref": "#/$defs/optie" } },
+    "assen": { "type": "array", "items": { "type": "object", "additionalProperties": false, "required": ["titel", "vragen"],
+      "properties": { "titel": { "type": "string" }, "toelichting": { "type": "string" }, "vragen": { "type": "array", "items": { "type": "string" } } } } },
+    "vragen": { "type": "array", "minItems": 1, "items": {
+      "type": "object", "additionalProperties": false, "required": ["sleutel", "code", "vraag", "opties"],
+      "properties": {
+        "sleutel": { "type": "string", "pattern": "^[a-z][a-z0-9_]*$" },
+        "code": { "type": "string" },
+        "vraag": { "type": "string" },
+        "toelichting": { "type": "string" },
+        "tonen_als": { "$ref": "#/$defs/voorwaarde" },
+        "opties": { "type": "array", "minItems": 2, "items": { "$ref": "#/$defs/optie" } }
+      } } }
   }
 }

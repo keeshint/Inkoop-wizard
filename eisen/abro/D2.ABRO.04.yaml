@@ -1,0 +1,21 @@
+id: D2.ABRO.04
+titel: ABRO — VOG voor alle betrokken medewerkers
+domein: D2
+categorie: abro
+eis: >-
+  Alle medewerkers van de leverancier die betrokken zijn bij de opdracht beschikken over een VOG conform
+  het screeningsprofiel van de opdrachtgever.
+pve_tekst: >-
+  Opdrachtnemer zorgt dat alle betrokken medewerkers beschikken over een geldige VOG conform het screeningsprofiel
+  van opdrachtgever. VOGs worden vóór aanvang werkzaamheden overgelegd.
+niveau: verplicht
+moscow: must
+activatie: abro
+verificatie:
+  n1: N.v.t.
+  n2: N.v.t.
+  n3: N.v.t.
+bronnen:
+- ABRO2026:2.1.1
+grondslag_v05: ABRO 2026 §2.1.1
+status: concept

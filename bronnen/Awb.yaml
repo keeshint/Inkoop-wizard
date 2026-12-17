@@ -1,0 +1,10 @@
+# Bronnen uit Algemene wet bestuursrecht. Id = KADER:vindplaats; eisen verwijzen hiernaar.
+kader:
+  code: Awb
+  naam: Algemene wet bestuursrecht
+  soort: wet
+  publicatie: wetten.overheid.nl
+items:
+- id: Awb:3-46
+  vindplaats: art. 3:46
+  toelichting: motiveringsbeginsel

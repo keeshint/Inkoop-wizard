@@ -1,0 +1,25 @@
+# Bronnen uit Cyberbeveiligingswet. Id = KADER:vindplaats; eisen verwijzen hiernaar.
+kader:
+  code: Cbw
+  naam: Cyberbeveiligingswet
+  soort: wet
+  publicatie: Staatsblad
+items:
+- id: Cbw:21-lid-3-sub-a
+  vindplaats: art. 21 lid 3 sub a
+- id: Cbw:21-lid-3-sub-b
+  vindplaats: art. 21 lid 3 sub b
+- id: Cbw:21-lid-3-sub-c
+  vindplaats: art. 21 lid 3 sub c
+- id: Cbw:21-lid-3-sub-e
+  vindplaats: art. 21 lid 3 sub e
+- id: Cbw:21-lid-3-sub-i
+  vindplaats: art. 21 lid 3 sub i
+- id: Cbw:21-lid-3-sub-j
+  vindplaats: art. 21 lid 3 sub j
+- id: Cbw:21-lid-4
+  vindplaats: art. 21 lid 4
+- id: Cbw:21a
+  vindplaats: art. 21a
+- id: Cbw:25
+  vindplaats: art. 25

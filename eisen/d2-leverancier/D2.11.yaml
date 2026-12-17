@@ -1,0 +1,26 @@
+id: D2.11
+titel: Transparantie wijzigingen in dienst of product
+domein: D2
+categorie: d2-leverancier
+eis: >-
+  Significante wijzigingen in de dienst of het product worden minimaal 30 dagen vooraf schriftelijk gemeld.
+  De leverancier onderhoudt een wijzigingsregister dat op verzoek beschikbaar is. De opdrachtgever heeft
+  het recht bezwaar te maken tegen wijzigingen met beveiligingsimpact.
+pve_tekst: >-
+  Opdrachtnemer meldt significante wijzigingen minimaal 30 dagen vooraf schriftelijk. Wijzigingsregister
+  is beschikbaar op verzoek. Opdrachtgever heeft bezwaarrecht bij wijzigingen met beveiligingsimpact.
+niveau: normatief
+moscow: must
+activatie: always
+van_toepassing:
+  borging_min: n2
+verificatie:
+  n1: N.v.t.
+  n2: Wijzigingsproces contractueel; register aantoonbaar.
+  n3: Meldplicht inclusief beveiligingsimpactbeoordeling; bezwaarrecht contractueel.
+bronnen:
+- Cbb:10-lid-2
+- BIO2:5.20.01
+- ISO27002:5.20
+grondslag_v05: Cbb art. 10 lid 2 | BIO2 5.20.01 | ISO 27002:2022 §5.20
+status: concept

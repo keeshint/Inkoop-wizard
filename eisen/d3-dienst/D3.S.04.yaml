@@ -1,0 +1,30 @@
+id: D3.S.04
+titel: Data-locatie aantoonbaar binnen EU/EER
+domein: D3
+categorie: d3-dienst
+eis: >-
+  Data wordt uitsluitend verwerkt en opgeslagen binnen de EU/EER, ook door sub-verwerkers. De leverancier
+  toont dit jaarlijks aan. Wijziging van opslaglocatie vereist voorafgaande schriftelijke instemming van
+  de opdrachtgever.
+pve_tekst: >-
+  Opdrachtnemer verwerkt en slaat alle data uitsluitend op in de EU/EER, ook via sub-verwerkers. Jaarlijkse
+  verklaring van EU-locatie. Wijziging opslaglocatie vereist voorafgaande schriftelijke instemming.
+niveau: verplicht
+moscow: must
+activatie: always
+van_toepassing:
+  type:
+  - saas
+  - iaas
+  - managed
+  borging_min: n2
+verificatie:
+  n1: N.v.t.
+  n2: Locatieverklaring aanwezig; datacenters bij naam opgegeven.
+  n3: Locatie aantoonbaar via certifcering of onafhankelijke audit.
+bronnen:
+- AVG:44-49
+- Cbb:11-lid-1
+- ISO27002:5.14
+grondslag_v05: AVG art. 44 e.v. | Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
+status: concept

@@ -22,10 +22,21 @@ body:
     validations:
       required: true
   - type: dropdown
-    id: kennisdomein
+    id: categorie
     attributes:
-      label: Kennisdomein
-      options: [privacy, cybersecurity, continuiteit, architectuur, veilig-inkopen, ai]
+      label: Categorie
+      options:
+        - D1 eigen organisatie
+        - Wettelijk minimum
+        - D2 leverancierseisen
+        - D3 producteisen
+        - D3 diensteisen
+        - Privacy
+        - Zorg (NEN 7510)
+        - Algoritmen en AI
+        - ABRO 2026
+        - Digitale soevereiniteit (CADA)
+        - Anders of nieuw
     validations:
       required: true
   - type: textarea
@@ -48,13 +59,13 @@ body:
     validations:
       required: true
   - type: checkboxes
-    id: risico
+    id: borgingsniveau
     attributes:
-      label: Bij welk risiconiveau geldt de eis?
+      label: Vanaf welk borgingsniveau geldt de eis?
       options:
-        - label: Laag
-        - label: Midden
-        - label: Hoog
+        - label: N1 basisborging
+        - label: N2 verhoogde borging
+        - label: N3 maximale borging
   - type: textarea
     id: onderbouwing
     attributes:

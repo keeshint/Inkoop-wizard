@@ -1,0 +1,28 @@
+id: D3.SN.04
+titel: Logging patiëntraadplegingen beschikbaar voor organisatie (5 jaar)
+domein: D3
+categorie: nen7510
+eis: >-
+  Alle raadplegingen en mutaties van patiëntgegevens worden gelogd met tijdstempel, gebruikersidentiteit
+  en handeling. Logbestanden zijn minimaal 5 jaar beschikbaar voor de opdrachtgever.
+pve_tekst: >-
+  Opdrachtnemer logt alle raadplegingen en mutaties van patiëntgegevens. Logbestanden minimaal 5 jaar
+  beschikbaar voor opdrachtgever.
+niveau: verplicht
+moscow: must
+activatie: nen7510
+van_toepassing:
+  type:
+  - saas
+  - iaas
+  - managed
+verificatie:
+  n1: Logbeleid beschikbaar; retentie contractueel.
+  n2: Logging aantoonbaar; 5-jaar retentie geverifieerd.
+  n3: SIEM-koppeling; alerting op ongeautoriseerde raadpleging.
+bronnen:
+- Wkkgz:7
+- Begz:3
+- NEN7510-2:8.15
+grondslag_v05: Wkkgz art. 7 | Begz art. 3 | NEN 7510-2 §8.15
+status: concept

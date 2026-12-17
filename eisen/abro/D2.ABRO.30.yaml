@@ -1,0 +1,30 @@
+id: D2.ABRO.30
+titel: 'ABRO — Cloud: risicoanalyse en SOC2 Type II (TBB-4)'
+domein: D2
+categorie: abro
+eis: >-
+  Bij gebruik van een Cloud-dienst voor TBB-4: de cloud service provider (CSP) beschikt over een geldige
+  SOC2 Type II verklaring op basis van alle trusted service criteria. CSP heeft maatregelen geïmplementeerd
+  conform CSA Cloud Control Matrix (CCM).
+pve_tekst: >-
+  Opdrachtnemer (CSP) beschikt over een geldige SOC2 Type II verklaring (alle trust services criteria).
+  CSA CCM-maatregelen geïmplementeerd en aantoonbaar. Wijzigingen in assuranceverklaringen direct gemeld
+  aan opdrachtgever. Risicoanalyse cloud beschikbaar.
+niveau: verplicht
+moscow: must
+activatie: abro
+van_toepassing:
+  type:
+  - saas
+  - iaas
+  - managed
+verificatie:
+  n1: SOC2 Type II verklaring ontvangen.
+  n2: SOC2 scope beoordeeld; CCM-dekking gecontroleerd.
+  n3: Onafhankelijke cloudbeveiligingsaudit.
+bronnen:
+- ABRO2026:5.2.1
+- ABRO2026:5.2.2
+- ABRO2026:5.2.3
+grondslag_v05: ABRO 2026 §5.2.1 | §5.2.2 | §5.2.3
+status: concept

@@ -1,0 +1,28 @@
+id: D3.SN.01
+titel: FHIR/HL7 zorggegevensuitwisseling (MedMij/Nictiz)
+domein: D3
+categorie: nen7510
+eis: >-
+  De dienst ondersteunt zorggegevensuitwisseling via FHIR R4 of IHE-profielen, conform MedMij-profielen
+  en Nictiz-standaarden.
+pve_tekst: >-
+  Opdrachtnemer ondersteunt FHIR R4 of IHE-profielen conform MedMij en Nictiz-standaarden. Interoperabiliteit
+  met ZIBs aantoonbaar getest.
+niveau: normatief
+moscow: should
+activatie: nen7510
+van_toepassing:
+  type:
+  - saas
+  - iaas
+  - managed
+verificatie:
+  n1: Ondersteuning gedocumenteerd.
+  n2: FHIR R4-implementatie getoetst; ZIB-interoperabiliteit aangetoond.
+  n3: Interoperabiliteitstest door onafhankelijke derde.
+bronnen:
+- Begz:3
+- Wkkgz:4
+- NEN7510-2:5.14
+grondslag_v05: Begz art. 3 | Wkkgz art. 4 | NEN 7510-2 §5.14
+status: concept

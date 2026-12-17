@@ -1,0 +1,28 @@
+id: D2.MIN.03
+titel: Meldplicht incidenten en kwetsbaarheden
+domein: D2
+categorie: minimum
+eis: >-
+  De leverancier meldt beveiligingsincidenten en bekende kwetsbaarheden die de gecontracteerde dienst
+  of data van de opdrachtgever raken, binnen de in de SLA vastgestelde termijnen. De meldplicht geldt
+  ook voor incidenten bij sub-leveranciers.
+pve_tekst: >-
+  Opdrachtnemer meldt beveiligingsincidenten die de opdrachtgever raken binnen 24 uur na ontdekking. Melding
+  bevat: aard incident, getroffen systemen, geschatte impact, genomen maatregelen. Meldplicht geldt ook
+  voor sub-leveranciers.
+niveau: verplicht
+moscow: must
+activatie: always
+verificatie:
+  n1: Contractbepaling aanwezig.
+  n2: Meldproces gedocumenteerd; incidentregister aantoonbaar.
+  n3: Meldprocedure getest; ISO 27001 auditrapport bevestigt incidentbeheer.
+bronnen:
+- Cbw:25
+- Cbw:21-lid-3-sub-b
+- Cbb:8
+- BIO2:5.20.05
+- UV2024-2690:Bijlage-5.1.4-sub-d
+grondslag_v05: Cbw art. 25 | Cbw art. 21.3.b | Cbb art. 8 | BIO2 5.20.05 | UV 2024/2690 Bijlage 5.1.4
+  sub d
+status: concept

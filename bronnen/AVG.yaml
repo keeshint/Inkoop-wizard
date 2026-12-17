@@ -1,0 +1,45 @@
+# Bronnen uit Algemene verordening gegevensbescherming. Id = KADER:vindplaats; eisen verwijzen hiernaar.
+kader:
+  code: AVG
+  naam: Algemene verordening gegevensbescherming
+  soort: verordening
+  publicatie: EUR-Lex, Verordening (EU) 2016/679
+items:
+- id: AVG:5
+  vindplaats: art. 5
+- id: AVG:15-17
+  vindplaats: art. 15-17
+- id: AVG:20
+  vindplaats: art. 20
+- id: AVG:22
+  vindplaats: art. 22
+- id: AVG:25
+  vindplaats: art. 25
+- id: AVG:28
+  vindplaats: art. 28
+- id: AVG:28-lid-2
+  vindplaats: art. 28 lid 2
+- id: AVG:28-lid-3-sub-b
+  vindplaats: art. 28 lid 3 sub b
+- id: AVG:28-lid-3-sub-g
+  vindplaats: art. 28 lid 3 sub g
+- id: AVG:28-lid-3-sub-h
+  vindplaats: art. 28 lid 3 sub h
+- id: AVG:28-lid-4
+  vindplaats: art. 28 lid 4
+- id: AVG:32-lid-1
+  vindplaats: art. 32 lid 1
+- id: AVG:32-lid-1-sub-a
+  vindplaats: art. 32 lid 1 sub a
+- id: AVG:32-lid-1-sub-d
+  vindplaats: art. 32 lid 1 sub d
+- id: AVG:32-lid-4
+  vindplaats: art. 32 lid 4
+- id: AVG:33-lid-1
+  vindplaats: art. 33 lid 1
+- id: AVG:33-lid-3
+  vindplaats: art. 33 lid 3
+- id: AVG:35
+  vindplaats: art. 35
+- id: AVG:44-49
+  vindplaats: art. 44-49

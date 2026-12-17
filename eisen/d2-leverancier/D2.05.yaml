@@ -1,0 +1,26 @@
+id: D2.05
+titel: Screening personeel met toegang (VOG/VGB)
+domein: D2
+categorie: d2-leverancier
+eis: >-
+  Medewerkers van de leverancier met directe toegang tot systemen of data van de opdrachtgever beschikken
+  over een geldige Verklaring Omtrent Gedrag (VOG). Voor segmenten met toegang tot gerubriceerde informatie
+  is een Verklaring van Geen Bezwaar (VGB) vereist conform de Wet veiligheidsonderzoeken.
+pve_tekst: >-
+  Medewerkers van opdrachtnemer met toegang tot systemen of data van opdrachtgever beschikken over een
+  geldige VOG. Register van medewerkers met dergelijke toegang is actueel en op verzoek beschikbaar.
+niveau: normatief
+moscow: should
+activatie: always
+van_toepassing:
+  borging_min: n2
+verificatie:
+  n1: N.v.t.
+  n2: VOG-verplichting contractueel; register beschikbaar bij steekproef.
+  n3: Register actueel; vervaldatums gemonitord; VGB waar van toepassing.
+bronnen:
+- Cbb:10-lid-2
+- UV2024-2690:Bijlage-5.1.4-sub-c
+- ISO27002:5.20
+grondslag_v05: Cbb art. 10 lid 2 | UV 2024/2690 Bijlage 5.1.4 sub c | ISO 27002:2022 §5.20
+status: concept

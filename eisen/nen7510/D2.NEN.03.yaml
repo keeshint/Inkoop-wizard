@@ -1,0 +1,23 @@
+id: D2.NEN.03
+titel: IGJ-auditbevoegdheid contractueel verankerd
+domein: D2
+categorie: nen7510
+eis: >-
+  De leverancier faciliteert het toezicht door de IGJ, inclusief onaangekondigde inspectiebezoeken. Medewerking
+  aan toezicht is als leveringsplicht opgenomen in de overeenkomst.
+pve_tekst: >-
+  Opdrachtnemer faciliteert toezicht door IGJ inclusief onaangekondigde inspectiebezoeken. Medewerking
+  is als leveringsplicht opgenomen in de overeenkomst.
+niveau: verplicht
+moscow: must
+activatie: nen7510
+verificatie:
+  n1: Contractbepaling aanwezig.
+  n2: Procedure voor IGJ-inspectie gedocumenteerd.
+  n3: Procedure getest; contactpersoon IGJ benoemd.
+bronnen:
+- Wkkgz:24
+- NEN7510-2:5.35
+- NCS7510:algemeen
+grondslag_v05: Wkkgz art. 24 | NEN 7510-2 §5.35 | NCS 7510
+status: concept

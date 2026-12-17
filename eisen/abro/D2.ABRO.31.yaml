@@ -1,0 +1,28 @@
+id: D2.ABRO.31
+titel: 'ABRO — Cloud: data-encryptie en klantbeheerde sleutels (TBB-4)'
+domein: D2
+categorie: abro
+eis: >-
+  Data at-rest en in-transit is versleuteld conform actuele marktstandaarden. CSP ondersteunt sleutelbeheer
+  volledig door de opdrachtgever (BYOK) of on-premise sleutelbeheer.
+pve_tekst: >-
+  Opdrachtnemer (CSP) versleutelt data at-rest en in-transit conform actuele marktstandaarden. Sleutelbeheer
+  wordt uitgevoerd door opdrachtgever (BYOK) of op basis van HSM-ondersteuning op locatie van opdrachtgever.
+  Encryptiestandaard bij contractsluiting opgegeven.
+niveau: verplicht
+moscow: must
+activatie: abro
+van_toepassing:
+  type:
+  - saas
+  - iaas
+  - managed
+verificatie:
+  n1: Encryptiebeleid aanwezig; BYOK-ondersteuning bevestigd.
+  n2: Encryptieconfiguratie en sleutelbeheer technisch gecontroleerd.
+  n3: Onafhankelijke audit encryptie en sleutelbeheer.
+bronnen:
+- ABRO2026:5.4.1
+- ABRO2026:5.4.2
+grondslag_v05: ABRO 2026 §5.4.1 | §5.4.2
+status: concept

@@ -1,0 +1,24 @@
+id: D2.ABRO.22
+titel: ABRO — Hardening en minimale functionaliteit systemen
+domein: D2
+categorie: abro
+eis: >-
+  Alle onnodige functionaliteit, diensten en netwerkpoorten zijn uitgeschakeld op systemen die TBB verwerken
+  (hardening). Alleen actief onderhouden hardware en software wordt ingezet.
+pve_tekst: >-
+  Opdrachtnemer past hardening toe op alle systemen die TBB verwerken: onnodige functionaliteit, diensten
+  en poorten uitgeschakeld. Uitsluitend actief onderhouden hardware en software ingezet. Hardening-configuratie
+  gedocumenteerd en beschikbaar voor NBIV.
+niveau: verplicht
+moscow: must
+activatie: abro
+verificatie:
+  n1: Hardeningbeleid aanwezig.
+  n2: Hardeningconfiguratie gecontroleerd; STIG of equivalent toegepast.
+  n3: Technische securitytest hardeningconfiguratie.
+bronnen:
+- ABRO2026:4.4.1
+- ABRO2026:4.4.4
+- ABRO2026:4.4.10
+grondslag_v05: ABRO 2026 §4.4.1 | §4.4.4 | §4.4.10
+status: concept

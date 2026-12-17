@@ -1,0 +1,28 @@
+id: D3.P.06
+titel: Encryptie data at rest (AES-256)
+domein: D3
+categorie: d3-product
+eis: >-
+  Alle persistente gegevensopslag is versleuteld met minimaal AES-256. Sleutelbeheer is technisch gescheiden
+  van de versleutelde data. Sleutelrotatie is mogelijk zonder dataverlies.
+pve_tekst: >-
+  Alle data in rust versleuteld met minimaal AES-256. Sleutelbeheer gescheiden van versleutelde data.
+  Sleutelrotatie mogelijk zonder dataverlies. Technische documentatie beschikbaar.
+niveau: normatief
+moscow: must
+activatie: always
+van_toepassing:
+  type:
+  - cots
+  - maatwerk
+  - ot
+  borging_min: n2
+verificatie:
+  n1: N.v.t.
+  n2: Encryptie-documentatie aanwezig; sleutelbeheerbeleid aanwezig.
+  n3: Encryptie-audit via onafhankelijke derde; ISAE/SOC 2 Type II bevestigt encryptie-controls.
+bronnen:
+- Cbb:11-lid-1
+- ISO27002:5.14
+grondslag_v05: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
+status: concept

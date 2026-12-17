@@ -1,0 +1,27 @@
+id: D2.ABRO.32
+titel: 'ABRO — Cloud: exit-strategie en dataportabiliteit (TBB-4)'
+domein: D2
+categorie: abro
+eis: >-
+  De CSP heeft maatregelen en processen ingeregeld voor de exit-strategie van de opdrachtgever, inclusief
+  data-export in open formaat en aantoonbare verwijdering na beëindiging.
+pve_tekst: >-
+  CSP biedt gegarandeerde exit-strategie: data-export in open formaat beschikbaar, aantoonbare vernietiging
+  van data na contracteinde. Exitprocedure gedocumenteerd bij contractsluiting. Transitietermijn in contract
+  vastgelegd.
+niveau: verplicht
+moscow: must
+activatie: abro
+van_toepassing:
+  type:
+  - saas
+  - iaas
+  - managed
+verificatie:
+  n1: Exitprocedure gedocumenteerd.
+  n2: Data-exportmogelijkheid getest; verwijderingscertificaat-procedure gecontroleerd.
+  n3: Exit-simulatie uitgevoerd.
+bronnen:
+- ABRO2026:5.5.3
+grondslag_v05: ABRO 2026 §5.5.3
+status: concept

@@ -1,0 +1,9 @@
+# Bronnen uit Grondwet. Id = KADER:vindplaats; eisen verwijzen hiernaar.
+kader:
+  code: Grondwet
+  naam: Grondwet
+  soort: wet
+  publicatie: wetten.overheid.nl
+items:
+- id: Grondwet:1
+  vindplaats: art. 1

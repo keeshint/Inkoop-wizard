@@ -1,0 +1,21 @@
+# Bronnen uit ISO/IEC 27002:2022. Id = KADER:vindplaats; eisen verwijzen hiernaar.
+kader:
+  code: ISO27002
+  naam: ISO/IEC 27002:2022
+  soort: norm
+  publicatie: ISO/IEC; alleen nummers, de normtekst zelf wordt niet gepubliceerd
+items:
+- id: ISO27002:5.14
+  vindplaats: §5.14
+- id: ISO27002:5.19
+  vindplaats: §5.19
+- id: ISO27002:5.20
+  vindplaats: §5.20
+- id: ISO27002:5.21
+  vindplaats: §5.21
+- id: ISO27002:5.22
+  vindplaats: §5.22
+- id: ISO27002:5.23
+  vindplaats: §5.23
+- id: ISO27002:5.34
+  vindplaats: §5.34

@@ -1,0 +1,30 @@
+id: D3.P.07
+titel: SBOM — softwarecomponenten en afhankelijkheden
+domein: D3
+categorie: d3-product
+eis: >-
+  De leverancier verstrekt een volledige Software Bill of Materials (SBOM) in SPDX of CycloneDX-formaat,
+  inclusief alle componenten, afhankelijkheden en versienummers. De SBOM wordt bij iedere releaseupdate
+  bijgewerkt. Bekende kwetsbaarheden in SBOM-componenten worden proactief gemeld.
+pve_tekst: >-
+  Opdrachtnemer verstrekt een SBOM in SPDX of CycloneDX-formaat bij iedere major release. SBOM bevat:
+  componenten, versies, licenties en directe afhankelijkheden. Beschikbaar binnen 10 werkdagen na verzoek.
+niveau: normatief
+moscow: should
+activatie: always
+van_toepassing:
+  type:
+  - cots
+  - maatwerk
+  - ot
+  borging_min: n2
+verificatie:
+  n1: N.v.t.
+  n2: SBOM beschikbaar en actueel bij major release; formaat gevalideerd.
+  n3: Continue SBOM-generatie; integratie in CI/CD; automatische CVE-koppeling.
+bronnen:
+- CRA:Bijlage-I
+- Cbb:11-lid-1
+- ISO27002:5.14
+grondslag_v05: CRA Bijlage I | Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
+status: concept

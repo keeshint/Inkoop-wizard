@@ -1,0 +1,17 @@
+# Bronnen uit Cyberbeveiligingsbesluit. Id = KADER:vindplaats; eisen verwijzen hiernaar.
+kader:
+  code: Cbb
+  naam: Cyberbeveiligingsbesluit
+  soort: amvb
+  publicatie: Staatsblad; artikelnummers controleren tegen de definitieve tekst
+items:
+- id: Cbb:8
+  vindplaats: art. 8
+- id: Cbb:9
+  vindplaats: art. 9
+- id: Cbb:10-lid-2
+  vindplaats: art. 10 lid 2
+- id: Cbb:11-lid-1
+  vindplaats: art. 11 lid 1
+- id: Cbb:15
+  vindplaats: art. 15

@@ -1,0 +1,23 @@
+id: D2.ABRO.03
+titel: ABRO — Zeggenschap-verklaring eigendom en bedrijfsstructuur
+domein: D2
+categorie: abro
+eis: >-
+  De leverancier stelt een verklaring op over eigendom, zeggenschap en bedrijfsstructuur voor NBIV. Elke
+  voorgenomen wijziging in eigendom of zeggenschap wordt vooraf schriftelijk gemeld bij NBIV.
+pve_tekst: >-
+  Opdrachtnemer verstrekt een zeggenschap-verklaring (eigendom, zeggenschap, bedrijfsstructuur) aan NBIV
+  en opdrachtgever. Voorgenomen wijzigingen in eigendom of zeggenschap vooraf schriftelijk melden bij
+  NBIV.
+niveau: verplicht
+moscow: must
+activatie: abro
+verificatie:
+  n1: N.v.t.
+  n2: N.v.t.
+  n3: N.v.t.
+bronnen:
+- ABRO2026:1.3.1
+- ABRO2026:1.3.2
+grondslag_v05: ABRO 2026 §1.3.1 | §1.3.2
+status: concept

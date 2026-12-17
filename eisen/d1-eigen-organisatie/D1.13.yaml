@@ -1,0 +1,21 @@
+id: D1.13
+titel: CRA-conformiteit beoordelen
+domein: D1
+categorie: d1-eigen-organisatie
+eis: >-
+  Beoordeel bij verwerving van producten met digitale elementen de CRA-conformiteit van de leverancier
+  (CE-markering, SBOM, kwetsbaarhedenbeheer). Let op: CRA is formeel van kracht per 11-12-2027; overgangsbepalingen
+  gelden.
+niveau: verplicht
+moscow: must
+activatie: always
+verificatie:
+  n1: CRA-status leverancier gedocumenteerd; verwachte inwerkingtredingsdatum bewaakt.
+  n2: >-
+    CRA-roadmap leverancier aanwezig; CE-markering of gelijkwaardige verklaring aanwezig dan wel gepland.
+  n3: SBOM beschikbaar en beoordeeld; kwetsbaarhedenbeheer leverancier aantoonbaar operationeel.
+bronnen:
+- CRA:13
+- ISO27002:5.14
+grondslag_v05: CRA art. 13 | ISO 27002:2022 §5.14
+status: concept

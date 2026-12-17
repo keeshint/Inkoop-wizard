@@ -1,0 +1,26 @@
+id: D2.P.04
+titel: 'Privacy — Subverwerkers: voorafgaande toestemming + kennisgeving ≥30 dagen'
+domein: D2
+categorie: privacy
+eis: >-
+  Nieuwe of gewijzigde sub-verwerkers worden uitsluitend ingezet na schriftelijke voorafgaande toestemming
+  van de verwerkingsverantwoordelijke. Kennisgeving minimaal 30 dagen vooraf met: naam, locatie, verwerkingsdoel
+  en certificeringsoverzicht. Sub-verwerkers zijn via overeenkomst gebonden aan dezelfde eisen als de
+  hoofdverwerker.
+pve_tekst: >-
+  Opdrachtnemer informeert minimaal 30 dagen vooraf over nieuwe of gewijzigde sub-verwerkers. Toestemming
+  verwerkingsverantwoordelijke vereist. Sub-verwerkers via overeenkomst gebonden aan dezelfde eisen. Stilzwijgende
+  toestemming is uitgesloten.
+niveau: verplicht
+moscow: must
+activatie: privacy
+verificatie:
+  n1: Overzicht sub-verwerkers aanwezig; meldplicht contractueel.
+  n2: Meldproces getest; instemming-procedure gedocumenteerd.
+  n3: Sub-verwerkersovereenkomsten beschikbaar voor audit.
+bronnen:
+- AVG:28-lid-2
+- AVG:28-lid-4
+- BIO2:5.22.01
+grondslag_v05: AVG art. 28.2 | AVG art. 28.4 | BIO2 5.22.01
+status: concept

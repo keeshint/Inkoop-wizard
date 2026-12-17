@@ -1,0 +1,28 @@
+id: D3.S.02
+titel: Auditlog en toegangslog beschikbaar (12 maanden)
+domein: D3
+categorie: d3-dienst
+eis: >-
+  De dienst stelt audit- en toegangslogs beschikbaar aan de opdrachtgever in een gestandaardiseerd formaat.
+  Logretentie is minimaal 12 maanden. Logs zijn beschikbaar binnen 24 uur na verzoek.
+pve_tekst: >-
+  Opdrachtnemer stelt audit- en toegangslogs beschikbaar in gestandaardiseerd formaat. Logretentie minimaal
+  12 maanden. Logs beschikbaar binnen 24 uur na verzoek.
+niveau: normatief
+moscow: should
+activatie: always
+van_toepassing:
+  type:
+  - saas
+  - iaas
+  - managed
+  borging_min: n1
+verificatie:
+  n1: Logfunctionaliteit aanwezig; formaat gecontroleerd.
+  n2: Retentie aantoonbaar; exportfunctie getest.
+  n3: SIEM-koppeling operationeel; alerting actief.
+bronnen:
+- Cbb:11-lid-1
+- ISO27002:5.14
+grondslag_v05: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
+status: concept

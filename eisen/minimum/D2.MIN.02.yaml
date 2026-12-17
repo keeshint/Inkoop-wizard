@@ -1,0 +1,24 @@
+id: D2.MIN.02
+titel: Contactpersoon informatiebeveiliging
+domein: D2
+categorie: minimum
+eis: >-
+  De leverancier benoemt een aanspreekpunt voor informatiebeveiliging (naam, functie, contactgegevens),
+  bereikbaar voor de opdrachtgever bij beveiligingsvragen en -incidenten. Wijzigingen worden binnen 5
+  werkdagen gemeld.
+pve_tekst: >-
+  Opdrachtnemer benoemt een beveiligingscontactpersoon. Naam, functie en contactgegevens worden binnen
+  10 werkdagen na contractondertekening verstrekt en bij wijziging binnen 5 werkdagen bijgewerkt.
+niveau: verplicht
+moscow: must
+activatie: always
+verificatie:
+  n1: Contactpersoon vastgelegd in contract.
+  n2: Contactpersoon aantoonbaar benoemd; escalatieprocedure gedocumenteerd.
+  n3: CISO of equivalent benoemd; bereikbaarheid buiten kantooruren contractueel geborgd.
+bronnen:
+- Cbb:10-lid-2
+- ISO27002:5.20
+- UV2024-2690:Bijlage-5.1.4
+grondslag_v05: Cbb art. 10 lid 2 | ISO 27002:2022 §5.20 | UV 2024/2690 Bijlage 5.1.4
+status: concept

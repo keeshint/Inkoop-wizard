@@ -1,0 +1,23 @@
+id: D2.ABRO.08
+titel: ABRO — Compartiment gecertificeerd aanwezig
+domein: D2
+categorie: abro
+eis: >-
+  Het TBB wordt geplaatst in of beheerd vanuit een gecertificeerd Compartiment conform ABRO/BEVT-normen.
+  Toegangsregistratie wordt bijgehouden (minimaal 3 maanden).
+pve_tekst: >-
+  Opdrachtnemer beschikt over een gecertificeerd Compartiment conform ABRO/BEVT-normen. Toegangsregistratie
+  aanwezig (minimaal 3 maanden bewaard).
+niveau: verplicht
+moscow: must
+activatie: abro
+verificatie:
+  n1: N.v.t.
+  n2: N.v.t.
+  n3: N.v.t.
+bronnen:
+- ABRO2026:3.1
+- ABRO2026:3.2
+- ABRO2026:3.1.8
+grondslag_v05: ABRO 2026 §3.1 | §3.2 | §3.1.8
+status: concept

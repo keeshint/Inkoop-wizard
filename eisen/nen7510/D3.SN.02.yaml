@@ -1,0 +1,28 @@
+id: D3.SN.02
+titel: Gegevenslocatie zorggegevens binnen NL/EU
+domein: D3
+categorie: nen7510
+eis: >-
+  Alle zorggegevens worden uitsluitend verwerkt en opgeslagen in Nederland of de EU/EER, ook door sub-verwerkers.
+  Geen verwerking buiten EU zonder voorafgaande schriftelijke instemming en passende waarborgen.
+pve_tekst: >-
+  Alle zorggegevens uitsluitend in NL/EU verwerkt, ook via sub-verwerkers. Geen verwerking buiten EU zonder
+  schriftelijke instemming en passende waarborgen.
+niveau: verplicht
+moscow: must
+activatie: nen7510
+van_toepassing:
+  type:
+  - saas
+  - iaas
+  - managed
+verificatie:
+  n1: Locatieverklaring aanwezig; NL/EU gespecificeerd.
+  n2: Aantoonbaar via certificering; sub-verwerkers gedekt.
+  n3: Onafhankelijke audit op locatienaleving.
+bronnen:
+- AVG:44-49
+- Wkkgz:4
+- NEN7510-2:5.14
+grondslag_v05: AVG art. 44 e.v. | Wkkgz art. 4 | NEN 7510-2 §5.14
+status: concept

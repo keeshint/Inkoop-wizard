@@ -1,0 +1,9 @@
+# Bronnen uit Algoritmeregister. Id = KADER:vindplaats; eisen verwijzen hiernaar.
+kader:
+  code: Algoritmeregister
+  naam: Algoritmeregister
+  soort: beleid
+  publicatie: algoritmes.overheid.nl
+items:
+- id: Algoritmeregister:algemeen
+  vindplaats: algemeen

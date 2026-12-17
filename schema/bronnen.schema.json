@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Bronnen van één kader",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["kader", "items"],
+  "properties": {
+    "kader": {
+      "type": "object", "additionalProperties": false, "required": ["code", "naam", "soort"],
+      "properties": {
+        "code": { "type": "string", "pattern": "^[A-Za-z0-9-]+$" },
+        "naam": { "type": "string" },
+        "soort": { "enum": ["wet", "amvb", "regeling", "verordening", "norm", "beleid", "intern", "overig"] },
+        "publicatie": { "type": "string" }
+      }
+    },
+    "items": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["id", "vindplaats"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[A-Za-z0-9-]+:.+$" },
+          "vindplaats": { "type": "string" },
+          "titel": { "type": "string" },
+          "tekst": { "type": "string", "description": "Alleen tekst die openbaar is gepubliceerd (Staatscourant, Staatsblad, EUR-Lex)." },
+          "kenmerk": { "type": "string" },
+          "toelichting": { "type": "string" },
+          "koppelingen": { "type": "array", "items": { "type": "string" }, "description": "Ids van bronnen in andere kaders die hiermee overeenkomen (bijv. BIO2 naar ISO)." }
+        }
+      }
+    }
+  }
+}

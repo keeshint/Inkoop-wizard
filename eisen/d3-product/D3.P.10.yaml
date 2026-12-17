@@ -1,0 +1,29 @@
+id: D3.P.10
+titel: Onafhankelijke pentest (jaarlijks)
+domein: D3
+categorie: d3-product
+eis: >-
+  De leverancier laat het product minimaal jaarlijks testen door een onafhankelijke derde partij (CREST-
+  of TIBER-gekwalificeerd). Het testrapport inclusief bevindingen en herstelstatus is beschikbaar voor
+  de opdrachtgever op verzoek. Kritieke bevindingen worden binnen 30 dagen gesloten.
+pve_tekst: >-
+  Opdrachtnemer laat het product jaarlijks pentesten door een CREST-gekwalificeerde derde. Rapport en
+  herstelstatus beschikbaar binnen 60 dagen na uitvoering. Kritieke bevindingen binnen 30 dagen gesloten.
+niveau: normatief
+moscow: should
+activatie: always
+van_toepassing:
+  type:
+  - cots
+  - maatwerk
+  - ot
+  borging_min: n2
+verificatie:
+  n1: N.v.t.
+  n2: Meest recente pentest-rapport beschikbaar; certificering pentester aantoonbaar.
+  n3: Halfjaarlijkse pentest; criticals en highs opgelost voor volgende pentest.
+bronnen:
+- Cbb:11-lid-1
+- ISO27002:5.14
+grondslag_v05: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
+status: concept

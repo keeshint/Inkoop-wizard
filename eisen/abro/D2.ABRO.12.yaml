@@ -1,0 +1,21 @@
+id: D2.ABRO.12
+titel: ABRO — Public cloud verbod voor TBB-3 en hoger
+domein: D2
+categorie: abro
+eis: >-
+  Voor opdrachten met TBB-3 (Confidentieel) of hoger: public cloud is NIET toegestaan voor de verwerking
+  of opslag van het Te Beschermen Belang.
+pve_tekst: >-
+  Bij TBB-3 of hoger: public cloud niet toegestaan voor verwerking of opslag van TBB. Gebruik van cloud
+  voor TBB-4 uitsluitend na goedkeuring NBIV en opdrachtgever.
+niveau: verplicht
+moscow: must
+activatie: abro_tbb3
+verificatie:
+  n1: N.v.t.
+  n2: N.v.t.
+  n3: N.v.t.
+bronnen:
+- ABRO2026:5.1.1
+grondslag_v05: ABRO 2026 §5.1.1
+status: concept

@@ -1,0 +1,22 @@
+# Categorieën van eisen. De map onder eisen/ heeft dezelfde naam als het id.
+categorieen:
+- id: d1-eigen-organisatie
+  label: 'D1: eigen organisatie (inkoopspecifieke BIO2-verplichtingen)'
+- id: minimum
+  label: Wettelijk minimum
+- id: d2-leverancier
+  label: 'D2: leverancierseisen'
+- id: nen7510
+  label: Zorg (NEN 7510)
+- id: ai
+  label: Algoritmen en AI
+- id: d3-product
+  label: 'D3: producteisen'
+- id: d3-dienst
+  label: 'D3: diensteisen'
+- id: abro
+  label: ABRO 2026
+- id: cada
+  label: Digitale soevereiniteit (CADA)
+- id: privacy
+  label: Privacy (AVG, verwerkersovereenkomst)

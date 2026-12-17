@@ -1,0 +1,21 @@
+id: D2.ABRO.06
+titel: ABRO — Geheimhoudingsverklaring betrokken medewerkers
+domein: D2
+categorie: abro
+eis: >-
+  Alle betrokken medewerkers hebben de ABRO-geheimhoudingsverklaring ondertekend. Geheimhouding geldt
+  ook na uitdiensttreding.
+pve_tekst: >-
+  Opdrachtnemer laat alle betrokken medewerkers de ABRO-geheimhoudingsverklaring ondertekenen vóór aanvang
+  werkzaamheden. Geheimhouding geldt ook na uitdiensttreding.
+niveau: verplicht
+moscow: must
+activatie: abro
+verificatie:
+  n1: N.v.t.
+  n2: N.v.t.
+  n3: N.v.t.
+bronnen:
+- ABRO2026:2.2.1
+grondslag_v05: ABRO 2026 §2.2.1
+status: concept

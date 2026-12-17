@@ -1,0 +1,30 @@
+id: D3.P.01
+titel: Aantoonbaar patchbeleid gedocumenteerde termijnen
+domein: D3
+categorie: d3-product
+eis: >-
+  De leverancier beschikt over een aantoonbaar patchbeleid: kritieke beveiligingsupdates worden binnen
+  7 kalenderdagen, hoge binnen 30 dagen uitgebracht na CVE-publicatie. De leverancier informeert de opdrachtgever
+  actief bij kritieke patches die de geleverde productversie raken.
+pve_tekst: >-
+  Opdrachtnemer beschikt over een aantoonbaar patchbeleid: kritieke updates ≤7 dagen, hoge ≤30 dagen na
+  CVE-publicatie. Opdrachtgever wordt actief geïnformeerd bij kritieke patches.
+niveau: verplicht
+moscow: must
+activatie: always
+van_toepassing:
+  type:
+  - cots
+  - maatwerk
+  - ot
+  borging_min: n1
+verificatie:
+  n1: Patchbeleid beschikbaar; termijnen contractueel.
+  n2: Update-log beschikbaar; CVE-tracering aantoonbaar.
+  n3: Geautomatiseerde CVE-monitoring; SLA-boete bij overschrijding.
+bronnen:
+- CRA:Bijlage-I
+- Cbb:11-lid-1
+- ISO27002:5.14
+grondslag_v05: CRA Bijlage I | Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
+status: concept

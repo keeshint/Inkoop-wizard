@@ -1,0 +1,19 @@
+id: D1.06
+titel: Transparantie kwetsbaarheden en incidenten
+domein: D1
+categorie: d1-eigen-organisatie
+eis: >-
+  Borg contractueel dat de leverancier transparant is over kwetsbaarheden en informatiebeveiligingsincidenten
+  (inclusief datalekken) die de dienstverlening kunnen raken.
+niveau: verplicht
+moscow: must
+activatie: always
+verificatie:
+  n1: Contractuele meldplichtbepaling aanwezig.
+  n2: Meldplicht gedemonstreerd bij minimaal één incident/test; escalatieprocedure geborgd.
+  n3: Meldproces periodiek getest; response SLA aantoonbaar nageleefd.
+bronnen:
+- BIO2:5.20.05
+- ISO27002:5.20
+grondslag_v05: BIO2 5.20.05 OVM | ISO 27002:2022 §5.20
+status: concept

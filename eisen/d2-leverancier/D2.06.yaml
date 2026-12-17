@@ -1,0 +1,27 @@
+id: D2.06
+titel: Data-eigendom en vernietigingsprotocol
+domein: D2
+categorie: d2-leverancier
+eis: >-
+  Het contract legt vast dat alle verwerkte gegevens eigendom van de opdrachtgever blijven. Bij beëindiging
+  verstrekt de leverancier binnen 30 dagen een exporteerbaar bestand in een open formaat. Volledige vernietiging
+  van data inclusief back-ups en replica's vindt aantoonbaar plaats binnen 90 dagen, bevestigd via schriftelijk
+  vernietigingscertificaat.
+pve_tekst: >-
+  Data van opdrachtgever blijft eigendom van opdrachtgever. Bij beëindiging: export open formaat ≤30 dagen,
+  volledige vernietiging inclusief back-ups ≤90 dagen, bevestigd via schriftelijk vernietigingscertificaat.
+niveau: normatief
+moscow: must
+activatie: always
+van_toepassing:
+  borging_min: n2
+verificatie:
+  n1: N.v.t.
+  n2: Data-eigendomsbepaling aanwezig; exportformaat gespecificeerd.
+  n3: Exit-test uitgevoerd; vernietigingsprocedure gecertificeerd.
+bronnen:
+- Cbb:10-lid-2
+- UV2024-2690:Bijlage-5.1.4-sub-h
+- ISO27002:5.20
+grondslag_v05: Cbb art. 10 lid 2 | UV 2024/2690 Bijlage 5.1.4 sub h | ISO 27002:2022 §5.20
+status: concept

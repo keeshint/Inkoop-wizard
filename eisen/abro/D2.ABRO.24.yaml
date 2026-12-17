@@ -1,0 +1,25 @@
+id: D2.ABRO.24
+titel: ABRO — Jaarlijkse penetratietest netwerkkoppelingen
+domein: D2
+categorie: abro
+eis: >-
+  Minimaal jaarlijks worden de beveiligingsmechanismen op netwerkkoppelingen getest op aanvalsmogelijkheden.
+  Voor TBB-3 en hoger minimaal halfjaarlijks. Beveiligingsmechanismen mogen niet afkomstig zijn uit een
+  land met offensief cyberprogramma gericht tegen Nederlandse belangen.
+pve_tekst: >-
+  Opdrachtnemer test beveiligingsmechanismen netwerkkoppelingen minimaal jaarlijks (TBB-3+: halfjaarlijks).
+  Beveiligingsproducten zijn niet afkomstig van leveranciers uit landen met offensieve cyberprogramma's
+  gericht op Nederland. Testrapport beschikbaar voor opdrachtgever.
+niveau: normatief
+moscow: must
+activatie: abro
+verificatie:
+  n1: Testplanning aanwezig.
+  n2: Laaste testrapport ontvangen en beoordeeld.
+  n3: Onafhankelijke penetratietest resultaten gevalideerd.
+bronnen:
+- ABRO2026:4.5.9
+- ABRO2026:4.5.10
+- ABRO2026:4.5.8
+grondslag_v05: ABRO 2026 §4.5.9 | §4.5.10 | §4.5.8
+status: concept

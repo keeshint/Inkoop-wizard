@@ -1,0 +1,26 @@
+id: D2.07
+titel: SOC 2 Type II aanvullend op ISO 27001 (cloud)
+domein: D2
+categorie: d2-leverancier
+eis: >-
+  De leverancier overlegt een actueel SOC 2 Type II-rapport, gescoped op de specifieke gecontracteerde
+  dienst, dat de werking (operational effectiveness) van beveiligingsmaatregelen aantoont over minimaal
+  6 maanden. Het rapport is jaarlijks beschikbaar en binnen 10 werkdagen na verzoek te verstrekken.
+pve_tekst: >-
+  Opdrachtnemer levert jaarlijks, uiterlijk 60 dagen na afsluiting van de auditperiode, een SOC 2 Type
+  II-rapport gescoped op de geleverde dienst. Rapport omvat werking van controls over minimaal 6 maanden.
+  Geen onbeantwoorde uitzonderingen.
+niveau: normatief
+moscow: must
+activatie: always
+van_toepassing:
+  borging_min: n3
+verificatie:
+  n1: N.v.t.
+  n2: N.v.t.
+  n3: Rapport ontvangen; scope en periode gecontroleerd; material exceptions gesloten.
+bronnen:
+- Cbb:10-lid-2
+- ISO27002:5.20
+grondslag_v05: Cbb art. 10 lid 2 | ISO 27002:2022 §5.20
+status: concept

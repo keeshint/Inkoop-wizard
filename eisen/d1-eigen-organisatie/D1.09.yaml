@@ -1,0 +1,20 @@
+id: D1.09
+titel: Beveiligingseisen doorcontracteren in keten
+domein: D1
+categorie: d1-eigen-organisatie
+eis: >-
+  Borg dat de overeengekomen beveiligingseisen onverminderd van toepassing zijn op de gehele keten van
+  toeleveranciers; documenteer uitzonderingen met onderbouwing.
+niveau: verplicht
+moscow: must
+activatie: always
+verificatie:
+  n1: Contractuele ketenbepalingen aanwezig.
+  n2: >-
+    Aantoonbare doorcontractering naar wezenlijke sub-leveranciers; uitzonderingen gemotiveerd.
+  n3: Ketennalevering onafhankelijk getoetst; bevindingen aantoonbaar opgepakt.
+bronnen:
+- BIO2:5.21.03
+- ISO27002:5.21
+grondslag_v05: BIO2 5.21.03 | ISO 27002:2022 §5.21
+status: concept

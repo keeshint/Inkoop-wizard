@@ -1,0 +1,23 @@
+id: D2.ABRO.14
+titel: ABRO — Meldplicht wijziging eigendom, zeggenschap en samenwerking
+domein: D2
+categorie: abro
+eis: >-
+  Elke voorgenomen wijziging in eigendom, zeggenschap of samenwerking met buitenlandse bedrijven wordt
+  vooraf gemeld bij NBIV en de opdrachtgever. Geldt ook voor splitsing, fusie of overnames.
+pve_tekst: >-
+  Opdrachtnemer meldt vooraf elke voorgenomen wijziging in eigendom, zeggenschap of buitenlandse samenwerking
+  bij NBIV en opdrachtgever. Geldt voor fusies, overnames, splitsingen en strategische samenwerking.
+niveau: verplicht
+moscow: must
+activatie: abro
+verificatie:
+  n1: N.v.t.
+  n2: N.v.t.
+  n3: N.v.t.
+bronnen:
+- ABRO2026:1.3.2
+- ABRO2026:1.3.3
+- ABRO2026:1.3.5
+grondslag_v05: ABRO 2026 §1.3.2 | §1.3.3 | §1.3.5
+status: concept

@@ -1,0 +1,26 @@
+id: D3.NEN.03
+titel: NEN 7510 — Validatie van getoonde en gedrukte patiëntgegevens
+domein: D3
+categorie: nen7510
+eis: >-
+  Het zorginformatiesysteem valideert dat getoonde of gedrukte patiëntgegevens correct en actueel zijn
+  voordat ze worden weergegeven of afgedrukt, conform NEN 7510-2 §5.40.
+pve_tekst: >-
+  Het zorginformatiesysteem bevat technische maatregelen om te valideren dat getoonde of gedrukte patiëntgegevens
+  actueel en correct zijn. Weergave verouderde of onjuiste data is door het systeem aantoonbaar voorkomen.
+niveau: verplicht
+moscow: must
+activatie: nen7510
+van_toepassing:
+  type:
+  - cots
+  - maatwerk
+verificatie:
+  n1: Productdocumentatie beschrijft validatiemechanisme.
+  n2: Functionele test weergavevalidatie.
+  n3: Onafhankelijke penetratietest data-integriteit.
+bronnen:
+- NEN7510-2:5.40
+- Cbw:21-lid-3-sub-e
+grondslag_v05: NEN 7510-2:2024 §5.40 | Cbw art. 21.3.e
+status: concept
