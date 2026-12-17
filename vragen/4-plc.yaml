@@ -25,20 +25,20 @@ niveaus:
   toelichting: ISAE 3402/SOC 2 Type II, escrow, RTO 4 uur, MFA verplicht.
 assen:
 - titel: Dienstkritiek
-  toelichting: 'Impact bij uitval of compromittering van de dienst · ICO 1.5-domein: continuïteit en weerbaarheid'
+  toelichting: 'Impact bij uitval of compromittering van de dienst · domein: continuïteit en weerbaarheid'
   vragen:
   - q3a
   - q3b
   - q3c
 - titel: Ketenpositie
-  toelichting: 'Centraliteit van de leverancier in de informatieketen · ICO 1.5-domein: leveranciers-
+  toelichting: 'Centraliteit van de leverancier in de informatieketen · domein: leveranciers-
     en ketenrisico'
   vragen:
   - q3d
   - q3e
   - q3f
 - titel: Digitale autonomie
-  toelichting: 'Mate van regie bij wegvallen of vertrek van de leverancier · ICO 1.5-domein: digitale
+  toelichting: 'Mate van regie bij wegvallen of vertrek van de leverancier · domein: digitale
     autonomie en veranderbaarheid'
   vragen:
   - q3g

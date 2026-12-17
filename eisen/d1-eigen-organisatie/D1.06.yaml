@@ -15,5 +15,5 @@ verificatie:
 bronnen:
 - BIO2:5.20.05
 - ISO27002:5.20
-grondslag_v05: BIO2 5.20.05 OVM | ISO 27002:2022 §5.20
+grondslag_oorspronkelijk: BIO2 5.20.05 OVM | ISO 27002:2022 §5.20
 status: concept

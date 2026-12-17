@@ -103,6 +103,19 @@
             "type": "string",
             "pattern": "^[A-Za-z0-9-]+:.+$",
             "description": "Id van het bovenliggende item, bijv. de paragraaf."
+          },
+          "status": {
+            "enum": [
+              "actief",
+              "geen",
+              "verplaatst",
+              "vervallen"
+            ],
+            "description": "BIO2: status van de overheidsmaatregel volgens de vastgestelde tekst."
+          },
+          "cbw": {
+            "type": "boolean",
+            "description": "BIO2: false als de maatregel in de vastgestelde tekst grijs is gemarkeerd en buiten de reikwijdte van de Cbw valt."
           }
         }
       }

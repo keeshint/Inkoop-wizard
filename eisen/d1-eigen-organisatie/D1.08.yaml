@@ -17,5 +17,5 @@ verificatie:
 bronnen:
 - BIO2:5.21.02
 - ISO27002:5.21
-grondslag_v05: BIO2 5.21.02 | ISO 27002:2022 §5.21
+grondslag_oorspronkelijk: BIO2 5.21.02 | ISO 27002:2022 §5.21
 status: concept
