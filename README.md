@@ -2,7 +2,7 @@
 
 Open set eisen voor veilig inkopen door de overheid, met een wizard die per inkoop de passende eisen selecteert.
 
-> **Status: pilot.** Transparante proefomgeving voor projectleden. De inhoud is overgenomen uit ICO-wizard 1.5 (v05) en nog niet vastgesteld. Op termijn gaat het beheer naar het CIP, in opdracht van BZK.
+> **Status: pilot, opmaat naar ICO 1.5.** Transparante proefomgeving voor projectleden, waarin de inhoud en werkwijze van ICO 1.5 (Inkoopeisen Cybersecurity Overheid) worden uitgewerkt. De inhoud is nog niet vastgesteld. Op termijn gaat het beheer naar het CIP, in opdracht van BZK.
 
 **Wizard:** https://keeshint.github.io/Inkoop-wizard/
 
@@ -32,6 +32,7 @@ Alle inhoud staat in YAML-bestanden. Het build-script maakt er één JSON-bestan
 eisen/<categorie>/<id>.yaml    één bestand per eis (134)
 bronnen/<kader>.yaml           artikelen en maatregelen per kader (BIO2, Cbw, AVG, ABRO, ...)
                                ABRO2026.yaml bevat de volledige ABRO 2026 met de TBB-niveaus per eis
+                               BIO2.yaml bevat alle overheidsmaatregelen uit deel 2 van de vastgestelde BIO2 v1.3
 vragen/<n>-<stap>.yaml         de vragen per stap, met berekeningen voor TBB en borgingsniveau
 regels/activatie.yaml          wanneer een eis geldt
 model/categorieen.yaml         indeling van de eisen
@@ -39,6 +40,7 @@ model/abro-reikwijdte.yaml     welke ABRO-hoofdstukken gelden per aard van de op
 schema/                        JSON-schema per soort bestand
 scripts/build.py               controleert alles en bouwt docs/data/model.json
 scripts/import_abro.py         leest de ABRO 2026 opnieuw in uit de pdf van de Staatscourant
+scripts/import_bio2.py         leest deel 2 van de BIO2 opnieuw in uit de vastgestelde pdf
 docs/index.html                de wizard (GitHub Pages)
 ```
 
@@ -72,7 +74,7 @@ verificatie:
 bronnen:
 - Cbb:10-lid-2
 - ISO27002:5.20
-grondslag_v05: Cbb art. 10 lid 2 | ISO 27002:2022 §5.20
+grondslag_oorspronkelijk: Cbb art. 10 lid 2 | ISO 27002:2022 §5.20
 status: concept
 ```
 

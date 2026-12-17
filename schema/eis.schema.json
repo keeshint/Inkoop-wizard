@@ -144,16 +144,16 @@
         "type": "string"
       }
     },
-    "grondslag_v05": {
-      "type": "string",
-      "description": "Oorspronkelijke grondslagtekst uit ICO-wizard 1.5 v05, voor herleidbaarheid."
-    },
     "status": {
       "enum": [
         "concept",
         "vastgesteld",
         "vervallen"
       ]
+    },
+    "grondslag_oorspronkelijk": {
+      "type": "string",
+      "description": "Oorspronkelijke grondslagtekst zoals de eis in het eerste concept is opgesteld, voor herleidbaarheid."
     }
   },
   "allOf": [

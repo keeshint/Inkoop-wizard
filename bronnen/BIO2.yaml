@@ -1,69 +1,1580 @@
-# Bronnen uit Baseline Informatiebeveiliging Overheid 2. Id = KADER:vindplaats; eisen verwijzen hiernaar.
+# BIO2 v1.3 deel 2, volledig overgenomen uit de vastgestelde pdf, gemaakt met scripts/import_bio2.py.
+# status: actief, geen (geen overheidsmaatregel; ISO 27002 implementatierichtlijn geldt), verplaatst of vervallen.
+# cbw: false = grijs gemarkeerd in de pdf, valt niet onder de reikwijdte van de Cbw (verplichtende zelfregulering).
 kader:
   code: BIO2
   naam: Baseline Informatiebeveiliging Overheid 2
   soort: norm
-  publicatie: Staatscourant 2026 (BIO2 v1.3); maatregelteksten nog toevoegen uit de vastgestelde pdf
+  publicatie: BIO2 v1.3, vastgesteld (versie 9 januari 2026), deel 2 overheidsmaatregelen. Titel en tekst
+    van de beheersmaatregelen staan in NEN-EN-ISO/IEC 27002:2022.
+  volledig: true
 items:
+- id: BIO2:5.1
+  vindplaats: '5.1'
+  titel: Beheersmaatregel 5.1 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 5. Organisatorische beheersmaatregelen
+- id: BIO2:5.01.01
+  vindplaats: 5.01.01
+  ouder: BIO2:5.1
+  status: actief
+  tekst: |-
+    De entiteit heeft een informatiebeveiligingsbeleid opgesteld en vastgesteld door het bestuur van de entiteit. Dit beleid bevat ten minste de volgende punten:
+    • De strategische uitgangspunten en randvoorwaarden die de entiteit hanteert voor informatiebeveiliging en in het bijzonder de inbedding in en afstemming op het algemene beveiligingsbeleid en het informatievoorzieningsbeleid.
+    • De organisatie van de informatiebeveiligingsfunctie, waaronder verantwoordelijkheden, taken en bevoegdheden.
+    • De toewijzing van de verantwoordelijkheden en samenhang van informatiebeveiliging voor ketens van informatiesystemen, de beveiliging van OT, privacybescherming en de verantwoordelijkheden voor de continuïteit van de taakuitvoering van entiteit (BCM) aan lijnmanagers.
+    • De gemeenschappelijke betrouwbaarheidseisen en normen die op de entiteit van toepassing zijn.
+    • De frequentie waarmee het informatiebeveiligingsbeleid wordt geëvalueerd.
+    • De bevordering van het beveiligingsbewustzijn.
+- id: BIO2:5.01.02
+  vindplaats: 5.01.02
+  ouder: BIO2:5.1
+  status: actief
+  tekst: >-
+    Het informatiebeveiligingsbeleid wordt minimaal jaarlijks en in aansluiting bij de bestuurs- en Planning
+    & Control (P&C)-cycli en externe ontwikkelingen beoordeeld en zo nodig bijgesteld.
+- id: BIO2:5.2
+  vindplaats: '5.2'
+  titel: Beheersmaatregel 5.2 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 5. Organisatorische beheersmaatregelen
+- id: BIO2:5.02.01
+  vindplaats: 5.02.01
+  ouder: BIO2:5.2
+  status: actief
+  tekst: |-
+    Het bestuur van de entiteit heeft vastgelegd en vastgesteld:
+    • wat de verantwoordelijkheden en rollen zijn voor informatiebeveiliging, privacybescherming, operationele technologie (OT), bedrijfscontinuïteitsmanagement (BCM) binnen haar entiteit;
+    • de samenhang voor informatiebeveiliging, de beveiliging van OT, de continuïteit van de taakuitvoering en BCM van de entiteit. Bij het definiëren en toewijzen van rollen en verantwoordelijkheden is specifieke aandacht voor het adequaat afhandelen van incidenten. Lijnmanagers en proceseigenaren die verantwoordelijk zijn voor bedrijfsmiddelen zijn ook verantwoordelijk voor de behandeling van risico’s die op die bedrijfsmiddelen van toepassing zijn.
+- id: BIO2:5.02.02
+  vindplaats: 5.02.02
+  ouder: BIO2:5.2
+  status: actief
+  tekst: >-
+    Er is een CISO aangesteld die bevoegd is om onafhankelijk en zelfstandig te adviseren en te rapporteren
+    aan het bestuur en of het controlerend orgaan over informatiebeveiliging.
+- id: BIO2:5.3
+  vindplaats: '5.3'
+  titel: Beheersmaatregel 5.3 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 5. Organisatorische beheersmaatregelen
+- id: BIO2:5.03.01
+  vindplaats: 5.03.01
+  ouder: BIO2:5.3
+  status: geen
+  tekst: >-
+    Geen overheidsmaatregel, zie inleiding deel 2 BIO-overheidsmaatregelen.
+- id: BIO2:5.4
+  vindplaats: '5.4'
+  titel: Beheersmaatregel 5.4 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 5. Organisatorische beheersmaatregelen
+- id: BIO2:5.04.01
+  vindplaats: 5.04.01
+  ouder: BIO2:5.4
+  status: actief
+  tekst: >-
+    Het bestuur en de werknemers volgen regelmatig scholing, om cyberbeveiligingsrisico’s te herkennen
+    en te voorkomen en te weten wat men moet doen als er een informatiebeveiligingsincident is. Daarbij
+    tonen bestuurders aan dat zij voldoende kennis en vaardigheden hebben om de gevolgen van informatiebeveiligingsrisico’s
+    te beoordelen op de diensten en/of producten die de entiteit levert.
+- id: BIO2:5.04.02
+  vindplaats: 5.04.02
+  ouder: BIO2:5.4
+  status: verplaatst
+  tekst: >-
+    Verplaatst naar 5.10.02.
+- id: BIO2:5.04.03
+  vindplaats: 5.04.03
+  ouder: BIO2:5.4
+  status: verplaatst
+  tekst: >-
+    Verplaatst naar 5.10.03.
+- id: BIO2:5.5
+  vindplaats: '5.5'
+  titel: Beheersmaatregel 5.5 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 5. Organisatorische beheersmaatregelen
+- id: BIO2:5.05.01
+  vindplaats: 5.05.01
+  ouder: BIO2:5.5
+  status: actief
+  tekst: >-
+    De entiteit heeft uitgewerkt welke functionarissen met welke (overheids)instanties en toezichthouders
+    formele contacten hebben over informatiebeveiliging. Dit overzicht wordt ten minste jaarlijks geactualiseerd.
+- id: BIO2:5.6
+  vindplaats: '5.6'
+  titel: Beheersmaatregel 5.6 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 5. Organisatorische beheersmaatregelen
+- id: BIO2:5.06.01
+  vindplaats: 5.06.01
+  ouder: BIO2:5.6
+  status: geen
+  tekst: >-
+    Geen overheidsmaatregel, zie inleiding deel 2 BIO-overheidsmaatregelen.
+- id: BIO2:5.7
+  vindplaats: '5.7'
+  titel: Beheersmaatregel 5.7 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 5. Organisatorische beheersmaatregelen
+- id: BIO2:5.07.01
+  vindplaats: 5.07.01
+  ouder: BIO2:5.7
+  status: geen
+  tekst: >-
+    Geen overheidsmaatregel, zie inleiding deel 2 BIO-overheidsmaatregelen.
+- id: BIO2:5.8
+  vindplaats: '5.8'
+  titel: Beheersmaatregel 5.8 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 5. Organisatorische beheersmaatregelen
 - id: BIO2:5.08.01
   vindplaats: 5.08.01
+  ouder: BIO2:5.8
+  status: actief
+  tekst: >-
+    Bij nieuwe informatiesystemen en bij significante wijzigingen op bestaande informatiesystemen wordt
+    een expliciete risicoafweging op basis van een vastgestelde risicomanagementmethodiek uitgevoerd,
+    om risico’s te identificeren en in voldoende mate te beheersen en ook voor het vaststellen van de
+    beveiligingseisen.
+- id: BIO2:5.9
+  vindplaats: '5.9'
+  titel: Beheersmaatregel 5.9 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 5. Organisatorische beheersmaatregelen
+- id: BIO2:5.09.01
+  vindplaats: 5.09.01
+  ouder: BIO2:5.9
+  status: actief
+  tekst: >-
+    Er is een inventaris van bedrijfsmiddelen die van belang zijn voor informatieverwerking, met inbegrip
+    van OT. De inventaris omvat alle eigenschappen die nodig zijn voor het beheer en onderhoud. In de
+    inventaris zijn ook opgenomen: bedrijfsmiddelen op afstand, cloud-omgevingen en bedrijfsmiddelen die
+    regelmatig zijn verbonden met de netwerkinfrastructuur maar niet onder controle van de entiteit staan.
+    De volledigheid en actualiteit van de inventaris wordt periodiek gecontroleerd met tussenpozen die
+    passend zijn voor de frequentie waarmee wijzigingen optreden.
+- id: BIO2:5.10
+  vindplaats: '5.10'
+  titel: Beheersmaatregel 5.10 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 5. Organisatorische beheersmaatregelen
+- id: BIO2:5.10.01
+  vindplaats: 5.10.01
+  ouder: BIO2:5.10
+  status: geen
+  tekst: >-
+    Geen overheidsmaatregel, zie inleiding deel 2 BIO-overheidsmaatregelen.
 - id: BIO2:5.10.02
   vindplaats: 5.10.02
+  ouder: BIO2:5.10
+  status: actief
+  tekst: >-
+    De gedragsregels voor het gebruik van bedrijfsmiddelen zijn voor extern personeel en vrijwilligers
+    in het contract vastgelegd volgens de huisregels of interne gedragsregels.
+- id: BIO2:5.10.03
+  vindplaats: 5.10.03
+  ouder: BIO2:5.10
+  status: actief
+  tekst: >-
+    Alle medewerkers zijn aantoonbaar gewezen op de gedragsregels voor het gebruik van bedrijfsmiddelen.
+- id: BIO2:5.11
+  vindplaats: '5.11'
+  titel: Beheersmaatregel 5.11 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 5. Organisatorische beheersmaatregelen
+- id: BIO2:5.11.01
+  vindplaats: 5.11.01
+  ouder: BIO2:5.11
+  status: geen
+  tekst: >-
+    Geen overheidsmaatregel, zie inleiding deel 2 BIO-overheidsmaatregelen.
+- id: BIO2:5.12
+  vindplaats: '5.12'
+  titel: Beheersmaatregel 5.12 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 5. Organisatorische beheersmaatregelen
 - id: BIO2:5.12.01
   vindplaats: 5.12.01
+  ouder: BIO2:5.12
+  status: actief
+  tekst: >-
+    Informatie in alle informatiesystemen wordt met een expliciete risicoafweging geclassificeerd. Hierbij
+    wordt gebruik gemaakt van een vastgestelde impactclassificatiemethodiek die onderdeel is van de vastgestelde
+    risicomanagementmethodiek.
+- id: BIO2:5.13
+  vindplaats: '5.13'
+  titel: Beheersmaatregel 5.13 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 5. Organisatorische beheersmaatregelen
+- id: BIO2:5.13.01
+  vindplaats: 5.13.01
+  ouder: BIO2:5.13
+  status: geen
+  tekst: >-
+    Geen overheidsmaatregel, zie inleiding deel 2 BIO-overheidsmaatregelen.
+- id: BIO2:5.14
+  vindplaats: '5.14'
+  titel: Beheersmaatregel 5.14 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 5. Organisatorische beheersmaatregelen
+- id: BIO2:5.14.01
+  vindplaats: 5.14.01
+  ouder: BIO2:5.14
+  status: actief
+  tekst: >-
+    Internetfacing-informatiesystemen en e-mail-berichtenverkeer blijven voldoen aan de verplichte beveiligingsstandaarden,
+    zie hiervoor de website van het Forum Standaardisatie en het Cyberbeveiligingsbesluit. Hierop wordt
+    gestuurd met de metingen van internet.nl. Daarbij dienen alle onderdelen te worden ingesteld zodat
+    een optimale beveiliging wordt bereikt zonder afbreuk te doen aan de functionaliteit van de geboden
+    dienst.
+- id: BIO2:5.14.02
+  vindplaats: 5.14.02
+  ouder: BIO2:5.14
+  status: actief
+  tekst: >-
+    De entiteit maakt bij openbaar webverkeer van gevoelige gegevens gebruik van ten minste publiek vertrouwde
+    Organization Validated (OV)-certificaten. De entiteit maakt bij intern webverkeer voor gevoelige gegevens
+    gebruik van ten minste publieke vertrouwde OV-certificaten of private PKIo-certificaten. Hogere eisen
+    aan certificaten vloeien voort uit een risicoanalyse, aansluitvoorwaarden of wetgeving.
+- id: BIO2:5.14.03
+  vindplaats: 5.14.03
+  ouder: BIO2:5.14
+  status: actief
+  tekst: >-
+    Geavanceerde en/of gekwalificeerde elektronische handtekeningen voldoen aan de Advanced Electronic
+    Signatures (AdES Baseline Profiles), zoals opgenomen in de Lijst open standaarden van Forum Standaardisatie.
+- id: BIO2:5.14.04
+  vindplaats: 5.14.04
+  ouder: BIO2:5.14
+  status: actief
+  tekst: >-
+    Van alle internetfacing-informatiesystemen, webapplicaties, IP-adressen en API’s is er een actuele
+    registratie.
+- id: BIO2:5.14.05
+  vindplaats: 5.14.05
+  ouder: BIO2:5.14
+  status: actief
+  tekst: >-
+    Publiek toegankelijke websites worden bekend gemaakt via het Register Internetdomeinen Overheid (RIO).
+    Deze informatie wordt ten minste iedere zes maanden geactualiseerd.
+- id: BIO2:5.15
+  vindplaats: '5.15'
+  titel: Beheersmaatregel 5.15 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 5. Organisatorische beheersmaatregelen
+- id: BIO2:5.15.01
+  vindplaats: 5.15.01
+  ouder: BIO2:5.15
+  status: actief
+  tekst: >-
+    Toegang tot een vertrouwde zone is toegestaan in twee situaties: 1. vanaf geauthentiseerde apparatuur
+    of; 2. vanuit programmatuur die draait binnen een veilige schil.
+- id: BIO2:5.16
+  vindplaats: '5.16'
+  titel: Beheersmaatregel 5.16 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 5. Organisatorische beheersmaatregelen
+- id: BIO2:5.16.01
+  vindplaats: 5.16.01
+  ouder: BIO2:5.16
+  status: actief
+  tekst: >-
+    Er is een sluitende formele registratie- en afmeldprocedure voor het beheren van gebruikersidentificaties.
+- id: BIO2:5.16.02
+  vindplaats: 5.16.02
+  ouder: BIO2:5.16
+  status: actief
+  tekst: >-
+    Het gebruiken van groepsaccounts is niet toegestaan, tenzij de proceseigenaar dit motiveert, vastlegt
+    en afstemt met de CISO.
+- id: BIO2:5.17
+  vindplaats: '5.17'
+  titel: Beheersmaatregel 5.17 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 5. Organisatorische beheersmaatregelen
+- id: BIO2:5.17.01
+  vindplaats: 5.17.01
+  ouder: BIO2:5.17
+  status: actief
+  tekst: |-
+    De entiteit past multi-factorauthenticatie (MFA) ten minste toe voor het primaire aanloggen op de digitale werkomgeving, bij accounts voor via het internet bereikbare voorzieningen en accounts die beheerrechten hebben en in andere situaties waar uit de risicoanalyse blijkt dat dit een passende oplossing is. De entiteit past MFA toe in deze twee vormen: 1. Wachtwoordloze toegang, zoals een pincode in combinatie met een hardware token of persoonlijk uniek certificaat (passkey). 2. Wachtwoordtoegang in combinatie met minimaal een tweede factor. Indien MFA niet mogelijk is voor deze accounts, worden andere mitigerende maatregelen genomen. Bij het nemen van mitigerende maatregelen wordt de CISO betrokken. De proceseigenaar keurt de mitigerende maatregelen goed. Waar mogelijk en veilig wordt MFA met federatieve authenticatievoorzieningen zoals Single Sign On en een Stepping Stone-oplossing worden gecombineerd toegepast. Voor beheer en monitoring van authenticatiegegevens:
+    • wordt authenticatie-informatie uitgegeven met formele vastgestelde procedures, nadat de identiteit van de gebruiker met voldoende zekerheid is vastgesteld;
+    • worden Use Cases voor misbruik van authenticatiegegevens gedefinieerd, worden deze gemonitord en wordt passende actie ondernomen bij het optreden ervan. Deze Use Cases omvatten in ieder geval inlogpogingen van ongebruikelijke plekken en pieken in mislukte inlogpogingen.
+- id: BIO2:5.17.02
+  vindplaats: 5.17.02
+  ouder: BIO2:5.17
+  status: actief
+  tekst: >-
+    De entiteit biedt aan alle medewerkers een wachtwoordmanager of vergelijkbare oplossing aan.
+- id: BIO2:5.17.03
+  vindplaats: 5.17.03
+  ouder: BIO2:5.17
+  status: actief
+  tekst: >-
+    De eisen aan wachtwoorden worden geautomatiseerd afgedwongen.
+- id: BIO2:5.18
+  vindplaats: '5.18'
+  titel: Beheersmaatregel 5.18 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 5. Organisatorische beheersmaatregelen
 - id: BIO2:5.18.01
   vindplaats: 5.18.01
+  ouder: BIO2:5.18
+  status: actief
+  tekst: >-
+    Het maken en aanpassen van accounts met bijzondere rechten wordt gemonitord. Indien deze wijzigingen
+    ongeautoriseerd zijn, is dit een informatiebeveiligingsincident en wordt dat als zodanig vastgelegd
+    en afgehandeld.
+- id: BIO2:5.18.02
+  vindplaats: 5.18.02
+  ouder: BIO2:5.18
+  status: actief
+  tekst: >-
+    Alle uitgegeven toegangsrechten worden minimaal eenmaal per jaar beoordeeld. Een risicoafweging bepaalt
+    of dit sneller moet.
+- id: BIO2:5.19
+  vindplaats: '5.19'
+  titel: Beheersmaatregel 5.19 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 5. Organisatorische beheersmaatregelen
 - id: BIO2:5.19.01
   vindplaats: 5.19.01
-  kenmerk: OVM
+  ouder: BIO2:5.19
+  status: actief
+  tekst: >-
+    Bij offerteaanvragen waar informatie(voorziening) een rol speelt, zijn informatiebeveiligingseisen
+    waaronder de beschikbaarheid, integriteit en vertrouwelijkheid, onderdeel van het hele pakket aan
+    inkoopeisen. De informatiebeveiligingseisen zijn gebaseerd op een expliciete risicoafweging.
+- id: BIO2:5.20
+  vindplaats: '5.20'
+  titel: Beheersmaatregel 5.20 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 5. Organisatorische beheersmaatregelen
 - id: BIO2:5.20.01
   vindplaats: 5.20.01
-  kenmerk: OVM
+  ouder: BIO2:5.20
+  status: actief
+  tekst: >-
+    De beveiligingseisen uit de offerteaanvraag worden expliciet opgenomen in (inkoop)contracten waar
+    de verwerking van informatie een rol speelt.
 - id: BIO2:5.20.02
   vindplaats: 5.20.02
+  ouder: BIO2:5.20
+  status: actief
+  tekst: >-
+    Waar mogelijk worden algemene voorwaarden van leveranciers expliciet uitgesloten en worden eventueel
+    aanvullende voorwaarden opgenomen. Als uitsluiten niet mogelijk is, worden risico’s beoordeeld. Expliciet
+    is gemaakt welke consequenties geaccepteerd worden, welke gemitigeerd zijn en welke voorwaarden niet
+    of nooit geaccepteerd worden bij het aangaan van de overeenkomst.
 - id: BIO2:5.20.03
   vindplaats: 5.20.03
-  kenmerk: OVM
+  ouder: BIO2:5.20
+  status: actief
+  tekst: >-
+    In het inkoopcontract wordt opgenomen dat de leverancier aantoont dat hij aan alle gestelde eisen
+    voldoet in opzet, bestaan en werking, op basis van onderzoeken van onafhankelijke derden. Deze onderzoeken
+    hebben een scope die dekkend is voor de gecontracteerde dienstverlening. Hierbij is expliciet aandacht
+    voor de toeleveringsketen en hoe de leverancier zijn leveranciersmanagement ingeregeld heeft, zie
+    overheidsmaatregel 5.21.01. Dit toont de leverancier jaarlijks opnieuw aan.
 - id: BIO2:5.20.04
   vindplaats: 5.20.04
+  ouder: BIO2:5.20
+  status: actief
+  tekst: >-
+    De entiteit voert zelfstandig onderzoek uit, ook ter validatie van de rapportages die de leverancier
+    aanlevert. Om dit mogelijk te maken, wordt expliciet opgenomen dat er een mogelijkheid is voor een
+    externe audit. Indien uit het voorgaande restrisico’s volgen, beheerst de entiteit deze door het toepassen
+    van zijn vastgestelde risicomanagementmethodiek.
 - id: BIO2:5.20.05
   vindplaats: 5.20.05
-  kenmerk: OVM
+  ouder: BIO2:5.20
+  status: actief
+  tekst: >-
+    Onderdeel van de afspraken is dat de leverancier transparant is over kwetsbaarheden in de dienstverlening
+    en informatiebeveiligingsincidenten waaronder datalekken. Dit stelt de entiteit in staat om passend
+    te reageren onder meer door te rapporteren en mitigerende maatregelen te nemen.
 - id: BIO2:5.20.06
   vindplaats: 5.20.06
-  kenmerk: OVM
+  ouder: BIO2:5.20
+  status: actief
+  tekst: >-
+    Voordat een contract wordt afgesloten, wordt in een risicoafweging bepaald of de afhankelijkheid van
+    een leverancier beheersbaar is. Een vast onderdeel van het contract is een expliciete uitwerking van
+    de exit-strategie.
+- id: BIO2:5.21
+  vindplaats: '5.21'
+  titel: Beheersmaatregel 5.21 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 5. Organisatorische beheersmaatregelen
+- id: BIO2:5.21.01
+  vindplaats: 5.21.01
+  ouder: BIO2:5.21
+  status: vervallen
+  tekst: >-
+    Vervallen.
 - id: BIO2:5.21.02
   vindplaats: 5.21.02
+  ouder: BIO2:5.21
+  status: actief
+  tekst: >-
+    Voorafgaand aan het afsluiten van de overeenkomst geeft de leverancier inzicht in de keten van toeleveranciers
+    en eventuele risico’s daarin. De entiteit beoordeelt of de risico’s acceptabel zijn.
 - id: BIO2:5.21.03
   vindplaats: 5.21.03
+  ouder: BIO2:5.21
+  status: actief
+  tekst: >-
+    De entiteit borgt dat de beveiligingseisen aan de leverancier onverminderd van toepassing zijn op
+    de keten van toeleveranciers, tenzij die eisen niet relevant zijn gezien de aard van de dienstverlening
+    door de toeleverancier. Indien informatiebeveiligingseisen zijn uitgesloten, maakt de leverancier
+    dat inzichtelijk, inclusief een onderbouwing.
 - id: BIO2:5.21.04
   vindplaats: 5.21.04
+  ouder: BIO2:5.21
+  status: actief
+  tekst: >-
+    Gedurende de looptijd geeft de leverancier veranderingen in de keten van toeleveranciers door, inclusief
+    risico’s daarin. Dit omvat minimaal kwetsbaarheden en informatiebeveiligingsincidenten die de dienstverlening
+    aan de entiteit kunnen raken.
+- id: BIO2:5.21.05
+  vindplaats: 5.21.05
+  ouder: BIO2:5.21
+  status: actief
+  tekst: |-
+    De beveiliging van toeleveringsketens is onderdeel van de risicoanalyse voor de entiteit. In de risicoanalyse wordt rekening gehouden met:
+    • specifieke kwetsbaarheden van elke rechtstreekse leverancier en dienstverlener;
+    • de algemene kwaliteit van de producten;
+    • de cyberbeveiligingspraktijken van hun leveranciers en dienstverleners, met inbegrip van hun veilige ontwikkelingsprocedures.
+- id: BIO2:5.22
+  vindplaats: '5.22'
+  titel: Beheersmaatregel 5.22 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 5. Organisatorische beheersmaatregelen
 - id: BIO2:5.22.01
   vindplaats: 5.22.01
-  kenmerk: OVM
+  ouder: BIO2:5.22
+  status: actief
+  tekst: |-
+    Op basis van het door de leverancier aangeleverde bewijsmateriaal, zie overheidsmaatregel 5.20.03, is de proceseigenaar verantwoordelijk voor:
+    • het jaarlijks beoordelen dat de leverancier voldoet aan de gestelde informatiebeveiligingseisen;
+    • het vaststellen van eventuele beveiligingsrisico’s;
+    • het (laten) nemen van mitigerende maatregelen en het accepteren van rest-risico’s.
 - id: BIO2:5.22.02
   vindplaats: 5.22.02
+  ouder: BIO2:5.22
+  status: actief
+  tekst: >-
+    De entiteit heeft een actuele registratie van leveranciers en afgesloten contracten.
+- id: BIO2:5.23
+  vindplaats: '5.23'
+  titel: Beheersmaatregel 5.23 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 5. Organisatorische beheersmaatregelen
 - id: BIO2:5.23.01
   vindplaats: 5.23.01
-  kenmerk: OVM
+  ouder: BIO2:5.23
+  status: actief
+  tekst: >-
+    De entiteit stelt beleid op dat toeziet op het inventariseren, classificeren, selecteren, beoordelen
+    en managen van Cloud Service Providers (CSP) en het beëindigen van dienstverlening door CSP’s en past
+    dat toe. Dit beleid wordt minimaal eens per drie jaar herzien. In de inkoopcontracten wordt opgenomen
+    welke situaties aanleiding kunnen geven tot ontbinding van het contract. Wanneer zich belangrijke
+    wijzigingen bij de leverancier optreden, beoordeel de risico’s daarvan en neem passende maatregelen.
+- id: BIO2:5.24
+  vindplaats: '5.24'
+  titel: Beheersmaatregel 5.24 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 5. Organisatorische beheersmaatregelen
+- id: BIO2:5.24.01
+  vindplaats: 5.24.01
+  ouder: BIO2:5.24
+  status: actief
+  tekst: >-
+    Er is voor alle interne en externe medewerkers een toegankelijk meldloket waar informatiebeveiligingsincidenten
+    kunnen worden gemeld en geregistreerd.
+- id: BIO2:5.24.02
+  vindplaats: 5.24.02
+  ouder: BIO2:5.24
+  status: actief
+  tekst: >-
+    Er is een meldprocedure waarin de taken en verantwoordelijkheden van het meldloket staan beschreven.
+- id: BIO2:5.24.03
+  vindplaats: 5.24.03
+  ouder: BIO2:5.24
+  status: actief
+  tekst: >-
+    De proceseigenaar is verantwoordelijk voor het oplossen van informatiebeveiligingsincidenten.
+- id: BIO2:5.24.04
+  vindplaats: 5.24.04
+  ouder: BIO2:5.24
+  status: actief
+  tekst: >-
+    De proceseigenaar rapporteert maandelijks de opvolging van informatiebeveiligingsincidenten aan de
+    eindverantwoordelijke voor de bedrijfsvoering.
+- id: BIO2:5.24.05
+  vindplaats: 5.24.05
+  ouder: BIO2:5.24
+  status: actief
+  tekst: >-
+    In de procedure voor informatiebeveiligingsincidenten is er een verwijzing gemaakt naar de procedure
+    voor crisisbeheersing.
+- id: BIO2:5.24.06
+  vindplaats: 5.24.06
+  ouder: BIO2:5.24
+  status: verplaatst
+  tekst: >-
+    Verplaatst naar 5.21.05.
 - id: BIO2:5.24.07
   vindplaats: 5.24.07
+  ouder: BIO2:5.24
+  status: actief
+  tekst: |-
+    De incidentprocedure bevat tenminste:
+    • dat binnen de wettelijke termijn informatiebeveiligingsincidenten worden gemeld bij het Cyber Security Incident Response Team (CSIRT);
+    • dat meldingen van het CSIRT worden ontvangen, beoordeeld en opgenomen in de risicobehandeling;
+    • dat betrokkenen binnen de wettelijke termijn op de hoogte gesteld worden van het incident.
+- id: BIO2:5.24.08
+  vindplaats: 5.24.08
+  ouder: BIO2:5.24
+  status: actief
+  tekst: >-
+    Een Coordinated Vulnerability Disclosure (CVD)-procedure is ingericht en gepubliceerd volgens de NCSC-leidraad
+    of NEN-EN-ISO/IEC 29147:2020 Vulnerability disclosure. Informatie afkomstig uit de Coordinated Vulnerability
+    Disclosure (CVD)-meldingen is onderdeel van de incidentrapportage.
+- id: BIO2:5.25
+  vindplaats: '5.25'
+  titel: Beheersmaatregel 5.25 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 5. Organisatorische beheersmaatregelen
+- id: BIO2:5.25.01
+  vindplaats: 5.25.01
+  ouder: BIO2:5.25
+  status: verplaatst
+  tekst: >-
+    Verplaatst naar 5.26.02.
+- id: BIO2:5.25.02
+  vindplaats: 5.25.02
+  ouder: BIO2:5.25
+  status: geen
+  tekst: >-
+    Geen overheidsmaatregel, zie inleiding deel 2 BIO-overheidsmaatregelen.
+- id: BIO2:5.26
+  vindplaats: '5.26'
+  titel: Beheersmaatregel 5.26 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 5. Organisatorische beheersmaatregelen
+- id: BIO2:5.26.01
+  vindplaats: 5.26.01
+  ouder: BIO2:5.26
+  status: verplaatst
+  tekst: >-
+    Verplaatst naar 5.25.02.
+- id: BIO2:5.26.02
+  vindplaats: 5.26.02
+  ouder: BIO2:5.26
+  status: actief
+  tekst: >-
+    Informatiebeveiligingsincidenten worden afgedaan via het incidentbeheerproces. In het incidentbeheerproces
+    is opgenomen dat incidenten indien relevant gemeld worden bij de in wet- en regelgeving aangewezen
+    toezichthouders.
+- id: BIO2:5.27
+  vindplaats: '5.27'
+  titel: Beheersmaatregel 5.27 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 5. Organisatorische beheersmaatregelen
+- id: BIO2:5.27.01
+  vindplaats: 5.27.01
+  ouder: BIO2:5.27
+  status: actief
+  tekst: >-
+    Informatiebeveiligingsincidenten worden geanalyseerd om achterliggende oorzaken vast te stellen, verbeteringen
+    te realiseren, om zo toekomstige incidenten te voorkomen.
+- id: BIO2:5.27.02
+  vindplaats: 5.27.02
+  ouder: BIO2:5.27
+  status: actief
+  tekst: >-
+    De analyses van informatiebeveiligingsincidenten, inclusief de achterliggende oorzaken en de verbeteringen
+    worden breed gedeeld met relevante partners om herhaling en toekomstige incidenten te voorkomen.
+- id: BIO2:5.28
+  vindplaats: '5.28'
+  titel: Beheersmaatregel 5.28 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 5. Organisatorische beheersmaatregelen
+- id: BIO2:5.28.01
+  vindplaats: 5.28.01
+  ouder: BIO2:5.28
+  status: actief
+  tekst: >-
+    De bewaartermijn van een (vermoedelijk) informatiebeveiligingsincident en alle informatie om het incident
+    te analyseren en op te lossen, is minimaal drie jaar. Dit betreft onder meer de informatie benodigd
+    voor de analyse waaronder logging, de oplossing en het advies.
+- id: BIO2:5.29
+  vindplaats: '5.29'
+  titel: Beheersmaatregel 5.29 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 5. Organisatorische beheersmaatregelen
+- id: BIO2:5.29.01
+  vindplaats: 5.29.01
+  ouder: BIO2:5.29
+  status: geen
+  tekst: >-
+    Geen overheidsmaatregel, zie inleiding deel 2 BIO-overheidsmaatregelen.
+- id: BIO2:5.30
+  vindplaats: '5.30'
+  titel: Beheersmaatregel 5.30 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 5. Organisatorische beheersmaatregelen
+- id: BIO2:5.30.01
+  vindplaats: 5.30.01
+  ouder: BIO2:5.30
+  status: actief
+  tekst: >-
+    De proceseigenaar test jaarlijks continuïteitsplannen op werking, volledigheid en actualiteit, om
+    de plannen te verbeteren.
+- id: BIO2:5.30.02
+  vindplaats: 5.30.02
+  ouder: BIO2:5.30
+  status: actief
+  tekst: >-
+    Binnen de inventarisatie van beheersmaatregel 5.12 uit NEN-EN-ISO/IEC 27002:2022, identificeert de
+    proceseigenaar kritieke systemen op basis van de vastgestelde risicomanagementmethodiek en een expliciete
+    risicoafweging. De proceseigenaar actualiseert dit overzicht ten minste eens per drie jaar.
+- id: BIO2:5.31
+  vindplaats: '5.31'
+  titel: Beheersmaatregel 5.31 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 5. Organisatorische beheersmaatregelen
+- id: BIO2:5.31.01
+  vindplaats: 5.31.01
+  ouder: BIO2:5.31
+  status: geen
+  tekst: >-
+    Geen overheidsmaatregel, zie inleiding deel 2 BIO-overheidsmaatregelen.
+- id: BIO2:5.32
+  vindplaats: '5.32'
+  titel: Beheersmaatregel 5.32 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 5. Organisatorische beheersmaatregelen
+- id: BIO2:5.32.01
+  vindplaats: 5.32.01
+  ouder: BIO2:5.32
+  status: geen
+  tekst: >-
+    Geen overheidsmaatregel, zie inleiding deel 2 BIO-overheidsmaatregelen.
+  cbw: false
+- id: BIO2:5.33
+  vindplaats: '5.33'
+  titel: Beheersmaatregel 5.33 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 5. Organisatorische beheersmaatregelen
+- id: BIO2:5.33.01
+  vindplaats: 5.33.01
+  ouder: BIO2:5.33
+  status: actief
+  tekst: >-
+    De proceseigenaar heeft voor alle informatie(systemen) in selectielijsten de bewaartermijn vastgelegd,
+    rekening houdend met de eigen bedrijfsdoelstellingen en wet- en regeling, zoals de archiefwet en privacywetgeving.
+    De proceseigenaar heeft deze termijnen ook praktisch ingeregeld en toetst periodiek de werking hiervan.
+  cbw: false
+- id: BIO2:5.34
+  vindplaats: '5.34'
+  titel: Beheersmaatregel 5.34 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 5. Organisatorische beheersmaatregelen
+- id: BIO2:5.34.01
+  vindplaats: 5.34.01
+  ouder: BIO2:5.34
+  status: geen
+  tekst: >-
+    Geen overheidsmaatregel, zie inleiding deel 2 BIO-overheidsmaatregelen.
+  cbw: false
+- id: BIO2:5.35
+  vindplaats: '5.35'
+  titel: Beheersmaatregel 5.35 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 5. Organisatorische beheersmaatregelen
+- id: BIO2:5.35.01
+  vindplaats: 5.35.01
+  ouder: BIO2:5.35
+  status: vervallen
+  tekst: >-
+    Vervallen.
 - id: BIO2:5.35.02
   vindplaats: 5.35.02
+  ouder: BIO2:5.35
+  status: actief
+  tekst: >-
+    Er is een vastgesteld auditplan waarin jaarlijks keuzes worden gemaakt voor welke systemen welk soort
+    beveiligingsaudits worden uitgevoerd.
+- id: BIO2:5.36
+  vindplaats: '5.36'
+  titel: Beheersmaatregel 5.36 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 5. Organisatorische beheersmaatregelen
+- id: BIO2:5.36.01
+  vindplaats: 5.36.01
+  ouder: BIO2:5.36
+  status: actief
+  tekst: >-
+    In de P&C-cyclus en als onderdeel van de plan-do-check-act (PDCA)-cyclus wordt gerapporteerd over
+    informatiebeveiliging onder coördinatie van de CISO. Dit resulteert in een jaarlijks af te geven In
+    Control Verklaring (ICV), of een vergelijkbaar instrument, over de gehele informatiebeveiliging van
+    de entiteit. De ICV of het vergelijkbare instrument kan ook onderdeel zijn van de formele verantwoording.
+- id: BIO2:5.37
+  vindplaats: '5.37'
+  titel: Beheersmaatregel 5.37 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 5. Organisatorische beheersmaatregelen
+- id: BIO2:5.37.01
+  vindplaats: 5.37.01
+  ouder: BIO2:5.37
+  status: geen
+  tekst: >-
+    Geen overheidsmaatregel, zie inleiding deel 2 BIO-overheidsmaatregelen.
+- id: BIO2:6.1
+  vindplaats: '6.1'
+  titel: Beheersmaatregel 6.1 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 6. Mensgerichte beheersmaatregelen
+- id: BIO2:6.01.01
+  vindplaats: 6.01.01
+  ouder: BIO2:6.1
+  status: actief
+  tekst: >-
+    Elke entiteit heeft een vastgesteld screeningsbeleid. Bij indiensttreding en bij functiewijziging
+    kan op basis van een risicoafweging een Verklaring Omtrent het Gedrag (VOG) gevraagd worden.
+- id: BIO2:6.2
+  vindplaats: '6.2'
+  titel: Beheersmaatregel 6.2 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 6. Mensgerichte beheersmaatregelen
+- id: BIO2:6.02.01
+  vindplaats: 6.02.01
+  ouder: BIO2:6.2
+  status: actief
+  tekst: >-
+    Alle medewerkers (intern en extern) zijn bij hun aanstelling of functiewisseling gewezen op hun verantwoordelijkheden
+    voor informatiebeveiliging. De voor hen geldende regelingen en instructies voor informatiebeveiliging
+    zijn eenvoudig toegankelijk.
+- id: BIO2:6.3
+  vindplaats: '6.3'
+  titel: Beheersmaatregel 6.3 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 6. Mensgerichte beheersmaatregelen
 - id: BIO2:6.03.01
   vindplaats: 6.03.01
+  ouder: BIO2:6.3
+  status: actief
+  tekst: >-
+    Alle medewerkers, lijnmanagers en bestuurders hebben de verantwoordelijkheid bedrijfsinformatie te
+    beschermen. Iedereen kent de regels van en verplichtingen voor informatiebeveiliging en daar waar
+    relevant de speciale eisen voor gerubriceerde omgevingen.
+- id: BIO2:6.03.02
+  vindplaats: 6.03.02
+  ouder: BIO2:6.3
+  status: actief
+  tekst: >-
+    Alle medewerkers en contractanten die gebruikmaken van informatiesystemen en -diensten hebben binnen
+    drie maanden na indiensttreding aantoonbaar een training I-bewustzijn succesvol gevolgd.
+- id: BIO2:6.03.03
+  vindplaats: 6.03.03
+  ouder: BIO2:6.3
+  status: actief
+  tekst: >-
+    Het management benadrukt bij aanstelling en interne overplaatsing en bijvoorbeeld in werkoverleggen
+    of in personeelsgesprekken bij zijn medewerkers en contractanten het belang van opleiding en training
+    voor informatiebeveiliging. Het management stimuleert hen actief deze periodiek te volgen.
+- id: BIO2:6.03.04
+  vindplaats: 6.03.04
+  ouder: BIO2:6.3
+  status: actief
+  tekst: >-
+    In bewustwordingsprogramma’s komen gedragsaspecten van veilig mobiel werken aan de orde.
+- id: BIO2:6.4
+  vindplaats: '6.4'
+  titel: Beheersmaatregel 6.4 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 6. Mensgerichte beheersmaatregelen
+- id: BIO2:6.04.01
+  vindplaats: 6.04.01
+  ouder: BIO2:6.4
+  status: geen
+  tekst: >-
+    Geen overheidsmaatregel, zie inleiding deel 2 BIO-overheidsmaatregelen.
+- id: BIO2:6.5
+  vindplaats: '6.5'
+  titel: Beheersmaatregel 6.5 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 6. Mensgerichte beheersmaatregelen
+- id: BIO2:6.05.01
+  vindplaats: 6.05.01
+  ouder: BIO2:6.5
+  status: geen
+  tekst: >-
+    Geen overheidsmaatregel, zie inleiding deel 2 BIO-overheidsmaatregelen.
+- id: BIO2:6.6
+  vindplaats: '6.6'
+  titel: Beheersmaatregel 6.6 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 6. Mensgerichte beheersmaatregelen
+- id: BIO2:6.06.01
+  vindplaats: 6.06.01
+  ouder: BIO2:6.6
+  status: geen
+  tekst: >-
+    Geen overheidsmaatregel, zie inleiding deel 2 BIO-overheidsmaatregelen.
+- id: BIO2:6.7
+  vindplaats: '6.7'
+  titel: Beheersmaatregel 6.7 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 6. Mensgerichte beheersmaatregelen
+- id: BIO2:6.07.01
+  vindplaats: 6.07.01
+  ouder: BIO2:6.7
+  status: geen
+  tekst: >-
+    Geen overheidsmaatregel, zie inleiding deel 2 BIO-overheidsmaatregelen.
+- id: BIO2:6.8
+  vindplaats: '6.8'
+  titel: Beheersmaatregel 6.8 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 6. Mensgerichte beheersmaatregelen
+- id: BIO2:6.08.01
+  vindplaats: 6.08.01
+  ouder: BIO2:6.8
+  status: actief
+  tekst: >-
+    Alle medewerkers (intern en extern) hebben aantoonbaar kennisgenomen van de meldingsprocedure van
+    informatiebeveiligingsincidenten.
+- id: BIO2:7.1
+  vindplaats: '7.1'
+  titel: Beheersmaatregel 7.1 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 7. Fysieke beheersmaatregelen
+- id: BIO2:7.01.01
+  vindplaats: 7.01.01
+  ouder: BIO2:7.1
+  status: vervallen
+  tekst: >-
+    Vervallen.
+- id: BIO2:7.01.02
+  vindplaats: 7.01.02
+  ouder: BIO2:7.1
+  status: actief
+  tekst: >-
+    Kritieke informatie of informatiesystemen zijn nooit via één beveiligde zone te bereiken.
+- id: BIO2:7.2
+  vindplaats: '7.2'
+  titel: Beheersmaatregel 7.2 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 7. Fysieke beheersmaatregelen
+- id: BIO2:7.02.01
+  vindplaats: 7.02.01
+  ouder: BIO2:7.2
+  status: actief
+  tekst: >-
+    In geval van concrete beveiligingsrisico’s worden waarschuwingen, volgens onderlinge afspraken, verzonden
+    aan de relevante collega’s binnen het beveiligingsdomein van de overheid.
+- id: BIO2:7.3
+  vindplaats: '7.3'
+  titel: Beheersmaatregel 7.3 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 7. Fysieke beheersmaatregelen
+- id: BIO2:7.03.01
+  vindplaats: 7.03.01
+  ouder: BIO2:7.3
+  status: geen
+  tekst: >-
+    Geen overheidsmaatregel, zie inleiding deel 2 BIO-overheidsmaatregelen.
+- id: BIO2:7.4
+  vindplaats: '7.4'
+  titel: Beheersmaatregel 7.4 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 7. Fysieke beheersmaatregelen
+- id: BIO2:7.04.01
+  vindplaats: 7.04.01
+  ouder: BIO2:7.4
+  status: geen
+  tekst: >-
+    Geen overheidsmaatregel, zie inleiding deel 2 BIO-overheidsmaatregelen.
+- id: BIO2:7.5
+  vindplaats: '7.5'
+  titel: Beheersmaatregel 7.5 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 7. Fysieke beheersmaatregelen
+- id: BIO2:7.05.01
+  vindplaats: 7.05.01
+  ouder: BIO2:7.5
+  status: geen
+  tekst: >-
+    Geen overheidsmaatregel, zie inleiding deel 2 BIO-overheidsmaatregelen.
+- id: BIO2:7.6
+  vindplaats: '7.6'
+  titel: Beheersmaatregel 7.6 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 7. Fysieke beheersmaatregelen
+- id: BIO2:7.06.01
+  vindplaats: 7.06.01
+  ouder: BIO2:7.6
+  status: geen
+  tekst: >-
+    Geen overheidsmaatregel, zie inleiding deel 2 BIO-overheidsmaatregelen.
+- id: BIO2:7.7
+  vindplaats: '7.7'
+  titel: Beheersmaatregel 7.7 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 7. Fysieke beheersmaatregelen
+- id: BIO2:7.07.01
+  vindplaats: 7.07.01
+  ouder: BIO2:7.7
+  status: actief
+  tekst: >-
+    Bij het gebruik van een chipcardtoken voor toegang tot systemen wordt bij het verwijderen van het
+    token de toegangsbeveiligingsvergrendeling automatisch geactiveerd.
+- id: BIO2:7.8
+  vindplaats: '7.8'
+  titel: Beheersmaatregel 7.8 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 7. Fysieke beheersmaatregelen
+- id: BIO2:7.08.01
+  vindplaats: 7.08.01
+  ouder: BIO2:7.8
+  status: geen
+  tekst: >-
+    Geen overheidsmaatregel, zie inleiding deel 2 BIO-overheidsmaatregelen.
+- id: BIO2:7.9
+  vindplaats: '7.9'
+  titel: Beheersmaatregel 7.9 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 7. Fysieke beheersmaatregelen
+- id: BIO2:7.09.01
+  vindplaats: 7.09.01
+  ouder: BIO2:7.9
+  status: geen
+  tekst: >-
+    Geen overheidsmaatregel, zie inleiding deel 2 BIO-overheidsmaatregelen.
+- id: BIO2:7.10
+  vindplaats: '7.10'
+  titel: Beheersmaatregel 7.10 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 7. Fysieke beheersmaatregelen
+- id: BIO2:7.10.01
+  vindplaats: 7.10.01
+  ouder: BIO2:7.10
+  status: actief
+  tekst: >-
+    In de verwijderinstructie is opgenomen dat van verwijderbare media, die herbruikbaar zijn en de entiteit
+    verlaten, de bedrijfsgevoelige inhoud onherstelbaar verwijderd is.
+- id: BIO2:7.10.02
+  vindplaats: 7.10.02
+  ouder: BIO2:7.10
+  status: actief
+  tekst: >-
+    Er wordt gecontroleerd of alle data op het medium onherstelbaar verwijderd is. Hiervan wordt verslag
+    gemaakt. Er wordt waar mogelijk gebruik gemaakt van producten waarvoor de Unit Weerbaarheid van het
+    Nationaal Bureau voor Verbindingsbeveiliging (NBV) van de Algemene Inlichtingen- en Veiligheidsdienst
+    (AIVD) een positief inzetadvies afgegeven heeft.
+- id: BIO2:7.10.03
+  vindplaats: 7.10.03
+  ouder: BIO2:7.10
+  status: actief
+  tekst: >-
+    Het gebruik van koeriers of transporteurs voor transport van geclassificeerde informatie voldoet aan
+    vooraf opgestelde betrouwbaarheidseisen.
+- id: BIO2:7.11
+  vindplaats: '7.11'
+  titel: Beheersmaatregel 7.11 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 7. Fysieke beheersmaatregelen
+- id: BIO2:7.11.01
+  vindplaats: 7.11.01
+  ouder: BIO2:7.11
+  status: geen
+  tekst: >-
+    Geen overheidsmaatregel, zie inleiding deel 2 BIO-overheidsmaatregelen.
+- id: BIO2:7.12
+  vindplaats: '7.12'
+  titel: Beheersmaatregel 7.12 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 7. Fysieke beheersmaatregelen
+- id: BIO2:7.12.01
+  vindplaats: 7.12.01
+  ouder: BIO2:7.12
+  status: geen
+  tekst: >-
+    Geen overheidsmaatregel, zie inleiding deel 2BIO-overheidsmaatregelen.
+- id: BIO2:7.13
+  vindplaats: '7.13'
+  titel: Beheersmaatregel 7.13 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 7. Fysieke beheersmaatregelen
+- id: BIO2:7.13.01
+  vindplaats: 7.13.01
+  ouder: BIO2:7.13
+  status: geen
+  tekst: >-
+    Geen overheidsmaatregel, zie inleiding deel 2 BIO-overheidsmaatregelen.
+- id: BIO2:7.14
+  vindplaats: '7.14'
+  titel: Beheersmaatregel 7.14 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 7. Fysieke beheersmaatregelen
+- id: BIO2:7.14.01
+  vindplaats: 7.14.01
+  ouder: BIO2:7.14
+  status: geen
+  tekst: >-
+    Geen overheidsmaatregel, zie inleiding deel 2 BIO-overheidsmaatregelen.
+- id: BIO2:8.1
+  vindplaats: '8.1'
+  titel: Beheersmaatregel 8.1 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 8. Technologische beheersmaatregelen
+- id: BIO2:8.01.01
+  vindplaats: 8.01.01
+  ouder: BIO2:8.1
+  status: actief
+  tekst: >-
+    Mobiele apparatuur is zo ingericht dat bedrijfsinformatie niet standaard op het gebruikersdevice wordt
+    opgeslagen (‘zero footprint’). Als (near) zero footprint (nog) niet realiseerbaar is, biedt een mobiel
+    apparaat de mogelijkheid om de toegang te beschermen met een toegangsbeveiligingsmechanisme met minimaal
+    versleuteling van de gegevens. Op mobiele apparatuur is ‘wissen op afstand’ mogelijk.
+- id: BIO2:8.01.02
+  vindplaats: 8.01.02
+  ouder: BIO2:8.1
+  status: actief
+  tekst: |-
+    Bij de inzet van mobiele apparatuur zijn minimaal de volgende aspecten geïmplementeerd:
+    • Het apparaat maakt deel uit van patchmanagement en hardening.
+    • Er wordt gebruik gemaakt van Mobile Device Management (MDM)- of Mobile Application Management (MAM)-oplossingen.
+    • Gebruikers tekenen een gebruikersovereenkomst voor mobiel werken, waarmee zij verklaren zich bewust te zijn van de gevaren van mobiel werken en verklaren dit veilig te zullen doen. Deze verklaring heeft betrekking op alle mobiele apparatuur die de medewerker zakelijk gebruikt. Periodiek wordt getoetst of deze drie aspecten worden nageleefd.
+- id: BIO2:8.2
+  vindplaats: '8.2'
+  titel: Beheersmaatregel 8.2 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 8. Technologische beheersmaatregelen
 - id: BIO2:8.02.01
   vindplaats: 8.02.01
+  ouder: BIO2:8.2
+  status: actief
+  tekst: >-
+    De toegewezen of gebruikte speciale bevoegdheden worden in opzet, bestaan en werking minimaal ieder
+    kwartaal beoordeeld.
+- id: BIO2:8.3
+  vindplaats: '8.3'
+  titel: Beheersmaatregel 8.3 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 8. Technologische beheersmaatregelen
+- id: BIO2:8.03.01
+  vindplaats: 8.03.01
+  ouder: BIO2:8.3
+  status: actief
+  tekst: >-
+    Er zijn maatregelen genomen die het fysiek en/of logisch isoleren van informatie met specifiek belang
+    waarborgen.
+- id: BIO2:8.03.02
+  vindplaats: 8.03.02
+  ouder: BIO2:8.3
+  status: actief
+  tekst: >-
+    Gebruikers kunnen alleen die informatie met specifiek belang inzien en verwerken die ze nodig hebben
+    voor de uitoefening van hun taak.
+- id: BIO2:8.4
+  vindplaats: '8.4'
+  titel: Beheersmaatregel 8.4 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 8. Technologische beheersmaatregelen
+- id: BIO2:8.04.01
+  vindplaats: 8.04.01
+  ouder: BIO2:8.4
+  status: geen
+  tekst: >-
+    Geen overheidsmaatregel, zie inleiding deel 2 BIO-overheidsmaatregelen.
+- id: BIO2:8.5
+  vindplaats: '8.5'
+  titel: Beheersmaatregel 8.5 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 8. Technologische beheersmaatregelen
+- id: BIO2:8.05.01
+  vindplaats: 8.05.01
+  ouder: BIO2:8.5
+  status: actief
+  tekst: >-
+    Voor het verlenen van toegang tot het netwerk aan externe leveranciers wordt vooraf een risicoafweging
+    gemaakt. De risicoafweging bepaalt onder welke voorwaarden en voor hoelang de leveranciers toegang
+    krijgen. Uit een registratie blijkt hoe de rechten zijn toegekend.
+- id: BIO2:8.6
+  vindplaats: '8.6'
+  titel: Beheersmaatregel 8.6 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 8. Technologische beheersmaatregelen
+- id: BIO2:8.06.01
+  vindplaats: 8.06.01
+  ouder: BIO2:8.6
+  status: geen
+  tekst: >-
+    Geen overheidsmaatregel, zie inleiding deel 2 BIO-overheidsmaatregelen.
+- id: BIO2:8.7
+  vindplaats: '8.7'
+  titel: Beheersmaatregel 8.7 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 8. Technologische beheersmaatregelen
+- id: BIO2:8.07.01
+  vindplaats: 8.07.01
+  ouder: BIO2:8.7
+  status: actief
+  tekst: >-
+    Het downloaden van bestanden is beheerst en beperkt op basis van het risico en need-of-use. De antimalware-software
+    beoordeelt altijd alle downloads.
+- id: BIO2:8.07.02
+  vindplaats: 8.07.02
+  ouder: BIO2:8.7
+  status: actief
+  tekst: >-
+    Gebruikers zijn voorgelicht over de risico’s van surfgedrag en het klikken op onbekende links.
+- id: BIO2:8.07.03
+  vindplaats: 8.07.03
+  ouder: BIO2:8.7
+  status: actief
+  tekst: >-
+    De gebruikte antimalware-software en bijbehorende herstelsoftware zijn actueel en wordt ondersteund
+    door periodieke updates.
+- id: BIO2:8.07.04
+  vindplaats: 8.07.04
+  ouder: BIO2:8.7
+  status: actief
+  tekst: |-
+    De malwarescan wordt uitgevoerd op:
+    • alle omgevingen, bijvoorbeeld op (mail)servers, (desktop)computers en bij de toegangsverlening tot het netwerk van de entiteit;
+    • alle gedownloade content voorafgaand aan executie of opslag;
+    • alle bestanden die via netwerken of via elke vorm van opslagmedium zijn ontvangen, vóór gebruik of opslag in de eigen omgeving.
+- id: BIO2:8.8
+  vindplaats: '8.8'
+  titel: Beheersmaatregel 8.8 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 8. Technologische beheersmaatregelen
 - id: BIO2:8.08.01
   vindplaats: 8.08.01
+  ouder: BIO2:8.8
+  status: actief
+  tekst: >-
+    Als van een kwetsbaarheidswaarschuwing de kans op misbruik en de verwachte schade beide hoog zijn,
+    worden passende mitigerende maatregelen zo snel mogelijk, maar uiterlijk binnen een week getroffen.
 - id: BIO2:8.08.02
   vindplaats: 8.08.02
+  ouder: BIO2:8.8
+  status: actief
+  tekst: >-
+    Op basis van een expliciete risicoafweging wordt bepaald op welke wijze mitigerende maatregelen getroffen
+    worden.
+- id: BIO2:8.08.03
+  vindplaats: 8.08.03
+  ouder: BIO2:8.8
+  status: actief
+  tekst: >-
+    In de tussentijd of als installatie binnen een week niet mogelijk is, worden op basis van een expliciete
+    risicoafweging mitigerende maatregelen getroffen.
 - id: BIO2:8.08.04
   vindplaats: 8.08.04
-  kenmerk: OVM
+  ouder: BIO2:8.8
+  status: actief
+  tekst: >-
+    Informatiesystemen worden waar mogelijk jaarlijks gecontroleerd op technische naleving van beveiligingsnormen
+    en risico’s van de feitelijke veiligheid. Dit kan bijvoorbeeld door (geautomatiseerde) kwetsbaarheidsanalyses,
+    penetratietesten of red-teamingstesten. Internetfacing-informatiesystemen worden waar mogelijk continue
+    getest op zwakheden en kwetsbaarheden.
+- id: BIO2:8.08.05
+  vindplaats: 8.08.05
+  ouder: BIO2:8.8
+  status: actief
+  tekst: >-
+    Internetfacing-informatiesystemen hebben een verplichte waar mogelijk geautomatiseerde penetratietest
+    bij iedere nieuwe release of major update. Als daar bevindingen met een hoog risico uitkomen die niet
+    op een andere manier gemitigeerd kunnen worden, mag het systeem niet in productie. Alle internetfacing-informatiesystemen
+    worden minimaal jaarlijks getest op zwakheden en kwetsbaarheden.
+- id: BIO2:8.08.06
+  vindplaats: 8.08.06
+  ouder: BIO2:8.8
+  status: verplaatst
+  tekst: >-
+    Zie overheidsmaatregel 5.24.08.
+- id: BIO2:8.9
+  vindplaats: '8.9'
+  titel: Beheersmaatregel 8.9 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 8. Technologische beheersmaatregelen
+- id: BIO2:8.09.01
+  vindplaats: 8.09.01
+  ouder: BIO2:8.9
+  status: geen
+  tekst: >-
+    Geen overheidsmaatregel, zie inleiding deel 2 BIO-overheidsmaatregelen.
+- id: BIO2:8.10
+  vindplaats: '8.10'
+  titel: Beheersmaatregel 8.10 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 8. Technologische beheersmaatregelen
+- id: BIO2:8.10.01
+  vindplaats: 8.10.01
+  ouder: BIO2:8.10
+  status: geen
+  tekst: >-
+    Geen overheidsmaatregel, zie inleiding deel 2 BIO-overheidsmaatregelen.
+- id: BIO2:8.11
+  vindplaats: '8.11'
+  titel: Beheersmaatregel 8.11 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 8. Technologische beheersmaatregelen
+- id: BIO2:8.11.01
+  vindplaats: 8.11.01
+  ouder: BIO2:8.11
+  status: geen
+  tekst: >-
+    Geen overheidsmaatregel, zie inleiding deel 2 BIO-overheidsmaatregelen.
+- id: BIO2:8.12
+  vindplaats: '8.12'
+  titel: Beheersmaatregel 8.12 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 8. Technologische beheersmaatregelen
+- id: BIO2:8.12.01
+  vindplaats: 8.12.01
+  ouder: BIO2:8.12
+  status: geen
+  tekst: >-
+    Geen overheidsmaatregel, zie inleiding deel 2 BIO-overheidsmaatregelen.
+- id: BIO2:8.13
+  vindplaats: '8.13'
+  titel: Beheersmaatregel 8.13 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 8. Technologische beheersmaatregelen
+- id: BIO2:8.13.01
+  vindplaats: 8.13.01
+  ouder: BIO2:8.13
+  status: actief
+  tekst: >-
+    Er is een back-upbeleid waarin de eisen voor het bewaren en beschermen zijn gedefinieerd en vastgesteld.
+    Er is speciale aandacht voor het beschermen van de back-up tegen ransomware-aanvallen en genomen maatregelen
+    om de integriteit van de back-up te behouden.
+- id: BIO2:8.13.02
+  vindplaats: 8.13.02
+  ouder: BIO2:8.13
+  status: actief
+  tekst: >-
+    Op basis van een expliciete risicoafweging is bepaald wat het maximaal toegestane dataverlies is en
+    wat de maximale hersteltijd is na een incident.
+- id: BIO2:8.13.03
+  vindplaats: 8.13.03
+  ouder: BIO2:8.13
+  status: actief
+  tekst: >-
+    Het back-upproces voorziet in de opslag van de back-up op een locatie, waarbij een incident op de
+    ene locatie niet kan leiden tot schade op de andere.
+- id: BIO2:8.13.04
+  vindplaats: 8.13.04
+  ouder: BIO2:8.13
+  status: actief
+  tekst: >-
+    De herstelprocedure wordt minimaal jaarlijks getest of na een grote wijziging, om de goede werking
+    te waarborgen als deze in noodgevallen uitgevoerd wordt.
+- id: BIO2:8.14
+  vindplaats: '8.14'
+  titel: Beheersmaatregel 8.14 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 8. Technologische beheersmaatregelen
+- id: BIO2:8.14.01
+  vindplaats: 8.14.01
+  ouder: BIO2:8.14
+  status: geen
+  tekst: >-
+    Geen overheidsmaatregel, zie inleiding deel 2 BIO-overheidsmaatregelen.
+- id: BIO2:8.15
+  vindplaats: '8.15'
+  titel: Beheersmaatregel 8.15 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 8. Technologische beheersmaatregelen
 - id: BIO2:8.15.01
   vindplaats: 8.15.01
+  ouder: BIO2:8.15
+  status: actief
+  tekst: |-
+    Een logregel bevat minimaal:
+    • Actie: de gebeurtenis of handeling die heeft plaatsgevonden.
+    • Object: waarop de gebeurtenis of handeling effect had (bijvoorbeeld welk bestand, proces of systeem).
+    • Resultaat: het resultaat van de gebeurtenis of handeling.
+    • Oorsprong: het apparaat of de netwerklocatie van waaruit de gebeurtenis of handeling in gang is gezet.
+    • Actor: identificatie van de persoon die of het proces dat de gebeurtenis in gang heeft gezet.
+    • Tijdstempel: datum en tijdstip waarop de gebeurtenis of handeling plaatsvond.
+- id: BIO2:8.15.02
+  vindplaats: 8.15.02
+  ouder: BIO2:8.15
+  status: actief
+  tekst: >-
+    Een logregel bevat nooit gegevens die tot het doorbreken van de beveiliging kunnen leiden.
+- id: BIO2:8.15.03
+  vindplaats: 8.15.03
+  ouder: BIO2:8.15
+  status: actief
+  tekst: >-
+    Er is een overzicht van logbestanden die worden gegenereerd.
+- id: BIO2:8.15.04
+  vindplaats: 8.15.04
+  ouder: BIO2:8.15
+  status: actief
+  tekst: >-
+    De bewaartermijn van logbestanden en gegevens in het Security Incident en Event Monitoring (SIEM)
+    worden risicogericht bepaald, rekening houdend met het scenario dat aanvallers langdurig binnen zijn.
+- id: BIO2:8.15.05
+  vindplaats: 8.15.05
+  ouder: BIO2:8.15
+  status: actief
+  tekst: >-
+    Oneigenlijk wijzigen, verwijderen of pogingen daartoe van loggegevens worden zo snel mogelijk gemeld
+    als informatiebeveiligingsincident via de procedure voor informatiebeveiligingsincidenten volgens
+    beheersmaatregel 5.24 uit NEN-EN-ISO/IEC 27002:2022.
+- id: BIO2:8.15.06
+  vindplaats: 8.15.06
+  ouder: BIO2:8.15
+  status: actief
+  tekst: >-
+    Op basis van een expliciete risicoafweging bepaalt de entiteit de periodieke toetsing op het ongewijzigd
+    bestaan van logbestanden gedurende de bewaartermijn. Toetsing wordt uitgevoerd door een ten opzichte
+    van de uitvoering onafhankelijke functionaris.
+- id: BIO2:8.16
+  vindplaats: '8.16'
+  titel: Beheersmaatregel 8.16 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 8. Technologische beheersmaatregelen
+- id: BIO2:8.16.01
+  vindplaats: 8.16.01
+  ouder: BIO2:8.16
+  status: actief
+  tekst: >-
+    Bij ontdekte nieuwe dreigingen (aanvallen) via overheidsmaatregel 8.16.3 worden deze binnen geldende
+    juridische kaders verplicht gedeeld met de daarvoor aangewezen Computer Emergency Response Team (CERT).
+- id: BIO2:8.16.02
+  vindplaats: 8.16.02
+  ouder: BIO2:8.16
+  status: actief
+  tekst: >-
+    Het SIEM- en/of het SOC-monitoringsproces hebben eenduidige regels over wanneer een incident wordt
+    gerapporteerd aan het verantwoordelijke management.
+- id: BIO2:8.16.03
+  vindplaats: 8.16.03
+  ouder: BIO2:8.16
+  status: actief
+  tekst: >-
+    De informatieverwerkende omgeving wordt gemonitord met een detectie- en response-oplossing, waarmee
+    aanvallen kunnen worden gedetecteerd en afwijkingen adequaat en tijdig worden behandeld.
+- id: BIO2:8.16.04
+  vindplaats: 8.16.04
+  ouder: BIO2:8.16
+  status: actief
+  tekst: >-
+    Actieve netwerkcomponenten zijn voorzien van logging en monitoring van die logging om afwijkende gebeurtenissen
+    te kunnen waarnemen en daarop te reageren.
+- id: BIO2:8.17
+  vindplaats: '8.17'
+  titel: Beheersmaatregel 8.17 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 8. Technologische beheersmaatregelen
+- id: BIO2:8.17.01
+  vindplaats: 8.17.01
+  ouder: BIO2:8.17
+  status: geen
+  tekst: >-
+    Geen overheidsmaatregel, zie inleiding deel 2 BIO-overheidsmaatregelen.
+- id: BIO2:8.18
+  vindplaats: '8.18'
+  titel: Beheersmaatregel 8.18 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 8. Technologische beheersmaatregelen
+- id: BIO2:8.18.01
+  vindplaats: 8.18.01
+  ouder: BIO2:8.18
+  status: actief
+  tekst: >-
+    Alleen bevoegd personeel heeft op die momenten dat toegang strikt noodzakelijk is toegang tot systeemhulpmiddelen.
+- id: BIO2:8.18.02
+  vindplaats: 8.18.02
+  ouder: BIO2:8.18
+  status: actief
+  tekst: >-
+    Het gebruik van systeemhulpmiddelen wordt gelogd. De logging is een halfjaar beschikbaar voor onderzoek.
+- id: BIO2:8.19
+  vindplaats: '8.19'
+  titel: Beheersmaatregel 8.19 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 8. Technologische beheersmaatregelen
+- id: BIO2:8.19.01
+  vindplaats: 8.19.01
+  ouder: BIO2:8.19
+  status: actief
+  tekst: >-
+    Het risico van installatie door gebruikers van niet geautoriseerde software wordt beheerst.
+- id: BIO2:8.20
+  vindplaats: '8.20'
+  titel: Beheersmaatregel 8.20 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 8. Technologische beheersmaatregelen
+- id: BIO2:8.20.01
+  vindplaats: 8.20.01
+  ouder: BIO2:8.20
+  status: actief
+  tekst: >-
+    Netwerkcomponenten voldoen minimaal aan het vertrouwelijkheidsniveau van het netwerk waarvan ze onderdeel
+    zijn.
+- id: BIO2:8.20.02
+  vindplaats: 8.20.02
+  ouder: BIO2:8.20
+  status: actief
+  tekst: >-
+    Toegang tot beheerinterfaces van netwerkcomponenten zijn zo veel als mogelijk gescheiden van het gebruikersnetwerk.
+- id: BIO2:8.21
+  vindplaats: '8.21'
+  titel: Beheersmaatregel 8.21 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 8. Technologische beheersmaatregelen
+- id: BIO2:8.21.01
+  vindplaats: 8.21.01
+  ouder: BIO2:8.21
+  status: actief
+  tekst: >-
+    In koppelpunten met externe of onvertrouwde zones en vanwege netwerksegmentatie zijn maatregelen getroffen
+    om mogelijke aanvallen die de beschikbaarheid van de informatievoorziening negatief beïnvloeden te
+    signaleren en te mitigeren.
+- id: BIO2:8.21.02
+  vindplaats: 8.21.02
+  ouder: BIO2:8.21
+  status: actief
+  tekst: >-
+    Het dataverkeer van of naar de vertrouwde omgeving, wordt bewaakt en geanalyseerd op verdacht verkeer
+    met detectievoorzieningen.
+- id: BIO2:8.21.03
+  vindplaats: 8.21.03
+  ouder: BIO2:8.21
+  status: actief
+  tekst: >-
+    Bij ontdekte nieuwe dreigingen vanuit overheidsmaatregel 8.21.02 worden deze doorgeleid, rekening
+    houdend met de geldende juridische kaders gedeeld binnen de overheid.
 - id: BIO2:8.21.04
   vindplaats: 8.21.04
+  ouder: BIO2:8.21
+  status: actief
+  tekst: >-
+    Bij transport van gegevens over draadloze verbindingen zoals wifi en bij bedrade verbindingen buiten
+    het gecontroleerd gebied worden gegevens versleuteld met uitzondering van metagegevens die noodzakelijk
+    zijn om het transport tot stand te laten komen. De inrichting van de versleuteling is risicogericht
+    en houdt rekening met de noodzakelijke beschermingstermijn en het noodzakelijke beschermingsniveau.
+    Hierbij wordt waar mogelijk gebruik gemaakt van encryptiemiddelen waarvoor de Unit Weerbaarheid van
+    het NBV van de AIVD een positief inzetadvies heeft afgegeven. Als de Unit Weerbaarheid geen encryptiemiddelen
+    heeft geadviseerd, wordt in overleg met de CISO een andere geschikte versleutelingsmethodiek gekozen
+    en ingericht.
+- id: BIO2:8.22
+  vindplaats: '8.22'
+  titel: Beheersmaatregel 8.22 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 8. Technologische beheersmaatregelen
+- id: BIO2:8.22.01
+  vindplaats: 8.22.01
+  ouder: BIO2:8.22
+  status: actief
+  tekst: >-
+    Alle gescheiden groepen hebben een gedefinieerd beveiligingsniveau.
+- id: BIO2:8.23
+  vindplaats: '8.23'
+  titel: Beheersmaatregel 8.23 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 8. Technologische beheersmaatregelen
+- id: BIO2:8.23.01
+  vindplaats: 8.23.01
+  ouder: BIO2:8.23
+  status: geen
+  tekst: >-
+    Geen overheidsmaatregel, zie inleiding deel 2 BIO-overheidsmaatregelen.
+- id: BIO2:8.24
+  vindplaats: '8.24'
+  titel: Beheersmaatregel 8.24 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 8. Technologische beheersmaatregelen
 - id: BIO2:8.24.01
   vindplaats: 8.24.01
+  ouder: BIO2:8.24
+  status: actief
+  tekst: |-
+    In het cryptografiebeleid zijn minimaal de volgende onderwerpen uitgewerkt:
+    • Wanneer cryptografie ingezet wordt.
+    • Wie verantwoordelijk is voor de implementatie.
+    • Wie verantwoordelijk is voor het sleutelbeheer.
+    • Hoe geregistreerd wordt waar welke cryptografie toegepast wordt.
+    • Welke normen als basis dienen voor cryptografie en de wijze waarop de passende normen van het Forum Standaardisatie worden toegepast.
+    • De wijze waarop het beschermingsniveau vastgesteld wordt.
+    • Bij communicatie tussen entiteiten wordt het beleid onderling vastgesteld.
+- id: BIO2:8.24.02
+  vindplaats: 8.24.02
+  ouder: BIO2:8.24
+  status: actief
+  tekst: >-
+    Cryptografische beheersmaatregelen zijn opgenomen in de inventaris van de bedrijfsmiddelen. Voor alle
+    cryptografische beheersmaatregelen is vastgesteld waar ze worden ingezet, wie ervoor verantwoordelijk
+    is en hoe ze actueel worden gehouden.
+- id: BIO2:8.24.03
+  vindplaats: 8.24.03
+  ouder: BIO2:8.24
+  status: vervallen
+  tekst: >-
+    Vervallen.
+- id: BIO2:8.24.04
+  vindplaats: 8.24.04
+  ouder: BIO2:8.24
+  status: actief
+  tekst: >-
+    De sterkte van de cryptografie wordt gebaseerd op de actuele adviezen van het NCSC en de Unit Weerbaarheid
+    van het NBV van de AIVD.
+- id: BIO2:8.24.05
+  vindplaats: 8.24.05
+  ouder: BIO2:8.24
+  status: actief
+  tekst: >-
+    Er zijn afspraken over reservecertificaten van een alternatieve leverancier als uit de risicoafweging
+    blijkt dat deze noodzakelijk zijn als onderdeel van gereedheid voor bedrijfscontinuïteit (zie beheersmaatregel
+    5.30 uit NEN-EN-ISO/IEC 27002:2022).
+- id: BIO2:8.25
+  vindplaats: '8.25'
+  titel: Beheersmaatregel 8.25 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 8. Technologische beheersmaatregelen
+- id: BIO2:8.25.01
+  vindplaats: 8.25.01
+  ouder: BIO2:8.25
+  status: geen
+  tekst: >-
+    Geen overheidsmaatregel, zie inleiding deel 2 BIO-overheidsmaatregelen.
+- id: BIO2:8.26
+  vindplaats: '8.26'
+  titel: Beheersmaatregel 8.26 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 8. Technologische beheersmaatregelen
+- id: BIO2:8.26.01
+  vindplaats: 8.26.01
+  ouder: BIO2:8.26
+  status: geen
+  tekst: >-
+    Geen overheidsmaatregel, zie inleiding deel 2 BIO-overheidsmaatregelen.
+- id: BIO2:8.27
+  vindplaats: '8.27'
+  titel: Beheersmaatregel 8.27 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 8. Technologische beheersmaatregelen
+- id: BIO2:8.27.01
+  vindplaats: 8.27.01
+  ouder: BIO2:8.27
+  status: actief
+  tekst: >-
+    Architectuurprincipes zoals ‘security by design’ en ‘security by default’ voor het ontwerpen van de
+    beveiliging van informatiesystemen worden vastgesteld, gedocumenteerd, onderhouden en toegepast voor
+    alle activiteiten over het ontwikkelen van informatiesystemen.
+- id: BIO2:8.28
+  vindplaats: '8.28'
+  titel: Beheersmaatregel 8.28 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 8. Technologische beheersmaatregelen
+- id: BIO2:8.28.01
+  vindplaats: 8.28.01
+  ouder: BIO2:8.28
+  status: geen
+  tekst: >-
+    Geen overheidsmaatregel, zie inleiding deel 2 BIO-overheidsmaatregelen.
+- id: BIO2:8.29
+  vindplaats: '8.29'
+  titel: Beheersmaatregel 8.29 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 8. Technologische beheersmaatregelen
+- id: BIO2:8.29.01
+  vindplaats: 8.29.01
+  ouder: BIO2:8.29
+  status: actief
+  tekst: >-
+    Voor acceptatietesten van systemen worden gestructureerde testmethodieken gebruikt. De testen worden
+    waar mogelijk geautomatiseerd uitgevoerd. Van de resultaten van de testen wordt verslag gemaakt.
+- id: BIO2:8.30
+  vindplaats: '8.30'
+  titel: Beheersmaatregel 8.30 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 8. Technologische beheersmaatregelen
+- id: BIO2:8.30.01
+  vindplaats: 8.30.01
+  ouder: BIO2:8.30
+  status: actief
+  tekst: >-
+    Interne maatregelen voor systeemontwikkeling zijn onverkort van toepassing op uitbestede ontwikkeling,
+    aangevuld met maatregelen die volgen vanuit uitbestedingen.
+- id: BIO2:8.31
+  vindplaats: '8.31'
+  titel: Beheersmaatregel 8.31 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 8. Technologische beheersmaatregelen
+- id: BIO2:8.31.01
+  vindplaats: 8.31.01
+  ouder: BIO2:8.31
+  status: actief
+  tekst: >-
+    In de productieomgeving wordt niet getest. Alleen met voorafgaande goedkeuring door de proceseigenaar
+    kan hiervan worden afgeweken.
+- id: BIO2:8.31.02
+  vindplaats: 8.31.02
+  ouder: BIO2:8.31
+  status: actief
+  tekst: >-
+    Significante wijzigingen in de productieomgeving worden altijd getest voordat zij in productie gebracht
+    worden. Alleen met voorafgaande goedkeuring door de proceseigenaar kan hiervan worden afgeweken.
+- id: BIO2:8.32
+  vindplaats: '8.32'
+  titel: Beheersmaatregel 8.32 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 8. Technologische beheersmaatregelen
+- id: BIO2:8.32.01
+  vindplaats: 8.32.01
+  ouder: BIO2:8.32
+  status: actief
+  tekst: |-
+    In het wijzigingsbeheerproces is minimaal aandacht besteed aan:
+    • het administreren van wijzigingen, met de resultaten van het testplan;
+    • een risicoafweging van mogelijke gevolgen van de wijzigingen, inclusief een beschreven rollback-plan;
+    • de goedkeuringsprocedure voor wijzigingen.
+- id: BIO2:8.32.02
+  vindplaats: 8.32.02
+  ouder: BIO2:8.32
+  status: actief
+  tekst: >-
+    Wijzigingsbeheer vindt plaats op basis van een algemeen geaccepteerd beheerraamwerk.
+- id: BIO2:8.33
+  vindplaats: '8.33'
+  titel: Beheersmaatregel 8.33 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 8. Technologische beheersmaatregelen
+- id: BIO2:8.33.01
+  vindplaats: 8.33.01
+  ouder: BIO2:8.33
+  status: geen
+  tekst: >-
+    Geen overheidsmaatregel, zie inleiding deel 2 BIO-overheidsmaatregelen.
+- id: BIO2:8.34
+  vindplaats: '8.34'
+  titel: Beheersmaatregel 8.34 (NEN-EN-ISO/IEC 27002:2022)
+  hoofdstuk: 8. Technologische beheersmaatregelen
+- id: BIO2:8.34.01
+  vindplaats: 8.34.01
+  ouder: BIO2:8.34
+  status: geen
+  tekst: >-
+    Geen overheidsmaatregel, zie inleiding deel 2 BIO-overheidsmaatregelen.

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Inkoop-wizard (pilot)</title>
+<title>Inkoop-wizard, opmaat naar ICO 1.5 (pilot)</title>
 <style>
   :root { --navy:#162F65; --licht:#EEF2F8; --rand:#D0D7E2; --tekst:#1F2733; --grijs:#5A6475;
           --rood:#B42318; --rood-bg:#FDECEA; --oranje:#B54708; --oranje-bg:#FEF3E2; --geel:#8A6D00; --geel-bg:#FFF8D6; }
@@ -83,17 +83,18 @@
 <header>
   <div>
     <h1>Inkoop-wizard</h1>
-    <p>Pilot: eisen voor veilig inkopen in stap 1 en 2 van de inkoop</p>
+    <p>Opmaat naar ICO 1.5: eisen voor veilig inkopen in stap 1 en 2 van de inkoop</p>
   </div>
   <nav>
     <button id="nav-wizard" class="actief">Wizard</button>
     <button id="nav-bronnen">Bronnen en relaties</button>
     <button id="nav-over">Over deze wizard</button>
+    <button id="nav-nieuw" title="Alle antwoorden en projectgegevens wissen en opnieuw beginnen">Nieuw</button>
   </nav>
 </header>
 
 <main>
-  <div class="let-op"><strong>Pilot en concept.</strong> Inhoud overgenomen uit ICO-wizard 1.5 v05 en nog niet vastgesteld. Verwijzingen naar de BIO2 worden nog getoetst aan de vastgestelde tekst. De wizard vervangt de eigen risicoanalyse niet.</div>
+  <div class="let-op"><strong>Pilot en concept, opmaat naar ICO 1.5.</strong> De inhoud is nog niet vastgesteld. De teksten van de BIO2 en de ABRO 2026 komen uit de vastgestelde publicaties; de koppeling van eisen aan die bronnen wordt nog getoetst. De wizard vervangt de eigen risicoanalyse niet.</div>
   <div id="wizard"></div>
   <div id="bronnen" hidden></div>
 </main>
@@ -129,9 +130,9 @@
   // ---------- toestand ----------
   const vandaag = () => new Date().toISOString().slice(0, 10);
   const leegProject = () => ({ invuller: "", datum: vandaag(), projectnaam: "", soort_inkoop: "", organisatie: "", afdeling: "" });
-  let T = { p: leegProject(), a: {}, handmatig: "", handmatigTbb: "", keuze: {}, stap: 0 };
+  let T = { p: leegProject(), a: {}, handmatig: "", handmatigTbb: "", keuze: {}, stap: 0, voor: "beide" };
   function normaliseer(x) {
-    const n = Object.assign({ p: leegProject(), a: {}, handmatig: "", handmatigTbb: "", keuze: {}, stap: 0 }, x);
+    const n = Object.assign({ p: leegProject(), a: {}, handmatig: "", handmatigTbb: "", keuze: {}, stap: 0, voor: "beide" }, x);
     n.p = Object.assign(leegProject(), n.p || {});
     if (x && x.org && !n.p.organisatie) n.p.organisatie = x.org;          // oude opslag
     if (x && x.onderwerp && !n.p.projectnaam) n.p.projectnaam = x.onderwerp;
@@ -349,12 +350,41 @@
     return rijen;
   }
   function kopHtml() {
-    const kv = PROJECTVELDEN.map(v => `<tr><th>${esc(v.label)}</th><td>${esc(v.k === "datum" && T.p.datum ? new Date(T.p.datum + "T12:00").toLocaleDateString("nl-NL", { day: "numeric", month: "long", year: "numeric" }) : T.p[v.k])}</td></tr>`).join("");
+    const kv = `<tr><th>Eisenset voor</th><td><strong>${esc(VOOR[voor()].label)}</strong></td></tr>` + PROJECTVELDEN.map(v => `<tr><th>${esc(v.label)}</th><td>${esc(v.k === "datum" && T.p.datum ? new Date(T.p.datum + "T12:00").toLocaleDateString("nl-NL", { day: "numeric", month: "long", year: "numeric" }) : T.p[v.k])}</td></tr>`).join("");
     const rijen = keuzeRijen();
     return `<h3>Projectgegevens</h3><table class="kv">${kv}</table>
       <h3>Gemaakte keuzes</h3><table><tr><th style="width:18%">Stap</th><th style="width:6%">Code</th><th>Vraag</th><th style="width:30%">Antwoord</th></tr>
       ${rijen.map(r => `<tr><td>${esc(r[0])}</td><td class="mono">${esc(r[1])}</td><td>${esc(r[2])}</td><td><strong>${esc(r[3])}</strong></td></tr>`).join("")}</table>
       <p class="uitleg" style="margin-top:6px">Wizardversie: data gebouwd op ${esc(D.meta.gebouwd)}.</p>`;
+  }
+
+  // ---------- eisenset per doelgroep ----------
+  const VOOR = {
+    opdrachtgever: { label: "Opdrachtgever", domeinen: ["D1"], uitleg: "Wat de eigen organisatie regelt: de D1-eisen en, bij een BIO2-organisatie, alle actieve overheidsmaatregelen uit de BIO2." },
+    opdrachtnemer: { label: "Opdrachtnemer", domeinen: ["D2", "D3"], uitleg: "Wat in de aanbesteding en het contract komt: eisen aan de leverancier (D2), aan het product of de dienst (D3) en, indien van toepassing, de ABRO 2026." },
+    beide: { label: "Opdrachtgever en opdrachtnemer", domeinen: ["D1", "D2", "D3"], uitleg: "Beide eisensets, na elkaar." }
+  };
+  const voor = () => VOOR[T.voor] ? T.voor : "beide";
+  const metOpdrachtgever = () => voor() !== "opdrachtnemer";
+  const metOpdrachtnemer = () => voor() !== "opdrachtgever";
+  function bio2Set(w) {
+    w = w || waarden();
+    if (w.bio2 !== "ja") return null;
+    return Object.values(D.bronnen).filter(b => b.kader === "BIO2" && b.ouder && b.status === "actief");
+  }
+  function bio2Html(w) {
+    const set = bio2Set(w);
+    if (!set) return `<h3>BIO2: overheidsmaatregelen</h3><p class="leeg">Niet opgenomen: de organisatie valt volgens vraag A niet onder de BIO2.</p>`;
+    const perHfd = {};
+    for (const b of set) { const par = D.bronnen[b.ouder]; (perHfd[par.hoofdstuk] ||= {})[b.ouder] ||= []; perHfd[par.hoofdstuk][b.ouder].push(b); }
+    let h = `<h3>BIO2: alle actieve overheidsmaatregelen (${set.length})</h3>
+      <p class="uitleg">De BIO2 is het kader van de opdrachtgever zelf; deze maatregelen gaan niet als eis naar de leverancier. Ze vormen de verplichte minimale invulling van de beheersmaatregelen uit NEN-EN-ISO/IEC 27002. Maatregelen die in de BIO2 grijs zijn gemarkeerd, vallen niet onder de Cbw maar gelden als verplichtende zelfregulering. Bron: ${esc(D.kaders.BIO2.publicatie)} Een vinkje betekent dat een eis hierboven de maatregel uitwerkt.</p>`;
+    for (const [hfd, pars] of Object.entries(perHfd)) {
+      const n = Object.values(pars).reduce((a, l) => a + l.length, 0);
+      h += `<details><summary><strong>${esc(hfd)}</strong> (${n})</summary>
+        <table>${Object.values(pars).flat().map(b => { const e = D.eisen_per_bron[b.id] || []; return `<tr><td style="width:70px" class="mono">${esc(b.vindplaats)}</td><td style="white-space:pre-line">${esc(b.tekst)}${b.cbw === false ? ' <span class="tag normatief">buiten reikwijdte Cbw</span>' : ""}</td><td style="width:110px" class="mono">${e.length ? "✓ " + e.map(esc).join(", ") : ""}</td></tr>`; }).join("")}</table></details>`;
+    }
+    return h;
   }
 
   function selectie() {
@@ -365,15 +395,18 @@
   function toegepast(e) { const k = keuze(e); return e.niveau === "verplicht" || k.toepassen !== false; }
 
   function resultaatHtml() {
-    const w = waarden(); const sel = selectie();
+    const w = waarden(); const doms = VOOR[voor()].domeinen; const sel = selectie().filter(e => doms.includes(e.domein));
     const aan = sel.filter(toegepast);
     const niv = w.borgingsniveau || "n1";
     let h = `<h2>Eisen voor ${esc(T.p.projectnaam || "deze inkoop")}${T.p.organisatie ? " · " + esc(T.p.organisatie) : ""}</h2>
       <div class="knoppen noprint"><button id="terug">Antwoorden wijzigen</button><span>
         <button id="csv">Download CSV</button> <button id="pdf">Afdrukken of PDF</button>
         <button id="bewaar">Antwoorden opslaan</button> <label class="noprint" style="font-size:.85rem">Antwoorden laden <input type="file" id="laad" accept=".json"></label></span></div>
+      <div class="uitkomst noprint"><strong>Eisenset voor:</strong>
+        <div class="opties" style="margin-top:6px">${Object.entries(VOOR).map(([k, v]) => `<label><input type="radio" name="voor" value="${k}" ${voor() === k ? "checked" : ""}>${esc(v.label)}</label>`).join("")}</div>
+        <p class="uitleg" style="margin:6px 0 0">${esc(VOOR[voor()].uitleg)} De keuze geldt voor het scherm, de PDF en de CSV.</p></div>
       ${kopHtml()}
-      <h3>Eisenset</h3>
+      <h3>Eisenset voor: ${esc(VOOR[voor()].label.toLowerCase())}</h3>
       <div class="samenvatting">
         <div><b>${sel.length}</b>van toepassing (van ${D.eisen.length})</div>
         <div><b>${aan.filter(e => (keuze(e).moscow || e.moscow) === "must").length}</b>must</div>
@@ -381,16 +414,20 @@
         <div><b>${sel.length - aan.length}</b>niet toegepast</div>
         <div><b>${(w.borgingsniveau || "-").toUpperCase()}</b>borgingsniveau</div>
         <div><b>${w.tbb ? w.tbb.toUpperCase() : "-"}</b>TBB${w.tbb && TBB_KORT[w.tbb] ? " (" + TBB_KORT[w.tbb] + ")" : ""}</div>
-        ${abroSet(w) ? `<div><b>${abroSet(w).length}</b>ABRO-eisen (volledig)</div>` : ""}
+        ${metOpdrachtnemer() && abroSet(w) ? `<div><b>${abroSet(w).length}</b>ABRO-eisen</div>` : ""}
+        ${metOpdrachtgever() && bio2Set(w) ? `<div><b>${bio2Set(w).length}</b>BIO2-overheidsmaatregelen</div>` : ""}
       </div>
       <p class="uitleg">Verplichte eisen gelden altijd. Normatieve eisen kun je met motivering buiten toepassing laten. De verificatie hoort bij borgingsniveau ${niv.toUpperCase()}.</p>`;
-    for (const d of Object.keys(DOMEINEN)) {
+    if (voor() === "beide") h += `<h3 style="border-top:2px solid var(--navy);padding-top:10px">Deel 1: opdrachtgever</h3>`;
+    for (const d of doms) {
+      if (d === "D2" && voor() === "beide") { h += bio2Html(w) + `<h3 style="border-top:2px solid var(--navy);padding-top:10px;margin-top:28px">Deel 2: opdrachtnemer</h3>`; }
       const lijst = sel.filter(e => e.domein === d);
       h += `<h3 style="font-size:.98rem">${DOMEINEN[d][0]} (${lijst.length})</h3><p class="uitleg">${DOMEINEN[d][1]}</p>`;
       if (!lijst.length) { h += '<p class="leeg">Geen eisen van toepassing.</p>'; continue; }
       h += lijst.map(e => kaart(e, niv)).join("");
     }
-    h += abroHtml(w);
+    if (voor() === "opdrachtgever") h += bio2Html(w);
+    if (metOpdrachtnemer()) h += abroHtml(w);
     return h;
   }
 
@@ -402,7 +439,7 @@
       <p>${esc(e.eis)}</p>
       ${e.pve_tekst ? `<details><summary>Tekst voor het programma van eisen</summary><p>${esc(e.pve_tekst)}</p></details>` : ""}
       <p><span class="label">Verificatie (${niv.toUpperCase()}):</span> ${esc(e.verificatie[niv])}</p>
-      <div>${e.bronnen.map(b => `<button class="bron" data-bron="${esc(b)}" title="${esc((D.kaders[D.bronnen[b].kader] || {}).naam || "")}">${esc(bronLabel(b))}</button>`).join("")}</div>
+      <div>${e.bronnen.map(b => `<button class="bron" data-bron="${esc(b)}" title="${esc(((D.kaders[D.bronnen[b].kader] || {}).naam || "") + (D.bronnen[b].tekst ? ": " + D.bronnen[b].tekst : ""))}">${esc(bronLabel(b))}</button>`).join("")}</div>
       <div class="rij noprint">
         MoSCoW <select data-moscow="${esc(e.id)}">${["must", "should", "could", "wont"].map(m => `<option ${(k.moscow || e.moscow) === m ? "selected" : ""}>${m}</option>`).join("")}</select>
         ${e.niveau !== "verplicht" ? `<label><input type="checkbox" data-toepassen="${esc(e.id)}" ${aan ? "checked" : ""}> toepassen</label>
@@ -427,7 +464,7 @@
       const open = !kd.volledig || (focus && D.bronnen[focus] && D.bronnen[focus].kader === code);
       h += `<h3 id="k-${esc(code)}">${esc(kd.naam)} <span class="mono">(${items.length})</span></h3><p class="uitleg">${esc(kd.publicatie || "")}</p>
         <details ${open ? "open" : ""}><summary>${kd.volledig ? "Volledig kader tonen" : "Tonen"}</summary>
-        <table><tr><th style="width:${metNiv ? 34 : 30}%">Vindplaats</th>${metNiv ? '<th style="width:16%">Niveaus</th>' : ""}<th>Eisen</th></tr>${items.map(b => `<tr id="b-${esc(b.id)}" ${b.id === focus ? 'style="background:#FFF6E0"' : ""}><td>${b.ouder ? "" : "<strong>"}${esc(bronLabel(b.id))}${b.titel ? " " + esc(b.titel) : ""}${b.ouder ? "" : "</strong>"}${b.tekst ? `<br><span style="font-size:.82rem">${esc(b.tekst)}</span>` : ""}${b.toelichting ? `<br><span class="mono">${esc(b.toelichting)}</span>` : ""}</td>
+        <table><tr><th style="width:${items.some(b => b.tekst) ? 62 : metNiv ? 34 : 30}%">Vindplaats</th>${metNiv ? '<th style="width:16%">Niveaus</th>' : ""}<th>Eisen</th></tr>${items.map(b => `<tr id="b-${esc(b.id)}" ${b.id === focus ? 'style="background:#FFF6E0"' : ""}><td>${b.ouder ? "" : "<strong>"}${esc(bronLabel(b.id))}${b.titel ? " " + esc(b.titel) : ""}${b.ouder ? "" : "</strong>"}${b.status && b.status !== "actief" ? ` <span class="tag aanbevolen">${esc({ geen: "geen overheidsmaatregel", verplaatst: "verplaatst", vervallen: "vervallen" }[b.status])}</span>` : ""}${b.cbw === false ? ' <span class="tag normatief">buiten reikwijdte Cbw</span>' : ""}${b.tekst ? `<br><span style="font-size:.82rem;white-space:pre-line">${esc(b.tekst)}</span>` : ""}${b.toelichting ? `<br><span class="mono">${esc(b.toelichting)}</span>` : ""}</td>
           ${metNiv ? `<td class="mono">${(b.niveaus || []).map(n => TBB_KORT[n] || n).join(", ")}</td>` : ""}
           <td>${(D.eisen_per_bron[b.id] || []).map(id => { const e = D.eisen.find(x => x.id === id); return `<span class="mono">${esc(id)}</span> ${esc(e.titel)}`; }).join("<br>")}</td></tr>`).join("")}</table></details>`;
     }
@@ -445,17 +482,21 @@
     const w = waarden(); const niv = w.borgingsniveau || "n1";
     const kol = ["id", "domein", "categorie", "titel", "eis", "pve_tekst", "niveau", "moscow", "toepassen", "motivering", "verificatie", "bronnen"];
     const cel = (x) => `"${String(x ?? "").replace(/"/g, '""')}"`;
-    const regelsCsv = ["Projectgegevens"].concat(PROJECTVELDEN.map(v => [v.label, T.p[v.k]].map(cel).join(";")),
+    const doms = VOOR[voor()].domeinen;
+    const regelsCsv = ["Projectgegevens", ["Eisenset voor", VOOR[voor()].label].map(cel).join(";")].concat(PROJECTVELDEN.map(v => [v.label, T.p[v.k]].map(cel).join(";")),
       ["", "Gemaakte keuzes", ["stap", "code", "vraag", "antwoord"].join(";")], keuzeRijen().map(r => r.map(cel).join(";")),
-      ["", "Eisenset", kol.join(";")]).concat(selectie().map(e => {
+      ["", "Eisenset", kol.join(";")]).concat(selectie().filter(e => doms.includes(e.domein)).map(e => {
       const k = keuze(e);
       return [e.id, e.domein, catLabel[e.categorie], e.titel, e.eis, e.pve_tekst, e.niveau, k.moscow || e.moscow,
         toegepast(e) ? "ja" : "nee", k.motivering, e.verificatie[niv], e.bronnen.map(bronLabel).join(" | ")].map(cel).join(";");
     }));
-    for (const b of abroSet(w) || []) {
+    if (metOpdrachtgever()) for (const b of bio2Set(w) || []) {
+      regelsCsv.push(["BIO2 " + b.vindplaats, "D1", "BIO2 overheidsmaatregel" + (b.cbw === false ? " (buiten reikwijdte Cbw)" : ""), "Beheersmaatregel " + D.bronnen[b.ouder].vindplaats + " (ISO 27002)", b.tekst, "", "verplicht", "must", "ja", "", "", "BIO2 " + b.vindplaats].map(cel).join(";"));
+    }
+    if (metOpdrachtnemer()) for (const b of abroSet(w) || []) {
       regelsCsv.push(["ABRO " + b.vindplaats, "D2", "ABRO 2026 (volledig, " + (TBB_KORT[w.tbb] || w.tbb) + ")", D.bronnen[b.ouder].titel, b.tekst, "", "verplicht", b.moscow, b.moscow === "must" ? "ja" : "nog vaststellen", b.moscow === "should" ? "Voorwaarde uit ABRO 2026 bijlage 11 nog onbekend" : "", "", "ABRO 2026 " + b.vindplaats].map(cel).join(";"));
     }
-    download(new Blob(["\ufeff" + regelsCsv.join("\r\n")], { type: "text/csv;charset=utf-8" }), `inkoop-wizard-${bestandsnaam()}.csv`);
+    download(new Blob(["\ufeff" + regelsCsv.join("\r\n")], { type: "text/csv;charset=utf-8" }), `inkoop-wizard-${bestandsnaam()}-${voor()}.csv`);
   }
   function bestandsnaam() { return ((T.p.projectnaam || "export").replace(/[^\p{L}\p{N} ._-]/gu, "").trim().replace(/\s+/g, "-") || "export") + "-" + (T.p.datum || vandaag()); }
   function download(blob, naam) { const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = naam; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); }
@@ -463,7 +504,7 @@
   // ---------- events ----------
   function koppel() {
     const w = $("wizard");
-    w.querySelectorAll("input[type=radio]").forEach(r => r.addEventListener("change", () => { T.a[r.name] = r.value; bewaar(); render(); }));
+    w.querySelectorAll("input[type=radio]:not([name=voor])").forEach(r => r.addEventListener("change", () => { T.a[r.name] = r.value; bewaar(); render(); }));
     w.querySelectorAll("input[data-meer]").forEach(c => c.addEventListener("change", () => {
       const k = c.dataset.meer; const lijst = new Set(T.a[k] || []); c.checked ? lijst.add(c.value) : lijst.delete(c.value);
       const q = vraagDef(k); T.a[k] = q.opties.map(o => o.waarde).filter(x => lijst.has(x)); bewaar(); render(); }));
@@ -478,6 +519,7 @@
     w.querySelectorAll("[data-motivering]").forEach(i => i.addEventListener("change", () => { (T.keuze[i.dataset.motivering] ||= {}).motivering = i.value; bewaar(); }));
     w.querySelectorAll("[data-bron]").forEach(b => b.addEventListener("click", () => toon("bronnen", b.dataset.bron)));
     const c = $("csv"); if (c) c.addEventListener("click", csv);
+    w.querySelectorAll("input[name=voor]").forEach(r => r.addEventListener("change", () => { T.voor = r.value; bewaar(); render(); }));
     const pd = $("pdf"); if (pd) pd.addEventListener("click", () => window.print());
     const bw = $("bewaar"); if (bw) bw.addEventListener("click", () => download(new Blob([JSON.stringify(T, null, 1)], { type: "application/json" }), `inkoop-wizard-${bestandsnaam()}.json`));
     const ld = $("laad"); if (ld) ld.addEventListener("change", async () => { try { T = normaliseer(JSON.parse(await ld.files[0].text())); bewaar(); render(); } catch (e) { alert("Dit bestand kan niet worden gelezen."); } });
@@ -487,7 +529,7 @@
     const kaders = Object.values(D.kaders).map(k => `<li>${esc(k.naam)}${k.publicatie ? ` <span class="mono">(${esc(k.publicatie)})</span>` : ""}</li>`).join("");
     return `
       <h3>Disclaimer</h3>
-      <p>Dit is een <strong>pilot</strong>. De inhoud is overgenomen uit de ICO-wizard 1.5 (versie v05) en is nog niet vastgesteld door een beheerder. Verwijzingen naar de BIO2 en andere kaders worden nog getoetst aan de vastgestelde teksten. De wizard is een hulpmiddel en geen juridisch advies. Hij vervangt de eigen risicoanalyse, de afweging van de inkoper en de vaststelling door bijvoorbeeld NBIV niet. Controleer de uitkomst altijd voordat u eisen in een aanbesteding opneemt.</p>
+      <p>Dit is een <strong>pilot</strong> en de opmaat naar ICO 1.5 (Inkoopeisen Cybersecurity Overheid). De inhoud is nog niet vastgesteld door een beheerder. De teksten van de BIO2 en de ABRO 2026 komen uit de vastgestelde publicaties; de koppeling van eisen aan die bronnen en de verwijzingen naar andere kaders worden nog getoetst. De wizard is een hulpmiddel en geen juridisch advies. Hij vervangt de eigen risicoanalyse, de afweging van de inkoper en de vaststelling door bijvoorbeeld NBIV niet. Controleer de uitkomst altijd voordat u eisen in een aanbesteding opneemt.</p>
       <p>Uw antwoorden blijven in deze browser (lokale opslag). De wizard verstuurt geen gegevens.</p>
       <h3>Doel</h3>
       <p>De wizard helpt bij het opstellen van informatiebeveiligingseisen in de eerste twee stappen van een inkoop: de behoeftestelling en het programma van eisen. Op basis van uw antwoorden selecteert hij de eisen die wettelijk of normatief van toepassing zijn, met de bron per eis.</p>
@@ -507,6 +549,7 @@
         <li>Vul de projectgegevens in.</li>
         <li>Beantwoord de vragen per stap. Afhankelijk van uw antwoorden verschijnen extra stappen, zoals de TBB-classificatie en de reikwijdte van de ABRO.</li>
         <li>Bekijk de eisenset. Pas per eis zo nodig MoSCoW aan, of laat een normatieve eis met motivering buiten toepassing.</li>
+        <li>Kies voor wie de eisenset is: de opdrachtgever (D1-eisen en de BIO2), de opdrachtnemer (eisen aan de leverancier, aan het product of de dienst en eventueel de ABRO) of beide.</li>
         <li>Exporteer naar CSV of PDF. Bovenaan staan de projectgegevens en uw keuzes, daarna de eisen.</li>
         <li>Sla uw antwoorden op als bestand om later verder te gaan of ze te delen.</li>
       </ol>
@@ -517,6 +560,12 @@
   dlg.addEventListener("cancel", (ev) => ev.preventDefault());   // alleen sluiten via OK
   $("start-ok").addEventListener("click", () => dlg.close ? dlg.close() : dlg.removeAttribute("open"));
   $("nav-over").addEventListener("click", openStart);
+  $("nav-nieuw").addEventListener("click", () => {
+    if (!confirm("Nieuwe inkoop beginnen? Alle projectgegevens, antwoorden en keuzes in deze browser worden gewist. Sla ze eerst op via 'Antwoorden opslaan' als u ze wilt bewaren.")) return;
+    try { localStorage.removeItem(OPSLAG); } catch (e) {}
+    T = normaliseer({});
+    toon("wizard"); window.scrollTo(0, 0);
+  });
 
   // bij afdrukken alle ingeklapte onderdelen openen
   let dichtVoorPrint = [];

@@ -22,5 +22,5 @@ verificatie:
 bronnen:
 - BIO2:5.23.01
 - ISO27002:5.23
-grondslag_v05: BIO2 5.23.01 OVM | ISO 27002:2022 §5.23
+grondslag_oorspronkelijk: BIO2 5.23.01 OVM | ISO 27002:2022 §5.23
 status: concept
