@@ -17,6 +17,8 @@ van_toepassing:
   - saas
   - iaas
   - managed
+  tbb:
+  - tbb4
 verificatie:
   n1: Exitprocedure gedocumenteerd.
   n2: Data-exportmogelijkheid getest; verwijderingscertificaat-procedure gecontroleerd.

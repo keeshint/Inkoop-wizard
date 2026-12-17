@@ -108,14 +108,21 @@
   const catLabel = Object.fromEntries(D.categorieen.map(c => [c.id, c.label]));
 
   // ---------- toestand ----------
-  let T = { a: {}, org: "", onderwerp: "", handmatig: "", keuze: {}, stap: 0 };
+  let T = { a: {}, org: "", onderwerp: "", handmatig: "", handmatigTbb: "", keuze: {}, stap: 0 };
   try { const s = localStorage.getItem(OPSLAG); if (s) T = Object.assign(T, JSON.parse(s)); } catch (e) {}
   const bewaar = () => { try { localStorage.setItem(OPSLAG, JSON.stringify(T)); } catch (e) {} };
 
   // ---------- berekeningen ----------
+  const TBB_KORT = { tbb4: "DV", tbb3: "Stg. C", tbb2: "Stg. G", tbb1: "Stg. ZG" };
+  function tbbBerekend() {
+    const st = D.stappen.find(s => s.berekening && s.berekening.soort === "tbb_hoogste");
+    const nrs = st.vragen.map(q => T.a[q.sleutel]).filter(w => w && w !== "geen").map(w => parseInt(w.replace("tbb", ""), 10));
+    return nrs.length ? "tbb" + Math.min(...nrs) : "geen";
+  }
   function tbbNiveau() {
     const st = D.stappen.find(s => s.berekening && s.berekening.soort === "tbb_hoogste");
     if (!st || !voldoet(st.tonen_als, T.a)) return undefined;
+    if (T.handmatigTbb) return T.handmatigTbb;
     const nrs = st.vragen.map(q => T.a[q.sleutel]).filter(w => w && w !== "geen").map(w => parseInt(w.replace("tbb", ""), 10));
     return nrs.length ? "tbb" + Math.min(...nrs) : "geen";
   }
@@ -151,6 +158,7 @@
     if (vt.type && w.type && !vt.type.includes(w.type)) return false;
     const ord = { n1: 1, n2: 2, n3: 3 };
     if (vt.borging_min && w.borgingsniveau && ord[w.borgingsniveau] < ord[vt.borging_min]) return false;
+    if (vt.tbb && w.tbb && w.tbb !== "geen" && !vt.tbb.includes(w.tbb)) return false;
     return e.status !== "vervallen";
   }
 
@@ -191,13 +199,37 @@
         h += zichtbareVragen(st).map(vraagHtml).join("");
         if (st.berekening && st.berekening.soort === "tbb_hoogste") {
           const n = st.niveaus.find(x => x.waarde === tbbNiveau());
-          h += `<div class="uitkomst"><strong>TBB-niveau:</strong> ${esc(n ? n.label : "")}</div>`;
+          const ber = tbbBerekend();
+          h += `<div class="uitkomst"><strong>TBB-niveau:</strong> ${esc(n ? n.label : "")}${T.handmatigTbb && T.handmatigTbb !== ber ? ` <em>(handmatig; berekend: ${esc(ber)})</em>` : ""}
+            <div class="rij">Handmatig vaststellen (bijvoorbeeld op basis van de rubricering): <select id="handmatigTbb"><option value="">berekend niveau gebruiken</option>${st.niveaus.map(x => `<option value="${x.waarde}" ${T.handmatigTbb === x.waarde ? "selected" : ""}>${esc(x.label)}</option>`).join("")}</select></div>
+            <p class="uitleg" style="margin:8px 0 0">Bij TBB4 tot en met TBB1 toont de laatste stap ook de volledige ABRO 2026-eisenset voor dat niveau.</p></div>`;
         }
       }
       h += `<div class="knoppen"><button id="terug" ${T.stap === 0 ? "disabled" : ""}>Vorige</button><button class="primair" id="verder" ${stapKlaar(st) ? "" : "disabled"}>Volgende</button></div>`;
     }
     $("wizard").innerHTML = h;
     koppel();
+  }
+
+  function abroSet(w) {
+    w = w || waarden();
+    if (!regels.abro || !voldoet(regels.abro.voorwaarde, w) || !w.tbb || w.tbb === "geen") return null;
+    return Object.values(D.bronnen).filter(b => b.kader === "ABRO2026" && b.ouder && (b.niveaus || []).includes(w.tbb));
+  }
+  function abroHtml(w) {
+    const set = abroSet(w); if (!set) return "";
+    const nivLabel = (D.stappen.find(s => s.berekening && s.berekening.soort === "tbb_hoogste").niveaus.find(x => x.waarde === w.tbb) || {}).label || w.tbb;
+    const perHfd = {};
+    for (const b of set) { const par = D.bronnen[b.ouder]; (perHfd[par.hoofdstuk] ||= {})[b.ouder] ||= []; perHfd[par.hoofdstuk][b.ouder].push(b); }
+    let h = `<h3>ABRO 2026: volledige eisenset voor ${esc(nivLabel)} (${set.length})</h3>
+      <p class="uitleg">De ABRO-eisen gelden voor de opdrachtnemer en worden in de aanbesteding integraal van toepassing verklaard. Bron: ${esc(D.kaders.ABRO2026.publicatie)}. Een vinkje betekent dat een ICO-eis hierboven de ABRO-eis uitwerkt.</p>`;
+    for (const [hfd, pars] of Object.entries(perHfd)) {
+      const n = Object.values(pars).reduce((a, l) => a + l.length, 0);
+      h += `<details><summary><strong>${esc(hfd)}</strong> (${n})</summary>${Object.entries(pars).map(([pid, items]) => `
+        <p class="label" style="margin-top:10px">${esc(D.bronnen[pid].vindplaats)} ${esc(D.bronnen[pid].titel)}</p>
+        <table>${items.map(b => { const ico = (D.eisen_per_bron[b.id] || []); return `<tr><td style="width:70px" class="mono">${esc(b.vindplaats)}</td><td>${esc(b.tekst)}</td><td style="width:110px" class="mono">${ico.length ? "✓ " + ico.map(esc).join(", ") : ""}</td></tr>`; }).join("")}</table>`).join("")}</details>`;
+    }
+    return h;
   }
 
   function selectie() {
@@ -218,7 +250,8 @@
         <div><b>${aan.filter(e => (keuze(e).moscow || e.moscow) === "should").length}</b>should</div>
         <div><b>${sel.length - aan.length}</b>niet toegepast</div>
         <div><b>${(w.borgingsniveau || "-").toUpperCase()}</b>borgingsniveau</div>
-        <div><b>${w.tbb ? w.tbb.toUpperCase() : "-"}</b>TBB</div>
+        <div><b>${w.tbb ? w.tbb.toUpperCase() : "-"}</b>TBB${w.tbb && TBB_KORT[w.tbb] ? " (" + TBB_KORT[w.tbb] + ")" : ""}</div>
+        ${abroSet(w) ? `<div><b>${abroSet(w).length}</b>ABRO-eisen (volledig)</div>` : ""}
       </div>
       <div class="knoppen noprint"><button id="terug">Antwoorden wijzigen</button><span>
         <button id="csv">Download CSV</button> <button onclick="window.print()">Afdrukken of PDF</button>
@@ -230,6 +263,7 @@
       if (!lijst.length) { h += '<p class="leeg">Geen eisen van toepassing.</p>'; continue; }
       h += lijst.map(e => kaart(e, niv)).join("");
     }
+    h += abroHtml(w);
     return h;
   }
 
@@ -262,9 +296,13 @@
     let h = `<h2>Bronnen en relaties</h2><p class="uitleg">Elke eis verwijst naar een of meer bronnen. Hier zie je per kader welke artikelen en maatregelen gebruikt worden en door welke eisen.</p>`;
     for (const [code, kd] of Object.entries(D.kaders)) {
       const items = Object.values(D.bronnen).filter(b => b.kader === code);
+      const metNiv = items.some(b => b.niveaus);
+      const open = !kd.volledig || (focus && D.bronnen[focus] && D.bronnen[focus].kader === code);
       h += `<h3 id="k-${esc(code)}">${esc(kd.naam)} <span class="mono">(${items.length})</span></h3><p class="uitleg">${esc(kd.publicatie || "")}</p>
-        <table><tr><th style="width:30%">Vindplaats</th><th>Eisen</th></tr>${items.map(b => `<tr id="b-${esc(b.id)}" ${b.id === focus ? 'style="background:#FFF6E0"' : ""}><td>${esc(bronLabel(b.id))}${b.toelichting ? `<br><span class="mono">${esc(b.toelichting)}</span>` : ""}</td>
-          <td>${(D.eisen_per_bron[b.id] || []).map(id => { const e = D.eisen.find(x => x.id === id); return `<span class="mono">${esc(id)}</span> ${esc(e.titel)}`; }).join("<br>")}</td></tr>`).join("")}</table>`;
+        <details ${open ? "open" : ""}><summary>${kd.volledig ? "Volledig kader tonen" : "Tonen"}</summary>
+        <table><tr><th style="width:${metNiv ? 34 : 30}%">Vindplaats</th>${metNiv ? '<th style="width:16%">Niveaus</th>' : ""}<th>Eisen</th></tr>${items.map(b => `<tr id="b-${esc(b.id)}" ${b.id === focus ? 'style="background:#FFF6E0"' : ""}><td>${b.ouder ? "" : "<strong>"}${esc(bronLabel(b.id))}${b.titel ? " " + esc(b.titel) : ""}${b.ouder ? "" : "</strong>"}${b.tekst ? `<br><span style="font-size:.82rem">${esc(b.tekst)}</span>` : ""}${b.toelichting ? `<br><span class="mono">${esc(b.toelichting)}</span>` : ""}</td>
+          ${metNiv ? `<td class="mono">${(b.niveaus || []).map(n => TBB_KORT[n] || n).join(", ")}</td>` : ""}
+          <td>${(D.eisen_per_bron[b.id] || []).map(id => { const e = D.eisen.find(x => x.id === id); return `<span class="mono">${esc(id)}</span> ${esc(e.titel)}`; }).join("<br>")}</td></tr>`).join("")}</table></details>`;
     }
     $("bronnen").innerHTML = h;
     if (focus) { const el = document.getElementById("b-" + focus); if (el) el.scrollIntoView({ block: "center" }); }
@@ -285,6 +323,9 @@
       return [e.id, e.domein, catLabel[e.categorie], e.titel, e.eis, e.pve_tekst, e.niveau, k.moscow || e.moscow,
         toegepast(e) ? "ja" : "nee", k.motivering, e.verificatie[niv], e.bronnen.map(bronLabel).join(" | ")].map(cel).join(";");
     }));
+    for (const b of abroSet(w) || []) {
+      regelsCsv.push(["ABRO " + b.vindplaats, "D2", "ABRO 2026 (volledig, " + (TBB_KORT[w.tbb] || w.tbb) + ")", D.bronnen[b.ouder].titel, b.tekst, "", "verplicht", "must", "ja", "", "", "ABRO 2026 " + b.vindplaats].map(cel).join(";"));
+    }
     download(new Blob(["\ufeff" + regelsCsv.join("\r\n")], { type: "text/csv;charset=utf-8" }), `inkoop-wizard-${D.meta.gebouwd}.csv`);
   }
   function download(blob, naam) { const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = naam; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); }
@@ -296,6 +337,7 @@
     const o = $("org"); if (o) o.addEventListener("input", () => { T.org = o.value; bewaar(); });
     const on = $("onderwerp"); if (on) on.addEventListener("input", () => { T.onderwerp = on.value; bewaar(); });
     const hm = $("handmatig"); if (hm) hm.addEventListener("change", () => { T.handmatig = hm.value; bewaar(); render(); });
+    const ht = $("handmatigTbb"); if (ht) ht.addEventListener("change", () => { T.handmatigTbb = ht.value; bewaar(); render(); });
     const t = $("terug"); if (t) t.addEventListener("click", () => { T.stap = Math.max(0, T.stap - 1); bewaar(); render(); window.scrollTo(0, 0); });
     const v = $("verder"); if (v) v.addEventListener("click", () => { T.stap++; bewaar(); render(); window.scrollTo(0, 0); });
     w.querySelectorAll("[data-moscow]").forEach(s => s.addEventListener("change", () => { (T.keuze[s.dataset.moscow] ||= {}).moscow = s.value; bewaar(); render(); }));

@@ -18,6 +18,8 @@ van_toepassing:
   - saas
   - iaas
   - managed
+  tbb:
+  - tbb4
 verificatie:
   n1: SOC2 Type II verklaring ontvangen.
   n2: SOC2 scope beoordeeld; CCM-dekking gecontroleerd.

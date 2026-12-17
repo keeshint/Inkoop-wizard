@@ -115,6 +115,8 @@ def main():
                 fouten.append(f"bronnen/{pad.name}: {it['id']} komt dubbel voor")
             bronnen[it["id"]] = {**it, "kader": code}
     for bid, b in bronnen.items():
+        if b.get("ouder") and b["ouder"] not in bronnen:
+            fouten.append(f"bronnen/{b['kader']}.yaml: {bid} verwijst naar onbekend bovenliggend item {b['ouder']}")
         for k in b.get("koppelingen", []):
             if k not in bronnen:
                 fouten.append(f"bronnen/{b['kader']}.yaml: {bid} koppelt naar onbekende bron {k}")
@@ -146,6 +148,8 @@ def main():
 
     gebruikt = {b for e in eisen for b in e.get("bronnen", [])}
     for bid in bronnen:
+        if kaders[bronnen[bid]["kader"]].get("volledig"):
+            continue
         if bid not in gebruikt and not any(bid in bronnen[x].get("koppelingen", []) for x in bronnen):
             waarschuwingen.append(f"bron {bid} wordt door geen enkele eis gebruikt")
 

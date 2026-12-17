@@ -4,36 +4,206 @@
   "description": "Eén eis. Eén YAML-bestand per eis in eisen/<categorie>/<id>.yaml.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["id", "titel", "domein", "categorie", "eis", "niveau", "moscow", "activatie", "verificatie", "bronnen", "status"],
+  "required": [
+    "id",
+    "titel",
+    "domein",
+    "categorie",
+    "eis",
+    "niveau",
+    "moscow",
+    "activatie",
+    "verificatie",
+    "bronnen",
+    "status"
+  ],
   "properties": {
-    "id": { "type": "string", "pattern": "^D[123](\\.[A-Z]{1,6})?\\.[0-9]{2}$", "description": "Bijvoorbeeld D2.07, D2.ABRO.12 of D3.P.03. Begint met het domein." },
-    "titel": { "type": "string", "minLength": 3, "maxLength": 120 },
-    "domein": { "enum": ["D1", "D2", "D3"], "description": "D1 eigen organisatie, D2 leverancier als organisatie, D3 product of dienst." },
-    "categorie": { "type": "string", "description": "Id uit model/categorieen.yaml; gelijk aan de mapnaam." },
-    "eis": { "type": "string", "minLength": 10, "description": "De eis als uitkomst (WAT)." },
-    "pve_tekst": { "type": "string", "description": "Tekst voor het programma van eisen." },
-    "niveau": { "enum": ["verplicht", "normatief", "aanbevolen"] },
-    "moscow": { "enum": ["must", "should", "could", "wont"] },
-    "activatie": { "type": "string", "description": "Id van een regel in regels/activatie.yaml." },
+    "id": {
+      "type": "string",
+      "pattern": "^D[123](\\.[A-Z]{1,6})?\\.[0-9]{2}$",
+      "description": "Bijvoorbeeld D2.07, D2.ABRO.12 of D3.P.03. Begint met het domein."
+    },
+    "titel": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 120
+    },
+    "domein": {
+      "enum": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "description": "D1 eigen organisatie, D2 leverancier als organisatie, D3 product of dienst."
+    },
+    "categorie": {
+      "type": "string",
+      "description": "Id uit model/categorieen.yaml; gelijk aan de mapnaam."
+    },
+    "eis": {
+      "type": "string",
+      "minLength": 10,
+      "description": "De eis als uitkomst (WAT)."
+    },
+    "pve_tekst": {
+      "type": "string",
+      "description": "Tekst voor het programma van eisen."
+    },
+    "niveau": {
+      "enum": [
+        "verplicht",
+        "normatief",
+        "aanbevolen"
+      ]
+    },
+    "moscow": {
+      "enum": [
+        "must",
+        "should",
+        "could",
+        "wont"
+      ]
+    },
+    "activatie": {
+      "type": "string",
+      "description": "Id van een regel in regels/activatie.yaml."
+    },
     "van_toepassing": {
-      "type": "object", "additionalProperties": false,
+      "type": "object",
+      "additionalProperties": false,
       "properties": {
-        "type": { "type": "array", "minItems": 1, "items": { "enum": ["cots", "maatwerk", "saas", "iaas", "managed", "ot"] } },
-        "borging_min": { "enum": ["n1", "n2", "n3"] }
+        "type": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "enum": [
+              "cots",
+              "maatwerk",
+              "saas",
+              "iaas",
+              "managed",
+              "ot"
+            ]
+          }
+        },
+        "borging_min": {
+          "enum": [
+            "n1",
+            "n2",
+            "n3"
+          ]
+        },
+        "tbb": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "tbb4",
+              "tbb3",
+              "tbb2",
+              "tbb1"
+            ]
+          },
+          "description": "Alleen bij deze TBB-niveaus (ABRO)."
+        }
       }
     },
     "verificatie": {
-      "type": "object", "additionalProperties": false, "required": ["n1", "n2", "n3"],
-      "properties": { "n1": { "type": "string" }, "n2": { "type": "string" }, "n3": { "type": "string" } }
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "n1",
+        "n2",
+        "n3"
+      ],
+      "properties": {
+        "n1": {
+          "type": "string"
+        },
+        "n2": {
+          "type": "string"
+        },
+        "n3": {
+          "type": "string"
+        }
+      }
     },
-    "bronnen": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "string", "pattern": "^[A-Za-z0-9-]+:.+$" } },
-    "opmerkingen": { "type": "array", "items": { "type": "string" } },
-    "grondslag_v05": { "type": "string", "description": "Oorspronkelijke grondslagtekst uit ICO-wizard 1.5 v05, voor herleidbaarheid." },
-    "status": { "enum": ["concept", "vastgesteld", "vervallen"] }
+    "bronnen": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Za-z0-9-]+:.+$"
+      }
+    },
+    "opmerkingen": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "grondslag_v05": {
+      "type": "string",
+      "description": "Oorspronkelijke grondslagtekst uit ICO-wizard 1.5 v05, voor herleidbaarheid."
+    },
+    "status": {
+      "enum": [
+        "concept",
+        "vastgesteld",
+        "vervallen"
+      ]
+    }
   },
   "allOf": [
-    { "if": { "properties": { "domein": { "const": "D1" } } }, "then": { "properties": { "id": { "pattern": "^D1\\." } } } },
-    { "if": { "properties": { "domein": { "const": "D2" } } }, "then": { "properties": { "id": { "pattern": "^D2\\." } } } },
-    { "if": { "properties": { "domein": { "const": "D3" } } }, "then": { "properties": { "id": { "pattern": "^D3\\." } } } }
+    {
+      "if": {
+        "properties": {
+          "domein": {
+            "const": "D1"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "id": {
+            "pattern": "^D1\\."
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "domein": {
+            "const": "D2"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "id": {
+            "pattern": "^D2\\."
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "domein": {
+            "const": "D3"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "id": {
+            "pattern": "^D3\\."
+          }
+        }
+      }
+    }
   ]
 }
