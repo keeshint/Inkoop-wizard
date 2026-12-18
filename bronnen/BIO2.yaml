@@ -1,12 +1,12 @@
-# BIO2 v1.3 deel 2, volledig overgenomen uit de vastgestelde pdf, gemaakt met scripts/import_bio2.py.
+# BIO2 v1.3 deel 2, volledig overgenomen uit de Staatscourant (Stcrt. 2026, 7416), gemaakt met scripts/import_bio2.py.
 # status: actief, geen (geen overheidsmaatregel; ISO 27002 implementatierichtlijn geldt), verplaatst of vervallen.
-# cbw: false = grijs gemarkeerd in de pdf, valt niet onder de reikwijdte van de Cbw (verplichtende zelfregulering).
+# cbw: false = dikgedrukt in de Staatscourant, valt niet onder de reikwijdte van de Cbw (verplichtende zelfregulering).
 kader:
   code: BIO2
   naam: Baseline Informatiebeveiliging Overheid 2
   soort: norm
-  publicatie: BIO2 v1.3, vastgesteld (versie 9 januari 2026), deel 2 overheidsmaatregelen. Titel en tekst
-    van de beheersmaatregelen staan in NEN-EN-ISO/IEC 27002:2022.
+  publicatie: 'Staatscourant 2026, nr. 7416 (2 maart 2026): BIO2 versie 1.3 definitief (9 januari 2026),
+    deel 2 overheidsmaatregelen. Titel en tekst van de beheersmaatregelen staan in NEN-EN-ISO/IEC 27002:2022.'
   volledig: true
 items:
 - id: BIO2:5.1

@@ -32,7 +32,7 @@ Alle inhoud staat in YAML-bestanden. Het build-script maakt er één JSON-bestan
 eisen/<categorie>/<id>.yaml    één bestand per eis (134)
 bronnen/<kader>.yaml           artikelen en maatregelen per kader (BIO2, Cbw, AVG, ABRO, ...)
                                ABRO2026.yaml bevat de volledige ABRO 2026 met de TBB-niveaus per eis
-                               BIO2.yaml bevat alle overheidsmaatregelen uit deel 2 van de vastgestelde BIO2 v1.3
+                               BIO2.yaml bevat alle overheidsmaatregelen uit deel 2 van BIO2 v1.3, Staatscourant 2026, 7416 (alleen de Staatscourant-versie is officieel)
 vragen/<n>-<stap>.yaml         de vragen per stap, met berekeningen voor TBB en borgingsniveau
 regels/activatie.yaml          wanneer een eis geldt
 model/categorieen.yaml         indeling van de eisen
@@ -42,7 +42,7 @@ model/abro-reikwijdte.yaml     welke ABRO-hoofdstukken gelden per aard van de op
 schema/                        JSON-schema per soort bestand
 scripts/build.py               controleert alles en bouwt docs/data/model.json
 scripts/import_abro.py         leest de ABRO 2026 opnieuw in uit de pdf van de Staatscourant
-scripts/import_bio2.py         leest deel 2 van de BIO2 opnieuw in uit de vastgestelde pdf
+scripts/import_bio2.py         leest deel 2 van de BIO2 opnieuw in uit de Staatscourant-pdf (Stcrt. 2026, 7416)
 docs/index.html                de wizard (GitHub Pages)
 ```
 

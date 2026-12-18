@@ -1,10 +1,14 @@
-"""Leest deel 2 van de BIO2 (overheidsmaatregelen) uit de vastgestelde pdf en schrijft bronnen/BIO2.yaml.
+"""Leest deel 2 van de BIO2 (overheidsmaatregelen) uit de officiële Staatscourant-publicatie en schrijft bronnen/BIO2.yaml.
+
+Alleen de Staatscourant-versie is de officiële versie (Stcrt. 2026, 7416). De Cyberbeveiligingsregeling
+sector overheid (Stcrt. 2026, 27679) verwijst naar deze publicatie.
 
 Gebruik:
-  python scripts/import_bio2.py <BIO2-pdf>
+  curl -L -o stcrt-2026-7416.pdf https://zoek.officielebekendmakingen.nl/stcrt-2026-7416.pdf
+  python scripts/import_bio2.py stcrt-2026-7416.pdf
 Vereist pdftotext (poppler) en pdfplumber. Per overheidsmaatregel: nummer, tekst, de bijbehorende
 beheersmaatregel uit NEN-EN-ISO/IEC 27002:2022 (alleen het nummer) en of de maatregel buiten de
-reikwijdte van de Cbw valt (grijs gemarkeerd in de pdf).
+reikwijdte van de Cbw valt (in de Staatscourant dikgedrukt; in de losse CIP-pdf grijs gemarkeerd).
 """
 import re
 import subprocess
@@ -15,7 +19,8 @@ import pdfplumber
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
-RID = re.compile(r"^\s{0,4}(\d\.\d\d\.\d\d)\s{2,}(\S.*)$")
+RID = re.compile(r"^\s{0,8}(\d\.\d\d\.\d\d)\s{2,}(\S.*)$")
+VOET = re.compile(r"Staatscourant \d{4} nr\. \d+")
 GRIJS = "(0.82745, 0.82745, 0.82745)"
 HOOFDSTUK = {"5": "5. Organisatorische beheersmaatregelen", "6": "6. Mensgerichte beheersmaatregelen",
              "7": "7. Fysieke beheersmaatregelen", "8": "8. Technologische beheersmaatregelen"}
@@ -57,7 +62,7 @@ def lees(pdf):
     for p in paginas[start:]:
         regels = p.split("\n")
         # paginanummer en tabelkop weglaten
-        regels = [r for r in regels if not re.fullmatch(r"\s*\d{1,3}\s*", r)]
+        regels = [r for r in regels if not re.fullmatch(r"\s*\d{1,3}\s*", r) and not VOET.search(r)]
         for r in regels:
             if re.match(r"\s*Overheidsmaatregel-\s+Overheidsmaatregel\s*$", r) or re.fullmatch(r"\s*nummer\s*", r):
                 continue
@@ -105,15 +110,18 @@ def lees(pdf):
     return uit
 
 
-def grijs(pdf):
+def buiten_cbw(pdf):
+    """Maatregelen buiten de reikwijdte van de Cbw: dikgedrukt nummer (Staatscourant) of grijs vlak (CIP-pdf)."""
     ids = set()
     with pdfplumber.open(str(pdf)) as p:
         for pg in p.pages:
             vakken = [r for r in pg.rects if r.get("fill") and str(r.get("non_stroking_color")) == GRIJS]
-            if not vakken:
-                continue
-            for w in pg.extract_words():
-                if re.fullmatch(r"\d\.\d\d\.\d\d", w["text"]) and any(v["top"] - 2 <= w["top"] <= v["bottom"] and v["x0"] - 2 <= w["x0"] <= v["x1"] for v in vakken):
+            for w in pg.extract_words(extra_attrs=["fontname"]):
+                if not re.fullmatch(r"\d\.\d\d\.\d\d", w["text"]) or w["x0"] > 140:
+                    continue
+                if "bold" in w["fontname"].lower():
+                    ids.add(w["text"])
+                elif any(v["top"] - 2 <= w["top"] <= v["bottom"] and v["x0"] - 2 <= w["x0"] <= v["x1"] for v in vakken):
                     ids.add(w["text"])
     return ids
 
@@ -146,11 +154,11 @@ def schrijf(maatregelen, buiten_cbw, pad):
             it["cbw"] = False
         items.append(it)
     data = {"kader": {"code": "BIO2", "naam": "Baseline Informatiebeveiliging Overheid 2", "soort": "norm",
-                      "publicatie": "BIO2 v1.3, vastgesteld (versie 9 januari 2026), deel 2 overheidsmaatregelen. Titel en tekst van de beheersmaatregelen staan in NEN-EN-ISO/IEC 27002:2022.", "volledig": True},
+                      "publicatie": "Staatscourant 2026, nr. 7416 (2 maart 2026): BIO2 versie 1.3 definitief (9 januari 2026), deel 2 overheidsmaatregelen. Titel en tekst van de beheersmaatregelen staan in NEN-EN-ISO/IEC 27002:2022.", "volledig": True},
             "items": items}
-    kop = ("# BIO2 v1.3 deel 2, volledig overgenomen uit de vastgestelde pdf, gemaakt met scripts/import_bio2.py.\n"
+    kop = ("# BIO2 v1.3 deel 2, volledig overgenomen uit de Staatscourant (Stcrt. 2026, 7416), gemaakt met scripts/import_bio2.py.\n"
            "# status: actief, geen (geen overheidsmaatregel; ISO 27002 implementatierichtlijn geldt), verplaatst of vervallen.\n"
-           "# cbw: false = grijs gemarkeerd in de pdf, valt niet onder de reikwijdte van de Cbw (verplichtende zelfregulering).\n")
+           "# cbw: false = dikgedrukt in de Staatscourant, valt niet onder de reikwijdte van de Cbw (verplichtende zelfregulering).\n")
     pad.write_text(kop + yaml.dump(data, allow_unicode=True, sort_keys=False, width=100), encoding="utf-8")
     return sum(1 for x in items if "ouder" in x), len(gezien)
 
@@ -158,5 +166,5 @@ def schrijf(maatregelen, buiten_cbw, pad):
 if __name__ == "__main__":
     pdf = Path(sys.argv[1])
     m = lees(pdf)
-    n, c = schrijf(m, grijs(pdf), ROOT / "bronnen" / "BIO2.yaml")
+    n, c = schrijf(m, buiten_cbw(pdf), ROOT / "bronnen" / "BIO2.yaml")
     print(f"BIO2: {n} overheidsmaatregelen bij {c} beheersmaatregelen geschreven naar bronnen/BIO2.yaml")
