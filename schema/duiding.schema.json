@@ -76,28 +76,9 @@
               }
             }
           },
-          "mitigatie": {
-            "type": "object",
-            "additionalProperties": false,
-            "description": "Effect van de maatregel op het risico. Percentages zijn schattingen zonder bron tot ze zijn onderbouwd.",
-            "properties": {
-              "gemitigeerd_risico": {
-                "enum": [
-                  "Klein",
-                  "Middel",
-                  "Groot"
-                ]
-              },
-              "reductie": {
-                "type": "string"
-              },
-              "toelichting": {
-                "type": "string"
-              },
-              "onderbouwd": {
-                "type": "boolean"
-              }
-            }
+          "werking": {
+            "type": "string",
+            "description": "Hoe de maatregel het gevolg voorkomt of beperkt. Geen generieke inschatting van risicoreductie: die hoort bij de concrete inkoop."
           },
           "scores": {
             "type": "object",

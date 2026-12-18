@@ -22,17 +22,29 @@ Vanuit de wizard opent de link "Wijziging voorstellen" het formulier met de code
 | Wat | Bestand |
 |---|---|
 | Een eis | `eisen/<categorie>/<id>.yaml` |
-| Een artikel of maatregel | `bronnen/<kader>.yaml` |
+| Een artikel of maatregel (alleen via import of verwijzing, zie hieronder) | `bronnen/<kader>.yaml` |
+| Duiding van een normregel (BIV, dreigingen, gevolg, PvE) | `duiding/<kader>.yaml` |
+| Dreigingen | `model/dreigingen.yaml` |
 | Een vraag in de wizard | `vragen/<n>-<stap>.yaml` |
 | Wanneer een eis geldt | `regels/activatie.yaml` |
 
-Een nieuwe bron voeg je eerst toe in `bronnen/`, daarna kan een eis ernaar verwijzen. Een nieuwe vraag die een eis activeert, krijgt een regel in `regels/activatie.yaml`.
+Een nieuwe vraag die een eis activeert, krijgt een regel in `regels/activatie.yaml`.
+
+## Normteksten: niet wijzigen
+
+`bronnen/` bevat de normen zelf, letterlijk uit de officiële publicatie. Daarvoor geldt:
+
+- **Nooit met de hand aanpassen**, ook niet bij een tikfout of een onduidelijke formulering. De norm is de norm.
+- Een fout of verbetering in een norm gaat als **wijzigingsverzoek naar de beheerder van die norm** (bijvoorbeeld CIP voor de BIO2, NBIV voor de ABRO). Na publicatie van de nieuwe versie wordt die opnieuw geïmporteerd.
+- Volledige kaders (BIO2, ABRO 2026) worden alleen gevuld door de importscripts in `scripts/`.
+- Bij een kader dat nog niet volledig is opgenomen, mag een verwijzing (artikelnummer) worden toegevoegd zodat een eis ernaar kan verwijzen. Neem daarbij geen eigen tekst op als normtekst.
+- Onze eigen lezing (BIV, dreigingen, gevolg, werking, PvE-tekst) hoort in `duiding/`, niet in `bronnen/`.
 
 ## Schrijfregels voor eisen
 
 - **WAT, niet HOE.** Beschrijf de uitkomst, niet een specifiek product of certificaat.
 - **Juiste domein.** Een maatregel van de eigen organisatie (D1) gaat niet naar de leverancier. Eis niet dat een leverancier "voldoet aan de BIO2": de BIO2 is het kader van de overheidsorganisatie zelf.
-- **Bron verplicht.** Elke eis verwijst naar minimaal één bron. Bij BIO2-verwijzingen de vastgestelde BIO2-tekst als bron gebruiken.
+- **Bron verplicht.** Elke eis verwijst naar minimaal één bron. Bij BIO2-verwijzingen alleen de officiële versie gebruiken: de Staatscourant (Stcrt. 2026, 7416).
 - **Proportioneel.** Gebruik `activatie` en `van_toepassing` (soort dienst, minimaal borgingsniveau) om aan te geven wanneer een eis geldt.
 - **Verificatie per niveau.** Geef voor N1, N2 en N3 aan hoe de eis wordt aangetoond.
 
