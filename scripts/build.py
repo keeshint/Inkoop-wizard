@@ -4,6 +4,7 @@ Gebruik:  python scripts/build.py
 Uitvoer:  docs/data/model.json en docs/data/data.js
 Controleert per bestand het schema en daarna de verwijzingen tussen de tabellen:
   eis -> categorie, eis -> activatieregel, eis -> bronnen, ABRO-reikwijdte -> vragen en bronnen,
+  duiding -> normregels en dreigingen,
   regel/tonen_als -> vraag en geldige antwoordwaarden, bron -> gekoppelde bronnen.
 Stopt met foutcode 1 bij een fout. Waarschuwingen (bijv. ongebruikte bronnen) stoppen de build niet.
 """
@@ -163,6 +164,41 @@ def main():
         elif any(x not in sleutels[v["vraag"]] for x in v["geldt_bij"]):
             fouten.append(f"model/abro-reikwijdte.yaml: ongeldig antwoord in geldt_bij voor {v['vraag']}")
 
+    # --- dreigingen en duiding per normregel
+    dr = yaml.safe_load((ROOT / "model/dreigingen.yaml").read_text(encoding="utf-8"))
+    codes = {}
+    for d in dr["dreigingen"]:
+        if d["code"] in codes:
+            fouten.append(f"model/dreigingen.yaml: code {d['code']} komt dubbel voor")
+        if d["code"].split(".")[0] not in dr["soorten"]:
+            fouten.append(f"model/dreigingen.yaml: {d['code']} hoort bij een onbekende soort")
+        codes[d["code"]] = d
+    duiding = {}
+    dv = schema("duiding.schema.json")
+    for pad in sorted((ROOT / "duiding").glob("*.yaml")):
+        du = laad(pad, dv)
+        if not du:
+            continue
+        rel = f"duiding/{pad.name}"
+        if du["kader"] != pad.stem or du["kader"] not in kaders:
+            fouten.append(f"{rel}: kader {du['kader']} past niet bij de bestandsnaam of bestaat niet in bronnen/")
+        for it in du["items"]:
+            b = it["bron"]
+            if b not in bronnen:
+                fouten.append(f"{rel}: onbekende normregel {b}")
+            elif bronnen[b]["kader"] != du["kader"]:
+                fouten.append(f"{rel}: {b} hoort niet bij kader {du['kader']}")
+            if b in duiding:
+                fouten.append(f"{rel}: {b} heeft al een duiding")
+            for c in it.get("dreigingen", []):
+                if c not in codes:
+                    fouten.append(f"{rel}: {b} verwijst naar onbekende dreiging {c}")
+            if "pve" in it and du["doelgroep"] == "opdrachtgever":
+                fouten.append(f"{rel}: {b} heeft een PvE-tekst, maar dit kader geldt voor de opdrachtgever")
+            if it["status"] == "beoordeeld" and not (it.get("biv") and it.get("dreigingen") and it.get("risico")):
+                fouten.append(f"{rel}: {b} staat op beoordeeld maar mist BIV, dreigingen of risico")
+            duiding[b] = {k: v for k, v in it.items() if k != "bron"}
+
     gebruikt = {b for e in eisen for b in e.get("bronnen", [])}
     for bid in bronnen:
         if kaders[bronnen[bid]["kader"]].get("volledig"):
@@ -199,10 +235,14 @@ def main():
         "eisen": eisen,
         "eisen_per_bron": per_bron,
         "abro_reikwijdte": rw,
+        "dreigingen": dr,
+        "duiding": duiding,
     }
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "model.json").write_text(json.dumps(model, ensure_ascii=False, indent=1), encoding="utf-8")
     (OUT / "data.js").write_text("window.WIZARD_DATA = " + json.dumps(model, ensure_ascii=False) + ";\n", encoding="utf-8")
+    print(f"Duiding: {len(duiding)} normregels, waarvan {sum(1 for d in duiding.values() if d.get('biv'))} met BIV, "
+          f"{sum(1 for d in duiding.values() if d.get('pve'))} met PvE-tekst en {sum(1 for d in duiding.values() if d['status'] == 'beoordeeld')} beoordeeld.")
     print(f"OK: {len(eisen)} eisen, {len(bronnen)} bronnen in {len(kaders)} kaders, "
           f"{len(regels['regels'])} regels en {sum(len(s['vragen']) for s in stappen)} vragen in {len(stappen)} stappen.")
 

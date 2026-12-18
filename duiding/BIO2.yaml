@@ -1,0 +1,2170 @@
+# Duiding van de BIO2-overheidsmaatregelen: BIV, dreigingen (codes uit model/dreigingen.yaml) en risico.
+# De BIO2 is het kader van de opdrachtgever zelf; daarom geen PvE-tekst.
+# Alles staat op 'concept' tot het is beoordeeld. Percentages bij mitigatie zijn schattingen zonder bron (onderbouwd: false).
+kader: BIO2
+doelgroep: opdrachtgever
+items:
+- bron: BIO2:5.01.01
+  risico:
+    operationeel: >-
+      Zonder vastgesteld beleid ontbreekt een gemeenschappelijk kader; beveiliging is inconsistent en
+      incidenten worden niet eenduidig herkend of opgepakt.
+    bestuurlijk: >-
+      Bestuurder kan niet aantonen te voldoen aan de zorgplicht uit de Cbw (art. 24); er is geen basis
+      voor verantwoording richting de RDI.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 15-25%
+    toelichting: >-
+      Coördinerend beleidskader; geen directe technische werking maar basis voor consistente uitvoering
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 5
+    digitale_voordeur: 2
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  opmerkingen: "Controleren: risicotekst noemt Cbw art. 24 als zorgplicht (elders in de wizard: art. 21) en de RDI als toezichthouder."
+- bron: BIO2:5.01.02
+  risico:
+    operationeel: >-
+      Verouderd beleid sluit niet aan op actuele dreigingen en wijzigingen in wet- en regelgeving; medewerkers
+      handelen naar achterhaalde richtlijnen.
+    bestuurlijk: >-
+      Verouderd beleid is bij audit geen geldig bewijs van zorgplicht; risico op non-compliance bij toezicht.
+  mitigatie:
+    gemitigeerd_risico: Klein
+    reductie: 10-20%
+    toelichting: Actueel beleid voorkomt drift van kaders ten opzichte van dreigingslandschap
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 4
+    digitale_voordeur: 1
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:5.02.01
+  risico:
+    operationeel: >-
+      Onduidelijkheid over wie verantwoordelijk is leidt tot gaten in beveiliging; bij incidenten is onduidelijk
+      wie de regie voert.
+    bestuurlijk: >-
+      Bestuurder kan niet worden aangesproken of aanspreken op IB-verantwoordelijkheden; ontbreekt bij
+      Cbw-toezicht.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 20-30%
+    toelichting: >-
+      Heldere eigenaarschapsstructuur versnelt respons en voorkomt verantwoordelijkheidsgaten
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 5
+    digitale_voordeur: 1
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:5.02.02
+  risico:
+    operationeel: >-
+      Zonder CISO ontbreekt onafhankelijk advies over informatiebeveiliging; blinde vlekken in risicobeheer
+      worden niet gesignaleerd.
+    bestuurlijk: >-
+      Bestuurder heeft geen onafhankelijke adviseur voor IB-risico's; risico op onjuiste beslissingen
+      en non-compliance met Cbw art. 24.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 25-40%
+    toelichting: >-
+      Onafhankelijk CISO-advies verbetert structureel risicobeoordeling en besluitvorming
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 4
+    digitale_voordeur: 2
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  opmerkingen: "Controleren: risicotekst noemt Cbw art. 24; elders in de wizard staat de zorgplicht onder art. 21."
+- bron: BIO2:5.04.01
+  risico:
+    operationeel: >-
+      Medewerkers herkennen phishing, social engineering en andere aanvallen niet; kans op succesvolle
+      mensgerichte aanval neemt sterk toe.
+    bestuurlijk: >-
+      Bestuurder voldoet niet aan Cbw-opleidingsverplichting; bij incident is de tekortkoming in bewustzijn
+      direct aantoonbaar.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 40-60%
+    toelichting: >-
+      Bewustzijnstraining verlaagt phishing-succes aantoonbaar (Proofpoint: 40-60% reductie klikgedrag)
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 5
+    digitale_voordeur: 3
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  opmerkingen: "Controleren: percentage (60% reductie klikgedrag) zonder bron."
+- bron: BIO2:5.05.01
+  risico:
+    operationeel: >-
+      Bij een incident is niet duidelijk wie contact heeft met CSIRT of toezichthouder; wettelijke meldtermijnen
+      worden gemist.
+    bestuurlijk: >-
+      Niet voldoen aan meldplicht Cbw; risico op bestuurlijke sancties bij overschrijding meldtermijnen.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 15-25%
+    toelichting: >-
+      Formele contacten verkorten meldtijd; versnelt gecoördineerde respons bij incident
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 4
+    digitale_voordeur: 2
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:5.08.01
+  risico:
+    operationeel: >-
+      Nieuwe of gewijzigde informatiesystemen worden in gebruik genomen zonder beveiligingsafweging; kwetsbaarheden
+      worden pas na productie ontdekt.
+    bestuurlijk: >-
+      Bestuurder accepteert impliciet niet-gewogen risico's; bij incident is nalatigheid in de voorfase
+      aantoonbaar voor de toezichthouder.
+  mitigatie:
+    gemitigeerd_risico: Groot
+    reductie: 40-60%
+    toelichting: >-
+      Risicoafweging in projectfase voorkomt structureel onveilige systemen in productie
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 5
+    digitale_voordeur: 3
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:5.09.01
+  risico:
+    operationeel: >-
+      Onbekende systemen (shadow IT, cloud) worden niet beveiligd of gepatcht; ze vormen een onzichtbaar
+      aanvalsvlak.
+    bestuurlijk: >-
+      Geen volledige basis voor risicoanalyse of VvT; toezichthouder kwalificeert ontbreken inventaris
+      als fundamentele tekortkoming.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 30-50%
+    toelichting: >-
+      Volledige inventaris elimineert blinde vlekken; onbekende assets kunnen niet worden beschermd
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 4
+    digitale_voordeur: 3
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:5.10.02
+  risico:
+    operationeel: >-
+      Externe medewerkers en vrijwilligers weten niet welke gedragsregels gelden; verhoogd risico op onbedoeld
+      lekken of misbruik.
+    bestuurlijk: >-
+      Contractuele en juridische aansprakelijkheid bij incident met externe partij niet geborgd.
+  mitigatie:
+    gemitigeerd_risico: Klein
+    reductie: 20-35%
+    toelichting: >-
+      Contractuele verankering gedragsregels vermindert onbewust risicogedrag extern personeel
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 2
+    digitale_voordeur: 1
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:5.10.03
+  risico:
+    operationeel: >-
+      Interne medewerkers handelen niet aantoonbaar conform beveiligingseisen; verhoogd risico op fouten
+      en lekken.
+    bestuurlijk: >-
+      Entiteit kan niet aantonen dat medewerkers zijn geïnformeerd; juridische aansprakelijkheid bij incident
+      door menselijk handelen.
+  mitigatie:
+    gemitigeerd_risico: Klein
+    reductie: 20-35%
+    toelichting: >-
+      Aantoonbare kennisgeving gedragsregels reduceert onbewuste overtredingen door intern personeel
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 2
+    digitale_voordeur: 1
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:5.12.01
+  risico:
+    operationeel: >-
+      Gevoelige informatie wordt niet navenant behandeld; verhoogd risico op onbedoelde openbaarmaking,
+      verlies of onjuiste toegangsverlening.
+    bestuurlijk: >-
+      Geen basis voor proportionele maatregelkeuze; VvT onvolledig; risico op AVG-boete bij classificatiegerelateerd
+      datalek.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 30-50%
+    toelichting: >-
+      Classificatie legt basis voor proportionele bescherming; zonder dit zijn maatregelen systematisch
+      ongecalibreerd
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 3
+    digitale_voordeur: 2
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:5.14.01
+  risico:
+    operationeel: >-
+      Internetfacing systemen en e-mail zijn kwetsbaar voor MITM, spoofing en afluisteren; public-facing
+      aanvalsvlak blijft onbeschermd.
+    bestuurlijk: >-
+      Non-compliance met Forum Standaardisatie-verplichtingen en Cyberbeveiligingsbesluit; imagoschade
+      bij publiek incident.
+  mitigatie:
+    gemitigeerd_risico: Groot
+    reductie: 65-80%
+    toelichting: >-
+      DMARC/SPF/DKIM/HTTPS-verplichtingen verlagen email-spoofing en MITM aantoonbaar (Forum Standaardisatie)
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 5
+    digitale_voordeur: 5
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:5.14.02
+  risico:
+    operationeel: >-
+      DV- of zelfondertekende certificaten voor gevoelig webverkeer vergroten het MITM-risico; versleuteling
+      is niet gevalideerd.
+    bestuurlijk: >-
+      Risico op datalek van burgerinformatie; AVG-aansprakelijkheid en imagoschade bij publieke dienstverlening.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 40-60%
+    toelichting: >-
+      OV-certificaten voorkomen valse identiteit bij webverkeer; verlaagt MITM-risico significant
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 3
+    digitale_voordeur: 5
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:5.14.03
+  risico:
+    operationeel: >-
+      Elektronische handtekeningen die niet aan AdES voldoen zijn juridisch mogelijk niet geldig of manipuleerbaar.
+    bestuurlijk: >-
+      Juridische onzekerheid over rechtsgeldigheid van digitale besluiten en documenten.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 50-70%
+    toelichting: >-
+      AdES-compliance borgt juridische geldigheid en integriteit van elektronische handtekeningen
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 3
+    digitale_voordeur: 4
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:5.14.04
+  risico:
+    operationeel: >-
+      Niet-geregistreerde internetfacing systemen worden niet bewaakt of gepatcht; onbekend aanvalsvlak
+      voor externe partijen.
+    bestuurlijk: >-
+      CISO en bestuurder hebben geen volledig beeld van het publieke aanvalsvlak; basis voor risicoanalyse
+      ontbreekt.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 30-50%
+    toelichting: >-
+      Actuele registratie internetfacing assets maakt gericht patchen en monitoring mogelijk
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 3
+    digitale_voordeur: 5
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:5.14.05
+  risico:
+    operationeel: >-
+      Niet-geregistreerde websites zijn niet zichtbaar voor IBD en toezichthouder; nep-sites kunnen onopgemerkt
+      blijven.
+    bestuurlijk: >-
+      Toezichthouder en IBD hebben geen volledig beeld van het overheidsweblandschap; risico op burgergerichte
+      phishing.
+  mitigatie:
+    gemitigeerd_risico: Klein
+    reductie: 10-20%
+    toelichting: >-
+      RIO-transparantie ondersteunt detectie van nep-sites; beperkte directe beveiligingswerking
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 2
+    digitale_voordeur: 4
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:5.15.01
+  risico:
+    operationeel: >-
+      Ongeauthenticeerde apparatuur kan toegang krijgen tot vertrouwde netwerkomgeving; risico op laterale
+      beweging na initieel toegang.
+    bestuurlijk: >-
+      Fundamentele zwakte in netwerksegmentatie; bij incident is niet aan te tonen dat toegang geauthenticeerd
+      was.
+  mitigatie:
+    gemitigeerd_risico: Groot
+    reductie: 60-75%
+    toelichting: >-
+      Apparaat-authenticatie bij zonegrens verhindert onbevoegde apparatuur in vertrouwde omgeving
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 3
+    digitale_voordeur: 4
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:5.16.01
+  risico:
+    operationeel: >-
+      Verlopen of inactieve accounts blijven actief; vergroot aanvalsvlak voor accountmisbruik door vertrokken
+      medewerkers of derden.
+    bestuurlijk: >-
+      Geen aantoonbare controle over identiteitsbeheer; bij audit of incident is niet te verantwoorden
+      wie wanneer toegang had.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 40-55%
+    toelichting: >-
+      Formeel accountbeheer voorkomt orphan-accounts; actieve accounts zijn herleidbaar en controleerbaar
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 3
+    digitale_voordeur: 2
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:5.16.02
+  risico:
+    operationeel: >-
+      Acties zijn niet herleidbaar tot een individu; misbruik is niet detecteerbaar en niet te onderzoeken.
+    bestuurlijk: >-
+      Geen individuele accountability bij incidenten; forensisch onderzoek wordt onmogelijk gemaakt.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 30-50%
+    toelichting: >-
+      Individuele accounts maken acties herleidbaar; misbruik is aantoonbaar en forensisch onderzoekbaar
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 2
+    digitale_voordeur: 2
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:5.17.01
+  risico:
+    operationeel: >-
+      Accounts zijn kwetsbaar voor credential stuffing, phishing en brute-force; onbevoegde toegang en
+      ransomware zijn waarschijnlijker.
+    bestuurlijk: >-
+      Ontbreken van MFA is de meest aantoonbare tekortkoming bij accountcompromittering; directe non-compliance
+      met Cbw-zorgplicht.
+  mitigatie:
+    gemitigeerd_risico: Groot
+    reductie: 85-99%
+    toelichting: >-
+      MFA blokkeert 99,9% van geautomatiseerde aanvallen en ~85% van phishing-gebaseerde inlogpogingen
+      (Microsoft)
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 4
+    digitale_voordeur: 5
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  opmerkingen: "Controleren: percentages over geautomatiseerde aanvallen zonder bron."
+- bron: BIO2:5.17.02
+  risico:
+    operationeel: >-
+      Medewerkers gebruiken zwakke of hergebruikte wachtwoorden; verhoogd risico op credential compromise
+      via andere platformen.
+    bestuurlijk: >-
+      Entiteit heeft geen aantoonbare ondersteuning geboden voor veilig wachtwoordbeheer; mitigerende
+      factor ontbreekt.
+  mitigatie:
+    gemitigeerd_risico: Klein
+    reductie: 30-50%
+    toelichting: Wachtwoordmanager verlaagt hergebruik en zwakke wachtwoorden; aanvullend op MFA
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 2
+    digitale_voordeur: 2
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:5.17.03
+  risico:
+    operationeel: >-
+      Zonder geautomatiseerd afdwingen worden wachtwoordeisen niet nageleefd; beleid bestaat op papier
+      maar niet in de praktijk.
+    bestuurlijk: >-
+      Beleid zonder aantoonbare handhaving is bij toezicht geen geldig bewijs van werking.
+  mitigatie:
+    gemitigeerd_risico: Klein
+    reductie: 25-40%
+    toelichting: >-
+      Geautomatiseerd afdwingen sluit gat tussen beleid en praktijk; voorkomt beleidsondergraving
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 2
+    digitale_voordeur: 2
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:5.18.01
+  risico:
+    operationeel: >-
+      Ongeautoriseerde aanpassingen van accounts met beheerrechten worden niet ontdekt; aanvallers kunnen
+      onopgemerkt persistentie behouden.
+    bestuurlijk: >-
+      Privilege escalation blijft ongesignaleerd; accountability bij misbruik van beheerrechten ontbreekt.
+  mitigatie:
+    gemitigeerd_risico: Groot
+    reductie: 50-70%
+    toelichting: >-
+      Monitoring privilege-wijzigingen detecteert ongeautoriseerde escalatie; verkort detectietijd aanvaller
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 3
+    digitale_voordeur: 2
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:5.18.02
+  risico:
+    operationeel: >-
+      Vertrokken medewerkers of functiegewijzigden behouden excessieve rechten; interne en externe misbruikrisico's
+      nemen toe.
+    bestuurlijk: >-
+      Entiteit kan niet aantonen dat toegangsrechten proportioneel zijn; bij datalek is nalatigheid via
+      retentie van rechten aantoonbaar.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 40-60%
+    toelichting: >-
+      Periodieke review verwijdert excessieve rechten; verkleint aanvalsvlak voor misbruik langlopende
+      toegang
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 3
+    digitale_voordeur: 2
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:5.19.01
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - CF.05
+  - TE.04
+  - OR.03
+  risico:
+    operationeel: >-
+      Leveranciers worden gecontracteerd zonder beveiligingseisen; ze introduceren kwetsbaarheden in de
+      keten.
+    bestuurlijk: >-
+      Bij incident via een leverancier ontbreekt de contractuele basis voor aansprakelijkheid; reputatieschade
+      en politieke vragen.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 25-45%
+    toelichting: >-
+      IB-eisen in aanvragen stelt leverancier al voor contract aan normen; preventieve ketensturing
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 4
+    digitale_voordeur: 1
+  status: concept
+  herkomst: 'BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores); BIV en dreigingen: proef 18-12-2026'
+- bron: BIO2:5.20.01
+  risico:
+    operationeel: >-
+      Beveiligingseisen zijn niet contractueel afdwingbaar; leverancier hoeft er niet aan te voldoen.
+    bestuurlijk: >-
+      Entiteit heeft geen juridische basis om leverancier aan te spreken bij een beveiligingsincident.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 30-50%
+    toelichting: Contractuele verankering maakt beveiligingseisen juridisch afdwingbaar
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 4
+    digitale_voordeur: 1
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:5.20.02
+  risico:
+    operationeel: >-
+      Leveranciersvoorwaarden kunnen rechten van de entiteit beperken bij incidenten, opzegging of audits.
+    bestuurlijk: >-
+      Entiteit is gebonden aan voorwaarden die haar verantwoordingsverplichtingen kunnen belemmeren.
+  mitigatie:
+    gemitigeerd_risico: Klein
+    reductie: 15-30%
+    toelichting: >-
+      Uitsluiting ongunstige voorwaarden beperkt contractuele kwetsbaarheid bij incident
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 2
+    digitale_voordeur: 1
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:5.20.03
+  risico:
+    operationeel: >-
+      Geen onafhankelijk bewijs dat leverancier beveiligd is; kwetsbaarheden in uitbestede diensten blijven
+      onbekend.
+    bestuurlijk: >-
+      Entiteit kan niet aantonen toezicht te hebben gehouden; bij incident is ontoereikend opdrachtgeverschap
+      de directe bevinding.
+  mitigatie:
+    gemitigeerd_risico: Groot
+    reductie: 40-60%
+    toelichting: >-
+      Onafhankelijk bewijs leverancierscompliance geeft zichtbaarheid die eigenverklaring mist
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 4
+    digitale_voordeur: 2
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:5.20.04
+  risico:
+    operationeel: >-
+      Entiteit is volledig afhankelijk van rapportages van de leverancier; eigenstandige verificatie ontbreekt.
+    bestuurlijk: >-
+      Auditmogelijkheid niet contractueel geborgd; entiteit kan zich niet onafhankelijk informeren over
+      de beveiligingsstatus.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 20-35%
+    toelichting: Eigenstandige verificatie reduceert afhankelijkheid van leveranciersrapportages
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 3
+    digitale_voordeur: 1
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:5.20.05
+  risico:
+    operationeel: >-
+      Entiteit wordt niet tijdig geïnformeerd over kwetsbaarheden of datalekken bij de leverancier; meldtermijnen
+      worden gemist.
+    bestuurlijk: >-
+      Meldplicht Cbw kan niet worden nagekomen als leverancier niet rapporteert; bestuurder is persoonlijk
+      aansprakelijk.
+  mitigatie:
+    gemitigeerd_risico: Groot
+    reductie: 45-65%
+    toelichting: >-
+      Tijdige kwetsbaarheidsmeldingen door leverancier verkleinen reactievertraging aanzienlijk
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 4
+    digitale_voordeur: 3
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:5.20.06
+  risico:
+    operationeel: >-
+      Bij vendor lock-in of faillissement is continuïteit van dienstverlening niet geborgd; afhankelijkheid
+      is niet beheersbaar.
+    bestuurlijk: >-
+      Ontbreken exitstrategie is een strategisch risico dat bestuurder aantoonbaar niet heeft afgedekt.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 30-50%
+    toelichting: Exitstrategie beperkt continuïteitsrisico bij vendor lock-in of faillissement
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 3
+    digitale_voordeur: 1
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:5.21.02
+  risico:
+    operationeel: >-
+      Kwetsbaarheden in de keten van sub-leveranciers zijn niet inzichtelijk; supply chain aanval via
+      onbekende derde is niet te mitigeren.
+    bestuurlijk: >-
+      Entiteit kan niet aantonen dat zij supply chain risico heeft beoordeeld; non-compliance met Cbw-zorgplicht.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 30-50%
+    toelichting: Inzicht in sub-leveranciers maakt supply chain aanvallen eerder zichtbaar
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 4
+    digitale_voordeur: 2
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:5.21.03
+  risico:
+    operationeel: >-
+      Beveiligingseisen worden niet doorgelegd aan sub-leveranciers; de zwakste schakel in de keten is
+      onbeschermd.
+    bestuurlijk: >-
+      Bij incident door een sub-leverancier is aansprakelijkheid diffuus en is de keten niet aantoonbaar
+      geborgd.
+  mitigatie:
+    gemitigeerd_risico: Groot
+    reductie: 40-60%
+    toelichting: Doorleggen beveiligingseisen dicht de zwakste schakel in de keten
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 4
+    digitale_voordeur: 2
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:5.21.04
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - CF.05
+  - TE.04
+  - OR.04
+  risico:
+    operationeel: >-
+      Wijzigingen in de keten (nieuwe sub-leveranciers, kwetsbaarheden) worden niet gemeld; reactietijd
+      ontbreekt.
+    bestuurlijk: >-
+      Entiteit heeft geen actueel beeld van de toeleveringsketen; bestuurder kan geen verantwoording afleggen.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 25-40%
+    toelichting: Tijdige melding ketenmutaties geeft responstijd voor risicoherweging
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 3
+    digitale_voordeur: 1
+  status: concept
+  herkomst: 'BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores); BIV en dreigingen: proef 18-12-2026'
+- bron: BIO2:5.21.05
+  risico:
+    operationeel: >-
+      Supply chain kwetsbaarheden worden niet systematisch in beeld gebracht; structurele blootstelling
+      via toeleveranciers.
+    bestuurlijk: >-
+      Geen structureel risicobeheer van de toeleveringsketen; toezichthouder kwalificeert dit als tekortkoming.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 30-50%
+    toelichting: >-
+      Systematische risicoanalyse keten maakt structurele kwetsbaarheden in supply chain zichtbaar
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 4
+    digitale_voordeur: 2
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:5.22.01
+  risico:
+    operationeel: >-
+      Gewijzigde beveiligingsstatus van leverancier wordt niet tijdig onderkend; onbewuste blootstelling
+      neemt toe.
+    bestuurlijk: >-
+      Entiteit heeft geen aantoonbaar toezicht op leverancier; bij incident is onvoldoende opdrachtgeverschap
+      het verwijt.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 30-45%
+    toelichting: Jaarlijkse review signaleert afwijkende beveiligingsstatus leverancier tijdig
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 4
+    digitale_voordeur: 1
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:5.22.02
+  risico:
+    operationeel: >-
+      Verlopen contracten met beveiligingseisen worden niet verlengd; beveiligingseisen zijn feitelijk
+      niet meer van kracht.
+    bestuurlijk: >-
+      Geen overzicht van leveranciersrelaties; CISO en bestuurder hebben onvolledig beeld voor verantwoording.
+  mitigatie:
+    gemitigeerd_risico: Klein
+    reductie: 15-25%
+    toelichting: Actuele registratie voorkomt gaten in contractuele beveiligingsdekking
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 2
+    digitale_voordeur: 1
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:5.23.01
+  risico:
+    operationeel: >-
+      Cloudproviders worden ingezet zonder beleid; classificatie, selectie en exit zijn niet geborgd;
+      vendor lock-in ongecontroleerd.
+    bestuurlijk: >-
+      Bestuurder heeft geen grip op cloud-afhankelijkheden en datasoevereiniteit; risico op verlies van
+      controle over overheidsinformatie.
+  mitigatie:
+    gemitigeerd_risico: Groot
+    reductie: 40-60%
+    toelichting: >-
+      Cloudbeleid beheerst selectie, classificatie en exit; zonder dit is data-soevereiniteit ongeborgd
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 4
+    digitale_voordeur: 4
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:5.24.01
+  risico:
+    operationeel: >-
+      Incidenten worden niet tijdig gemeld of geregistreerd; responsvertraging vergroot de schade aanzienlijk.
+    bestuurlijk: >-
+      Entiteit kan niet voldoen aan de meldplicht Cbw zonder centraal en toegankelijk meldpunt.
+  mitigatie:
+    gemitigeerd_risico: Groot
+    reductie: 40-60%
+    toelichting: >-
+      Laagdrempelig meldloket verkorting detectie-naar-respons-tijd; direct effect op schadeomvang
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 5
+    digitale_voordeur: 2
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:5.24.02
+  risico:
+    operationeel: >-
+      Het meldloket weet niet wat het moet doen met een melding; respons is ad hoc en inconsistent.
+    bestuurlijk: >-
+      Geen aantoonbaar meldproces; bij toezicht is ontbreken van een procedure een directe bevinding.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 25-40%
+    toelichting: Gedocumenteerde meldprocedure zorgt voor consistente en snelle eerste respons
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 5
+    digitale_voordeur: 1
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:5.24.03
+  risico:
+    operationeel: >-
+      Zonder aangewezen verantwoordelijke blijft het incident onopgelost of te lang in behandeling.
+    bestuurlijk: >-
+      Accountability voor oplossing ontbreekt; bestuurder kan niet sturen op tijdige afhandeling.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 20-35%
+    toelichting: Eigenaarschap voor oplossing verkort openstaande incidenttijd aantoonbaar
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 4
+    digitale_voordeur: 1
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:5.24.04
+  risico:
+    operationeel: >-
+      Patronen in incidenten worden niet zichtbaar; structurele oorzaken blijven bestaan en leiden tot
+      herhaling.
+    bestuurlijk: >-
+      Bestuurder heeft geen periodiek beeld van de incidentenlast; kan niet tijdig bijsturen of rapporteren
+      aan toezichthouder.
+  mitigatie:
+    gemitigeerd_risico: Klein
+    reductie: 15-30%
+    toelichting: >-
+      Periodieke rapportage maakt patronen zichtbaar; ondersteunt structurele verbetering
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 3
+    digitale_voordeur: 1
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:5.24.05
+  risico:
+    operationeel: >-
+      Bij escalatie naar crisis-niveau is er geen koppeling met crisismanagement; de respons wordt ongecoördineerd.
+    bestuurlijk: >-
+      Continuïteitsrisico; bestuurder wordt niet tijdig betrokken bij ernstige incidenten; escalatiepad
+      ontbreekt.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 20-35%
+    toelichting: >-
+      Expliciete koppeling crisisbeheersing voorkomt ongecoördineerde escalatie bij ernstig incident
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 3
+    digitale_voordeur: 2
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:5.24.07
+  risico:
+    operationeel: >-
+      Significante incidenten worden niet of te laat gemeld bij CSIRT; gecoördineerde respons en kennisdeling
+      blijven achterwege.
+    bestuurlijk: >-
+      Directe non-compliance met Cbw-meldplicht; bestuurder is persoonlijk aansprakelijk bij niet-naleven
+      van meldtermijnen.
+  mitigatie:
+    gemitigeerd_risico: Groot
+    reductie: 35-55%
+    toelichting: >-
+      CSIRT-melding activeert overheids-brede respons en kennisdeling; beperkt ketenschade
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 5
+    digitale_voordeur: 3
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:5.24.08
+  risico:
+    operationeel: >-
+      Externe melders van kwetsbaarheden hebben geen duidelijk kanaal; kwetsbaarheden worden niet tijdig
+      ontvangen en opgelost.
+    bestuurlijk: >-
+      Risico op publieke CVD-openbaarmaking zonder kans op voorafgaande mitigatie; imagoschade en politieke
+      kritiek.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 40-65%
+    toelichting: >-
+      CVD-procedure maakt gecontroleerde openbaarmaking mogelijk; voorkomt 0-day exploitatie
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 4
+    digitale_voordeur: 5
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:5.26.02
+  risico:
+    operationeel: >-
+      Incidenten worden niet gestandaardiseerd afgehandeld; kwaliteit van respons is wisselend en niet
+      reproduceerbaar.
+    bestuurlijk: >-
+      Geen aantoonbaar incidentbeheerproces; bij toezicht is dit een fundamentele tekortkoming.
+  mitigatie:
+    gemitigeerd_risico: Groot
+    reductie: 35-55%
+    toelichting: Gestandaardiseerd incidentbeheer verlaagt herstelkosten en -tijd aantoonbaar
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 5
+    digitale_voordeur: 2
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:5.27.01
+  risico:
+    operationeel: >-
+      Achterliggende oorzaken worden niet vastgesteld; herhaling van vergelijkbare incidenten is onvermijdelijk.
+    bestuurlijk: >-
+      Leereffect ontbreekt; bestuurder kan niet aantonen dat hij verbeteringen doorvoert op basis van
+      incidentanalyse.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 30-50%
+    toelichting: Root-cause analyse voorkomt herhaling; structurele verbetering van beveiliging
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 3
+    digitale_voordeur: 1
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:5.27.02
+  risico:
+    operationeel: >-
+      Ketenpartners en overheidspartners worden niet gewaarschuwd voor vergelijkbare dreigingen; schade
+      verspreidt zich.
+    bestuurlijk: >-
+      Informatiedelingsverplichting binnen overheidsdomein niet nagekomen; ketenverantwoordelijkheid niet
+      ingevuld.
+  mitigatie:
+    gemitigeerd_risico: Klein
+    reductie: 15-30%
+    toelichting: Gedeelde analyses verlagen kans op herhaling bij ketenpartners
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 2
+    digitale_voordeur: 2
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:5.28.01
+  risico:
+    operationeel: >-
+      Bewijsmateriaal voor forensisch onderzoek is na drie jaar niet meer beschikbaar; incidenten kunnen
+      niet worden gereconstrueerd.
+    bestuurlijk: >-
+      Bij juridische procedures of toezichtsonderzoek zijn gegevens niet meer beschikbaar; entiteit kan
+      zich niet verweren of verantwoorden.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 20-40%
+    toelichting: >-
+      Behoud bewijsmateriaal maakt forensisch onderzoek mogelijk; verbetert leereffect en juridische positie
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 4
+    digitale_voordeur: 1
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:5.30.01
+  biv:
+  - B
+  dreigingen:
+  - IN.04
+  - MH.04
+  - FY.01
+  - OR.04
+  risico:
+    operationeel: >-
+      Continuïteitsplannen werken in de praktijk niet; bij daadwerkelijke verstoring faalt het herstel
+      en is de RTO niet haalbaar.
+    bestuurlijk: >-
+      Entiteit kan werking van continuïteitsplannen niet aantonen; bij incident is de schade groter dan
+      bij adequate voorbereiding.
+  mitigatie:
+    gemitigeerd_risico: Groot
+    reductie: 50-70%
+    toelichting: >-
+      Geteste plannen werken bij incident; ongeteste plannen falen structureel in de praktijk
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 4
+    digitale_voordeur: 2
+  status: concept
+  herkomst: 'BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores); BIV en dreigingen: proef 18-12-2026'
+- bron: BIO2:5.30.02
+  risico:
+    operationeel: >-
+      Kritieke systemen krijgen geen prioriteit bij beveiliging en herstel; continuïteit van essentiële
+      dienstverlening is in gevaar.
+    bestuurlijk: >-
+      Bestuurder heeft geen gevalideerd overzicht van meest kritieke systemen; risicomanagement is structureel
+      onvolledig.
+  mitigatie:
+    gemitigeerd_risico: Groot
+    reductie: 40-60%
+    toelichting: >-
+      Identificatie kritieke systemen prioriteert beveiliging en herstel op de juiste assets
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 5
+    digitale_voordeur: 3
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:5.33.01
+  risico:
+    operationeel: >-
+      Informatie wordt te lang of te kort bewaard; risico op AVG-overtreding of verlies van essentiële
+      bedrijfsinformatie.
+    bestuurlijk: >-
+      Non-compliance met archiefwet en privacywetgeving; risico op boetes en juridische claims van betrokkenen.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 25-40%
+    toelichting: >-
+      Correcte bewaartermijnen voorkomen AVG-boetes en verlies van essentiële bedrijfsinformatie
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 3
+    digitale_voordeur: 1
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:5.35.02
+  risico:
+    operationeel: >-
+      Geen systematische controle van beveiliging; kwetsbaarheden en non-compliance worden niet gevonden.
+    bestuurlijk: >-
+      Bestuurder heeft geen onafhankelijke bevestiging van werking van maatregelen; verrassing bij toezicht
+      is reëel.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 30-50%
+    toelichting: Systematisch auditplan ontdekt kwetsbaarheden en non-compliance proactief
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 4
+    digitale_voordeur: 3
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:5.36.01
+  risico:
+    operationeel: >-
+      Informatiebeveiliging is geen vast onderdeel van de besturings- en verantwoordingscyclus; problemen
+      worden te laat gesignaleerd.
+    bestuurlijk: >-
+      Cbw en NIS2 vereisen aantoonbare governance en rapportage; ontbreken van ICV is een directe tekortkoming
+      voor de RDI.
+  mitigatie:
+    gemitigeerd_risico: Groot
+    reductie: 20-35%
+    toelichting: >-
+      ICV in P&C-cyclus borgt bestuurlijk toezicht; zonder dit is IB structureel onzichtbaar voor de top
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 5
+    digitale_voordeur: 1
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  opmerkingen: "Controleren: risicotekst noemt de RDI als toezichthouder."
+- bron: BIO2:6.01.01
+  risico:
+    operationeel: >-
+      Medewerkers met een risicovol verleden worden niet gescreend; insider threat risico is niet gemitigeerd.
+    bestuurlijk: >-
+      Bij een incident via een interne medewerker is nalatigheid in screening aantoonbaar.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 35-55%
+    toelichting: Screening reduceert insider threat; VOG sluit meest risicovolle gevallen uit
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 2
+    digitale_voordeur: 1
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:6.02.01
+  risico:
+    operationeel: >-
+      Medewerkers kennen hun IB-verplichtingen niet bij aanvang; onbedoeld niet-veilig gedrag is waarschijnlijker.
+    bestuurlijk: >-
+      Entiteit kan niet aantonen dat medewerkers zijn geïnformeerd; aansprakelijkheid bij incident via
+      onwetendheid medewerker.
+  mitigatie:
+    gemitigeerd_risico: Klein
+    reductie: 15-30%
+    toelichting: >-
+      Informeren bij aanstelling legt IB-verplichtingen expliciet vast; voorkomt onwetendheid
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 2
+    digitale_voordeur: 1
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:6.03.01
+  risico:
+    operationeel: >-
+      Medewerkers voelen zich niet verantwoordelijk voor IB; verhoogd risico op menselijke fouten en social
+      engineering.
+    bestuurlijk: >-
+      Ontbreekt aantoonbare bewustzijnscultuur; bij incident via menselijk handelen is tekortkomende cultuur
+      het verwijt.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 25-40%
+    toelichting: >-
+      Gedeelde verantwoordelijkheidscultuur verlaagt menselijke fouten; sociale norm werkt preventief
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 3
+    digitale_voordeur: 2
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:6.03.02
+  risico:
+    operationeel: >-
+      Nieuwe medewerkers zijn onbekend met IB-risico's; kwetsbaar voor phishing en fouten in de eerste
+      maanden.
+    bestuurlijk: >-
+      Entiteit heeft geen aantoonbare IB-onboarding; non-compliance bij audit of incident in de inwerkperiode.
+  mitigatie:
+    gemitigeerd_risico: Klein
+    reductie: 35-55%
+    toelichting: >-
+      Onboarding-training nieuwkomers verlaagt phishing-succes en fouten in kwetsbare beginperiode
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 4
+    digitale_voordeur: 3
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:6.03.03
+  risico:
+    operationeel: >-
+      IB-training wordt niet actief bevorderd door management; naleving van bewustwordingsprogramma is
+      laag.
+    bestuurlijk: >-
+      Management toont geen voorbeeldgedrag; vereiste bewustzijnscultuur volgens Cbw wordt niet geborgd.
+  mitigatie:
+    gemitigeerd_risico: Klein
+    reductie: 10-20%
+    toelichting: >-
+      Management-commitment verhoogt trainingsparticipatie; versterkend effect op bewustwordingsprogramma
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 2
+    digitale_voordeur: 1
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:6.03.04
+  risico:
+    operationeel: >-
+      Medewerkers kennen risico's van mobiel werken niet; verhoogd risico op datalekken buiten kantooromgeving.
+    bestuurlijk: >-
+      Entiteit kan niet aantonen dat het risico van remote werken is geadresseerd in het bewustwordingsprogramma.
+  mitigatie:
+    gemitigeerd_risico: Klein
+    reductie: 25-40%
+    toelichting: Specifieke mobiele bewustwording verlaagt risicogedrag buiten kantooromgeving
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 2
+    digitale_voordeur: 3
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:6.08.01
+  risico:
+    operationeel: >-
+      Medewerkers melden incidenten niet of te laat; detectietijd neemt toe en schade vergroot.
+    bestuurlijk: >-
+      Cbw-meldtermijnen zijn niet haalbaar als medewerkers de procedure niet kennen; bestuurder is aansprakelijk.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 30-50%
+    toelichting: >-
+      Bekendheid meldprocedure verlaagt drempel en versnelt melding; korter detectieverloop
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 4
+    digitale_voordeur: 1
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:7.01.02
+  risico:
+    operationeel: >-
+      Aanvaller die één zone compromitteert kan direct kritieke systemen bereiken; breedte van de aanval
+      vergroot sterk.
+    bestuurlijk: >-
+      Principe van defence-in-depth niet toegepast; bij incident is schade onevenredig groot en architectuurfout
+      aantoonbaar.
+  mitigatie:
+    gemitigeerd_risico: Groot
+    reductie: 55-70%
+    toelichting: >-
+      Defence-in-depth via meerdere zones beperkt schade van gecompromitteerde zone aanzienlijk
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 3
+    digitale_voordeur: 4
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:7.02.01
+  risico:
+    operationeel: >-
+      Dreigingsinformatie bereikt collega's niet tijdig; kwetsbaarheden worden niet snel genoeg gemitigeerd.
+    bestuurlijk: >-
+      Verplichting tot informatiedeling binnen het overheidsdomein niet nagekomen; ketenverantwoordelijkheid
+      niet ingevuld.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 25-40%
+    toelichting: Dreigingswaarschuwingen verkorten de window-of-exposure bij concrete risico's
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 3
+    digitale_voordeur: 3
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:7.07.01
+  risico:
+    operationeel: >-
+      Bij verwijderen chipcard wordt werkstation niet vergrendeld; onbewaakt werkstation toegankelijk
+      voor onbevoegden.
+    bestuurlijk: >-
+      Fysieke toegangsbeveiliging niet adequaat; bij datalek via onbeheerd werkstation is nalatigheid
+      aantoonbaar.
+  mitigatie:
+    gemitigeerd_risico: Klein
+    reductie: 60-75%
+    toelichting: >-
+      Automatische vergrendeling bij chipcard-verwijdering is effectief voor dit specifieke aanvalsvlak
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 1
+    digitale_voordeur: 1
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:7.10.01
+  risico:
+    operationeel: >-
+      Bedrijfsgevoelige data op afgedankte verwijderbare media kan worden hersteld door derden; datalek
+      bij verwijdering apparatuur.
+    bestuurlijk: >-
+      Non-compliance met AVG bij hergebruik van media met persoonsgegevens; bestuurder aansprakelijk.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 80-95%
+    toelichting: >-
+      Correcte verwijdering maakt dataherstel van afgedankte media praktisch onmogelijk
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 2
+    digitale_voordeur: 1
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:7.10.02
+  risico:
+    operationeel: >-
+      Zonder verificatie is er geen zekerheid dat data daadwerkelijk is gewist; risico op onopgemerkt
+      datalek.
+    bestuurlijk: >-
+      Geen audittrail van dataverwijdering; bij incident is bewijslast voor gegevenswissing onmogelijk
+      te leveren.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 70-85%
+    toelichting: Verificatie en verslag sluiten de kans op niet-succesvol gewiste media
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 2
+    digitale_voordeur: 1
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:7.10.03
+  risico:
+    operationeel: >-
+      Transport van geclassificeerde informatie door onbetrouwbare koeriers verhoogt risico op onderschepping
+      of verlies.
+    bestuurlijk: >-
+      Entiteit heeft ketenveiligheid van geclassificeerd transport niet geborgd; aansprakelijkheid bij
+      verlies of onderschepping.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 60-80%
+    toelichting: >-
+      Gecertificeerde koeriers reduceren onderscheppingsrisico bij geclassificeerd transport sterk
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 1
+    digitale_voordeur: 1
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.01.01
+  risico:
+    operationeel: >-
+      Verlies of diefstal van mobiel apparaat geeft toegang tot opgeslagen bedrijfsdata; wissen op afstand
+      is niet mogelijk.
+    bestuurlijk: >-
+      Bij datalek via verloren apparaat is entiteit aansprakelijk als encryptie en remote wipe ontbraken.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 70-85%
+    toelichting: >-
+      Zero footprint en remote wipe maken data op verloren apparaat ontoegankelijk voor vinder
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 2
+    digitale_voordeur: 3
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.01.02
+  risico:
+    operationeel: >-
+      Mobiele apparaten worden niet gepatcht en niet centraal beheerd; kwetsbaarheden blijven lang aanwezig.
+    bestuurlijk: >-
+      Entiteit heeft geen aantoonbaar beheer over mobiele apparaten; bij audit is ontbreken van MDM een
+      directe bevinding.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 50-70%
+    toelichting: >-
+      MDM/MAM + hardening zorgt voor patchmanagement en beveiligingsconfiguratie van mobiele fleet
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 3
+    digitale_voordeur: 3
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.02.01
+  risico:
+    operationeel: >-
+      Excessieve beheerdersrechten worden niet tijdig ingetrokken; aanvalsvlak voor privilege escalation
+      is structureel te groot.
+    bestuurlijk: >-
+      Entiteit kan niet aantonen dat geprivilegieerde toegang proportioneel is; bij incident is dit direct
+      een aggraverend element.
+  mitigatie:
+    gemitigeerd_risico: Groot
+    reductie: 45-65%
+    toelichting: >-
+      Kwartaalreview speciale bevoegdheden beperkt privilege-drift; aanvallers missen opgepotte rechten
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 3
+    digitale_voordeur: 3
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.03.01
+  risico:
+    operationeel: >-
+      Gevoelige informatie is niet fysiek of logisch geïsoleerd; aanvaller met toegang tot één systeem
+      bereikt ook geclassificeerde data.
+    bestuurlijk: >-
+      Need-to-know principe niet toegepast; bij datalek van geclassificeerde informatie is directe aansprakelijkheid
+      onvermijdelijk.
+  mitigatie:
+    gemitigeerd_risico: Groot
+    reductie: 60-80%
+    toelichting: >-
+      Logische/fysieke isolatie beperkt blootstelling bij compromittering; blast radius sterk verkleind
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 3
+    digitale_voordeur: 2
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.03.02
+  risico:
+    operationeel: >-
+      Medewerkers hebben toegang tot meer informatie dan nodig; intern misbruik of onbedoeld lekken is
+      waarschijnlijker.
+    bestuurlijk: >-
+      AVG-verplichting tot dataminimalisatie niet nagekomen; risico op AVG-boete bij datalek via excessieve
+      autorisaties.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 40-60%
+    toelichting: >-
+      Need-to-know beperkt intern misbruik en excessieve toegang; dataminimalisatie conform AVG
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 3
+    digitale_voordeur: 2
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.05.01
+  risico:
+    operationeel: >-
+      Leveranciers krijgen netwerktoegang zonder risicoafweging; bij gecompromitteerde leverancier is
+      lateral movement eenvoudig.
+    bestuurlijk: >-
+      Entiteit heeft geen aantoonbare controle over externe netwerktoegang; supply chain aanval is niet
+      te voorkomen.
+  mitigatie:
+    gemitigeerd_risico: Groot
+    reductie: 50-70%
+    toelichting: >-
+      Risicoafweging en tijdsbeperking externe netwerktoegang beperken supply-chain aanvalsvlak
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 3
+    digitale_voordeur: 4
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.07.01
+  risico:
+    operationeel: >-
+      Downloads worden niet gecontroleerd op malware; verhoogd risico op besmetting via e-mail of webbrowsen.
+    bestuurlijk: >-
+      Basale anti-malwarebescherming ontbreekt; bij ransomware aanval is nalatigheid in download-controle
+      aantoonbaar.
+  mitigatie:
+    gemitigeerd_risico: Groot
+    reductie: 55-70%
+    toelichting: >-
+      Beheerste downloads + antimalware-scan elimineren meest voorkomende malware-ingang
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 3
+    digitale_voordeur: 4
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.07.02
+  risico:
+    operationeel: Medewerkers klikken op onbekende links; kans op succesvolle phishing neemt toe.
+    bestuurlijk: >-
+      Bewustwordingsverplichting niet volledig nagekomen; mitigerende factor bij phishingincident ontbreekt.
+  mitigatie:
+    gemitigeerd_risico: Klein
+    reductie: 25-40%
+    toelichting: >-
+      Surfgedrag-voorlichting verlaagt klikgedrag; versterkend effect naast technische filtering
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 2
+    digitale_voordeur: 3
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.07.03
+  risico:
+    operationeel: >-
+      Verouderde antimalware herkent nieuwe malwarevarianten niet; detectie van actuele dreigingen faalt.
+    bestuurlijk: >-
+      Basale beveiligingshygiëne niet geborgd; bij ransomware of malware-incident is verouderde bescherming
+      de directe oorzaak.
+  mitigatie:
+    gemitigeerd_risico: Groot
+    reductie: 55-70%
+    toelichting: >-
+      Actuele handtekeningen zijn noodzakelijk voor detectie van recente malwarevarianten
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 3
+    digitale_voordeur: 3
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.07.04
+  risico:
+    operationeel: >-
+      Niet-gescande omgevingen zijn aanvalsvector; malware kan via mailserver, netwerk of opslagmedia
+      binnenkomen.
+    bestuurlijk: >-
+      Onvoldoende dekkende bescherming; bij incident in niet-gescande omgeving is de tekortkoming in scope
+      aantoonbaar.
+  mitigatie:
+    gemitigeerd_risico: Groot
+    reductie: 60-75%
+    toelichting: >-
+      Dekkende scan op alle omgevingen sluit blinde vlekken; verhindert installatie via omzeild kanaal
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 3
+    digitale_voordeur: 3
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.08.01
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TE.04
+  - MH.03
+  - MH.04
+  risico:
+    operationeel: >-
+      Actief misbruikte kwetsbaarheden blijven te lang open; aanvallers exploiteren ze voordat de entiteit
+      kan reageren.
+    bestuurlijk: >-
+      Entiteit voldoet niet aan de wettelijke zorgplicht bij bewust bekende kritieke kwetsbaarheden; Cbw-non-compliance.
+  mitigatie:
+    gemitigeerd_risico: Groot
+    reductie: 70-85%
+    toelichting: >-
+      Mitigatie binnen 1 week sluit exploitatievenster; CISA-data: meeste aanvallen binnen 7 dagen na
+      publicatie
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 5
+    digitale_voordeur: 5
+  status: concept
+  herkomst: 'BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores); BIV en dreigingen: proef 18-12-2026'
+  opmerkingen: "Controleren: verwijzing naar CISA-data zonder bron."
+- bron: BIO2:8.08.02
+  risico:
+    operationeel: >-
+      Mitigerende maatregelen worden ad hoc genomen zonder risicoafweging; inconsistente en mogelijk ontoereikende
+      bescherming.
+    bestuurlijk: >-
+      Entiteit kan niet aantonen risicogericht te handelen bij kwetsbaarheden; toezichthouder kan dit
+      als onzorgvuldig kwalificeren.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 25-40%
+    toelichting: >-
+      Risicogebaseerde mitigatiekeuze zorgt voor proportionele en consistente afhandeling
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 3
+    digitale_voordeur: 2
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.08.03
+  risico:
+    operationeel: >-
+      Systemen die niet snel kunnen worden gepatcht blijven kwetsbaar zonder compenserende maatregelen.
+    bestuurlijk: >-
+      Entiteit heeft risico geaccepteerd zonder aantoonbare mitigatie; bij incident is de blootstelling
+      en nalatigheid aantoonbaar.
+  mitigatie:
+    gemitigeerd_risico: Groot
+    reductie: 40-60%
+    toelichting: Compenserende maatregelen bij niet-patchbare systemen beperken blootstelling
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 3
+    digitale_voordeur: 4
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.08.04
+  risico:
+    operationeel: >-
+      Kwetsbaarheden die niet actief worden gemeld blijven onbekend; structurele blootstelling aan niet-gepubliceerde
+      risico's.
+    bestuurlijk: >-
+      CISO kan bestuurder niet adequaat informeren over de feitelijke beveiligingsstatus van de systemen.
+  mitigatie:
+    gemitigeerd_risico: Groot
+    reductie: 50-70%
+    toelichting: >-
+      Periodieke kwetsbaarheidsscans ontdekken onbekende kwetsbaarheden voor aanvaller ze vindt
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 4
+    digitale_voordeur: 4
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.08.05
+  risico:
+    operationeel: >-
+      Nieuwe kwetsbaarheden in internetfacing systemen worden pas na productie-uitrol ontdekt; aanvallers
+      exploiteren ze als eerste.
+    bestuurlijk: >-
+      Entiteit heeft systemen in productie genomen zonder aantoonbare beveiligingstest; aansprakelijkheid
+      bij incident is evident.
+  mitigatie:
+    gemitigeerd_risico: Groot
+    reductie: 60-75%
+    toelichting: >-
+      Penetratietest bij elke release vangt kwetsbaarheden voor productie; aanvaller start op nul
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 5
+    digitale_voordeur: 5
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.13.01
+  risico:
+    operationeel: >-
+      Zonder ransomware-bestendig back-upbeleid leidt een aanval tot permanent dataverlies; herstel is
+      onmogelijk.
+    bestuurlijk: >-
+      Entiteit kan continuïteit van dienstverlening niet waarborgen; bestuurder aansprakelijk voor onnodige
+      en voorkoombare schade.
+  mitigatie:
+    gemitigeerd_risico: Groot
+    reductie: 85-95%
+    toelichting: >-
+      Ransomware-bestendig back-upbeleid maakt databehoud mogelijk; enige effectieve mitigatie tegen dataverlies
+      door ransomware
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 4
+    digitale_voordeur: 2
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.13.02
+  risico:
+    operationeel: >-
+      Zonder vastgestelde RPO/RTO ontbreekt de basis voor een adequate back-upstrategie; herstel duurt
+      structureel te lang.
+    bestuurlijk: >-
+      Continuïteitsnormen zijn niet formeel vastgesteld; toezichthouder kwalificeert dit als ontbrekende
+      risicoafweging.
+  mitigatie:
+    gemitigeerd_risico: Groot
+    reductie: 30-50%
+    toelichting: >-
+      RPO/RTO-bepaling maakt back-upstrategie proportioneel; te ruime normen leiden tot onacceptabele
+      herstelschade
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 4
+    digitale_voordeur: 2
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.13.03
+  risico:
+    operationeel: >-
+      Brand, overstroming of stroomuitval op één locatie vernietigt zowel productie als back-up; volledig
+      dataverlies mogelijk.
+    bestuurlijk: >-
+      Continuïteitsplan is niet robuust voor locatiegebonden verstoringen; bij volledig dataverlies is
+      het verwijt voor de bestuurder zwaar.
+  mitigatie:
+    gemitigeerd_risico: Groot
+    reductie: 70-85%
+    toelichting: Geografische spreiding maakt single-point-of-failure voor back-up onmogelijk
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 3
+    digitale_voordeur: 2
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.13.04
+  risico:
+    operationeel: >-
+      Ongeteste herstelprocedures werken niet bij incident; werkelijke hersteltijd is veel langer dan
+      de RTO vereist.
+    bestuurlijk: >-
+      Entiteit kan werking van back-upstrategie niet aantonen; bij toezicht of audit is dit een directe
+      bevinding.
+  mitigatie:
+    gemitigeerd_risico: Groot
+    reductie: 50-70%
+    toelichting: >-
+      Geteste herstelprocedure: werkelijke RTO aantoonbaar; niet-getest faalt bij incident structureel
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 4
+    digitale_voordeur: 2
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.15.01
+  risico:
+    operationeel: >-
+      Onvolledige logs zijn onbruikbaar voor forensisch onderzoek; aanvaller is niet te traceren na een
+      incident.
+    bestuurlijk: >-
+      Forensisch onderzoek en incident-reconstructie zijn niet mogelijk; bewijslast kan niet worden geleverd.
+  mitigatie:
+    gemitigeerd_risico: Groot
+    reductie: 40-60%
+    toelichting: >-
+      Complete logregels zijn voorwaarde voor forensisch onderzoek; incompleet = onbruikbaar
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 3
+    digitale_voordeur: 2
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.15.02
+  risico:
+    operationeel: >-
+      Wachtwoorden of sleutels in logregels zijn zichtbaar voor logbeheerders of bij lekkage van logbestanden.
+    bestuurlijk: >-
+      Datalek via logbestanden; AVG-problematiek bij persoonsgegevens in logs; beveiligingsinfrastructuur
+      gecompromitteerd.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 60-75%
+    toelichting: >-
+      Uitsluiten credentials in logs voorkomt dat logbestanden zelf aanvalsvector worden
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 2
+    digitale_voordeur: 2
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.15.03
+  risico:
+    operationeel: >-
+      Zonder overzicht weet de entiteit niet welke activiteiten worden gelogd; blinde vlekken in detectie
+      en monitoring.
+    bestuurlijk: Auditor of toezichthouder kan niet beoordelen of logging volledig en dekkend is.
+  mitigatie:
+    gemitigeerd_risico: Klein
+    reductie: 20-35%
+    toelichting: >-
+      Logbestandoverzicht maakt zichtbaar wat er wél en niet wordt gelogd; basis voor dekkingsanalyse
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 2
+    digitale_voordeur: 1
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.15.04
+  risico:
+    operationeel: >-
+      Te korte logbewaring voorkomt detectie van aanvallen die zich over langere tijd uitstrekken (APT,
+      dwell time).
+    bestuurlijk: >-
+      Forensisch onderzoek na een langzame of sluipende aanval is niet mogelijk; entiteit kan niet voldoen
+      aan onderzoeksverzoeken.
+  mitigatie:
+    gemitigeerd_risico: Groot
+    reductie: 40-65%
+    toelichting: >-
+      Langere bewaring maakt detectie van langzame of sluipende aanvallen (APT) mogelijk
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 4
+    digitale_voordeur: 2
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.15.05
+  risico:
+    operationeel: >-
+      Aanvaller die logs wist of manipuleert blijft onzichtbaar; sporen worden verwijderd voor forensisch
+      onderzoek.
+    bestuurlijk: >-
+      Ontbreekt detectiemechanisme voor manipulatie van bewijsmateriaal; forensisch onderzoek en accountability
+      worden bemoeilijkt.
+  mitigatie:
+    gemitigeerd_risico: Groot
+    reductie: 45-65%
+    toelichting: >-
+      Detectie log-manipulatie sluit bewusmaak-aanvallen op sporen; verkort detectietijd
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 3
+    digitale_voordeur: 2
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.15.06
+  risico:
+    operationeel: >-
+      Manipulatie van logs door insider wordt niet opgemerkt bij gebrek aan onafhankelijke controle.
+    bestuurlijk: >-
+      Onafhankelijkheid van controle kan niet worden aangetoond; audit-bevinding bij toezichtsonderzoek.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 30-50%
+    toelichting: Onafhankelijke integrititeitscontrole logs sluit insider-manipulatie uit
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 3
+    digitale_voordeur: 1
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.16.01
+  risico:
+    operationeel: >-
+      Nieuwe aanvalspatronen worden niet breed gedeeld; andere overheden blijven kwetsbaar voor dezelfde
+      aanval.
+    bestuurlijk: >-
+      Wettelijke samenwerkingsverplichting niet nagekomen; gevolgen voor overheidsbreed dreigingsbeeld.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 20-40%
+    toelichting: >-
+      Dreigingsdeling CERT vergroot collectieve defensie; profiteren van anderen hun detectie
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 3
+    digitale_voordeur: 3
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.16.02
+  risico:
+    operationeel: >-
+      Incidenten worden niet tijdig geëscaleerd naar management; reactietijd is te lang en schade neemt
+      toe.
+    bestuurlijk: >-
+      Bestuurder wordt niet tijdig geïnformeerd; kan niet tijdig ingrijpen of Cbw-melding doen.
+  mitigatie:
+    gemitigeerd_risico: Groot
+    reductie: 30-50%
+    toelichting: >-
+      Eenduidige escalatieregels verkorten MTTD naar management; directe Cbw-meldtermijnimpact
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 4
+    digitale_voordeur: 2
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.16.03
+  risico:
+    operationeel: >-
+      Aanvallen worden niet of te laat gedetecteerd; dwell time is lang; schade vergroot ongehinderd.
+    bestuurlijk: >-
+      Entiteit heeft geen aantoonbaar detectie- en responsevermogen; Cbw-zorgplicht is op dit punt structureel
+      niet nagekomen.
+  mitigatie:
+    gemitigeerd_risico: Groot
+    reductie: 60-80%
+    toelichting: >-
+      Detection & Response reduceert dwell time en schadeomvang; IBM: 55%+ kostenreductie bij vroege detectie
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 5
+    digitale_voordeur: 4
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.16.04
+  risico:
+    operationeel: >-
+      Afwijkend gedrag op netwerkcomponenten blijft onopgemerkt; aanvaller beweegt ongehinderd lateraal
+      door het netwerk.
+    bestuurlijk: >-
+      Netwerkmonitoring is een fundamenteel onderdeel van de zorgplicht; ontbreken is een directe en aantoonbare
+      tekortkoming.
+  mitigatie:
+    gemitigeerd_risico: Groot
+    reductie: 50-70%
+    toelichting: >-
+      Logging en monitoring netwerkcomponenten detecteert laterale beweging die endpoint-tools missen
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 3
+    digitale_voordeur: 4
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.18.01
+  risico:
+    operationeel: >-
+      Onbevoegd gebruik van systeemhulpmiddelen kan beveiligingsmaatregelen omzeilen; privilege escalation
+      is eenvoudig.
+    bestuurlijk: >-
+      Systeemhulpmiddelen in verkeerde handen leiden tot volledige systeemcompromittering; aansprakelijkheid
+      evident.
+  mitigatie:
+    gemitigeerd_risico: Groot
+    reductie: 55-70%
+    toelichting: >-
+      Beperking toegang systeemhulpmiddelen blokkeert omzeiling beveiligingsmaatregelen door insiders/aanvallers
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 3
+    digitale_voordeur: 2
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.18.02
+  risico:
+    operationeel: >-
+      Misbruik van systeemhulpmiddelen is niet traceerbaar; forensisch onderzoek wordt ernstig belemmerd.
+    bestuurlijk: >-
+      Entiteit kan niet aantonen dat gebruik van bevoorrechte tools is gecontroleerd en gelogd.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 35-55%
+    toelichting: >-
+      Logging gebruik systeemhulpmiddelen maakt onbevoegd gebruik forensisch aantoonbaar
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 2
+    digitale_voordeur: 1
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.19.01
+  risico:
+    operationeel: >-
+      Gebruikers installeren software met kwetsbaarheden of malware; het aanvalsvlak vergroot structureel.
+    bestuurlijk: >-
+      Entiteit heeft geen beheer over de softwarestack; compliance-risico bij licenties en kwetsbaarheden.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 35-55%
+    toelichting: >-
+      Beheer softwareinstallatie beperkt aanvalsvlak via niet-geautoriseerde of kwetsbare applicaties
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 2
+    digitale_voordeur: 2
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.20.01
+  risico:
+    operationeel: >-
+      Netwerkcomponent op een onjuist vertrouwelijkheidsniveau laat verkeer door dat niet toegestaan is;
+      segmentatie ondermijnd.
+    bestuurlijk: >-
+      Basale netwerkbeveiligingseis niet geborgd; structureel risico in de netwerkinrichting.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 30-50%
+    toelichting: >-
+      Netwerkcomponenten op juist vertrouwelijkheidsniveau handhaven segmentatie-integriteit
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 2
+    digitale_voordeur: 3
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.20.02
+  risico:
+    operationeel: >-
+      Beheerverkeer is zichtbaar op het gebruikersnetwerk; management credentials zijn intercepteerbaar.
+    bestuurlijk: >-
+      Bij compromittering van beheerinterface is volledige systeemovername mogelijk; segmentatie onvolledig.
+  mitigatie:
+    gemitigeerd_risico: Groot
+    reductie: 55-70%
+    toelichting: >-
+      Scheiding beheerinterface van gebruikersnetwerk beschermt management-credentials tegen onderschepping
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 3
+    digitale_voordeur: 2
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.21.01
+  risico:
+    operationeel: >-
+      DDoS-aanvallen op koppelpunten leggen dienstverlening stil; beschikbaarheid van overheidsdiensten
+      is direct in gevaar.
+    bestuurlijk: >-
+      Ontbreken van bescherming is een directe Cbw-tekortkoming voor beschikbaarheid; politieke imagoschade
+      bij grote verstoring.
+  mitigatie:
+    gemitigeerd_risico: Groot
+    reductie: 60-80%
+    toelichting: >-
+      DDoS-mitigatie op koppelpunten beperkt beschikbaarheidsschade bij volumeaanvallen sterk
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 4
+    digitale_voordeur: 5
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.21.02
+  risico:
+    operationeel: >-
+      Verdacht dataverkeer van/naar vertrouwde omgeving wordt niet gedetecteerd; datadiefstal of exfiltratie
+      blijft onopgemerkt.
+    bestuurlijk: >-
+      Bij datalek is niet aantoonbaar wanneer exfiltratie begon; entiteit kan schade niet beperken of
+      onderbouwen.
+  mitigatie:
+    gemitigeerd_risico: Groot
+    reductie: 50-70%
+    toelichting: >-
+      Analyse dataverkeer detecteert exfiltratie, C2-verkeer en afwijkingen die endpoint-tools missen
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 4
+    digitale_voordeur: 5
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.21.03
+  risico:
+    operationeel: >-
+      Nieuwe dreigingen uit eigen netwerkscan worden niet gedeeld; andere overheidspartijen blijven kwetsbaar.
+    bestuurlijk: Samenwerkingsverplichting voor dreigingsuitwisseling niet nagekomen.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 20-35%
+    toelichting: >-
+      Dreigingsdeling binnen overheid beperkt window-of-exposure voor ontvangende entiteiten
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 3
+    digitale_voordeur: 3
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.21.04
+  risico:
+    operationeel: >-
+      Data in transit buiten gecontroleerd gebied is onderschepbaar; man-in-the-middle aanval is mogelijk.
+    bestuurlijk: >-
+      Vertrouwelijkheid van gegevens buiten de organisatie is niet geborgd; bij onderschepping is aansprakelijkheid
+      evident.
+  mitigatie:
+    gemitigeerd_risico: Groot
+    reductie: 80-95%
+    toelichting: >-
+      Versleuteling buiten gecontroleerd gebied maakt onderschepping inhoudsloos; sterk bewezen controle
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 3
+    digitale_voordeur: 5
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.22.01
+  risico:
+    operationeel: >-
+      Netwerksegmentatie zonder formeel beveiligingsniveau is inconsistent; aanvaller bereikt hogere segmenten
+      via lager segment.
+    bestuurlijk: >-
+      Segmentatiebeleid niet formeel gedefinieerd; bij incident ontbreekt de basis om proportionaliteit
+      te beoordelen.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 35-55%
+    toelichting: >-
+      Formeel beveiligingsniveau per segment maakt handhaving segmentatiebeleid consistent en controleerbaar
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 2
+    digitale_voordeur: 3
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.24.01
+  risico:
+    operationeel: >-
+      Cryptografie wordt inconsistent toegepast; gevoelige data is mogelijk onvoldoende of onjuist versleuteld.
+    bestuurlijk: >-
+      Geen basis voor sleutelbeheer en verantwoording; bij incident of audit ontbreekt het cryptografisch
+      beleid.
+  mitigatie:
+    gemitigeerd_risico: Groot
+    reductie: 40-60%
+    toelichting: >-
+      Cryptografiebeleid borgt consistente toepassing; zonder beleid is cryptografie gefragmenteerd en
+      onbeheerd
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 3
+    digitale_voordeur: 4
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.24.02
+  risico:
+    operationeel: >-
+      Cryptografische middelen worden niet bijgehouden; verouderde algoritmen of verlopen sleutels worden
+      niet tijdig vervangen.
+    bestuurlijk: >-
+      Cryptoagility is niet geborgd; kwetsbaarheid bij algoritmeveroudering of quantum computing is niet
+      beheerd.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 25-40%
+    toelichting: >-
+      Inventaris maakt crypto-agility mogelijk; verouderde algoritmen kunnen tijdig worden vervangen
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 2
+    digitale_voordeur: 2
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.24.04
+  risico:
+    operationeel: >-
+      Gebruik van zwakke of verouderde cryptografie maakt versleutelde data vatbaar voor ontcijfering.
+    bestuurlijk: >-
+      Non-conform gebruik van cryptografie is bij incident een aggraverend element voor aansprakelijkheid.
+  mitigatie:
+    gemitigeerd_risico: Groot
+    reductie: 65-80%
+    toelichting: >-
+      Gebruik van NCSC-aanbevolen sterkte verhindert ontcijfering; verouderde algoritmen zijn rekenbaar
+      kwetsbaar
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 3
+    digitale_voordeur: 4
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.24.05
+  risico:
+    operationeel: >-
+      Bij uitval van de primaire certificate authority zijn diensten niet meer beschikbaar; certificaatcrisis
+      zonder fallback.
+    bestuurlijk: >-
+      Continuïteit van cryptografische diensten niet geborgd; bestuurder heeft dit risico aantoonbaar
+      niet afgedekt.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 40-60%
+    toelichting: >-
+      Reservecertificaten bij alternatieve CA voorkomen certificaatcrisis bij uitval primaire provider
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 3
+    digitale_voordeur: 4
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.27.01
+  risico:
+    operationeel: >-
+      Systemen worden ontwikkeld zonder beveiligingsprincipes; kwetsbaarheden zijn structureel ingebakken
+      in het ontwerp.
+    bestuurlijk: >-
+      Entiteit accepteert technische schuld in beveiliging; bij incident is het ontwerp als oorzaak aanwijsbaar.
+  mitigatie:
+    gemitigeerd_risico: Groot
+    reductie: 50-70%
+    toelichting: >-
+      Security by design/default legt beveiligingsbasis in het ontwerp; kwetsbaarheden worden niet ingebakken
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 3
+    digitale_voordeur: 3
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.29.01
+  risico:
+    operationeel: >-
+      Systemen worden in gebruik genomen zonder beveiligingstest; kwetsbaarheden zijn onbekend bij in-productie-stelling.
+    bestuurlijk: >-
+      Entiteit heeft geen aantoonbaar testregime voor beveiliging; bij incident is ontbreken van acceptatietesting
+      de directe tekortkoming.
+  mitigatie:
+    gemitigeerd_risico: Groot
+    reductie: 45-65%
+    toelichting: >-
+      Beveiligingstesten in acceptatiefase vangen kwetsbaarheden voor productie; aanvaller start niet
+      op nul
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 3
+    digitale_voordeur: 4
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.30.01
+  risico:
+    operationeel: >-
+      Uitbestede code bevat kwetsbaarheden die niet zijn getest of geëist; risico op backdoors of slechte
+      beveiligingspraktijken.
+    bestuurlijk: >-
+      Entiteit is aansprakelijk voor code van derden die in eigen naam wordt gebruikt en geleverd.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 30-50%
+    toelichting: >-
+      Doorleggen IB-eisen bij uitbesteed ontwikkelen sluit kwaliteitsgat in externe code
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 2
+    digitale_voordeur: 2
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.31.01
+  risico:
+    operationeel: >-
+      Testen in productie kan data beschadigen, lekken of operatie verstoren; effect op burgergerichte
+      diensten is direct.
+    bestuurlijk: >-
+      Incident door productiefout in testactiviteit is voorkoombaar; aansprakelijkheid is direct aantoonbaar.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 60-75%
+    toelichting: >-
+      Verbod testen in productie voorkomt directe schade aan operationele data en processen
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 2
+    digitale_voordeur: 2
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.31.02
+  risico:
+    operationeel: >-
+      Ongeteste wijzigingen destabiliseren de productieomgeving; outage of datalekkage is mogelijk.
+    bestuurlijk: >-
+      Wijziging zonder test is aantoonbare nalatigheid; bij incident in productie is dit direct een bevinding.
+  mitigatie:
+    gemitigeerd_risico: Groot
+    reductie: 55-70%
+    toelichting: >-
+      Testen voor productie-uitrol vangt destabiliserende wijzigingen; outage-preventie
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 3
+    digitale_voordeur: 2
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.32.01
+  risico:
+    operationeel: >-
+      Zonder wijzigingsbeheer worden wijzigingen niet bijgehouden; rollback is niet mogelijk; impact is
+      onbekend.
+    bestuurlijk: >-
+      Ontbreken wijzigingsbeheer is een fundamentele ISMS-tekortkoming; bij incident is reconstructie
+      onmogelijk.
+  mitigatie:
+    gemitigeerd_risico: Middel
+    reductie: 40-60%
+    toelichting: >-
+      Wijzigingsbeheerproces maakt impact en rollback traceerbaar; vermindert change-gerelateerde incidenten
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 3
+    digitale_voordeur: 2
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+- bron: BIO2:8.32.02
+  risico:
+    operationeel: >-
+      Ad hoc wijzigingsbeheer leidt tot inconsistentie en fouten; niet-gestandaardiseerde processen zijn
+      foutgevoelig.
+    bestuurlijk: >-
+      Entiteit heeft geen aantoonbaar raamwerk voor wijzigingsbeheer; audit-bevinding bij elke externe
+      toets.
+  mitigatie:
+    gemitigeerd_risico: Klein
+    reductie: 20-35%
+    toelichting: Standaard raamwerk verhoogt consistentie en volwassenheid van wijzigingsbeheer
+    onderbouwd: false
+  scores:
+    compliance_zorgplicht: 2
+    digitale_voordeur: 1
+  status: concept
+  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
