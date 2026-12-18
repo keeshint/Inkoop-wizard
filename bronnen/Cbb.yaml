@@ -1,17 +1,978 @@
-# Bronnen uit Cyberbeveiligingsbesluit. Id = KADER:vindplaats; eisen verwijzen hiernaar.
+# Cyberbeveiligingsbesluit, volledig overgenomen uit Staatsblad 2026, 189, gemaakt met scripts/import_wet.py.
+# Normtekst: niet met de hand wijzigen (zie CONTRIBUTING.md). Bijlagen zijn niet opgenomen.
 kader:
   code: Cbb
   naam: Cyberbeveiligingsbesluit
   soort: amvb
-  publicatie: Staatsblad; artikelnummers controleren tegen de definitieve tekst
+  publicatie: Staatsblad 2026, 189
+  volledig: true
 items:
+- id: Cbb:1
+  vindplaats: art. 1
+  titel: begripsbepaling
+  hoofdstuk: 1. Begripsbepaling
+  tekst: >-
+    In dit besluit en de daarop berustende bepalingen wordt verstaan onder: – Uitvoeringsverordening (EU)
+    2024/2690: Uitvoeringsverordening (EU) 2024/2690 van de Commissie van 17 oktober 2024 tot vaststelling
+    van regels voor de toepassing van Richtlijn (EU) 2022/2555 wat betreft de technische en methodologische
+    vereisten van de maatregelen voor het beheer van cyberbeveiligingsrisico’s en nadere specificatie
+    van de gevallen waarin een incident als significant wordt beschouwd met betrekking tot DNS-dienstverleners,
+    registers voor topleveldomeinnamen, aanbieders van cloudcomputingdiensten, aanbieders van datacentrumdiensten,
+    aanbieders van netwerken voor de levering van inhoud, aanbieders van beheerde diensten, aanbieders
+    van beheerde beveiligingsdiensten, aanbieders van onlinemarktplaatsen, van onlinezoekmachines en van
+    platforms voor socialenetwerkdiensten, en verleners van vertrouwensdiensten (PbEU L 2024/2690); –
+    wet: Cyberbeveiligingswet.
+- id: Cbb:2
+  vindplaats: art. 2
+  titel: aanwijzing CSIRT en coördinator bekendmaking kwetsbaarheden
+  hoofdstuk: 2. Aanwijzing CSIRT en coördinator bekendmaking kwetsbaarheden en eisen aan CSIRT’s
+- id: Cbb:2-lid-1
+  vindplaats: art. 2 lid 1
+  ouder: Cbb:2
+  tekst: >-
+    Onze Minister wordt voor essentiële entiteiten en belangrijke entiteiten aangewezen als het CSIRT,
+    bedoeld in artikel 16, eerste lid, van de wet.
+- id: Cbb:2-lid-2
+  vindplaats: art. 2 lid 2
+  ouder: Cbb:2
+  tekst: >-
+    Bij regeling van Onze Minister die het aangaat, in overeenstemming met Onze Minister, kan in afwijking
+    van het eerste lid voor essentiële entiteiten en belangrijke entiteiten uit specifieke sectoren en
+    subsectoren, voor specifieke soorten entiteiten en voor specifieke entiteiten een ander dan Onze Minister
+    worden aangewezen als het CSIRT, bedoeld in artikel 16, eerste lid, van de wet.
+- id: Cbb:2-lid-3
+  vindplaats: art. 2 lid 3
+  ouder: Cbb:2
+  tekst: >-
+    Onze Minister is de coördinator met het oog op een gecoördineerde bekendmaking van kwetsbaarheden,
+    bedoeld in artikel 17 van de wet.
+- id: Cbb:3
+  vindplaats: art. 3
+  titel: eisen aan CSIRT’s
+  hoofdstuk: 2. Aanwijzing CSIRT en coördinator bekendmaking kwetsbaarheden en eisen aan CSIRT’s
+- id: Cbb:3-lid-1
+  vindplaats: art. 3 lid 1
+  ouder: Cbb:3
+  tekst: >-
+    De CSIRT’s, bedoeld in artikel 2, eerste en tweede lid, voldoen aan de volgende eisen:
+- id: Cbb:3-lid-1-sub-a
+  vindplaats: art. 3 lid 1 sub a
+  ouder: Cbb:3-lid-1
+  tekst: >-
+    de CSIRT’s garanderen een hoge mate van beschikbaarheid van hun communicatiekanalen door zwakke punten
+    te voorkomen, beschikken over middelen waarlangs te allen tijde contact met hen en met anderen kan
+    worden opgenomen, specificeren hun communicatiekanalen duidelijk en delen deze mee aan de entiteiten,
+    instanties en partijen, bedoeld in artikel 16, tweede lid, onderdeel b, van de wet, en de andere instanties
+    waarmee zij samenwerken;
+- id: Cbb:3-lid-1-sub-b
+  vindplaats: art. 3 lid 1 sub b
+  ouder: Cbb:3-lid-1
+  tekst: >-
+    de lokalen en werkruimten van de CSIRT’s en de ondersteunende informatiesystemen bevinden zich op
+    beveiligde locaties;
+- id: Cbb:3-lid-1-sub-c
+  vindplaats: art. 3 lid 1 sub c
+  ouder: Cbb:3-lid-1
+  tekst: >-
+    de CSIRT’s zijn, met het oog op doeltreffende en efficiënte overdrachten, uitgerust met een adequaat
+    systeem voor het beheren en routeren van verzoeken;
+- id: Cbb:3-lid-1-sub-d
+  vindplaats: art. 3 lid 1 sub d
+  ouder: Cbb:3-lid-1
+  tekst: >-
+    de CSIRT’s waarborgen de vertrouwelijkheid en betrouwbaarheid van hun activiteiten;
+- id: Cbb:3-lid-1-sub-e
+  vindplaats: art. 3 lid 1 sub e
+  ouder: Cbb:3-lid-1
+  tekst: >-
+    de CSIRT’s beschikken over voldoende personeel om te allen tijde de beschikbaarheid van hun diensten
+    te garanderen en zorgen ervoor dat hun personeel naar behoren wordt opgeleid; en
+- id: Cbb:3-lid-1-sub-f
+  vindplaats: art. 3 lid 1 sub f
+  ouder: Cbb:3-lid-1
+  tekst: >-
+    de CSIRT’s zijn uitgerust met redundante systemen en reservewerkruimten om de continuïteit van hun
+    diensten te waarborgen.
+- id: Cbb:3-lid-2
+  vindplaats: art. 3 lid 2
+  ouder: Cbb:3
+  tekst: >-
+    Bij regeling van Onze Minister, in overeenstemming met Onze Ministers die het aangaan, kunnen nadere
+    regels worden gesteld over de functionele, technische en organisatorische vereisten ten aanzien van
+    de in artikel 2, eerste en tweede lid, bedoelde CSIRT’s.
+- id: Cbb:3-lid-3
+  vindplaats: art. 3 lid 3
+  ouder: Cbb:3
+  tekst: >-
+    Bij regeling van Onze Minister die het aangaat, na overleg met Onze Minister, kunnen daarnaast nadere
+    regels worden gesteld over de functionele, financiële, technische en organisatorische vereisten ten
+    aanzien van een organisatie die op grond van artikel 2, tweede lid, is aangewezen als CSIRT.
+- id: Cbb:4
+  vindplaats: art. 4
+  titel: verhouding tot Uitvoeringsverordening (EU) 2024/2690
+  hoofdstuk: 3. Toepassingsbereik
+  tekst: >-
+    Gelet op artikel 1 van de Uitvoeringsverordening (EU) 2024/2690 zijn de artikelen 6 tot en met 18
+    niet van toepassing op de volgende essentiële entiteiten en belangrijke entiteiten:
+- id: Cbb:4-sub-a
+  vindplaats: art. 4 sub a
+  ouder: Cbb:4
+  tekst: DNS-dienstverleners;
+- id: Cbb:4-sub-b
+  vindplaats: art. 4 sub b
+  ouder: Cbb:4
+  tekst: registers voor topleveldomeinnamen;
+- id: Cbb:4-sub-c
+  vindplaats: art. 4 sub c
+  ouder: Cbb:4
+  tekst: aanbieders van cloudcomputingdiensten;
+- id: Cbb:4-sub-d
+  vindplaats: art. 4 sub d
+  ouder: Cbb:4
+  tekst: aanbieders van datacentrumdiensten;
+- id: Cbb:4-sub-e
+  vindplaats: art. 4 sub e
+  ouder: Cbb:4
+  tekst: aanbieders van netwerken voor de levering van inhoud;
+- id: Cbb:4-sub-f
+  vindplaats: art. 4 sub f
+  ouder: Cbb:4
+  tekst: aanbieders van beheerde diensten;
+- id: Cbb:4-sub-g
+  vindplaats: art. 4 sub g
+  ouder: Cbb:4
+  tekst: aanbieders van beheerde beveiligingsdiensten;
+- id: Cbb:4-sub-h
+  vindplaats: art. 4 sub h
+  ouder: Cbb:4
+  tekst: aanbieders van onlinemarktplaatsen;
+- id: Cbb:4-sub-i
+  vindplaats: art. 4 sub i
+  ouder: Cbb:4
+  tekst: aanbieders van onlinezoekmachines;
+- id: Cbb:4-sub-j
+  vindplaats: art. 4 sub j
+  ouder: Cbb:4
+  tekst: aanbieders van platforms voor socialenetwerkdiensten; en
+- id: Cbb:4-sub-k
+  vindplaats: art. 4 sub k
+  ouder: Cbb:4
+  tekst: verleners van vertrouwensdiensten.
+- id: Cbb:5
+  vindplaats: art. 5
+  titel: uitvoering van artikel 21 van de wet
+  hoofdstuk: 4. Zorgplicht
+  tekst: >-
+    Ter uitvoering van artikel 21 van de wet neemt de essentiële entiteit of belangrijke entiteit ten
+    minste de maatregelen, bedoeld in de artikelen 6 tot en met 18.
+- id: Cbb:6
+  vindplaats: art. 6
+  titel: beleid over beveiliging van netwerk- en informatiesystemen
+  hoofdstuk: 4. Zorgplicht
+- id: Cbb:6-lid-1
+  vindplaats: art. 6 lid 1
+  ouder: Cbb:6
+  tekst: >-
+    De essentiële entiteit of belangrijke entiteit heeft vastgesteld beleid over de beveiliging van haar
+    netwerk- en informatiesystemen. De entiteit legt dat beleid schriftelijk vast en past dat beleid aantoonbaar
+    toe.
+- id: Cbb:6-lid-2
+  vindplaats: art. 6 lid 2
+  ouder: Cbb:6
+  tekst: >-
+    De essentiële entiteit of belangrijke entiteit stelt in het kader van de toepassing van het beleid,
+    bedoeld in het eerste lid, de rollen, verantwoordelijkheden en bevoegdheden in relatie tot de beveiliging
+    van haar netwerk- en informatiesystemen vast. De entiteit zorgt er zoveel mogelijk voor dat conflicterende
+    rollen, verantwoordelijkheden en bevoegdheden gescheiden worden.
+- id: Cbb:6-lid-3
+  vindplaats: art. 6 lid 3
+  ouder: Cbb:6
+  tekst: >-
+    De essentiële entiteit of belangrijke entiteit verlangt van haar personeel en andere binnen de entiteit
+    werkzame personen dat zij de beveiliging van haar netwerk- en informatiesystemen toepassen overeenkomstig
+    het beleid, bedoeld in het eerste lid.
+- id: Cbb:6-lid-4
+  vindplaats: art. 6 lid 4
+  ouder: Cbb:6
+  tekst: >-
+    De essentiële entiteit of belangrijke entiteit hanteert een managementsystematiek voor de beveiliging
+    van haar netwerk- en informatiesystemen om aantoonbaar te kunnen voldoen aan het bepaalde bij of krachtens
+    artikel 21 van de wet.
+- id: Cbb:7
+  vindplaats: art. 7
+  titel: beleid over risicomanagement
+  hoofdstuk: 4. Zorgplicht
+- id: Cbb:7-lid-1
+  vindplaats: art. 7 lid 1
+  ouder: Cbb:7
+  tekst: >-
+    De essentiële entiteit of belangrijke entiteit heeft vastgesteld beleid over risicomanagement voor
+    de beveiliging van haar netwerk- en informatiesystemen. De entiteit legt dat beleid schriftelijk vast
+    en past dat beleid aantoonbaar toe.
+- id: Cbb:7-lid-2
+  vindplaats: art. 7 lid 2
+  ouder: Cbb:7
+  tekst: 'Het beleid, bedoeld in het eerste lid, omvat ten minste:'
+- id: Cbb:7-lid-2-sub-a
+  vindplaats: art. 7 lid 2 sub a
+  ouder: Cbb:7-lid-2
+  tekst: een risicomanagementmethodiek; en
+- id: Cbb:7-lid-2-sub-b
+  vindplaats: art. 7 lid 2 sub b
+  ouder: Cbb:7-lid-2
+  tekst: criteria voor risicoacceptatie.
+- id: Cbb:7-lid-3
+  vindplaats: art. 7 lid 3
+  ouder: Cbb:7
+  tekst: >-
+    De essentiële entiteit of belangrijke entiteit stelt in het kader van de toepassing van het beleid,
+    bedoeld in het eerste lid, processen en procedures vast voor risicoanalyse, risicobeoordeling en risicobehandeling.
+    De entiteit past deze processen en procedures aantoonbaar toe.
+- id: Cbb:7-lid-4
+  vindplaats: art. 7 lid 4
+  ouder: Cbb:7
+  tekst: >-
+    De essentiële entiteit of belangrijke entiteit maakt op basis van de uitgevoerde risicoanalyse een
+    overzicht van de risico’s met betrekking tot de beveiliging van haar netwerk- en informatiesystemen.
+- id: Cbb:7-lid-5
+  vindplaats: art. 7 lid 5
+  ouder: Cbb:7
+  tekst: >-
+    De essentiële entiteit of belangrijke entiteit stelt op basis van het overzicht van de risico’s, bedoeld
+    in het vierde lid, eisen met betrekking tot de beveiliging van haar netwerk- en informatiesystemen.
+    Indien de risicoanalyse hiertoe aanleiding geeft, neemt de entiteit maatregelen om de beveiliging
+    van haar netwerk- en informatiesystemen op structurele en aantoonbare wijze te borgen.
 - id: Cbb:8
   vindplaats: art. 8
+  titel: incidentenbehandeling
+  hoofdstuk: 4. Zorgplicht
+- id: Cbb:8-lid-1
+  vindplaats: art. 8 lid 1
+  ouder: Cbb:8
+  tekst: >-
+    De essentiële entiteit of belangrijke entiteit heeft vastgesteld beleid over incidentenbehandeling.
+    De entiteit legt dat beleid schriftelijk vast en past dat beleid aantoonbaar toe.
+- id: Cbb:8-lid-2
+  vindplaats: art. 8 lid 2
+  ouder: Cbb:8
+  tekst: >-
+    De essentiële entiteit of belangrijke entiteit stelt in het kader van de toepassing van het beleid,
+    bedoeld in het eerste lid, de rollen, verantwoordelijkheden en bevoegdheden vast voor:
+- id: Cbb:8-lid-2-sub-a
+  vindplaats: art. 8 lid 2 sub a
+  ouder: Cbb:8-lid-2
+  tekst: het tijdig detecteren van incidenten;
+- id: Cbb:8-lid-2-sub-b
+  vindplaats: art. 8 lid 2 sub b
+  ouder: Cbb:8-lid-2
+  tekst: het analyseren en beoordelen van incidenten;
+- id: Cbb:8-lid-2-sub-c
+  vindplaats: art. 8 lid 2 sub c
+  ouder: Cbb:8-lid-2
+  tekst: >-
+    het reageren op, beperken van de gevolgen van, wegnemen van de oorzaak van en herstellen van incidenten;
+- id: Cbb:8-lid-2-sub-d
+  vindplaats: art. 8 lid 2 sub d
+  ouder: Cbb:8-lid-2
+  tekst: het documenteren van incidenten;
+- id: Cbb:8-lid-2-sub-e
+  vindplaats: art. 8 lid 2 sub e
+  ouder: Cbb:8-lid-2
+  tekst: het rapporteren van incidenten; en
+- id: Cbb:8-lid-2-sub-f
+  vindplaats: art. 8 lid 2 sub f
+  ouder: Cbb:8-lid-2
+  tekst: het leren van incidenten.
+- id: Cbb:8-lid-3
+  vindplaats: art. 8 lid 3
+  ouder: Cbb:8
+  tekst: >-
+    De essentiële entiteit of belangrijke entiteit stelt in het kader van de toepassing van het beleid,
+    bedoeld in het eerste lid, processen en procedures vast om relevante gebeurtenissen in haar netwerk-
+    en informatiesystemen te monitoren teneinde incidenten te detecteren, analyseren en classificeren.
+    De entiteit past deze processen en procedures aantoonbaar toe.
+- id: Cbb:8-lid-4
+  vindplaats: art. 8 lid 4
+  ouder: Cbb:8
+  tekst: >-
+    De essentiële entiteit of belangrijke entiteit stelt in het kader van de toepassing van het beleid,
+    bedoeld in het eerste lid, processen en procedures vast voor:
+- id: Cbb:8-lid-4-sub-a
+  vindplaats: art. 8 lid 4 sub a
+  ouder: Cbb:8-lid-4
+  tekst: het tijdig detecteren van incidenten;
+- id: Cbb:8-lid-4-sub-b
+  vindplaats: art. 8 lid 4 sub b
+  ouder: Cbb:8-lid-4
+  tekst: het analyseren en beoordelen van incidenten;
+- id: Cbb:8-lid-4-sub-c
+  vindplaats: art. 8 lid 4 sub c
+  ouder: Cbb:8-lid-4
+  tekst: >-
+    het reageren op, beperken van de gevolgen van, wegnemen van de oorzaak van en herstellen van incidenten;
+- id: Cbb:8-lid-4-sub-d
+  vindplaats: art. 8 lid 4 sub d
+  ouder: Cbb:8-lid-4
+  tekst: het documenteren van incidenten;
+- id: Cbb:8-lid-4-sub-e
+  vindplaats: art. 8 lid 4 sub e
+  ouder: Cbb:8-lid-4
+  tekst: het rapporteren van incidenten; en
+- id: Cbb:8-lid-4-sub-f
+  vindplaats: art. 8 lid 4 sub f
+  ouder: Cbb:8-lid-4
+  tekst: het leren van incidenten.
+- id: Cbb:8-lid-5
+  vindplaats: art. 8 lid 5
+  ouder: Cbb:8
+  tekst: >-
+    De essentiële entiteit of belangrijke entiteit past de processen en procedures, bedoeld in het vierde
+    lid, aantoonbaar toe.
+- id: Cbb:8-lid-6
+  vindplaats: art. 8 lid 6
+  ouder: Cbb:8
+  tekst: >-
+    De essentiële entiteit of belangrijke entiteit logt de voor de beveiliging van haar netwerk- en informatiesystemen
+    relevante gebeurtenissen in haar netwerk- en informatiesystemen. De entiteit houdt gedurende een vooraf
+    bepaalde periode deze logbestanden bij en beschermt deze tegen ongeautoriseerde wijzigingen.
 - id: Cbb:9
   vindplaats: art. 9
+  titel: bedrijfscontinuïteit en crisisbeheer
+  hoofdstuk: 4. Zorgplicht
+- id: Cbb:9-lid-1
+  vindplaats: art. 9 lid 1
+  ouder: Cbb:9
+  tekst: >-
+    De essentiële entiteit of belangrijke entiteit heeft vastgesteld bedrijfscontinuïteitsbeleid met betrekking
+    tot haar netwerk- en informatiesystemen. De entiteit legt dat beleid schriftelijk vast en past dat
+    beleid aantoonbaar toe.
+- id: Cbb:9-lid-2
+  vindplaats: art. 9 lid 2
+  ouder: Cbb:9
+  tekst: >-
+    De essentiële entiteit of belangrijke entiteit stelt in het kader van de toepassing van het beleid,
+    bedoeld in het eerste lid, processen en procedures vast voor het borgen van haar bedrijfscontinuïteit,
+    waaronder in ieder geval processen en procedures voor het herstellen van haar netwerk- en informatiesystemen
+    en voor het maken en periodiek verifiëren van de betrouwbaarheid van back-ups van software en gegevens.
+    De entiteit past deze processen en procedures aantoonbaar toe en test deze periodiek.
+- id: Cbb:9-lid-3
+  vindplaats: art. 9 lid 3
+  ouder: Cbb:9
+  tekst: >-
+    De essentiële entiteit of belangrijke entiteit heeft een vastgesteld bedrijfscontinuïteitsplan met
+    betrekking tot haar netwerk- en informatiesystemen. De entiteit legt dat plan schriftelijk vast, past
+    dat plan toe in geval van een incident dat de bedrijfscontinuïteit in gevaar brengt, en test dit plan
+    periodiek.
+- id: Cbb:9-lid-4
+  vindplaats: art. 9 lid 4
+  ouder: Cbb:9
+  tekst: >-
+    De essentiële entiteit of belangrijke entiteit heeft een herstelplan. De entiteit legt dat plan schriftelijk
+    vast, past dat plan toe in geval van een incident en test dit plan periodiek.
+- id: Cbb:9-lid-5
+  vindplaats: art. 9 lid 5
+  ouder: Cbb:9
+  tekst: >-
+    De essentiële entiteit of belangrijke entiteit heeft een plan voor crisisbeheer, legt dit plan schriftelijk
+    vast, past dat plan toe in geval van een crisis en test en beoefent dit plan periodiek. Het plan bevat
+    ten minste:
+- id: Cbb:9-lid-5-sub-a
+  vindplaats: art. 9 lid 5 sub a
+  ouder: Cbb:9-lid-5
+  tekst: >-
+    de taken, verantwoordelijkheden en bevoegdheden ten tijde van crisis voor het personeel en andere
+    binnen de entiteit werkzame personen;
+- id: Cbb:9-lid-5-sub-b
+  vindplaats: art. 9 lid 5 sub b
+  ouder: Cbb:9-lid-5
+  tekst: een beschrijving van de communicatiemiddelen ten tijde van crisis; en
+- id: Cbb:9-lid-5-sub-c
+  vindplaats: art. 9 lid 5 sub c
+  ouder: Cbb:9-lid-5
+  tekst: >-
+    wanneer passend, een beschrijving van de beschikbare noodvoorzieningen, waaronder het gebruik van
+    beveiligde noodcommunicatiesystemen ten tijde van crisis.
+- id: Cbb:10
+  vindplaats: art. 10
+  titel: beveiliging van de toeleveringsketen
+  hoofdstuk: 4. Zorgplicht
+- id: Cbb:10-lid-1
+  vindplaats: art. 10 lid 1
+  ouder: Cbb:10
+  tekst: >-
+    De essentiële entiteit of belangrijke entiteit heeft vastgesteld beleid over de beveiliging van de
+    toeleveringsketen. De entiteit bepaalt in dat beleid haar omgang met afhankelijkheden van de producten
+    en diensten van haar leveranciers en dienstverleners die invloed kunnen hebben op de beveiliging van
+    haar netwerk- en informatiesystemen. De entiteit legt dat beleid schriftelijk vast en past dat beleid
+    aantoonbaar toe.
 - id: Cbb:10-lid-2
   vindplaats: art. 10 lid 2
+  ouder: Cbb:10
+  tekst: >-
+    De essentiële entiteit of belangrijke entiteit toetst of haar rechtstreekse leveranciers en rechtstreekse
+    dienstverleners, bedoeld in het eerste lid, voldoen aan de beveiligingseisen, bedoeld in artikel 7,
+    vijfde lid. De entiteit controleert dit periodiek.
+- id: Cbb:11
+  vindplaats: art. 11
+  titel: beveiliging bij het verwerven, ontwikkelen en onderhouden van netwerk- en informatiesystemen
+  hoofdstuk: 4. Zorgplicht
 - id: Cbb:11-lid-1
   vindplaats: art. 11 lid 1
+  ouder: Cbb:11
+  tekst: >-
+    De essentiële entiteit of belangrijke entiteit heeft op basis van de beveiligingseisen, bedoeld in
+    artikel 7, vijfde lid, vastgesteld beleid voor het mitigeren en beheersen van risico’s die voortvloeien
+    uit het verwerven van software, hardware of diensten die betrekking hebben op haar netwerk- en informatiesystemen.
+    De entiteit legt dat beleid schriftelijk vast en past dat beleid aantoonbaar toe.
+- id: Cbb:11-lid-2
+  vindplaats: art. 11 lid 2
+  ouder: Cbb:11
+  tekst: >-
+    Indien van toepassing stelt de essentiële entiteit of belangrijke entiteit processen en procedures
+    vast voor de veilige ontwikkeling van haar netwerk- en informatiesystemen. De entiteit past deze processen
+    en procedures aantoonbaar toe. Deze processen en procedures hebben betrekking op alle ontwikkelingsfasen
+    van de netwerk- en informatiesystemen van de entiteit.
+- id: Cbb:11-lid-3
+  vindplaats: art. 11 lid 3
+  ouder: Cbb:11
+  tekst: >-
+    De essentiële entiteit of belangrijke entiteit stelt processen en procedures vast voor het onderhoud
+    en beheer van haar netwerk- en informatiesystemen. De entiteit past deze processen en procedures aantoonbaar
+    toe. Deze processen en procedures hebben ten minste betrekking op het configuratiebeheer en het wijzigingsbeheer
+    van de netwerk- en informatiesystemen van de entiteit.
+- id: Cbb:12
+  vindplaats: art. 12
+  titel: basispraktijken op het gebied van cyberhygiëne en opleiding op het gebied van cyberbeveiliging
+  hoofdstuk: 4. Zorgplicht
+- id: Cbb:12-lid-1
+  vindplaats: art. 12 lid 1
+  ouder: Cbb:12
+  tekst: >-
+    De essentiële entiteit of belangrijke entiteit zorgt ervoor dat haar personeel en andere binnen de
+    entiteit werkzame personen, voor zover relevant voor hun functie:
+- id: Cbb:12-lid-1-sub-a
+  vindplaats: art. 12 lid 1 sub a
+  ouder: Cbb:12-lid-1
+  tekst: >-
+    bewust zijn van de risico’s met betrekking tot de netwerk- en informatiesystemen van de entiteit;
+    en
+- id: Cbb:12-lid-1-sub-b
+  vindplaats: art. 12 lid 1 sub b
+  ouder: Cbb:12-lid-1
+  tekst: praktijken op het gebied van cyberhygiëne toepassen.
+- id: Cbb:12-lid-2
+  vindplaats: art. 12 lid 2
+  ouder: Cbb:12
+  tekst: >-
+    De essentiële entiteit of belangrijke entiteit wijst het personeel en andere binnen de entiteit werkzame
+    personen aan waarvan de rollen, verantwoordelijkheden en bevoegdheden vaardigheden en deskundigheid
+    vereisen op het gebied van de beveiliging van netwerk- en informatiesystemen en zorgt ervoor dat zij
+    regelmatig opleiding krijgen over de beveiliging van netwerk- en informatiesystemen.
+- id: Cbb:13
+  vindplaats: art. 13
+  titel: beleid over het gebruik van cryptografie
+  hoofdstuk: 4. Zorgplicht
+- id: Cbb:13-lid-1
+  vindplaats: art. 13 lid 1
+  ouder: Cbb:13
+  tekst: >-
+    De essentiële entiteit of belangrijke entiteit heeft vastgesteld beleid over het gebruik van cryptografie.
+    De entiteit legt dat beleid schriftelijk vast en past dat beleid aantoonbaar toe.
+- id: Cbb:13-lid-2
+  vindplaats: art. 13 lid 2
+  ouder: Cbb:13
+  tekst: >-
+    De essentiële entiteit of belangrijke entiteit stelt in het kader van de toepassing van het beleid,
+    bedoeld in het eerste lid, processen en procedures vast over het gebruik van cryptografie. De entiteit
+    past deze processen en procedures aantoonbaar toe.
+- id: Cbb:13-lid-3
+  vindplaats: art. 13 lid 3
+  ouder: Cbb:13
+  tekst: >-
+    In het beleid en de processen en procedures, bedoeld in het eerste en tweede lid, worden in ieder
+    geval uitgewerkt:
+- id: Cbb:13-lid-3-sub-a
+  vindplaats: art. 13 lid 3 sub a
+  ouder: Cbb:13-lid-3
+  tekst: in welke gevallen cryptografie ingezet wordt;
+- id: Cbb:13-lid-3-sub-b
+  vindplaats: art. 13 lid 3 sub b
+  ouder: Cbb:13-lid-3
+  tekst: >-
+    in voorkomende gevallen, welke typen encryptie worden gebruikt en de wijze waarop deze worden toegepast;
+- id: Cbb:13-lid-3-sub-c
+  vindplaats: art. 13 lid 3 sub c
+  ouder: Cbb:13-lid-3
+  tekst: >-
+    wie binnen de entiteit verantwoordelijk zijn voor de implementatie van cryptografie; en
+- id: Cbb:13-lid-3-sub-d
+  vindplaats: art. 13 lid 3 sub d
+  ouder: Cbb:13-lid-3
+  tekst: wie binnen de entiteit verantwoordelijk zijn voor het sleutelbeheer.
+- id: Cbb:14
+  vindplaats: art. 14
+  titel: beveiligingsaspecten ten aanzien van personeel
+  hoofdstuk: 4. Zorgplicht
+- id: Cbb:14-lid-1
+  vindplaats: art. 14 lid 1
+  ouder: Cbb:14
+  tekst: >-
+    De essentiële entiteit of belangrijke entiteit wijst het personeel en andere binnen de entiteit werkzame
+    personen aan die worden belast met rollen, verantwoordelijkheden en bevoegdheden met betrekking tot
+    de beveiliging van haar netwerk- en informatiesystemen.
+- id: Cbb:14-lid-2
+  vindplaats: art. 14 lid 2
+  ouder: Cbb:14
+  tekst: >-
+    De essentiële entiteit of belangrijke entiteit evalueert periodiek de aanwijzing, bedoeld in het eerste
+    lid, en werkt deze aanwijzing indien nodig bij.
+- id: Cbb:14-lid-3
+  vindplaats: art. 14 lid 3
+  ouder: Cbb:14
+  tekst: >-
+    De essentiële entiteit of belangrijke entiteit stelt betrouwbaarheidseisen op waaraan haar personeel
+    en andere binnen de entiteit werkzame personen moeten voldoen, voor zover deze passend en noodzakelijk
+    zijn voor hun taakuitoefening met betrekking tot de beveiliging van de netwerk- en informatiesystemen
+    van de entiteit.
 - id: Cbb:15
   vindplaats: art. 15
+  titel: beveiligingsaspecten ten aanzien van toegangsbeleid
+  hoofdstuk: 4. Zorgplicht
+- id: Cbb:15-lid-1
+  vindplaats: art. 15 lid 1
+  ouder: Cbb:15
+  tekst: >-
+    De essentiële entiteit of belangrijke entiteit heeft vastgesteld beleid over de logische en fysieke
+    toegang tot haar netwerk- en informatiesystemen. De entiteit legt dat beleid schriftelijk vast en
+    past dat beleid aantoonbaar toe.
+- id: Cbb:15-lid-2
+  vindplaats: art. 15 lid 2
+  ouder: Cbb:15
+  tekst: >-
+    Het beleid, bedoeld in het eerste lid, omvat in ieder geval het uitgeven, monitoren, gebruiken, wijzigen
+    en intrekken van identiteiten en autorisaties, en het beheer van identiteiten en autorisaties.
+- id: Cbb:15-lid-3
+  vindplaats: art. 15 lid 3
+  ouder: Cbb:15
+  tekst: >-
+    De essentiële entiteit of belangrijke entiteit controleert identiteiten, authenticatiemiddelen en
+    autorisaties periodiek op de noodzakelijkheid, juistheid en actualiteit en voert indien nodig wijzigingen
+    door in de identiteiten, authenticatiemiddelen en autorisaties.
+- id: Cbb:16
+  vindplaats: art. 16
+  titel: beveiligingsaspecten ten aanzien van beheer van assets
+  hoofdstuk: 4. Zorgplicht
+- id: Cbb:16-lid-1
+  vindplaats: art. 16 lid 1
+  ouder: Cbb:16
+  tekst: >-
+    De essentiële entiteit of belangrijke entiteit heeft vastgesteld beleid voor het beheer van haar assets
+    die zij voor haar werkzaamheden of voor het verlenen van haar diensten gebruikt. De entiteit legt
+    dat beleid schriftelijk vast en past dat beleid aantoonbaar toe.
+- id: Cbb:16-lid-2
+  vindplaats: art. 16 lid 2
+  ouder: Cbb:16
+  tekst: 'Het beleid, bedoeld in het eerste lid, omvat in ieder geval:'
+- id: Cbb:16-lid-2-sub-a
+  vindplaats: art. 16 lid 2 sub a
+  ouder: Cbb:16-lid-2
+  tekst: >-
+    een systeem om assets op verschillende niveaus te kunnen classificeren, indien van toepassing op basis
+    van de eisen voor vertrouwelijkheid, integriteit en beschikbaarheid; en
+- id: Cbb:16-lid-2-sub-b
+  vindplaats: art. 16 lid 2 sub b
+  ouder: Cbb:16-lid-2
+  tekst: regels voor het aanvaardbaar gebruik van haar assets.
+- id: Cbb:16-lid-3
+  vindplaats: art. 16 lid 3
+  ouder: Cbb:16
+  tekst: >-
+    De essentiële entiteit of belangrijke entiteit stelt in het kader van de toepassing van het beleid,
+    bedoeld in het eerste lid, processen en procedures vast voor het beheer van haar assets. De entiteit
+    past deze processen en procedures aantoonbaar toe.
+- id: Cbb:16-lid-4
+  vindplaats: art. 16 lid 4
+  ouder: Cbb:16
+  tekst: >-
+    De essentiële entiteit of belangrijke entiteit heeft een volledige en actuele inventaris van haar
+    assets, en houdt deze bij.
+- id: Cbb:17
+  vindplaats: art. 17
+  titel: attenderingen, beveiligingsadviezen en dreigingsinformatie
+  hoofdstuk: 4. Zorgplicht
+- id: Cbb:17-lid-1
+  vindplaats: art. 17 lid 1
+  ouder: Cbb:17
+  tekst: >-
+    Indien de essentiële entiteit of belangrijke entiteit gericht wordt geattendeerd op voor de beveiliging
+    van haar netwerk- en informatiesystemen relevante kwetsbaarheden of cyberdreigingen, beoordeelt zij
+    of op basis daarvan aanpassingen of aanvullingen nodig zijn van de maatregelen ter uitvoering van
+    artikel 21 van de wet. De entiteit legt de uitkomsten van die beoordeling schriftelijk vast.
+- id: Cbb:17-lid-2
+  vindplaats: art. 17 lid 2
+  ouder: Cbb:17
+  tekst: >-
+    Het eerste lid is van overeenkomstige toepassing op gerichte beveiligingsadviezen en dreigingsinformatie,
+    die relevant zijn voor de beveiliging van de netwerk- en informatiesystemen van de essentiële entiteit
+    of belangrijke entiteit, en zijn ontvangen van relevante organisaties, waaronder CSIRT’s, bevoegde
+    autoriteiten, andere betrokken overheidsinstanties, rechtstreekse leveranciers en rechtstreekse dienstverleners.
+- id: Cbb:18
+  vindplaats: art. 18
+  titel: evaluatie
+  hoofdstuk: 4. Zorgplicht
+  tekst: >-
+    De essentiële entiteit of belangrijke entiteit evalueert periodiek de doeltreffendheid van de maatregelen
+    die zij heeft genomen op grond van artikel 21, eerste lid, van de wet en de effecten ervan in de praktijk,
+    en legt het resultaat daarvan schriftelijk vast. De entiteit past naar aanleiding van de uitkomst
+    van die evaluaties de maatregelen waar nodig aan.
+- id: Cbb:19
+  vindplaats: art. 19
+  titel: nadere regels
+  hoofdstuk: 4. Zorgplicht
+  tekst: >-
+    Bij regeling van Onze Minister die het aangaat, na overleg met Onze Minister, kunnen nadere regels
+    worden gesteld over de maatregelen, bedoeld in artikel 21, eerste lid, van de wet, waarbij onderscheid
+    kan worden gemaakt tussen sectoren, subsectoren, soorten entiteiten en entiteiten.
+- id: Cbb:20
+  vindplaats: art. 20
+  titel: doel van de training
+  hoofdstuk: 5. Training
+  tekst: >-
+    De training, bedoeld in artikel 24, vijfde lid, van de wet, stelt het lid van het bestuur van de essentiële
+    entiteit of belangrijke entiteit in staat om risico’s voor de beveiliging van netwerk- en informatiesystemen
+    te kunnen identificeren en de gevolgen daarvan voor de diensten die door de entiteit worden verleend
+    te kunnen beoordelen. Ook stelt de training het lid van het bestuur van de entiteit in staat om risicobeheersmaatregelen
+    op het gebied van cyberbeveiliging en de gevolgen daarvan voor de diensten die door de entiteit worden
+    verleend te kunnen beoordelen.
+- id: Cbb:21
+  vindplaats: art. 21
+  titel: eisen aan de training
+  hoofdstuk: 5. Training
+- id: Cbb:21-lid-1
+  vindplaats: art. 21 lid 1
+  ouder: Cbb:21
+  tekst: >-
+    Ten behoeve van het verkrijgen van kennis en vaardigheden om risico’s voor de beveiliging van netwerk-
+    en informatiesystemen te kunnen identificeren als bedoeld in artikel 24, tweede lid, onderdeel a,
+    van de wet en de gevolgen van deze risico’s te kunnen beoordelen, bedoeld in artikel 24, tweede lid,
+    onderdeel c, van de wet, behandelt de training, bedoeld in artikel 24, vijfde lid, van de wet, daartoe
+    in ieder geval de volgende onderwerpen:
+- id: Cbb:21-lid-1-sub-a
+  vindplaats: art. 21 lid 1 sub a
+  ouder: Cbb:21-lid-1
+  tekst: de soorten risico’s voor netwerk- en informatiesystemen;
+- id: Cbb:21-lid-1-sub-b
+  vindplaats: art. 21 lid 1 sub b
+  ouder: Cbb:21-lid-1
+  tekst: risicomanagementprocessen; en
+- id: Cbb:21-lid-1-sub-c
+  vindplaats: art. 21 lid 1 sub c
+  ouder: Cbb:21-lid-1
+  tekst: risicobeoordelingsmethodiek.
+- id: Cbb:21-lid-2
+  vindplaats: art. 21 lid 2
+  ouder: Cbb:21
+  tekst: >-
+    Ten behoeve van het verkrijgen van kennis en vaardigheden om risicobeheersmaatregelen op het gebied
+    van cyberbeveiliging als bedoeld in artikel 24, tweede lid, onderdeel b, van de wet en de gevolgen
+    van risicobeheersmaatregelen te kunnen beoordelen, bedoeld in artikel 24, tweede lid, onderdeel c,
+    van de wet, behandelt de training, bedoeld in artikel 24, vijfde lid, van de wet, in ieder geval de
+    onderwerpen, genoemd in artikel 21, derde lid, onderdelen a tot en met j, van de wet.
+- id: Cbb:22
+  vindplaats: art. 22
+  titel: eisen aan het certificaat
+  hoofdstuk: 5. Training
+- id: Cbb:22-lid-1
+  vindplaats: art. 22 lid 1
+  ouder: Cbb:22
+  tekst: >-
+    Het certificaat van de training, bedoeld in artikel 24, vijfde lid, van de wet, bevat in ieder geval:
+- id: Cbb:22-lid-1-sub-a
+  vindplaats: art. 22 lid 1 sub a
+  ouder: Cbb:22-lid-1
+  tekst: >-
+    de naam van het lid van het bestuur van de essentiële entiteit of belangrijke entiteit;
+- id: Cbb:22-lid-1-sub-b
+  vindplaats: art. 22 lid 1 sub b
+  ouder: Cbb:22-lid-1
+  tekst: de datum of data waarop de training is gevolgd;
+- id: Cbb:22-lid-1-sub-c
+  vindplaats: art. 22 lid 1 sub c
+  ouder: Cbb:22-lid-1
+  tekst: de behandelde onderwerpen in de training; en
+- id: Cbb:22-lid-1-sub-d
+  vindplaats: art. 22 lid 1 sub d
+  ouder: Cbb:22-lid-1
+  tekst: de naam van de aanbieder van de training.
+- id: Cbb:22-lid-2
+  vindplaats: art. 22 lid 2
+  ouder: Cbb:22
+  tekst: >-
+    Het certificaat van de training, bedoeld in artikel 24, vijfde lid, van de wet, is opgesteld in de
+    Nederlandse taal of de Engelse taal.
+- id: Cbb:23
+  vindplaats: art. 23
+  titel: significante incidenten
+  hoofdstuk: 6. Meldingen van significante incidenten, incidenten, bijna-incidenten, significante cyberdreigingen,
+    cyberdreigingen en kwetsbaarheden
+- id: Cbb:23-lid-1
+  vindplaats: art. 23 lid 1
+  ouder: Cbb:23
+  tekst: >-
+    Bij regeling van Onze Minister die het aangaat, na overleg met Onze Minister, kunnen de criteria worden
+    vastgesteld op basis waarvan wordt bepaald of sprake is van een significant incident als bedoeld in
+    artikel 25, tweede lid, van de wet, waarbij onderscheid kan worden gemaakt tussen sectoren, subsectoren,
+    soorten entiteiten en entiteiten. In plaats van de vaststelling van die criteria bij regeling kan
+    Onze Minister die het aangaat, na overleg met Onze Minister, die criteria ten aanzien van specifieke
+    entiteiten vaststellen bij besluit.
+- id: Cbb:23-lid-2
+  vindplaats: art. 23 lid 2
+  ouder: Cbb:23
+  tekst: >-
+    Ten aanzien van de entiteiten waarvoor in uitvoeringshandelingen op grond van artikel 23, elfde lid,
+    van de NIS2-richtlijn nader is gespecificeerd in welke gevallen een incident bij die entiteiten als
+    significant wordt beschouwd, kunnen bij regeling van Onze Minister die het aangaat, na overleg met
+    Onze Minister, naast de hiervoor bedoelde specificaties in uitvoeringshandelingen, aanvullende criteria
+    worden vastgesteld op basis waarvan wordt bepaald of sprake is van een significant incident als bedoeld
+    in artikel 25, tweede lid, van de wet, waarbij onderscheid kan worden gemaakt tussen sectoren, subsectoren,
+    soorten entiteiten en entiteiten. In plaats van de vaststelling van die aanvullende criteria bij regeling
+    kan Onze Minister die het aangaat, na overleg met Onze Minister, die aanvullende criteria ten aanzien
+    van specifieke entiteiten vaststellen bij besluit.
+- id: Cbb:23-lid-3
+  vindplaats: art. 23 lid 3
+  ouder: Cbb:23
+  tekst: >-
+    Onze Minister die het aangaat evalueert ten minste elke vier jaar de doeltreffendheid van de criteria,
+    bedoeld in het eerste en tweede lid, en de effecten daarvan in de praktijk. Indien nodig past hij
+    de criteria, na overleg met Onze Minister, aan.
+- id: Cbb:23-lid-4
+  vindplaats: art. 23 lid 4
+  ouder: Cbb:23
+  tekst: >-
+    Indien een besluit als bedoeld in het eerste en tweede lid is vastgesteld, dragen de specifieke entiteiten
+    waarop dat besluit betrekking heeft, zorg voor de vertrouwelijke behandeling van dat besluit binnen
+    hun organisatie.
+- id: Cbb:24
+  vindplaats: art. 24
+  titel: gegevens waar een vroegtijdige waarschuwing uit moet bestaan
+  hoofdstuk: 6. Meldingen van significante incidenten, incidenten, bijna-incidenten, significante cyberdreigingen,
+    cyberdreigingen en kwetsbaarheden
+  tekst: >-
+    De vroegtijdige waarschuwing, bedoeld in artikel 26, eerste lid, van de wet, omvat naast de gegevens,
+    genoemd in artikel 26, tweede lid, van de wet, tevens de volgende gegevens:
+- id: Cbb:24-sub-a
+  vindplaats: art. 24 sub a
+  ouder: Cbb:24
+  tekst: het vermoedelijke tijdstip van de aanvang van het significante incident;
+- id: Cbb:24-sub-b
+  vindplaats: art. 24 sub b
+  ouder: Cbb:24
+  tekst: >-
+    zo mogelijk, een beschrijving van de aard en op dat moment merkbare gevolgen van het incident;
+- id: Cbb:24-sub-c
+  vindplaats: art. 24 sub c
+  ouder: Cbb:24
+  tekst: zo mogelijk, een prognose van de hersteltijd; en
+- id: Cbb:24-sub-d
+  vindplaats: art. 24 sub d
+  ouder: Cbb:24
+  tekst: >-
+    zo mogelijk, de door de essentiële entiteit of belangrijke entiteit voorgenomen of genomen maatregelen
+    om de gevolgen van het significante incident te beperken of herhaling hiervan te voorkomen.
+- id: Cbb:25
+  vindplaats: art. 25
+  titel: wijze waarop een melding geschiedt
+  hoofdstuk: 6. Meldingen van significante incidenten, incidenten, bijna-incidenten, significante cyberdreigingen,
+    cyberdreigingen en kwetsbaarheden
+  tekst: >-
+    De melding, bedoeld in artikel 25, eerste lid, van de wet, wordt gedaan bij een hiervoor door Onze
+    Minister ingericht meldpunt.
+- id: Cbb:26
+  vindplaats: art. 26
+  titel: nadere regels over meldingen
+  hoofdstuk: 6. Meldingen van significante incidenten, incidenten, bijna-incidenten, significante cyberdreigingen,
+    cyberdreigingen en kwetsbaarheden
+  tekst: >-
+    Bij regeling van Onze Minister die het aangaat, na overleg met Onze Minister, kunnen regels worden
+    gesteld ter uitwerking van de artikelen 26 tot en met 30, 33 en 34 van de wet.
+- id: Cbb:27
+  vindplaats: art. 27
+  titel: informatieverstrekking ten behoeve van nationaal register
+  hoofdstuk: 7. Informatieverstrekking ten behoeve van nationaal register
+- id: Cbb:27-lid-1
+  vindplaats: art. 27 lid 1
+  ouder: Cbb:27
+  tekst: >-
+    Naast de informatie, genoemd in artikel 44, eerste lid, onderdelen a tot en met e, van de wet, verstrekt
+    een essentiële entiteit, belangrijke entiteit en entiteit die domeinnaamregistratiediensten verleent
+    tevens aan Onze Minister de volgende informatie ten behoeve van de registratie in het nationaal register,
+    bedoeld in artikel 43 van de wet:
+- id: Cbb:27-lid-1-sub-a
+  vindplaats: art. 27 lid 1 sub a
+  ouder: Cbb:27-lid-1
+  tekst: >-
+    de vermelding of zij de registratie doet als essentiële entiteit, belangrijke entiteit of entiteit
+    die domeinnaamregistratiediensten verleent; en
+- id: Cbb:27-lid-1-sub-b
+  vindplaats: art. 27 lid 1 sub b
+  ouder: Cbb:27-lid-1
+  tekst: >-
+    het nummer, bedoeld in artikel 9, onderdeel a, van de Handelsregisterwet 2007 of, indien zij niet
+    in het handelsregister, bedoeld in artikel 2 van de Handelsregisterwet 2007, is ingeschreven, een
+    daarmee vergelijkbaar registratienummer van het land waarin zij is gevestigd.
+- id: Cbb:27-lid-2
+  vindplaats: art. 27 lid 2
+  ouder: Cbb:27
+  tekst: >-
+    In afwijking van het eerste lid, onderdeel b, verstrekt een overheidsinstantie, indien zij geregistreerd
+    staat in het Register van Overheidsorganisaties, de identificatiecode waarmee zij geregistreerd staat
+    in het Register van Overheidsorganisaties.
+- id: Cbb:27-lid-3
+  vindplaats: art. 27 lid 3
+  ouder: Cbb:27
+  tekst: >-
+    In aanvulling op de informatie, genoemd in het eerste lid, en indien van toepassing, de informatie,
+    genoemd in het tweede lid, verstrekt een essentiële entiteit of belangrijke entiteit tevens aan Onze
+    Minister de volgende informatie ten behoeve van de registratie in het nationaal register, bedoeld
+    in artikel 43 van de wet:
+- id: Cbb:27-lid-3-sub-a
+  vindplaats: art. 27 lid 3 sub a
+  ouder: Cbb:27-lid-3
+  tekst: >-
+    indien van toepassing, de soort entiteit, bedoeld in bijlage 1 of 2 van de wet, waartoe zij behoort;
+    en
+- id: Cbb:27-lid-3-sub-b
+  vindplaats: art. 27 lid 3 sub b
+  ouder: Cbb:27-lid-3
+  tekst: haar domeinnamen.
+- id: Cbb:28
+  vindplaats: art. 28
+  titel: aanwijzing autoriteiten
+  hoofdstuk: 8. Aanwijzing autoriteiten
+  tekst: >-
+    Bij regeling van Onze Minister die het aangaat, na overleg met Onze Minister, kunnen de autoriteiten,
+    bedoeld in artikel 51, tweede lid, onderdeel i, van de wet, worden aangewezen.
+- id: Cbb:29
+  vindplaats: art. 29
+  titel: bewaring van persoonsgegevens
+  hoofdstuk: 9. Persoonsgegevens
+- id: Cbb:29-lid-1
+  vindplaats: art. 29 lid 1
+  ouder: Cbb:29
+  tekst: >-
+    De persoonsgegevens, niet zijnde de persoonsgegevens, bedoeld in artikel 64, tweede lid, van de wet,
+    die door het centrale contactpunt, het CSIRT en Onze Minister bij of krachtens de wet worden verwerkt,
+    worden niet langer bewaard dan noodzakelijk is ter uitvoering van hun taken op grond van de wet, doch
+    uiterlijk binnen 60 maanden na de eerste verwerking verwijderd.
+- id: Cbb:29-lid-2
+  vindplaats: art. 29 lid 2
+  ouder: Cbb:29
+  tekst: >-
+    In afwijking van het eerste lid worden de persoonsgegevens die zijn opgenomen in het nationale register,
+    bedoeld in artikel 43 van de wet, niet langer bewaard dan noodzakelijk is ter uitvoering van de taken
+    van Onze Minister op grond van artikel 43 van de wet, doch uiterlijk binnen 60 maanden na de laatste
+    bevestiging van de juistheid van de betreffende persoonsgegevens verwijderd.
+- id: Cbb:29-lid-3
+  vindplaats: art. 29 lid 3
+  ouder: Cbb:29
+  tekst: >-
+    De persoonsgegevens, niet zijnde de persoonsgegevens, bedoeld in artikel 64, eerste lid, van de wet,
+    die door de bevoegde autoriteit bij of krachtens de wet worden verwerkt, worden niet langer bewaard
+    dan noodzakelijk is ter uitvoering van haar taken op grond van de wet, doch uiterlijk binnen 60 maanden
+    na de eerste verwerking verwijderd.
+- id: Cbb:29-lid-4
+  vindplaats: art. 29 lid 4
+  ouder: Cbb:29
+  tekst: >-
+    In afwijking van het derde lid worden de persoonsgegevens, niet zijnde de persoonsgegevens, bedoeld
+    in artikel 64, eerste lid, van de wet, die door de bevoegde autoriteit bij of krachtens de wet worden
+    verwerkt met het oog op toezichtstrajecten en daarmee samenhangende bestuursrechtelijke procedures,
+    niet langer bewaard dan daarvoor noodzakelijk is, doch uiterlijk binnen 120 maanden na de eerste verwerking
+    verwijderd.
+- id: Cbb:30
+  vindplaats: art. 30
+  titel: wijziging Besluit EU-verordeningen Wft
+  hoofdstuk: 10. Slotbepalingen
+  tekst: >-
+    In bijlage 35 van het Besluit EU-verordeningen Wft wordt een onderdeel toegevoegd, luidende: 5. Lidstaatoptie
+    artikel 19, eerste lid, zesde paragraaf, en tweede lid, derde paragraaf (meldplicht ICT-incidenten)
+    Banken, handelsplatformen, centrale effectenbewaarinstellingen en centrale tegenpartijen doen de melding,
+    bedoeld in artikel 19, eerste lid, eerste paragraaf, van de verordening, en de vrijwillige melding,
+    bedoeld in artikel 19, tweede lid, eerste paragraaf, van de verordening, tevens bij het bij of krachtens
+    artikel 16, eerste lid, van de Cyberbeveiligingswet aangewezen CSIRT voor de sectoren bankwezen en
+    infrastructuur voor de financiële markt.
+- id: Cbb:31
+  vindplaats: art. 31
+  titel: wijziging Besluit beveiliging en continuïteit openbare elektronische communicatienetwerken en
+    -diensten
+  hoofdstuk: 10. Slotbepalingen
+  tekst: >-
+    Het Besluit continuïteit openbare elektronische communicatienetwerken en -diensten wordt als volgt
+    gewijzigd: A Artikel 1 komt te luiden: Artikel 1 In dit besluit en de daarop berustende bepalingen
+    wordt onder wet verstaan: Telecommunicatiewet. B Artikel 2 komt te luiden: Artikel 2 Bij ministeriële
+    regeling kunnen regels worden gesteld omtrent de maatregelen, bedoeld in artikel 11a.1, eerste en
+    derde lid, van de wet. C De artikelen 2a tot en met 5 vervallen. D Artikel 5b wordt als volgt gewijzigd:
+    a. in het eerste lid, onderdeel a wordt «de artikelen 11a.1, eerste lid, en 11a.3, eerste lid, van
+    de wet» vervangen door «artikel 11a.3, eerste lid, van de wet»; b. in het eerste lid onderdeel b wordt
+    «de artikelen 11a.1, eerste lid, en artikel 11a.3, eerste lid, van de wet,» vervangen door «artikel
+    11a.3, eerste lid, van de wet,»; c. in het tweede lid wordt «in de artikelen 2a en 5a, tweede lid»
+    vervangen door «in artikel 5a, tweede lid». E Paragraaf 3 vervalt. F Onder vernummering van de artikelen
+    10 en 11 tot de artikelen 7 en 8 wordt in hoofdstuk 4 een artikel ingevoegd luidende: Artikel 6 Dit
+    besluit berust op artikel 11a.3, zesde lid, van de Telecommunicatiewet. G In artikel 8 (nieuw) wordt
+    «Besluit beveiliging en continuïteit openbare elektronische communicatienetwerken en -diensten» vervangen
+    door «Besluit beveiliging openbare elektronische communicatienetwerken en -diensten en antenne-opstelpunten».
+- id: Cbb:32
+  vindplaats: art. 32
+  titel: wijziging Besluit veiligheid en integriteit telecommunicatie
+  hoofdstuk: 10. Slotbepalingen
+  tekst: >-
+    In het Besluit veiligheid en integriteit telecommunicatie wordt na artikel 2 een artikel ingevoegd,
+    luidende: Artikel 2a Dit besluit berust op artikel 11a.1, tweede lid, van de Telecommunicatiewet.
+- id: Cbb:33
+  vindplaats: art. 33
+  titel: wijziging Drinkwaterbesluit
+  hoofdstuk: 10. Slotbepalingen
+  tekst: >-
+    Het Drinkwaterbesluit wordt als volgt gewijzigd: A Artikel 15 wordt als volgt gewijzigd: 1. Het opschrift
+    komt te luiden: Artikel 15. Toezicht door de eigenaar en risicobeoordeling en risicobeheer van het
+    watervoorzieningssysteem 2. Het eerste lid wordt als volgt gewijzigd: a. in onderdeel a wordt «verstoringen
+    en andere risico’s» vervangen door «het risico op verstoringen en overige risico’s met betrekking
+    tot het watervoorzieningssysteem»; b. in onderdeel b wordt «Legionella:» vervangen door «het risico
+    op Legionella:». B In het opschrift van artikel 46a wordt na «Risicobeoordeling» ingevoegd: «en risicobeheer».
+    C Artikel 47 wordt als volgt gewijzigd: 1. Aan het slot van het opschrift wordt toegevoegd «en -beheer».
+    2. Het eerste lid komt te luiden: 1. Een verstorings-risicoanalyse omvat het inventariseren en analyseren
+    van de voor het leveringsgebied van een drinkwaterbedrijf bestaande en te verwachten dreigingen voor
+    de openbare drinkwatervoorziening. Van de verstorings-risicoanalyse maken in elk geval deel uit: a.
+    de risicobeoordeling, bedoeld in artikel 14 van de Wet weerbaarheid kritieke entiteiten; b. de benadering
+    die alle gevaren omvat, bedoeld in artikel 21, derde lid, van de Cyberbeveiligingswet; c. nationale
+    dreigingen en scenario’s als bedoeld in het tweede lid. De verstorings-risicoanalyse wordt met het
+    oog op goedkeuring van het leveringsplan, bedoeld in artikel 37, derde lid, van de wet, voorafgaand
+    aan de indiening van het leveringsplan aan de inspecteur ter beoordeling voorgelegd. 3. In het vijfde
+    lid vervalt de zinsnede «overeenkomstig de vereisten, opgenomen in bijlage B, onderdeel 3, behorende
+    bij dit besluit,». 4. Er worden twee nieuwe leden toegevoegd, luidende: 6. In de verstoringsparagraaf
+    worden in elk geval opgenomen: a. de maatregelen, bedoeld in artikel 15 van de Wet weerbaarheid kritieke
+    entiteiten; b. de maatregelen, bedoeld in artikel 21 van de Cyberbeveiligingswet; c. maatregelen in
+    verband met de dreigingen en scenario’s, bedoeld in het tweede lid. 7. De vereisten, opgenomen in
+    bijlage B, onderdeel 3, behorende bij dit besluit, zijn van toepassing op de verstoringsparagraaf.
+    D Na artikel 47 wordt een artikel ingevoegd, luidende: Artikel 47a. Geïntegreerde aanpak risicoanalyse
+    en risicobeheer Met het oog op een doelmatige uitvoering kunnen: a. de risicobeoordeling van het watervoorzieningssysteem,
+    bedoeld in artikel 46a, en de verstoringsrisicoanalyse, bedoeld in artikel 47, geïntegreerd worden
+    voorbereid en uitgevoerd; b. de paragraaf risicobeheer watervoorzieningssysteem, bedoeld in artikel
+    46a, en de verstoringsparagraaf, bedoeld in artikel 47, geïntegreerd worden voorbereid en opgenomen
+    in het leveringsplan, bedoeld in artikel 53, en geïntegreerd worden uitgevoerd.
+- id: Cbb:34
+  vindplaats: art. 34
+  titel: intrekking Besluit beveiliging netwerk- en informatiesystemen
+  hoofdstuk: 10. Slotbepalingen
+  tekst: Het Besluit beveiliging netwerk- en informatiesystemen wordt ingetrokken.
+- id: Cbb:35
+  vindplaats: art. 35
+  titel: inwerkingtreding
+  hoofdstuk: 10. Slotbepalingen
+  tekst: >-
+    De Cyberbeveiligingswet en dit besluit treden in werking met ingang van 15 augustus 2026.
+- id: Cbb:36
+  vindplaats: art. 36
+  titel: citeertitel
+  hoofdstuk: 10. Slotbepalingen
+  tekst: 'Dit besluit wordt aangehaald als: Cyberbeveiligingsbesluit.'

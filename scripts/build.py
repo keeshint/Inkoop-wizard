@@ -225,7 +225,7 @@ def main():
 
     for st in stappen:
         st.pop("_bestand", None)
-    volgorde = ["BIO2", "ISO27002", "Cbw", "Cbb", "UV2024-2690", "AVG", "CRA", "AIAct", "NEN7510-1", "NEN7510-2", "NCS7510",
+    volgorde = ["BIO2", "ISO27002", "Cbw", "Cbb", "Cbr", "UV2024-2690", "AVG", "CRA", "AIAct", "NEN7510-1", "NEN7510-2", "NCS7510",
                 "Wkkgz", "Begz", "ABRO2026", "Wvo", "CADA", "Awb", "Grondwet", "Algoritmeregister", "Besluit"]
     kaders = dict(sorted(kaders.items(), key=lambda kv: volgorde.index(kv[0]) if kv[0] in volgorde else 99))
     model = {
