@@ -109,6 +109,14 @@ Voorstel voor beheer na de pilot: BZK als eigenaar stelt periodiek een versie va
 
 Bij hergebruik van de inhoud: vermeld de bron en geef aan of je iets hebt gewijzigd.
 
+## Normteksten worden niet gewijzigd
+
+De teksten in `bronnen/` zijn de norm zelf, letterlijk overgenomen uit de officiële publicatie (Staatscourant,
+Staatsblad, Publicatieblad van de EU). Ze worden **nooit met de hand aangepast**, ook niet bij een kennelijke fout.
+Volledige kaders (BIO2, ABRO 2026) worden alleen gevuld door de importscripts in `scripts/`. Wie een fout of
+verbetering in een norm ziet, dient een wijzigingsverzoek in bij de beheerder van die norm; een nieuwe versie wordt
+na publicatie opnieuw geïmporteerd. Onze eigen lezing van de norm staat apart, in `duiding/`.
+
 ## Duiding per normregel
 
 De normtekst (`bronnen/`) en de duiding (`duiding/`) staan bewust in aparte bestanden. De importscripts
@@ -126,4 +134,4 @@ Per normregel:
 - **PvE-tekst**: alleen bij kaders voor de opdrachtnemer, als WAT-eis (D2 leverancier of D3 product of dienst);
 - **status**: `leeg`, `concept` of `beoordeeld`. De build weigert `beoordeeld` zonder BIV, dreigingen en gevolg bij ontbreken.
 
-Bij `mitigatie` betekent `onderbouwd: false` dat percentages en claims een schatting zonder bron zijn.
+Daarnaast per normregel de **werking**: hoe de maatregel het gevolg voorkomt of beperkt, zonder generieke inschatting van risicoreductie.

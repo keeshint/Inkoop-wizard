@@ -511,7 +511,6 @@
   function duidingHtml(id) {
     const d = (D.duiding || {})[id]; if (!d) return "";
     const rij = (k, v) => v ? `<dt>${k}</dt><dd>${v}</dd>` : "";
-    const m = d.mitigatie;
     return `<div class="duiding">${d.biv ? bivHtml(d.biv) : '<span class="mono">BIV nog niet bepaald</span> '}${drHtml(d.dreigingen)}
       <span class="tag ${d.status === "beoordeeld" ? "verplicht" : "aanbevolen"}">${esc(d.status)}</span>
       <details><summary>Gevolg bij ontbreken${d.pve ? " en PvE-tekst" : ""}</summary><dl>
@@ -519,7 +518,7 @@
         ${rij("Kwetsbaarheden", (d.kwetsbaarheden || []).map(esc).join(", "))}
         ${rij("Gevolg operationeel", d.gevolg && esc(d.gevolg.operationeel))}
         ${rij("Gevolg bestuurlijk", d.gevolg && esc(d.gevolg.bestuurlijk))}
-        ${rij("Mitigatie", m && esc([m.gemitigeerd_risico, m.reductie].filter(Boolean).join(", ") + (m.toelichting ? ": " + m.toelichting : "")) + (m && m.onderbouwd === false ? ' <span class="mono">(schatting zonder bron)</span>' : ""))}
+        ${rij("Werking", d.werking && esc(d.werking))}
         ${rij("Scores", d.scores && esc(`compliance/zorgplicht ${d.scores.compliance_zorgplicht}, digitale voordeur ${d.scores.digitale_voordeur} (1-5)`))}
         ${rij("PvE-tekst", d.pve && `<strong>${esc(d.pve.domein)}</strong> ${esc(d.pve.tekst)}`)}
         ${rij("Herkomst", d.herkomst && `<span class="mono">${esc(d.herkomst)}</span>`)}
