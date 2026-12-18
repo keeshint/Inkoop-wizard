@@ -23,6 +23,8 @@ verificatie:
   n3: RBAC-audit jaarlijks; niet-gebruikte rechten tijdig ingetrokken.
 bronnen:
 - Cbb:11-lid-1
-- ISO27002:5.14
+- ISO27002:5.15
+- ISO27002:8.2
+- ISO27002:8.3
 grondslag_oorspronkelijk: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
 status: concept

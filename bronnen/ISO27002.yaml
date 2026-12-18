@@ -1,21 +1,90 @@
 # Bronnen uit ISO/IEC 27002:2022. Id = KADER:vindplaats; eisen verwijzen hiernaar.
+# Alleen nummer en titel (NEN-EN-ISO/IEC 27002:2022 NL); de normtekst zelf wordt niet gepubliceerd.
+# 18-12-2026: de 30 verwijzingen naar 5.14 uit v05 vervangen; 5.14 (Overdragen van informatie) paste alleen bij encryptie in transit.
 kader:
   code: ISO27002
   naam: ISO/IEC 27002:2022
   soort: norm
-  publicatie: ISO/IEC; alleen nummers, de normtekst zelf wordt niet gepubliceerd
+  publicatie: ISO/IEC; alleen nummers en titels, de normtekst zelf wordt niet gepubliceerd
 items:
 - id: ISO27002:5.14
   vindplaats: §5.14
+  titel: Overdragen van informatie
+- id: ISO27002:5.15
+  vindplaats: §5.15
+  titel: Toegangsbeveiliging
 - id: ISO27002:5.19
   vindplaats: §5.19
+  titel: Informatiebeveiliging in leveranciersrelaties
 - id: ISO27002:5.20
   vindplaats: §5.20
+  titel: Adresseren van informatiebeveiliging in leveranciersovereenkomsten
 - id: ISO27002:5.21
   vindplaats: §5.21
+  titel: Beheren van informatiebeveiliging in de ICT-toeleveringsketen
 - id: ISO27002:5.22
   vindplaats: §5.22
+  titel: Monitoren, beoordelen en het beheren van wijzigingen van leveranciersdiensten
 - id: ISO27002:5.23
   vindplaats: §5.23
+  titel: Informatiebeveiliging voor het gebruik van clouddiensten
+- id: ISO27002:5.24
+  vindplaats: §5.24
+  titel: Plannen en voorbereiden van het beheer van informatiebeveiligingsincidenten
+- id: ISO27002:5.26
+  vindplaats: §5.26
+  titel: Reageren op informatiebeveiligingsincidenten
+- id: ISO27002:5.30
+  vindplaats: §5.30
+  titel: ICT-gereedheid voor bedrijfscontinuïteit
 - id: ISO27002:5.34
   vindplaats: §5.34
+  titel: Privacy en bescherming van persoonsgegevens
+- id: ISO27002:8.2
+  vindplaats: §8.2
+  titel: Speciale toegangsrechten
+- id: ISO27002:8.3
+  vindplaats: §8.3
+  titel: Beperking toegang tot informatie
+- id: ISO27002:8.5
+  vindplaats: §8.5
+  titel: Beveiligde authenticatie
+- id: ISO27002:8.8
+  vindplaats: §8.8
+  titel: Beheer van technische kwetsbaarheden
+- id: ISO27002:8.9
+  vindplaats: §8.9
+  titel: Configuratiebeheer
+- id: ISO27002:8.14
+  vindplaats: §8.14
+  titel: Redundantie van informatieverwerkende faciliteiten
+- id: ISO27002:8.15
+  vindplaats: §8.15
+  titel: Logging
+- id: ISO27002:8.16
+  vindplaats: §8.16
+  titel: Monitoren van activiteiten
+- id: ISO27002:8.22
+  vindplaats: §8.22
+  titel: Netwerksegmentatie
+- id: ISO27002:8.24
+  vindplaats: §8.24
+  titel: Gebruik van cryptografie
+- id: ISO27002:8.25
+  vindplaats: §8.25
+  titel: Beveiligen tijdens de ontwikkelcyclus
+- id: ISO27002:8.27
+  vindplaats: §8.27
+  titel: Veilige systeemarchitectuur en technische uitgangspunten
+- id: ISO27002:8.28
+  vindplaats: §8.28
+  titel: Veilig coderen
+- id: ISO27002:8.29
+  vindplaats: §8.29
+  titel: Testen van de beveiliging tijdens ontwikkeling en acceptatie
+- id: ISO27002:8.31
+  vindplaats: §8.31
+  titel: Scheiding van ontwikkel-, test- en productieomgevingen
+- id: ISO27002:8.32
+  vindplaats: §8.32
+  titel: Wijzigingsbeheer

@@ -2,7 +2,7 @@
  "meta": {
   "gebouwd": "2026-12-18",
   "aantal_eisen": 134,
-  "aantal_bronnen": 2402
+  "aantal_bronnen": 2422
  },
  "categorieen": [
   {
@@ -1183,7 +1183,7 @@
    "code": "ISO27002",
    "naam": "ISO/IEC 27002:2022",
    "soort": "norm",
-   "publicatie": "ISO/IEC; alleen nummers, de normtekst zelf wordt niet gepubliceerd"
+   "publicatie": "ISO/IEC; alleen nummers en titels, de normtekst zelf wordt niet gepubliceerd"
   },
   "Cbw": {
    "code": "Cbw",
@@ -20835,36 +20835,163 @@
   "ISO27002:5.14": {
    "id": "ISO27002:5.14",
    "vindplaats": "§5.14",
+   "titel": "Overdragen van informatie",
+   "kader": "ISO27002"
+  },
+  "ISO27002:5.15": {
+   "id": "ISO27002:5.15",
+   "vindplaats": "§5.15",
+   "titel": "Toegangsbeveiliging",
    "kader": "ISO27002"
   },
   "ISO27002:5.19": {
    "id": "ISO27002:5.19",
    "vindplaats": "§5.19",
+   "titel": "Informatiebeveiliging in leveranciersrelaties",
    "kader": "ISO27002"
   },
   "ISO27002:5.20": {
    "id": "ISO27002:5.20",
    "vindplaats": "§5.20",
+   "titel": "Adresseren van informatiebeveiliging in leveranciersovereenkomsten",
    "kader": "ISO27002"
   },
   "ISO27002:5.21": {
    "id": "ISO27002:5.21",
    "vindplaats": "§5.21",
+   "titel": "Beheren van informatiebeveiliging in de ICT-toeleveringsketen",
    "kader": "ISO27002"
   },
   "ISO27002:5.22": {
    "id": "ISO27002:5.22",
    "vindplaats": "§5.22",
+   "titel": "Monitoren, beoordelen en het beheren van wijzigingen van leveranciersdiensten",
    "kader": "ISO27002"
   },
   "ISO27002:5.23": {
    "id": "ISO27002:5.23",
    "vindplaats": "§5.23",
+   "titel": "Informatiebeveiliging voor het gebruik van clouddiensten",
+   "kader": "ISO27002"
+  },
+  "ISO27002:5.24": {
+   "id": "ISO27002:5.24",
+   "vindplaats": "§5.24",
+   "titel": "Plannen en voorbereiden van het beheer van informatiebeveiligingsincidenten",
+   "kader": "ISO27002"
+  },
+  "ISO27002:5.26": {
+   "id": "ISO27002:5.26",
+   "vindplaats": "§5.26",
+   "titel": "Reageren op informatiebeveiligingsincidenten",
+   "kader": "ISO27002"
+  },
+  "ISO27002:5.30": {
+   "id": "ISO27002:5.30",
+   "vindplaats": "§5.30",
+   "titel": "ICT-gereedheid voor bedrijfscontinuïteit",
    "kader": "ISO27002"
   },
   "ISO27002:5.34": {
    "id": "ISO27002:5.34",
    "vindplaats": "§5.34",
+   "titel": "Privacy en bescherming van persoonsgegevens",
+   "kader": "ISO27002"
+  },
+  "ISO27002:8.2": {
+   "id": "ISO27002:8.2",
+   "vindplaats": "§8.2",
+   "titel": "Speciale toegangsrechten",
+   "kader": "ISO27002"
+  },
+  "ISO27002:8.3": {
+   "id": "ISO27002:8.3",
+   "vindplaats": "§8.3",
+   "titel": "Beperking toegang tot informatie",
+   "kader": "ISO27002"
+  },
+  "ISO27002:8.5": {
+   "id": "ISO27002:8.5",
+   "vindplaats": "§8.5",
+   "titel": "Beveiligde authenticatie",
+   "kader": "ISO27002"
+  },
+  "ISO27002:8.8": {
+   "id": "ISO27002:8.8",
+   "vindplaats": "§8.8",
+   "titel": "Beheer van technische kwetsbaarheden",
+   "kader": "ISO27002"
+  },
+  "ISO27002:8.9": {
+   "id": "ISO27002:8.9",
+   "vindplaats": "§8.9",
+   "titel": "Configuratiebeheer",
+   "kader": "ISO27002"
+  },
+  "ISO27002:8.14": {
+   "id": "ISO27002:8.14",
+   "vindplaats": "§8.14",
+   "titel": "Redundantie van informatieverwerkende faciliteiten",
+   "kader": "ISO27002"
+  },
+  "ISO27002:8.15": {
+   "id": "ISO27002:8.15",
+   "vindplaats": "§8.15",
+   "titel": "Logging",
+   "kader": "ISO27002"
+  },
+  "ISO27002:8.16": {
+   "id": "ISO27002:8.16",
+   "vindplaats": "§8.16",
+   "titel": "Monitoren van activiteiten",
+   "kader": "ISO27002"
+  },
+  "ISO27002:8.22": {
+   "id": "ISO27002:8.22",
+   "vindplaats": "§8.22",
+   "titel": "Netwerksegmentatie",
+   "kader": "ISO27002"
+  },
+  "ISO27002:8.24": {
+   "id": "ISO27002:8.24",
+   "vindplaats": "§8.24",
+   "titel": "Gebruik van cryptografie",
+   "kader": "ISO27002"
+  },
+  "ISO27002:8.25": {
+   "id": "ISO27002:8.25",
+   "vindplaats": "§8.25",
+   "titel": "Beveiligen tijdens de ontwikkelcyclus",
+   "kader": "ISO27002"
+  },
+  "ISO27002:8.27": {
+   "id": "ISO27002:8.27",
+   "vindplaats": "§8.27",
+   "titel": "Veilige systeemarchitectuur en technische uitgangspunten",
+   "kader": "ISO27002"
+  },
+  "ISO27002:8.28": {
+   "id": "ISO27002:8.28",
+   "vindplaats": "§8.28",
+   "titel": "Veilig coderen",
+   "kader": "ISO27002"
+  },
+  "ISO27002:8.29": {
+   "id": "ISO27002:8.29",
+   "vindplaats": "§8.29",
+   "titel": "Testen van de beveiliging tijdens ontwikkeling en acceptatie",
+   "kader": "ISO27002"
+  },
+  "ISO27002:8.31": {
+   "id": "ISO27002:8.31",
+   "vindplaats": "§8.31",
+   "titel": "Scheiding van ontwikkel-, test- en productieomgevingen",
+   "kader": "ISO27002"
+  },
+  "ISO27002:8.32": {
+   "id": "ISO27002:8.32",
+   "vindplaats": "§8.32",
+   "titel": "Wijzigingsbeheer",
    "kader": "ISO27002"
   },
   "NCS7510:algemeen": {
@@ -22284,7 +22411,7 @@
    },
    "bronnen": [
     "CRA:13",
-    "ISO27002:5.14"
+    "ISO27002:5.21"
    ],
    "grondslag_oorspronkelijk": "CRA art. 13 | ISO 27002:2022 §5.14",
    "status": "concept"
@@ -22634,7 +22761,8 @@
    "bronnen": [
     "Cbb:11-lid-1",
     "UV2024-2690:Bijlage-5.1.4",
-    "ISO27002:5.14"
+    "ISO27002:5.30",
+    "ISO27002:8.14"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | UV 2024/2690 Bijlage 5.1.4 | ISO 27002:2022 §5.14",
    "status": "concept"
@@ -22664,7 +22792,7 @@
    },
    "bronnen": [
     "Cbb:11-lid-1",
-    "ISO27002:5.14"
+    "ISO27002:8.15"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
    "status": "concept"
@@ -22694,7 +22822,7 @@
    },
    "bronnen": [
     "Cbb:11-lid-1",
-    "ISO27002:5.14"
+    "ISO27002:8.16"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
    "status": "concept"
@@ -22730,7 +22858,7 @@
     "AVG:48",
     "AVG:49",
     "Cbb:11-lid-1",
-    "ISO27002:5.14"
+    "ISO27002:5.23"
    ],
    "grondslag_oorspronkelijk": "AVG art. 44 e.v. | Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
    "status": "concept"
@@ -22760,7 +22888,7 @@
    "bronnen": [
     "UV2024-2690:Bijlage-5.1.4-sub-h",
     "Cbb:11-lid-1",
-    "ISO27002:5.14"
+    "ISO27002:5.23"
    ],
    "grondslag_oorspronkelijk": "UV 2024/2690 Bijlage 5.1.4 sub h | Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
    "status": "concept"
@@ -22790,7 +22918,7 @@
    },
    "bronnen": [
     "Cbb:11-lid-1",
-    "ISO27002:5.14"
+    "ISO27002:8.5"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
    "status": "concept"
@@ -22820,7 +22948,9 @@
    },
    "bronnen": [
     "Cbb:11-lid-1",
-    "ISO27002:5.14"
+    "ISO27002:5.15",
+    "ISO27002:8.2",
+    "ISO27002:8.3"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
    "status": "concept"
@@ -22850,6 +22980,7 @@
    },
    "bronnen": [
     "Cbb:11-lid-1",
+    "ISO27002:8.24",
     "ISO27002:5.14"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
@@ -22880,7 +23011,7 @@
    },
    "bronnen": [
     "Cbb:11-lid-1",
-    "ISO27002:5.14"
+    "ISO27002:8.24"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
    "status": "concept"
@@ -22940,7 +23071,8 @@
    },
    "bronnen": [
     "Cbb:11-lid-1",
-    "ISO27002:5.14"
+    "ISO27002:8.22",
+    "ISO27002:8.3"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
    "status": "concept"
@@ -22970,7 +23102,8 @@
    },
    "bronnen": [
     "Cbb:11-lid-1",
-    "ISO27002:5.14"
+    "ISO27002:8.2",
+    "ISO27002:8.15"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
    "status": "concept"
@@ -23001,7 +23134,8 @@
    "bronnen": [
     "Cbb:11-lid-1",
     "UV2024-2690:Bijlage-5.1.4-sub-d",
-    "ISO27002:5.14"
+    "ISO27002:5.24",
+    "ISO27002:5.26"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | UV 2024/2690 Bijlage 5.1.4 sub d | ISO 27002:2022 §5.14",
    "status": "concept"
@@ -23032,7 +23166,7 @@
    "bronnen": [
     "Cbb:11-lid-1",
     "UV2024-2690:Bijlage-5.1.4",
-    "ISO27002:5.14"
+    "ISO27002:8.32"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | UV 2024/2690 Bijlage 5.1.4 | ISO 27002:2022 §5.14",
    "status": "concept"
@@ -23063,7 +23197,7 @@
    "bronnen": [
     "CRA:Bijlage-I",
     "Cbb:11-lid-1",
-    "ISO27002:5.14"
+    "ISO27002:8.8"
    ],
    "grondslag_oorspronkelijk": "CRA Bijlage I | Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
    "status": "concept"
@@ -23093,7 +23227,7 @@
    },
    "bronnen": [
     "Cbb:11-lid-1",
-    "ISO27002:5.14"
+    "ISO27002:8.15"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
    "status": "concept"
@@ -23123,7 +23257,7 @@
    },
    "bronnen": [
     "Cbb:11-lid-1",
-    "ISO27002:5.14"
+    "ISO27002:8.5"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
    "status": "concept"
@@ -23153,7 +23287,9 @@
    },
    "bronnen": [
     "Cbb:11-lid-1",
-    "ISO27002:5.14"
+    "ISO27002:5.15",
+    "ISO27002:8.2",
+    "ISO27002:8.3"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
    "status": "concept"
@@ -23183,6 +23319,7 @@
    },
    "bronnen": [
     "Cbb:11-lid-1",
+    "ISO27002:8.24",
     "ISO27002:5.14"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
@@ -23213,7 +23350,7 @@
    },
    "bronnen": [
     "Cbb:11-lid-1",
-    "ISO27002:5.14"
+    "ISO27002:8.24"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
    "status": "concept"
@@ -23244,7 +23381,7 @@
    "bronnen": [
     "CRA:Bijlage-I",
     "Cbb:11-lid-1",
-    "ISO27002:5.14"
+    "ISO27002:5.21"
    ],
    "grondslag_oorspronkelijk": "CRA Bijlage I | Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
    "status": "concept"
@@ -23275,7 +23412,7 @@
    "bronnen": [
     "CRA:13-lid-8",
     "Cbb:11-lid-1",
-    "ISO27002:5.14"
+    "ISO27002:5.21"
    ],
    "grondslag_oorspronkelijk": "CRA art. 13 lid 8 | Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
    "status": "concept"
@@ -23305,7 +23442,7 @@
    },
    "bronnen": [
     "Cbb:11-lid-1",
-    "ISO27002:5.14"
+    "ISO27002:8.9"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
    "status": "concept"
@@ -23335,7 +23472,8 @@
    },
    "bronnen": [
     "Cbb:11-lid-1",
-    "ISO27002:5.14"
+    "ISO27002:8.8",
+    "ISO27002:8.29"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
    "status": "concept"
@@ -23366,7 +23504,8 @@
    "bronnen": [
     "Cbb:11-lid-1",
     "BIO2:8.08.04",
-    "ISO27002:5.14"
+    "ISO27002:8.8",
+    "ISO27002:8.29"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | BIO2 OVM §8.8.04 | ISO 27002:2022 §5.14",
    "status": "concept"
@@ -23397,7 +23536,8 @@
    "bronnen": [
     "CRA:Bijlage-I",
     "Cbb:11-lid-1",
-    "ISO27002:5.14"
+    "ISO27002:8.27",
+    "ISO27002:8.25"
    ],
    "grondslag_oorspronkelijk": "CRA Bijlage I | Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
    "status": "concept"
@@ -23427,7 +23567,7 @@
    },
    "bronnen": [
     "Cbb:11-lid-1",
-    "ISO27002:5.14"
+    "ISO27002:8.31"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
    "status": "concept"
@@ -23488,7 +23628,7 @@
    },
    "bronnen": [
     "Cbb:11-lid-1",
-    "ISO27002:5.14"
+    "ISO27002:8.28"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
    "status": "concept"
@@ -23697,7 +23837,7 @@
    },
    "bronnen": [
     "Cbb:11-lid-1",
-    "ISO27002:5.14"
+    "ISO27002:8.9"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
    "status": "concept"
@@ -23720,7 +23860,7 @@
    "bronnen": [
     "CRA:Bijlage-I",
     "Cbb:11-lid-1",
-    "ISO27002:5.14"
+    "ISO27002:8.8"
    ],
    "grondslag_oorspronkelijk": "CRA Bijlage I | Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
    "status": "concept"
@@ -24844,7 +24984,10 @@
   "ISO27002:5.21": [
    "D1.08",
    "D1.09",
-   "D2.08"
+   "D1.13",
+   "D2.08",
+   "D3.P.07",
+   "D3.P.08"
   ],
   "BIO2:5.21.03": [
    "D1.09",
@@ -24862,44 +25005,14 @@
    "D1.12"
   ],
   "ISO27002:5.23": [
-   "D1.12"
+   "D1.12",
+   "D3.S.04",
+   "D3.S.05"
   ],
   "CRA:13": [
    "D1.13",
    "D3.P.14",
    "D3.MIN.03"
-  ],
-  "ISO27002:5.14": [
-   "D1.13",
-   "D3.S.01",
-   "D3.S.02",
-   "D3.S.03",
-   "D3.S.04",
-   "D3.S.05",
-   "D3.S.06",
-   "D3.S.07",
-   "D3.S.08",
-   "D3.S.09",
-   "D3.S.11",
-   "D3.S.12",
-   "D3.S.13",
-   "D3.S.14",
-   "D3.P.01",
-   "D3.P.02",
-   "D3.P.03",
-   "D3.P.04",
-   "D3.P.05",
-   "D3.P.06",
-   "D3.P.07",
-   "D3.P.08",
-   "D3.P.09",
-   "D3.P.10",
-   "D3.P.11",
-   "D3.P.12",
-   "D3.P.13",
-   "D3.P.15",
-   "D3.MIN.01",
-   "D3.MIN.02"
   ],
   "Cbb:10-lid-2": [
    "D2.01",
@@ -24985,12 +25098,66 @@
    "D3.S.14",
    "D2.MIN.02"
   ],
+  "ISO27002:5.30": [
+   "D3.S.01"
+  ],
+  "ISO27002:8.14": [
+   "D3.S.01"
+  ],
+  "ISO27002:8.15": [
+   "D3.S.02",
+   "D3.S.12",
+   "D3.P.02"
+  ],
+  "ISO27002:8.16": [
+   "D3.S.03"
+  ],
+  "ISO27002:8.5": [
+   "D3.S.06",
+   "D3.P.03"
+  ],
+  "ISO27002:5.15": [
+   "D3.S.07",
+   "D3.P.04"
+  ],
+  "ISO27002:8.2": [
+   "D3.S.07",
+   "D3.S.12",
+   "D3.P.04"
+  ],
+  "ISO27002:8.3": [
+   "D3.S.07",
+   "D3.S.11",
+   "D3.P.04"
+  ],
+  "ISO27002:8.24": [
+   "D3.S.08",
+   "D3.S.09",
+   "D3.P.05",
+   "D3.P.06"
+  ],
+  "ISO27002:5.14": [
+   "D3.S.08",
+   "D3.P.05"
+  ],
   "AVG:35": [
    "D3.S.10"
+  ],
+  "ISO27002:8.22": [
+   "D3.S.11"
   ],
   "UV2024-2690:Bijlage-5.1.4-sub-d": [
    "D3.S.13",
    "D2.MIN.03"
+  ],
+  "ISO27002:5.24": [
+   "D3.S.13"
+  ],
+  "ISO27002:5.26": [
+   "D3.S.13"
+  ],
+  "ISO27002:8.32": [
+   "D3.S.14"
   ],
   "CRA:Bijlage-I": [
    "D3.P.01",
@@ -24999,12 +25166,35 @@
    "D3.MIN.02",
    "D3.MIN.03"
   ],
+  "ISO27002:8.8": [
+   "D3.P.01",
+   "D3.P.10",
+   "D3.P.11",
+   "D3.MIN.02"
+  ],
   "CRA:13-lid-8": [
    "D3.P.08"
+  ],
+  "ISO27002:8.9": [
+   "D3.P.09",
+   "D3.MIN.01"
+  ],
+  "ISO27002:8.29": [
+   "D3.P.10",
+   "D3.P.11"
   ],
   "BIO2:8.08.04": [
    "D3.P.11",
    "D2.P.11"
+  ],
+  "ISO27002:8.27": [
+   "D3.P.12"
+  ],
+  "ISO27002:8.25": [
+   "D3.P.12"
+  ],
+  "ISO27002:8.31": [
+   "D3.P.13"
   ],
   "CRA:28": [
    "D3.P.14",
@@ -25012,6 +25202,9 @@
   ],
   "CRA:Bijlage-III-IV": [
    "D3.P.14"
+  ],
+  "ISO27002:8.28": [
+   "D3.P.15"
   ],
   "Cbw:25": [
    "D2.MIN.03"
