@@ -24,6 +24,7 @@ verificatie:
   n3: Jaarlijkse validatie via onafhankelijke test; resultaten beoordeeld.
 bronnen:
 - Cbb:11-lid-1
-- ISO27002:5.14
+- ISO27002:8.22
+- ISO27002:8.3
 grondslag_oorspronkelijk: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
 status: concept
