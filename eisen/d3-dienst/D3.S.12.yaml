@@ -23,7 +23,8 @@ verificatie:
   n2: Beheeraccess-procedure gedocumenteerd; logs beschikbaar.
   n3: JIT-toegang technisch afgedwongen; logs real-time beschikbaar.
 bronnen:
-- Cbb:11-lid-1
+- Cbb:15-lid-1
+- Cbb:8-lid-6
 - ISO27002:8.2
 - ISO27002:8.15
 grondslag_oorspronkelijk: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14

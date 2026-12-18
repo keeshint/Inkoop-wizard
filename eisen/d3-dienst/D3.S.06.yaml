@@ -24,7 +24,7 @@ verificatie:
   n3: >-
     MFA voor alle accounts verplicht; leverancier-toegang gelogd en beschikbaar voor opdrachtgever.
 bronnen:
-- Cbb:11-lid-1
+- Cbb:15-lid-1
 - ISO27002:8.5
 grondslag_oorspronkelijk: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
 status: concept

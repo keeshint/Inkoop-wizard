@@ -23,7 +23,7 @@ verificatie:
   n2: RBAC-documentatie aanwezig; rechtenmodel gecontroleerd.
   n3: Toegangsreviews kwartaals; niet-gebruikte rechten automatisch gesignaleerd.
 bronnen:
-- Cbb:11-lid-1
+- Cbb:15-lid-2
 - ISO27002:5.15
 - ISO27002:8.2
 - ISO27002:8.3

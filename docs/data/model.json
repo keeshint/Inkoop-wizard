@@ -22729,7 +22729,7 @@
    },
    "bronnen": [
     "Cbb:10-lid-2",
-    "Cbb:11-lid-1",
+    "Cbb:11-lid-2",
     "ISO27002:5.20"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 10 lid 2 | Cbb art. 11 lid 1 | ISO 27002:2022 §5.20",
@@ -22759,7 +22759,7 @@
     "n3": "SLA jaarlijks geëvalueerd; uptime-rapportage beschikbaar."
    },
    "bronnen": [
-    "Cbb:11-lid-1",
+    "Cbb:9-lid-2",
     "UV2024-2690:Bijlage-5.1.4",
     "ISO27002:5.30",
     "ISO27002:8.14"
@@ -22791,7 +22791,7 @@
     "n3": "SIEM-koppeling operationeel; alerting actief."
    },
    "bronnen": [
-    "Cbb:11-lid-1",
+    "Cbb:8-lid-6",
     "ISO27002:8.15"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
@@ -22821,7 +22821,7 @@
     "n3": "Geautomatiseerde alerting; correlatie in SIEM opdrachtgever."
    },
    "bronnen": [
-    "Cbb:11-lid-1",
+    "Cbb:8-lid-3",
     "ISO27002:8.16"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
@@ -22917,7 +22917,7 @@
     "n3": "MFA voor alle accounts verplicht; leverancier-toegang gelogd en beschikbaar voor opdrachtgever."
    },
    "bronnen": [
-    "Cbb:11-lid-1",
+    "Cbb:15-lid-1",
     "ISO27002:8.5"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
@@ -22947,7 +22947,7 @@
     "n3": "Toegangsreviews kwartaals; niet-gebruikte rechten automatisch gesignaleerd."
    },
    "bronnen": [
-    "Cbb:11-lid-1",
+    "Cbb:15-lid-2",
     "ISO27002:5.15",
     "ISO27002:8.2",
     "ISO27002:8.3"
@@ -22979,7 +22979,7 @@
     "n3": "Geautomatiseerde TLS-monitoring; downgrade-bescherming actief."
    },
    "bronnen": [
-    "Cbb:11-lid-1",
+    "Cbb:13-lid-1",
     "ISO27002:8.24",
     "ISO27002:5.14"
    ],
@@ -23010,7 +23010,7 @@
     "n3": "BYOK geïmplementeerd; sleutelrotatie gedocumenteerd en getest."
    },
    "bronnen": [
-    "Cbb:11-lid-1",
+    "Cbb:13-lid-1",
     "ISO27002:8.24"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
@@ -23101,7 +23101,8 @@
     "n3": "JIT-toegang technisch afgedwongen; logs real-time beschikbaar."
    },
    "bronnen": [
-    "Cbb:11-lid-1",
+    "Cbb:15-lid-1",
+    "Cbb:8-lid-6",
     "ISO27002:8.2",
     "ISO27002:8.15"
    ],
@@ -23132,7 +23133,7 @@
     "n3": "Halfjaarlijkse test; SLA-boete bij overschrijding."
    },
    "bronnen": [
-    "Cbb:11-lid-1",
+    "Cbb:8-lid-4",
     "UV2024-2690:Bijlage-5.1.4-sub-d",
     "ISO27002:5.24",
     "ISO27002:5.26"
@@ -23164,7 +23165,7 @@
     "n3": "Bezwaarrecht contractueel; onopgeloste bezwaren leiden tot kostenloze beëindiging."
    },
    "bronnen": [
-    "Cbb:11-lid-1",
+    "Cbb:11-lid-3",
     "UV2024-2690:Bijlage-5.1.4",
     "ISO27002:8.32"
    ],
@@ -23196,7 +23197,7 @@
    },
    "bronnen": [
     "CRA:Bijlage-I",
-    "Cbb:11-lid-1",
+    "Cbb:11-lid-3",
     "ISO27002:8.8"
    ],
    "grondslag_oorspronkelijk": "CRA Bijlage I | Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
@@ -23226,7 +23227,7 @@
     "n3": "SIEM-koppeling operationeel; geautomatiseerde alerting."
    },
    "bronnen": [
-    "Cbb:11-lid-1",
+    "Cbb:8-lid-6",
     "ISO27002:8.15"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
@@ -23256,7 +23257,7 @@
     "n3": "MFA verplicht voor alle accounts; naleving gemonitord."
    },
    "bronnen": [
-    "Cbb:11-lid-1",
+    "Cbb:15-lid-1",
     "ISO27002:8.5"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
@@ -23286,7 +23287,7 @@
     "n3": "RBAC-audit jaarlijks; niet-gebruikte rechten tijdig ingetrokken."
    },
    "bronnen": [
-    "Cbb:11-lid-1",
+    "Cbb:15-lid-2",
     "ISO27002:5.15",
     "ISO27002:8.2",
     "ISO27002:8.3"
@@ -23318,7 +23319,7 @@
     "n3": "Geautomatiseerde TLS-monitoring; alerting bij downgrade-aanval."
    },
    "bronnen": [
-    "Cbb:11-lid-1",
+    "Cbb:13-lid-1",
     "ISO27002:8.24",
     "ISO27002:5.14"
    ],
@@ -23349,7 +23350,7 @@
     "n3": "Encryptie-audit via onafhankelijke derde; ISAE/SOC 2 Type II bevestigt encryptie-controls."
    },
    "bronnen": [
-    "Cbb:11-lid-1",
+    "Cbb:13-lid-1",
     "ISO27002:8.24"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
@@ -23380,7 +23381,7 @@
    },
    "bronnen": [
     "CRA:Bijlage-I",
-    "Cbb:11-lid-1",
+    "Cbb:10-lid-1",
     "ISO27002:5.21"
    ],
    "grondslag_oorspronkelijk": "CRA Bijlage I | Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
@@ -23441,7 +23442,7 @@
     "n3": "Gids geïmplementeerd; naleving geverifieerd via technische audit."
    },
    "bronnen": [
-    "Cbb:11-lid-1",
+    "Cbb:11-lid-3",
     "ISO27002:8.9"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
@@ -23535,7 +23536,7 @@
    },
    "bronnen": [
     "CRA:Bijlage-I",
-    "Cbb:11-lid-1",
+    "Cbb:11-lid-2",
     "ISO27002:8.27",
     "ISO27002:8.25"
    ],
@@ -23566,7 +23567,7 @@
     "n3": "Scheiding jaarlijks gevalideerd via penetratietest; resultaten beschikbaar."
    },
    "bronnen": [
-    "Cbb:11-lid-1",
+    "Cbb:11-lid-2",
     "ISO27002:8.31"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
@@ -23627,7 +23628,7 @@
     "n3": "Continue scanning in CI/CD; geen onopgeloste criticals bij oplevering."
    },
    "bronnen": [
-    "Cbb:11-lid-1",
+    "Cbb:11-lid-2",
     "ISO27002:8.28"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
@@ -23836,7 +23837,7 @@
     "n3": "Configuratie-audit via onafhankelijke derde; deviaties geremedieerd."
    },
    "bronnen": [
-    "Cbb:11-lid-1",
+    "Cbb:11-lid-3",
     "ISO27002:8.9"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
@@ -23859,7 +23860,7 @@
    },
    "bronnen": [
     "CRA:Bijlage-I",
-    "Cbb:11-lid-1",
+    "Cbb:11-lid-3",
     "ISO27002:8.8"
    ],
    "grondslag_oorspronkelijk": "CRA Bijlage I | Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
@@ -25060,38 +25061,14 @@
    "D2.10",
    "D2.NEN.02"
   ],
-  "Cbb:11-lid-1": [
+  "Cbb:11-lid-2": [
    "D2.12",
-   "D3.S.01",
-   "D3.S.02",
-   "D3.S.03",
-   "D3.S.04",
-   "D3.S.05",
-   "D3.S.06",
-   "D3.S.07",
-   "D3.S.08",
-   "D3.S.09",
-   "D3.S.10",
-   "D3.S.11",
-   "D3.S.12",
-   "D3.S.13",
-   "D3.S.14",
-   "D3.P.01",
-   "D3.P.02",
-   "D3.P.03",
-   "D3.P.04",
-   "D3.P.05",
-   "D3.P.06",
-   "D3.P.07",
-   "D3.P.08",
-   "D3.P.09",
-   "D3.P.10",
-   "D3.P.11",
    "D3.P.12",
    "D3.P.13",
-   "D3.P.15",
-   "D3.MIN.01",
-   "D3.MIN.02"
+   "D3.P.15"
+  ],
+  "Cbb:9-lid-2": [
+   "D3.S.01"
   ],
   "UV2024-2690:Bijlage-5.1.4": [
    "D3.S.01",
@@ -25104,17 +25081,43 @@
   "ISO27002:8.14": [
    "D3.S.01"
   ],
+  "Cbb:8-lid-6": [
+   "D3.S.02",
+   "D3.S.12",
+   "D3.P.02"
+  ],
   "ISO27002:8.15": [
    "D3.S.02",
    "D3.S.12",
    "D3.P.02"
   ],
+  "Cbb:8-lid-3": [
+   "D3.S.03"
+  ],
   "ISO27002:8.16": [
    "D3.S.03"
+  ],
+  "Cbb:11-lid-1": [
+   "D3.S.04",
+   "D3.S.05",
+   "D3.S.10",
+   "D3.S.11",
+   "D3.P.08",
+   "D3.P.10",
+   "D3.P.11"
+  ],
+  "Cbb:15-lid-1": [
+   "D3.S.06",
+   "D3.S.12",
+   "D3.P.03"
   ],
   "ISO27002:8.5": [
    "D3.S.06",
    "D3.P.03"
+  ],
+  "Cbb:15-lid-2": [
+   "D3.S.07",
+   "D3.P.04"
   ],
   "ISO27002:5.15": [
    "D3.S.07",
@@ -25129,6 +25132,12 @@
    "D3.S.07",
    "D3.S.11",
    "D3.P.04"
+  ],
+  "Cbb:13-lid-1": [
+   "D3.S.08",
+   "D3.S.09",
+   "D3.P.05",
+   "D3.P.06"
   ],
   "ISO27002:8.24": [
    "D3.S.08",
@@ -25146,6 +25155,9 @@
   "ISO27002:8.22": [
    "D3.S.11"
   ],
+  "Cbb:8-lid-4": [
+   "D3.S.13"
+  ],
   "UV2024-2690:Bijlage-5.1.4-sub-d": [
    "D3.S.13",
    "D2.MIN.03"
@@ -25155,6 +25167,13 @@
   ],
   "ISO27002:5.26": [
    "D3.S.13"
+  ],
+  "Cbb:11-lid-3": [
+   "D3.S.14",
+   "D3.P.01",
+   "D3.P.09",
+   "D3.MIN.01",
+   "D3.MIN.02"
   ],
   "ISO27002:8.32": [
    "D3.S.14"
@@ -25171,6 +25190,10 @@
    "D3.P.10",
    "D3.P.11",
    "D3.MIN.02"
+  ],
+  "Cbb:10-lid-1": [
+   "D3.P.07",
+   "D2.MIN.03"
   ],
   "CRA:13-lid-8": [
    "D3.P.08"
@@ -25210,9 +25233,6 @@
    "D2.MIN.03"
   ],
   "Cbw:21-lid-3-sub-b": [
-   "D2.MIN.03"
-  ],
-  "Cbb:10-lid-1": [
    "D2.MIN.03"
   ],
   "Cbw:21a": [
