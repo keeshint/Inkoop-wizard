@@ -44,6 +44,7 @@ scripts/build.py               controleert alles en bouwt docs/data/model.json
 scripts/import_abro.py         leest de ABRO 2026 opnieuw in uit de pdf van de Staatscourant
 scripts/import_bio2.py         leest deel 2 van de BIO2 opnieuw in uit de Staatscourant-pdf (Stcrt. 2026, 7416)
 scripts/import_wet.py          leest Cbw (Stb. 2026, 187), Cbb (Stb. 2026, 189) en Cbr (Stcrt. 2026, 27679) volledig in uit de officiële pdf
+scripts/import_avg.py          leest de AVG (PB L 119, 4.5.2016) in en past de rectificaties van 2018 en 2021 toe
 docs/index.html                de wizard (GitHub Pages)
 ```
 

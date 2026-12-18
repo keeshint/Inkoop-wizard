@@ -116,6 +116,11 @@
           "cbw": {
             "type": "boolean",
             "description": "BIO2: false als de maatregel in de vastgestelde tekst grijs is gemarkeerd en buiten de reikwijdte van de Cbw valt."
+          },
+          "rectificatie": {
+            "type": "array",
+            "items": {"type": "string"},
+            "description": "EU-verordening: de rectificaties in het Publicatieblad die de tekst van dit artikel hebben gewijzigd."
           }
         }
       }
