@@ -1,4 +1,5 @@
-# Duiding van de ABRO 2026-eisen: BIV, dreigingen, risico en een PvE-voorbeeldtekst voor de opdrachtnemer.
+# Duiding van de ABRO 2026-eisen: BIV, dreigingen, gevolg bij ontbreken en een PvE-voorbeeldtekst voor de opdrachtnemer.
+# Gevolg = wat er gebeurt als de maatregel ontbreekt, zonder context. Het risico (kans en impact) hoort bij de concrete inkoop.
 # Alles staat op 'concept' tot het is beoordeeld.
 kader: ABRO2026
 doelgroep: opdrachtnemer
@@ -7,15 +8,15 @@ items:
   biv:
   - V
   dreigingen:
-  - OR.01
-  - MH.08
-  risico:
+  - AVG04
+  - TH05
+  gevolg:
     operationeel: >-
       Zonder aangewezen Beveiligingsfunctionaris heeft de opdrachtnemer geen aanspreekpunt dat de naleving
       van de ABRO bewaakt; incidenten met Bijzondere Informatie worden laat of niet gesignaleerd.
     bestuurlijk: >-
       De opdrachtgever kan niet aantonen dat de Bijzondere Opdracht onder toezicht van NBIV wordt uitgevoerd;
-      risico op compromittering van gerubriceerde informatie en op stopzetting van de opdracht.
+      gerubriceerde informatie kan worden gecompromitteerd en de opdracht kan worden stopgezet.
   pve:
     domein: D2
     tekst: >-
@@ -29,9 +30,9 @@ items:
   - V
   - I
   dreigingen:
-  - FY.05
-  - MH.02
-  risico:
+  - TH17
+  - TC02
+  gevolg:
     operationeel: >-
       Niet-geautoriseerde medewerkers kunnen zonder begeleiding bij gerubriceerde informatie of middelen
       in een Compartiment komen; inzage, kopie of manipulatie blijft onopgemerkt.
@@ -49,11 +50,11 @@ items:
   biv:
   - I
   dreigingen:
-  - MH.02
-  - MH.03
-  - CF.02
-  - CF.04
-  risico:
+  - TC02
+  - TX01
+  - TH23
+  - TC04
+  gevolg:
     operationeel: >-
       Een aanvaller of medewerker met beheerrechten wist of wijzigt logbestanden; een incident is achteraf
       niet te reconstrueren en sporen van misbruik verdwijnen.

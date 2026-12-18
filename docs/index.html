@@ -507,17 +507,18 @@
   // ---------- duiding per normregel ----------
   const DREIGING = Object.fromEntries((D.dreigingen ? D.dreigingen.dreigingen : []).map(d => [d.code, d]));
   const bivHtml = (biv) => `<span class="biv" title="Beschikbaarheid, Integriteit, Vertrouwelijkheid">${["B", "I", "V"].map(x => `<span class="${(biv || []).includes(x) ? "aan" : ""}">${x}</span>`).join("")}</span>`;
-  const drHtml = (codes) => (codes || []).map(c => `<span class="dr" title="${esc(DREIGING[c] ? DREIGING[c].naam : c)}">${esc(c)}</span>`).join("");
+  const drHtml = (codes) => (codes || []).map(c => `<span class="dr" title="${esc(DREIGING[c] ? DREIGING[c].naam + ": " + DREIGING[c].uitleg : c)}">${esc(c)}</span>`).join("");
   function duidingHtml(id) {
     const d = (D.duiding || {})[id]; if (!d) return "";
     const rij = (k, v) => v ? `<dt>${k}</dt><dd>${v}</dd>` : "";
     const m = d.mitigatie;
     return `<div class="duiding">${d.biv ? bivHtml(d.biv) : '<span class="mono">BIV nog niet bepaald</span> '}${drHtml(d.dreigingen)}
       <span class="tag ${d.status === "beoordeeld" ? "verplicht" : "aanbevolen"}">${esc(d.status)}</span>
-      <details><summary>Risico${d.pve ? " en PvE-tekst" : ""}</summary><dl>
+      <details><summary>Gevolg bij ontbreken${d.pve ? " en PvE-tekst" : ""}</summary><dl>
         ${rij("Dreigingen", (d.dreigingen || []).map(c => esc(c + " " + (DREIGING[c] ? DREIGING[c].naam : ""))).join("<br>"))}
-        ${rij("Operationeel risico", d.risico && esc(d.risico.operationeel))}
-        ${rij("Bestuurlijk risico", d.risico && esc(d.risico.bestuurlijk))}
+        ${rij("Kwetsbaarheden", (d.kwetsbaarheden || []).map(esc).join(", "))}
+        ${rij("Gevolg operationeel", d.gevolg && esc(d.gevolg.operationeel))}
+        ${rij("Gevolg bestuurlijk", d.gevolg && esc(d.gevolg.bestuurlijk))}
         ${rij("Mitigatie", m && esc([m.gemitigeerd_risico, m.reductie].filter(Boolean).join(", ") + (m.toelichting ? ": " + m.toelichting : "")) + (m && m.onderbouwd === false ? ' <span class="mono">(schatting zonder bron)</span>' : ""))}
         ${rij("Scores", d.scores && esc(`compliance/zorgplicht ${d.scores.compliance_zorgplicht}, digitale voordeur ${d.scores.digitale_voordeur} (1-5)`))}
         ${rij("PvE-tekst", d.pve && `<strong>${esc(d.pve.domein)}</strong> ${esc(d.pve.tekst)}`)}
@@ -528,9 +529,9 @@
     if (!D.dreigingen) return "";
     const tel = {}; for (const d of Object.values(D.duiding || {})) for (const c of d.dreigingen || []) tel[c] = (tel[c] || 0) + 1;
     return `<h3 id="k-dreigingen">Dreigingencatalogus <span class="mono">(${D.dreigingen.dreigingen.length})</span></h3>
-      <p class="uitleg">Generieke dreigingen, ingedeeld naar de dreigingssoorten van ISO/IEC 27005:2022 bijlage A, in eigen formulering. Normregels verwijzen naar deze codes; het risico zelf is contextafhankelijk en staat per normregel.</p>
-      <details><summary>Catalogus tonen</summary><table><tr><th style="width:9%">Code</th><th>Dreiging</th><th style="width:12%">Raakt</th><th style="width:14%">Normregels</th></tr>
-      ${Object.entries(D.dreigingen.soorten).map(([k, naam]) => `<tr><td colspan="4"><strong>${esc(naam)}</strong></td></tr>` + D.dreigingen.dreigingen.filter(d => d.code.startsWith(k + ".")).map(d => `<tr><td class="mono">${esc(d.code)}</td><td>${esc(d.naam)}</td><td>${bivHtml(d.raakt)}</td><td class="mono">${tel[d.code] || ""}</td></tr>`).join("")).join("")}</table></details>`;
+      <p class="uitleg">De IBD-dreigingenlijst, met de codes van ISO/IEC 27005:2022 tabel A.10 als index (TP, TN, TI, TH, TT, TC, TO), aangevuld met eigen dreigingen (TX) en privacydreigingen (AVG). Een dreiging is een neutrale beschrijving van wat er mis kan gaan. Per normregel staat welke dreigingen de maatregel afdekt en wat er gebeurt als de maatregel ontbreekt. Het risico (kans en impact) is contextafhankelijk en hoort bij de concrete inkoop.</p>
+      <details><summary>Catalogus tonen</summary><table><tr><th style="width:8%">Code</th><th>Dreiging</th><th style="width:11%">Raakt</th><th style="width:11%">Normregels</th></tr>
+      ${D.dreigingen.categorieen.map(cat => `<tr><td colspan="4"><strong>${esc(cat)}</strong></td></tr>` + D.dreigingen.dreigingen.filter(d => d.categorie === cat).map(d => `<tr><td class="mono">${esc(d.code)}</td><td>${esc(d.naam)}<br><span class="mono">${esc(d.uitleg)}${d.afhankelijk_van_risicobron ? " · afhankelijk van risicobron" : ""}</span>${d.opmerking ? `<p class="controleren">${esc(d.opmerking)}</p>` : ""}</td><td>${bivHtml(d.raakt)}</td><td class="mono">${tel[d.code] || ""}</td></tr>`).join("")).join("")}</table></details>`;
   }
   function volledigheid(code) {
     const kd = D.kaders[code]; const items = Object.values(D.bronnen).filter(b => b.kader === code);
@@ -539,7 +540,7 @@
   }
 
   function bronnenHtml(focus) {
-    let h = `<h2>Bronnen en relaties</h2><p class="uitleg">Elke eis verwijst naar een of meer bronnen. Hier zie je per kader welke artikelen en maatregelen erin staan, hun duiding (BIV, dreigingen, risico en PvE-tekst) en welke eisen eraan hangen.</p>` + dreigingenHtml();
+    let h = `<h2>Bronnen en relaties</h2><p class="uitleg">Elke eis verwijst naar een of meer bronnen. Hier zie je per kader welke artikelen en maatregelen erin staan, hun duiding (BIV, dreigingen, gevolg bij ontbreken en PvE-tekst) en welke eisen eraan hangen.</p>` + dreigingenHtml();
     for (const [code, kd] of Object.entries(D.kaders)) {
       const items = Object.values(D.bronnen).filter(b => b.kader === code);
       const metNiv = items.some(b => b.niveaus);

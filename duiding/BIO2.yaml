@@ -1,11 +1,19 @@
-# Duiding van de BIO2-overheidsmaatregelen: BIV, dreigingen (codes uit model/dreigingen.yaml) en risico.
+# Duiding van de BIO2-overheidsmaatregelen (Stcrt. 2026, 7416): BIV, dreigingen (codes uit model/dreigingen.yaml) en gevolg bij ontbreken.
 # De BIO2 is het kader van de opdrachtgever zelf; daarom geen PvE-tekst.
-# Alles staat op 'concept' tot het is beoordeeld. Percentages bij mitigatie zijn schattingen zonder bron (onderbouwd: false).
+# Dreigingen: uit BIO2_1.04_koppeltabel_maatregelen_dreigingen.xlsx, per maatregel op tekst gekoppeld aan de Staatscourant-versie.
+# BIV is afgeleid uit de dreigingen. Alles staat op 'concept' tot het is beoordeeld.
+# Percentages bij mitigatie zijn schattingen zonder bron (onderbouwd: false).
 kader: BIO2
 doelgroep: opdrachtgever
 items:
 - bron: BIO2:5.01.01
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - AVG04
+  gevolg:
     operationeel: >-
       Zonder vastgesteld beleid ontbreekt een gemeenschappelijk kader; beveiliging is inconsistent en
       incidenten worden niet eenduidig herkend of opgepakt.
@@ -22,10 +30,20 @@ items:
     compliance_zorgplicht: 5
     digitale_voordeur: 2
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
-  opmerkingen: "Controleren: risicotekst noemt Cbw art. 24 als zorgplicht (elders in de wizard: art. 21) en de RDI als toezichthouder."
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
+  opmerkingen: >-
+    Controleren: risicotekst noemt Cbw art. 24 als zorgplicht (elders in de wizard: art. 21) en de RDI
+    als toezichthouder.
 - bron: BIO2:5.01.02
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - AVG04
+  gevolg:
     operationeel: >-
       Verouderd beleid sluit niet aan op actuele dreigingen en wijzigingen in wet- en regelgeving; medewerkers
       handelen naar achterhaalde richtlijnen.
@@ -40,9 +58,17 @@ items:
     compliance_zorgplicht: 4
     digitale_voordeur: 1
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:5.02.01
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - AVG04
+  gevolg:
     operationeel: >-
       Onduidelijkheid over wie verantwoordelijk is leidt tot gaten in beveiliging; bij incidenten is onduidelijk
       wie de regie voert.
@@ -59,9 +85,17 @@ items:
     compliance_zorgplicht: 5
     digitale_voordeur: 1
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:5.02.02
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - AVG04
+  gevolg:
     operationeel: >-
       Zonder CISO ontbreekt onafhankelijk advies over informatiebeveiliging; blinde vlekken in risicobeheer
       worden niet gesignaleerd.
@@ -78,10 +112,21 @@ items:
     compliance_zorgplicht: 4
     digitale_voordeur: 2
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
-  opmerkingen: "Controleren: risicotekst noemt Cbw art. 24; elders in de wizard staat de zorgplicht onder art. 21."
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
+  opmerkingen: >-
+    Controleren: risicotekst noemt Cbw art. 24; elders in de wizard staat de zorgplicht onder art. 21.
+    Controleren: tekst van 5.02.02 in BIO2 1.04 wijkt af van de Staatscourant; dreigingen op nummer overgenomen.
 - bron: BIO2:5.04.01
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TH02
+  - TC01
+  gevolg:
     operationeel: >-
       Medewerkers herkennen phishing, social engineering en andere aanvallen niet; kans op succesvolle
       mensgerichte aanval neemt sterk toe.
@@ -98,10 +143,18 @@ items:
     compliance_zorgplicht: 5
     digitale_voordeur: 3
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
-  opmerkingen: "Controleren: percentage (60% reductie klikgedrag) zonder bron."
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
+  opmerkingen: 'Controleren: percentage (60% reductie klikgedrag) zonder bron.'
 - bron: BIO2:5.05.01
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - AVG05
+  gevolg:
     operationeel: >-
       Bij een incident is niet duidelijk wie contact heeft met CSIRT of toezichthouder; wettelijke meldtermijnen
       worden gemist.
@@ -117,9 +170,17 @@ items:
     compliance_zorgplicht: 4
     digitale_voordeur: 2
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:5.08.01
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - AVG04
+  gevolg:
     operationeel: >-
       Nieuwe of gewijzigde informatiesystemen worden in gebruik genomen zonder beveiligingsafweging; kwetsbaarheden
       worden pas na productie ontdekt.
@@ -136,9 +197,16 @@ items:
     compliance_zorgplicht: 5
     digitale_voordeur: 3
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:5.09.01
-  risico:
+  biv:
+  - I
+  - V
+  dreigingen:
+  - TX06
+  gevolg:
     operationeel: >-
       Onbekende systemen (shadow IT, cloud) worden niet beveiligd of gepatcht; ze vormen een onzichtbaar
       aanvalsvlak.
@@ -155,9 +223,17 @@ items:
     compliance_zorgplicht: 4
     digitale_voordeur: 3
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:5.10.02
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TH18
+  gevolg:
     operationeel: >-
       Externe medewerkers en vrijwilligers weten niet welke gedragsregels gelden; verhoogd risico op onbedoeld
       lekken of misbruik.
@@ -173,9 +249,17 @@ items:
     compliance_zorgplicht: 2
     digitale_voordeur: 1
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:5.10.03
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TH18
+  gevolg:
     operationeel: >-
       Interne medewerkers handelen niet aantoonbaar conform beveiligingseisen; verhoogd risico op fouten
       en lekken.
@@ -192,9 +276,19 @@ items:
     compliance_zorgplicht: 2
     digitale_voordeur: 1
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:5.12.01
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - AVG04
+  - TH10
+  - AVG26
+  gevolg:
     operationeel: >-
       Gevoelige informatie wordt niet navenant behandeld; verhoogd risico op onbedoelde openbaarmaking,
       verlies of onjuiste toegangsverlening.
@@ -212,9 +306,19 @@ items:
     compliance_zorgplicht: 3
     digitale_voordeur: 2
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: voorstel Claude; BIV: afgeleid
+    uit de dreigingen
+  opmerkingen: >-
+    In de koppeltabel "diverse: generiek"; dreigingen voorgesteld door Claude; beoordelen.
 - bron: BIO2:5.14.01
-  risico:
+  biv:
+  - I
+  - V
+  dreigingen:
+  - TH05
+  - TH11
+  gevolg:
     operationeel: >-
       Internetfacing systemen en e-mail zijn kwetsbaar voor MITM, spoofing en afluisteren; public-facing
       aanvalsvlak blijft onbeschermd.
@@ -231,9 +335,15 @@ items:
     compliance_zorgplicht: 5
     digitale_voordeur: 5
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:5.14.02
-  risico:
+  biv:
+  - V
+  dreigingen:
+  - TH05
+  gevolg:
     operationeel: >-
       DV- of zelfondertekende certificaten voor gevoelig webverkeer vergroten het MITM-risico; versleuteling
       is niet gevalideerd.
@@ -249,9 +359,15 @@ items:
     compliance_zorgplicht: 3
     digitale_voordeur: 5
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:5.14.03
-  risico:
+  biv:
+  - I
+  dreigingen:
+  - TC04
+  gevolg:
     operationeel: >-
       Elektronische handtekeningen die niet aan AdES voldoen zijn juridisch mogelijk niet geldig of manipuleerbaar.
     bestuurlijk: >-
@@ -266,9 +382,17 @@ items:
     compliance_zorgplicht: 3
     digitale_voordeur: 4
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:5.14.04
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TX09
+  gevolg:
     operationeel: >-
       Niet-geregistreerde internetfacing systemen worden niet bewaakt of gepatcht; onbekend aanvalsvlak
       voor externe partijen.
@@ -285,9 +409,17 @@ items:
     compliance_zorgplicht: 3
     digitale_voordeur: 5
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:5.14.05
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TX09
+  gevolg:
     operationeel: >-
       Niet-geregistreerde websites zijn niet zichtbaar voor IBD en toezichthouder; nep-sites kunnen onopgemerkt
       blijven.
@@ -304,9 +436,17 @@ items:
     compliance_zorgplicht: 2
     digitale_voordeur: 4
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:5.15.01
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TX09
+  gevolg:
     operationeel: >-
       Ongeauthenticeerde apparatuur kan toegang krijgen tot vertrouwde netwerkomgeving; risico op laterale
       beweging na initieel toegang.
@@ -323,9 +463,16 @@ items:
     compliance_zorgplicht: 3
     digitale_voordeur: 4
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:5.16.01
-  risico:
+  biv:
+  - I
+  - V
+  dreigingen:
+  - TC02
+  gevolg:
     operationeel: >-
       Verlopen of inactieve accounts blijven actief; vergroot aanvalsvlak voor accountmisbruik door vertrokken
       medewerkers of derden.
@@ -342,9 +489,17 @@ items:
     compliance_zorgplicht: 3
     digitale_voordeur: 2
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:5.16.02
-  risico:
+  biv:
+  - I
+  - V
+  dreigingen:
+  - TC02
+  - TC04
+  gevolg:
     operationeel: >-
       Acties zijn niet herleidbaar tot een individu; misbruik is niet detecteerbaar en niet te onderzoeken.
     bestuurlijk: >-
@@ -359,9 +514,18 @@ items:
     compliance_zorgplicht: 2
     digitale_voordeur: 2
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:5.17.01
-  risico:
+  biv:
+  - I
+  - V
+  dreigingen:
+  - TH08
+  - TH02
+  - TC02
+  gevolg:
     operationeel: >-
       Accounts zijn kwetsbaar voor credential stuffing, phishing en brute-force; onbevoegde toegang en
       ransomware zijn waarschijnlijker.
@@ -379,10 +543,18 @@ items:
     compliance_zorgplicht: 4
     digitale_voordeur: 5
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
-  opmerkingen: "Controleren: percentages over geautomatiseerde aanvallen zonder bron."
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
+  opmerkingen: 'Controleren: percentages over geautomatiseerde aanvallen zonder bron.'
 - bron: BIO2:5.17.02
-  risico:
+  biv:
+  - I
+  - V
+  dreigingen:
+  - TH02
+  - TC02
+  gevolg:
     operationeel: >-
       Medewerkers gebruiken zwakke of hergebruikte wachtwoorden; verhoogd risico op credential compromise
       via andere platformen.
@@ -398,9 +570,16 @@ items:
     compliance_zorgplicht: 2
     digitale_voordeur: 2
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:5.17.03
-  risico:
+  biv:
+  - I
+  - V
+  dreigingen:
+  - TC02
+  gevolg:
     operationeel: >-
       Zonder geautomatiseerd afdwingen worden wachtwoordeisen niet nageleefd; beleid bestaat op papier
       maar niet in de praktijk.
@@ -416,9 +595,18 @@ items:
     compliance_zorgplicht: 2
     digitale_voordeur: 2
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:5.18.01
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TC02
+  - TX02
+  gevolg:
     operationeel: >-
       Ongeautoriseerde aanpassingen van accounts met beheerrechten worden niet ontdekt; aanvallers kunnen
       onopgemerkt persistentie behouden.
@@ -434,9 +622,18 @@ items:
     compliance_zorgplicht: 3
     digitale_voordeur: 2
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:5.18.02
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TC02
+  - TX02
+  gevolg:
     operationeel: >-
       Vertrokken medewerkers of functiegewijzigden behouden excessieve rechten; interne en externe misbruikrisico's
       nemen toe.
@@ -454,17 +651,17 @@ items:
     compliance_zorgplicht: 3
     digitale_voordeur: 2
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:5.19.01
   biv:
   - B
   - I
   - V
   dreigingen:
-  - CF.05
-  - TE.04
-  - OR.03
-  risico:
+  - TX03
+  gevolg:
     operationeel: >-
       Leveranciers worden gecontracteerd zonder beveiligingseisen; ze introduceren kwetsbaarheden in de
       keten.
@@ -481,9 +678,17 @@ items:
     compliance_zorgplicht: 4
     digitale_voordeur: 1
   status: concept
-  herkomst: 'BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores); BIV en dreigingen: proef 18-12-2026'
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:5.20.01
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TX03
+  gevolg:
     operationeel: >-
       Beveiligingseisen zijn niet contractueel afdwingbaar; leverancier hoeft er niet aan te voldoen.
     bestuurlijk: >-
@@ -497,9 +702,17 @@ items:
     compliance_zorgplicht: 4
     digitale_voordeur: 1
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:5.20.02
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TX03
+  gevolg:
     operationeel: >-
       Leveranciersvoorwaarden kunnen rechten van de entiteit beperken bij incidenten, opzegging of audits.
     bestuurlijk: >-
@@ -514,9 +727,16 @@ items:
     compliance_zorgplicht: 2
     digitale_voordeur: 1
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:5.20.03
-  risico:
+  biv:
+  - I
+  - V
+  dreigingen:
+  - TO04
+  gevolg:
     operationeel: >-
       Geen onafhankelijk bewijs dat leverancier beveiligd is; kwetsbaarheden in uitbestede diensten blijven
       onbekend.
@@ -533,9 +753,16 @@ items:
     compliance_zorgplicht: 4
     digitale_voordeur: 2
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:5.20.04
-  risico:
+  biv:
+  - I
+  - V
+  dreigingen:
+  - TO04
+  gevolg:
     operationeel: >-
       Entiteit is volledig afhankelijk van rapportages van de leverancier; eigenstandige verificatie ontbreekt.
     bestuurlijk: >-
@@ -550,9 +777,17 @@ items:
     compliance_zorgplicht: 3
     digitale_voordeur: 1
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:5.20.05
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TX03
+  gevolg:
     operationeel: >-
       Entiteit wordt niet tijdig geïnformeerd over kwetsbaarheden of datalekken bij de leverancier; meldtermijnen
       worden gemist.
@@ -569,9 +804,15 @@ items:
     compliance_zorgplicht: 4
     digitale_voordeur: 3
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:5.20.06
-  risico:
+  biv:
+  - B
+  dreigingen:
+  - TX07
+  gevolg:
     operationeel: >-
       Bij vendor lock-in of faillissement is continuïteit van dienstverlening niet geborgd; afhankelijkheid
       is niet beheersbaar.
@@ -586,9 +827,16 @@ items:
     compliance_zorgplicht: 3
     digitale_voordeur: 1
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:5.21.02
-  risico:
+  biv:
+  - I
+  - V
+  dreigingen:
+  - TO04
+  gevolg:
     operationeel: >-
       Kwetsbaarheden in de keten van sub-leveranciers zijn niet inzichtelijk; supply chain aanval via
       onbekende derde is niet te mitigeren.
@@ -603,9 +851,16 @@ items:
     compliance_zorgplicht: 4
     digitale_voordeur: 2
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:5.21.03
-  risico:
+  biv:
+  - I
+  - V
+  dreigingen:
+  - TO04
+  gevolg:
     operationeel: >-
       Beveiligingseisen worden niet doorgelegd aan sub-leveranciers; de zwakste schakel in de keten is
       onbeschermd.
@@ -621,17 +876,17 @@ items:
     compliance_zorgplicht: 4
     digitale_voordeur: 2
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:5.21.04
   biv:
   - B
   - I
   - V
   dreigingen:
-  - CF.05
-  - TE.04
-  - OR.04
-  risico:
+  - TX01
+  gevolg:
     operationeel: >-
       Wijzigingen in de keten (nieuwe sub-leveranciers, kwetsbaarheden) worden niet gemeld; reactietijd
       ontbreekt.
@@ -646,9 +901,17 @@ items:
     compliance_zorgplicht: 3
     digitale_voordeur: 1
   status: concept
-  herkomst: 'BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores); BIV en dreigingen: proef 18-12-2026'
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:5.21.05
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TX01
+  gevolg:
     operationeel: >-
       Supply chain kwetsbaarheden worden niet systematisch in beeld gebracht; structurele blootstelling
       via toeleveranciers.
@@ -664,9 +927,16 @@ items:
     compliance_zorgplicht: 4
     digitale_voordeur: 2
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:5.22.01
-  risico:
+  biv:
+  - I
+  - V
+  dreigingen:
+  - TO04
+  gevolg:
     operationeel: >-
       Gewijzigde beveiligingsstatus van leverancier wordt niet tijdig onderkend; onbewuste blootstelling
       neemt toe.
@@ -682,9 +952,16 @@ items:
     compliance_zorgplicht: 4
     digitale_voordeur: 1
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:5.22.02
-  risico:
+  biv:
+  - I
+  - V
+  dreigingen:
+  - TX06
+  gevolg:
     operationeel: >-
       Verlopen contracten met beveiligingseisen worden niet verlengd; beveiligingseisen zijn feitelijk
       niet meer van kracht.
@@ -699,9 +976,18 @@ items:
     compliance_zorgplicht: 2
     digitale_voordeur: 1
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:5.23.01
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TX03
+  - TX06
+  gevolg:
     operationeel: >-
       Cloudproviders worden ingezet zonder beleid; classificatie, selectie en exit zijn niet geborgd;
       vendor lock-in ongecontroleerd.
@@ -718,9 +1004,20 @@ items:
     compliance_zorgplicht: 4
     digitale_voordeur: 4
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
+  opmerkingen: >-
+    Controleren: tekst van 5.23.01 in BIO2 1.04 wijkt af van de Staatscourant; dreigingen op nummer overgenomen.
 - bron: BIO2:5.24.01
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - AVG04
+  - TX01
+  gevolg:
     operationeel: >-
       Incidenten worden niet tijdig gemeld of geregistreerd; responsvertraging vergroot de schade aanzienlijk.
     bestuurlijk: >-
@@ -735,9 +1032,19 @@ items:
     compliance_zorgplicht: 5
     digitale_voordeur: 2
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: voorstel Claude; BIV: afgeleid
+    uit de dreigingen
+  opmerkingen: >-
+    In de koppeltabel "diverse: generiek"; dreigingen voorgesteld door Claude; beoordelen.
 - bron: BIO2:5.24.02
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - AVG04
+  gevolg:
     operationeel: >-
       Het meldloket weet niet wat het moet doen met een melding; respons is ad hoc en inconsistent.
     bestuurlijk: >-
@@ -751,9 +1058,19 @@ items:
     compliance_zorgplicht: 5
     digitale_voordeur: 1
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: voorstel Claude; BIV: afgeleid
+    uit de dreigingen
+  opmerkingen: >-
+    In de koppeltabel "diverse: generiek"; dreigingen voorgesteld door Claude; beoordelen.
 - bron: BIO2:5.24.03
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - AVG04
+  gevolg:
     operationeel: >-
       Zonder aangewezen verantwoordelijke blijft het incident onopgelost of te lang in behandeling.
     bestuurlijk: >-
@@ -767,9 +1084,20 @@ items:
     compliance_zorgplicht: 4
     digitale_voordeur: 1
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: voorstel Claude; BIV: afgeleid
+    uit de dreigingen
+  opmerkingen: >-
+    Controleren: tekst van 5.24.03 in BIO2 1.04 wijkt af van de Staatscourant; de koppeltabel gaf geen
+    dreiging; AVG04 voorgesteld door Claude, beoordelen.
 - bron: BIO2:5.24.04
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - AVG04
+  gevolg:
     operationeel: >-
       Patronen in incidenten worden niet zichtbaar; structurele oorzaken blijven bestaan en leiden tot
       herhaling.
@@ -786,9 +1114,17 @@ items:
     compliance_zorgplicht: 3
     digitale_voordeur: 1
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:5.24.05
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - AVG04
+  gevolg:
     operationeel: >-
       Bij escalatie naar crisis-niveau is er geen koppeling met crisismanagement; de respons wordt ongecoördineerd.
     bestuurlijk: >-
@@ -804,9 +1140,20 @@ items:
     compliance_zorgplicht: 3
     digitale_voordeur: 2
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: voorstel Claude; BIV: afgeleid
+    uit de dreigingen
+  opmerkingen: >-
+    In de koppeltabel "diverse: generiek"; dreigingen voorgesteld door Claude; beoordelen.
 - bron: BIO2:5.24.07
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - AVG05
+  - AVG04
+  gevolg:
     operationeel: >-
       Significante incidenten worden niet of te laat gemeld bij CSIRT; gecoördineerde respons en kennisdeling
       blijven achterwege.
@@ -823,9 +1170,19 @@ items:
     compliance_zorgplicht: 5
     digitale_voordeur: 3
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: voorstel Claude; BIV: afgeleid
+    uit de dreigingen
+  opmerkingen: >-
+    In de koppeltabel "diverse: generiek"; dreigingen voorgesteld door Claude; beoordelen.
 - bron: BIO2:5.24.08
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TT01b
+  gevolg:
     operationeel: >-
       Externe melders van kwetsbaarheden hebben geen duidelijk kanaal; kwetsbaarheden worden niet tijdig
       ontvangen en opgelost.
@@ -842,9 +1199,17 @@ items:
     compliance_zorgplicht: 4
     digitale_voordeur: 5
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:5.26.02
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - AVG05
+  gevolg:
     operationeel: >-
       Incidenten worden niet gestandaardiseerd afgehandeld; kwaliteit van respons is wisselend en niet
       reproduceerbaar.
@@ -859,9 +1224,18 @@ items:
     compliance_zorgplicht: 5
     digitale_voordeur: 2
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:5.27.01
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - AVG04
+  - TX01
+  gevolg:
     operationeel: >-
       Achterliggende oorzaken worden niet vastgesteld; herhaling van vergelijkbare incidenten is onvermijdelijk.
     bestuurlijk: >-
@@ -876,9 +1250,19 @@ items:
     compliance_zorgplicht: 3
     digitale_voordeur: 1
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: voorstel Claude; BIV: afgeleid
+    uit de dreigingen
+  opmerkingen: >-
+    In de koppeltabel "diverse: generiek"; dreigingen voorgesteld door Claude; beoordelen.
 - bron: BIO2:5.27.02
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - AVG04
+  gevolg:
     operationeel: >-
       Ketenpartners en overheidspartners worden niet gewaarschuwd voor vergelijkbare dreigingen; schade
       verspreidt zich.
@@ -894,9 +1278,17 @@ items:
     compliance_zorgplicht: 2
     digitale_voordeur: 2
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: voorstel Claude; BIV: afgeleid
+    uit de dreigingen
+  opmerkingen: >-
+    In de koppeltabel "diverse: generiek"; dreigingen voorgesteld door Claude; beoordelen.
 - bron: BIO2:5.28.01
-  risico:
+  biv:
+  - I
+  dreigingen:
+  - TC04
+  gevolg:
     operationeel: >-
       Bewijsmateriaal voor forensisch onderzoek is na drie jaar niet meer beschikbaar; incidenten kunnen
       niet worden gereconstrueerd.
@@ -913,16 +1305,18 @@ items:
     compliance_zorgplicht: 4
     digitale_voordeur: 1
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:5.30.01
   biv:
   - B
+  - I
+  - V
   dreigingen:
-  - IN.04
-  - MH.04
-  - FY.01
-  - OR.04
-  risico:
+  - TI03
+  - TT01a
+  gevolg:
     operationeel: >-
       Continuïteitsplannen werken in de praktijk niet; bij daadwerkelijke verstoring faalt het herstel
       en is de RTO niet haalbaar.
@@ -939,9 +1333,19 @@ items:
     compliance_zorgplicht: 4
     digitale_voordeur: 2
   status: concept
-  herkomst: 'BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores); BIV en dreigingen: proef 18-12-2026'
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:5.30.02
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TT01a
+  - TI03
+  - AVG04
+  gevolg:
     operationeel: >-
       Kritieke systemen krijgen geen prioriteit bij beveiliging en herstel; continuïteit van essentiële
       dienstverlening is in gevaar.
@@ -958,9 +1362,21 @@ items:
     compliance_zorgplicht: 5
     digitale_voordeur: 3
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: voorstel Claude; BIV: afgeleid
+    uit de dreigingen
+  opmerkingen: >-
+    In de koppeltabel "diverse: generiek"; dreigingen voorgesteld door Claude; beoordelen.
 - bron: BIO2:5.33.01
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - AVG22
+  - AVG05
+  - TX08
+  gevolg:
     operationeel: >-
       Informatie wordt te lang of te kort bewaard; risico op AVG-overtreding of verlies van essentiële
       bedrijfsinformatie.
@@ -976,9 +1392,19 @@ items:
     compliance_zorgplicht: 3
     digitale_voordeur: 1
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: voorstel Claude; BIV: afgeleid
+    uit de dreigingen
+  opmerkingen: >-
+    Dreigingen voorgesteld door Claude (geen bruikbare koppeling in BIO2 1.04); beoordelen.
 - bron: BIO2:5.35.02
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - AVG04
+  gevolg:
     operationeel: >-
       Geen systematische controle van beveiliging; kwetsbaarheden en non-compliance worden niet gevonden.
     bestuurlijk: >-
@@ -993,9 +1419,17 @@ items:
     compliance_zorgplicht: 4
     digitale_voordeur: 3
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:5.36.01
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - AVG04
+  gevolg:
     operationeel: >-
       Informatiebeveiliging is geen vast onderdeel van de besturings- en verantwoordingscyclus; problemen
       worden te laat gesignaleerd.
@@ -1012,10 +1446,17 @@ items:
     compliance_zorgplicht: 5
     digitale_voordeur: 1
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
-  opmerkingen: "Controleren: risicotekst noemt de RDI als toezichthouder."
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
+  opmerkingen: 'Controleren: risicotekst noemt de RDI als toezichthouder.'
 - bron: BIO2:6.01.01
-  risico:
+  biv:
+  - I
+  - V
+  dreigingen:
+  - TC02
+  gevolg:
     operationeel: >-
       Medewerkers met een risicovol verleden worden niet gescreend; insider threat risico is niet gemitigeerd.
     bestuurlijk: >-
@@ -1029,9 +1470,16 @@ items:
     compliance_zorgplicht: 2
     digitale_voordeur: 1
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:6.02.01
-  risico:
+  biv:
+  - I
+  - V
+  dreigingen:
+  - TH02
+  gevolg:
     operationeel: >-
       Medewerkers kennen hun IB-verplichtingen niet bij aanvang; onbedoeld niet-veilig gedrag is waarschijnlijker.
     bestuurlijk: >-
@@ -1047,9 +1495,16 @@ items:
     compliance_zorgplicht: 2
     digitale_voordeur: 1
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:6.03.01
-  risico:
+  biv:
+  - I
+  - V
+  dreigingen:
+  - TH02
+  gevolg:
     operationeel: >-
       Medewerkers voelen zich niet verantwoordelijk voor IB; verhoogd risico op menselijke fouten en social
       engineering.
@@ -1066,9 +1521,18 @@ items:
     compliance_zorgplicht: 3
     digitale_voordeur: 2
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:6.03.02
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TH02
+  - TC01
+  gevolg:
     operationeel: >-
       Nieuwe medewerkers zijn onbekend met IB-risico's; kwetsbaar voor phishing en fouten in de eerste
       maanden.
@@ -1084,9 +1548,16 @@ items:
     compliance_zorgplicht: 4
     digitale_voordeur: 3
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:6.03.03
-  risico:
+  biv:
+  - I
+  - V
+  dreigingen:
+  - TH02
+  gevolg:
     operationeel: >-
       IB-training wordt niet actief bevorderd door management; naleving van bewustwordingsprogramma is
       laag.
@@ -1102,9 +1573,18 @@ items:
     compliance_zorgplicht: 2
     digitale_voordeur: 1
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:6.03.04
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TH07
+  - TH18
+  gevolg:
     operationeel: >-
       Medewerkers kennen risico's van mobiel werken niet; verhoogd risico op datalekken buiten kantooromgeving.
     bestuurlijk: >-
@@ -1118,9 +1598,19 @@ items:
     compliance_zorgplicht: 2
     digitale_voordeur: 3
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:6.08.01
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TC01
+  - TH02
+  - AVG04
+  gevolg:
     operationeel: >-
       Medewerkers melden incidenten niet of te laat; detectietijd neemt toe en schade vergroot.
     bestuurlijk: >-
@@ -1135,9 +1625,20 @@ items:
     compliance_zorgplicht: 4
     digitale_voordeur: 1
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: voorstel Claude; BIV: afgeleid
+    uit de dreigingen
+  opmerkingen: >-
+    In de koppeltabel "diverse: generiek"; dreigingen voorgesteld door Claude; beoordelen.
 - bron: BIO2:7.01.02
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TX09
+  - TH07
+  gevolg:
     operationeel: >-
       Aanvaller die één zone compromitteert kan direct kritieke systemen bereiken; breedte van de aanval
       vergroot sterk.
@@ -1154,9 +1655,19 @@ items:
     compliance_zorgplicht: 3
     digitale_voordeur: 4
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
+  opmerkingen: >-
+    Controleren: tekst van 7.01.02 in BIO2 1.04 wijkt af van de Staatscourant; dreigingen op nummer overgenomen.
 - bron: BIO2:7.02.01
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TX01
+  gevolg:
     operationeel: >-
       Dreigingsinformatie bereikt collega's niet tijdig; kwetsbaarheden worden niet snel genoeg gemitigeerd.
     bestuurlijk: >-
@@ -1171,9 +1682,18 @@ items:
     compliance_zorgplicht: 3
     digitale_voordeur: 3
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:7.07.01
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TH18
+  - TC03
+  gevolg:
     operationeel: >-
       Bij verwijderen chipcard wordt werkstation niet vergrendeld; onbewaakt werkstation toegankelijk
       voor onbevoegden.
@@ -1190,9 +1710,17 @@ items:
     compliance_zorgplicht: 1
     digitale_voordeur: 1
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: voorstel Claude; BIV: afgeleid
+    uit de dreigingen
+  opmerkingen: >-
+    Dreigingen voorgesteld door Claude (geen bruikbare koppeling in BIO2 1.04); beoordelen.
 - bron: BIO2:7.10.01
-  risico:
+  biv:
+  - V
+  dreigingen:
+  - TH09
+  gevolg:
     operationeel: >-
       Bedrijfsgevoelige data op afgedankte verwijderbare media kan worden hersteld door derden; datalek
       bij verwijdering apparatuur.
@@ -1208,9 +1736,15 @@ items:
     compliance_zorgplicht: 2
     digitale_voordeur: 1
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:7.10.02
-  risico:
+  biv:
+  - V
+  dreigingen:
+  - TH09
+  gevolg:
     operationeel: >-
       Zonder verificatie is er geen zekerheid dat data daadwerkelijk is gewist; risico op onopgemerkt
       datalek.
@@ -1226,9 +1760,16 @@ items:
     compliance_zorgplicht: 2
     digitale_voordeur: 1
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:7.10.03
-  risico:
+  biv:
+  - B
+  - V
+  dreigingen:
+  - TH06
+  gevolg:
     operationeel: >-
       Transport van geclassificeerde informatie door onbetrouwbare koeriers verhoogt risico op onderschepping
       of verlies.
@@ -1245,9 +1786,17 @@ items:
     compliance_zorgplicht: 1
     digitale_voordeur: 1
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:8.01.01
-  risico:
+  biv:
+  - B
+  - V
+  dreigingen:
+  - TH06
+  - TH07
+  gevolg:
     operationeel: >-
       Verlies of diefstal van mobiel apparaat geeft toegang tot opgeslagen bedrijfsdata; wissen op afstand
       is niet mogelijk.
@@ -1263,9 +1812,18 @@ items:
     compliance_zorgplicht: 2
     digitale_voordeur: 3
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:8.01.02
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TT01b
+  - TH18
+  gevolg:
     operationeel: >-
       Mobiele apparaten worden niet gepatcht en niet centraal beheerd; kwetsbaarheden blijven lang aanwezig.
     bestuurlijk: >-
@@ -1281,9 +1839,20 @@ items:
     compliance_zorgplicht: 3
     digitale_voordeur: 3
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
+  opmerkingen: >-
+    Controleren: tekst van 8.01.02 in BIO2 1.04 wijkt af van de Staatscourant; dreigingen op nummer overgenomen.
 - bron: BIO2:8.02.01
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TC02
+  - TX02
+  gevolg:
     operationeel: >-
       Excessieve beheerdersrechten worden niet tijdig ingetrokken; aanvalsvlak voor privilege escalation
       is structureel te groot.
@@ -1300,9 +1869,16 @@ items:
     compliance_zorgplicht: 3
     digitale_voordeur: 3
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:8.03.01
-  risico:
+  biv:
+  - I
+  - V
+  dreigingen:
+  - TC02
+  gevolg:
     operationeel: >-
       Gevoelige informatie is niet fysiek of logisch geïsoleerd; aanvaller met toegang tot één systeem
       bereikt ook geclassificeerde data.
@@ -1319,9 +1895,18 @@ items:
     compliance_zorgplicht: 3
     digitale_voordeur: 2
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:8.03.02
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TC02
+  - TX02
+  gevolg:
     operationeel: >-
       Medewerkers hebben toegang tot meer informatie dan nodig; intern misbruik of onbedoeld lekken is
       waarschijnlijker.
@@ -1338,9 +1923,18 @@ items:
     compliance_zorgplicht: 3
     digitale_voordeur: 2
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:8.05.01
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TX01
+  - TC02
+  gevolg:
     operationeel: >-
       Leveranciers krijgen netwerktoegang zonder risicoafweging; bij gecompromitteerde leverancier is
       lateral movement eenvoudig.
@@ -1357,9 +1951,18 @@ items:
     compliance_zorgplicht: 3
     digitale_voordeur: 4
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:8.07.01
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TH13
+  - TH23
+  gevolg:
     operationeel: >-
       Downloads worden niet gecontroleerd op malware; verhoogd risico op besmetting via e-mail of webbrowsen.
     bestuurlijk: >-
@@ -1375,9 +1978,16 @@ items:
     compliance_zorgplicht: 3
     digitale_voordeur: 4
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:8.07.02
-  risico:
+  biv:
+  - I
+  - V
+  dreigingen:
+  - TH02
+  gevolg:
     operationeel: Medewerkers klikken op onbekende links; kans op succesvolle phishing neemt toe.
     bestuurlijk: >-
       Bewustwordingsverplichting niet volledig nagekomen; mitigerende factor bij phishingincident ontbreekt.
@@ -1391,9 +2001,20 @@ items:
     compliance_zorgplicht: 2
     digitale_voordeur: 3
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
+  opmerkingen: >-
+    Dreigingen overgenomen van maatregel 6.03.05 in BIO2 1.04 (zelfde tekst, ander nummer).
 - bron: BIO2:8.07.03
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TT01b
+  - TH23
+  gevolg:
     operationeel: >-
       Verouderde antimalware herkent nieuwe malwarevarianten niet; detectie van actuele dreigingen faalt.
     bestuurlijk: >-
@@ -1409,9 +2030,20 @@ items:
     compliance_zorgplicht: 3
     digitale_voordeur: 3
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
+  opmerkingen: >-
+    Dreigingen overgenomen van maatregel 8.07.02 in BIO2 1.04 (zelfde tekst, ander nummer).
 - bron: BIO2:8.07.04
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TH13
+  - TH23
+  gevolg:
     operationeel: >-
       Niet-gescande omgevingen zijn aanvalsvector; malware kan via mailserver, netwerk of opslagmedia
       binnenkomen.
@@ -1428,17 +2060,19 @@ items:
     compliance_zorgplicht: 3
     digitale_voordeur: 3
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
+  opmerkingen: >-
+    Dreigingen overgenomen van maatregel 8.07.03 in BIO2 1.04 (zelfde tekst, ander nummer).
 - bron: BIO2:8.08.01
   biv:
   - B
   - I
   - V
   dreigingen:
-  - TE.04
-  - MH.03
-  - MH.04
-  risico:
+  - TT01b
+  gevolg:
     operationeel: >-
       Actief misbruikte kwetsbaarheden blijven te lang open; aanvallers exploiteren ze voordat de entiteit
       kan reageren.
@@ -1455,10 +2089,18 @@ items:
     compliance_zorgplicht: 5
     digitale_voordeur: 5
   status: concept
-  herkomst: 'BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores); BIV en dreigingen: proef 18-12-2026'
-  opmerkingen: "Controleren: verwijzing naar CISA-data zonder bron."
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
+  opmerkingen: 'Controleren: verwijzing naar CISA-data zonder bron.'
 - bron: BIO2:8.08.02
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TT01b
+  gevolg:
     operationeel: >-
       Mitigerende maatregelen worden ad hoc genomen zonder risicoafweging; inconsistente en mogelijk ontoereikende
       bescherming.
@@ -1475,9 +2117,17 @@ items:
     compliance_zorgplicht: 3
     digitale_voordeur: 2
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:8.08.03
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TT01b
+  gevolg:
     operationeel: >-
       Systemen die niet snel kunnen worden gepatcht blijven kwetsbaar zonder compenserende maatregelen.
     bestuurlijk: >-
@@ -1492,9 +2142,18 @@ items:
     compliance_zorgplicht: 3
     digitale_voordeur: 4
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:8.08.04
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TX01
+  - TT01b
+  gevolg:
     operationeel: >-
       Kwetsbaarheden die niet actief worden gemeld blijven onbekend; structurele blootstelling aan niet-gepubliceerde
       risico's.
@@ -1510,9 +2169,18 @@ items:
     compliance_zorgplicht: 4
     digitale_voordeur: 4
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:8.08.05
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TT01b
+  - TX09
+  gevolg:
     operationeel: >-
       Nieuwe kwetsbaarheden in internetfacing systemen worden pas na productie-uitrol ontdekt; aanvallers
       exploiteren ze als eerste.
@@ -1529,9 +2197,16 @@ items:
     compliance_zorgplicht: 5
     digitale_voordeur: 5
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:8.13.01
-  risico:
+  biv:
+  - B
+  - I
+  dreigingen:
+  - TH23
+  gevolg:
     operationeel: >-
       Zonder ransomware-bestendig back-upbeleid leidt een aanval tot permanent dataverlies; herstel is
       onmogelijk.
@@ -1549,9 +2224,18 @@ items:
     compliance_zorgplicht: 4
     digitale_voordeur: 2
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:8.13.02
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TT01a
+  - TH23
+  gevolg:
     operationeel: >-
       Zonder vastgestelde RPO/RTO ontbreekt de basis voor een adequate back-upstrategie; herstel duurt
       structureel te lang.
@@ -1569,9 +2253,16 @@ items:
     compliance_zorgplicht: 4
     digitale_voordeur: 2
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:8.13.03
-  risico:
+  biv:
+  - B
+  dreigingen:
+  - TP01
+  - TN05
+  gevolg:
     operationeel: >-
       Brand, overstroming of stroomuitval op één locatie vernietigt zowel productie als back-up; volledig
       dataverlies mogelijk.
@@ -1587,9 +2278,18 @@ items:
     compliance_zorgplicht: 3
     digitale_voordeur: 2
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:8.13.04
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TT01a
+  - TH23
+  gevolg:
     operationeel: >-
       Ongeteste herstelprocedures werken niet bij incident; werkelijke hersteltijd is veel langer dan
       de RTO vereist.
@@ -1606,9 +2306,15 @@ items:
     compliance_zorgplicht: 4
     digitale_voordeur: 2
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:8.15.01
-  risico:
+  biv:
+  - I
+  dreigingen:
+  - TC04
+  gevolg:
     operationeel: >-
       Onvolledige logs zijn onbruikbaar voor forensisch onderzoek; aanvaller is niet te traceren na een
       incident.
@@ -1624,9 +2330,17 @@ items:
     compliance_zorgplicht: 3
     digitale_voordeur: 2
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
+  opmerkingen: >-
+    Controleren: tekst van 8.15.01 in BIO2 1.04 wijkt af van de Staatscourant; dreigingen op nummer overgenomen.
 - bron: BIO2:8.15.02
-  risico:
+  biv:
+  - V
+  dreigingen:
+  - TH10
+  gevolg:
     operationeel: >-
       Wachtwoorden of sleutels in logregels zijn zichtbaar voor logbeheerders of bij lekkage van logbestanden.
     bestuurlijk: >-
@@ -1642,9 +2356,18 @@ items:
     compliance_zorgplicht: 2
     digitale_voordeur: 2
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:8.15.03
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TC04
+  - TX01
+  gevolg:
     operationeel: >-
       Zonder overzicht weet de entiteit niet welke activiteiten worden gelogd; blinde vlekken in detectie
       en monitoring.
@@ -1659,9 +2382,19 @@ items:
     compliance_zorgplicht: 2
     digitale_voordeur: 1
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: voorstel Claude; BIV: afgeleid
+    uit de dreigingen
+  opmerkingen: >-
+    In de koppeltabel "diverse: generiek"; dreigingen voorgesteld door Claude; beoordelen.
 - bron: BIO2:8.15.04
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TX01
+  gevolg:
     operationeel: >-
       Te korte logbewaring voorkomt detectie van aanvallen die zich over langere tijd uitstrekken (APT,
       dwell time).
@@ -1678,9 +2411,17 @@ items:
     compliance_zorgplicht: 4
     digitale_voordeur: 2
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:8.15.05
-  risico:
+  biv:
+  - B
+  - I
+  dreigingen:
+  - TH23
+  - TC04
+  gevolg:
     operationeel: >-
       Aanvaller die logs wist of manipuleert blijft onzichtbaar; sporen worden verwijderd voor forensisch
       onderzoek.
@@ -1697,9 +2438,16 @@ items:
     compliance_zorgplicht: 3
     digitale_voordeur: 2
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:8.15.06
-  risico:
+  biv:
+  - B
+  - I
+  dreigingen:
+  - TH23
+  gevolg:
     operationeel: >-
       Manipulatie van logs door insider wordt niet opgemerkt bij gebrek aan onafhankelijke controle.
     bestuurlijk: >-
@@ -1713,9 +2461,17 @@ items:
     compliance_zorgplicht: 3
     digitale_voordeur: 1
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:8.16.01
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TX01
+  gevolg:
     operationeel: >-
       Nieuwe aanvalspatronen worden niet breed gedeeld; andere overheden blijven kwetsbaar voor dezelfde
       aanval.
@@ -1731,9 +2487,17 @@ items:
     compliance_zorgplicht: 3
     digitale_voordeur: 3
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:8.16.02
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TX01
+  gevolg:
     operationeel: >-
       Incidenten worden niet tijdig geëscaleerd naar management; reactietijd is te lang en schade neemt
       toe.
@@ -1749,9 +2513,18 @@ items:
     compliance_zorgplicht: 4
     digitale_voordeur: 2
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:8.16.03
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TX01
+  - TH23
+  gevolg:
     operationeel: >-
       Aanvallen worden niet of te laat gedetecteerd; dwell time is lang; schade vergroot ongehinderd.
     bestuurlijk: >-
@@ -1767,9 +2540,17 @@ items:
     compliance_zorgplicht: 5
     digitale_voordeur: 4
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:8.16.04
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TX01
+  gevolg:
     operationeel: >-
       Afwijkend gedrag op netwerkcomponenten blijft onopgemerkt; aanvaller beweegt ongehinderd lateraal
       door het netwerk.
@@ -1786,9 +2567,16 @@ items:
     compliance_zorgplicht: 3
     digitale_voordeur: 4
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:8.18.01
-  risico:
+  biv:
+  - I
+  - V
+  dreigingen:
+  - TC02
+  gevolg:
     operationeel: >-
       Onbevoegd gebruik van systeemhulpmiddelen kan beveiligingsmaatregelen omzeilen; privilege escalation
       is eenvoudig.
@@ -1805,9 +2593,16 @@ items:
     compliance_zorgplicht: 3
     digitale_voordeur: 2
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:8.18.02
-  risico:
+  biv:
+  - I
+  - V
+  dreigingen:
+  - TC02
+  gevolg:
     operationeel: >-
       Misbruik van systeemhulpmiddelen is niet traceerbaar; forensisch onderzoek wordt ernstig belemmerd.
     bestuurlijk: >-
@@ -1822,9 +2617,18 @@ items:
     compliance_zorgplicht: 2
     digitale_voordeur: 1
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:8.19.01
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TH13
+  - TH22
+  gevolg:
     operationeel: >-
       Gebruikers installeren software met kwetsbaarheden of malware; het aanvalsvlak vergroot structureel.
     bestuurlijk: >-
@@ -1839,9 +2643,19 @@ items:
     compliance_zorgplicht: 2
     digitale_voordeur: 2
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:8.20.01
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TH15
+  - TH05
+  - TH12
+  gevolg:
     operationeel: >-
       Netwerkcomponent op een onjuist vertrouwelijkheidsniveau laat verkeer door dat niet toegestaan is;
       segmentatie ondermijnd.
@@ -1857,9 +2671,18 @@ items:
     compliance_zorgplicht: 2
     digitale_voordeur: 3
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: voorstel Claude; BIV: afgeleid
+    uit de dreigingen
+  opmerkingen: >-
+    In de koppeltabel "diverse: generiek"; dreigingen voorgesteld door Claude; beoordelen.
 - bron: BIO2:8.20.02
-  risico:
+  biv:
+  - I
+  - V
+  dreigingen:
+  - TC02
+  gevolg:
     operationeel: >-
       Beheerverkeer is zichtbaar op het gebruikersnetwerk; management credentials zijn intercepteerbaar.
     bestuurlijk: >-
@@ -1874,9 +2697,15 @@ items:
     compliance_zorgplicht: 3
     digitale_voordeur: 2
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:8.21.01
-  risico:
+  biv:
+  - B
+  dreigingen:
+  - TT02
+  gevolg:
     operationeel: >-
       DDoS-aanvallen op koppelpunten leggen dienstverlening stil; beschikbaarheid van overheidsdiensten
       is direct in gevaar.
@@ -1893,9 +2722,17 @@ items:
     compliance_zorgplicht: 4
     digitale_voordeur: 5
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:8.21.02
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TX01
+  gevolg:
     operationeel: >-
       Verdacht dataverkeer van/naar vertrouwde omgeving wordt niet gedetecteerd; datadiefstal of exfiltratie
       blijft onopgemerkt.
@@ -1912,9 +2749,17 @@ items:
     compliance_zorgplicht: 4
     digitale_voordeur: 5
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:8.21.03
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TX01
+  gevolg:
     operationeel: >-
       Nieuwe dreigingen uit eigen netwerkscan worden niet gedeeld; andere overheidspartijen blijven kwetsbaar.
     bestuurlijk: Samenwerkingsverplichting voor dreigingsuitwisseling niet nagekomen.
@@ -1928,9 +2773,15 @@ items:
     compliance_zorgplicht: 3
     digitale_voordeur: 3
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:8.21.04
-  risico:
+  biv:
+  - V
+  dreigingen:
+  - TH05
+  gevolg:
     operationeel: >-
       Data in transit buiten gecontroleerd gebied is onderschepbaar; man-in-the-middle aanval is mogelijk.
     bestuurlijk: >-
@@ -1946,9 +2797,19 @@ items:
     compliance_zorgplicht: 3
     digitale_voordeur: 5
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
+  opmerkingen: >-
+    Controleren: tekst van 8.21.04 in BIO2 1.04 wijkt af van de Staatscourant; dreigingen op nummer overgenomen.
 - bron: BIO2:8.22.01
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TX09
+  gevolg:
     operationeel: >-
       Netwerksegmentatie zonder formeel beveiligingsniveau is inconsistent; aanvaller bereikt hogere segmenten
       via lager segment.
@@ -1965,9 +2826,15 @@ items:
     compliance_zorgplicht: 2
     digitale_voordeur: 3
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:8.24.01
-  risico:
+  biv:
+  - V
+  dreigingen:
+  - TH05
+  gevolg:
     operationeel: >-
       Cryptografie wordt inconsistent toegepast; gevoelige data is mogelijk onvoldoende of onjuist versleuteld.
     bestuurlijk: >-
@@ -1984,9 +2851,17 @@ items:
     compliance_zorgplicht: 3
     digitale_voordeur: 4
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
+  opmerkingen: >-
+    Controleren: tekst van 8.24.01 in BIO2 1.04 wijkt af van de Staatscourant; dreigingen op nummer overgenomen.
 - bron: BIO2:8.24.02
-  risico:
+  biv:
+  - V
+  dreigingen:
+  - TH05
+  gevolg:
     operationeel: >-
       Cryptografische middelen worden niet bijgehouden; verouderde algoritmen of verlopen sleutels worden
       niet tijdig vervangen.
@@ -2003,9 +2878,15 @@ items:
     compliance_zorgplicht: 2
     digitale_voordeur: 2
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:8.24.04
-  risico:
+  biv:
+  - V
+  dreigingen:
+  - TH05
+  gevolg:
     operationeel: >-
       Gebruik van zwakke of verouderde cryptografie maakt versleutelde data vatbaar voor ontcijfering.
     bestuurlijk: >-
@@ -2021,9 +2902,15 @@ items:
     compliance_zorgplicht: 3
     digitale_voordeur: 4
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:8.24.05
-  risico:
+  biv:
+  - B
+  dreigingen:
+  - TX07
+  gevolg:
     operationeel: >-
       Bij uitval van de primaire certificate authority zijn diensten niet meer beschikbaar; certificaatcrisis
       zonder fallback.
@@ -2040,9 +2927,19 @@ items:
     compliance_zorgplicht: 3
     digitale_voordeur: 4
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
+  opmerkingen: >-
+    Controleren: tekst van 8.24.05 in BIO2 1.04 wijkt af van de Staatscourant; dreigingen op nummer overgenomen.
 - bron: BIO2:8.27.01
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TH13
+  gevolg:
     operationeel: >-
       Systemen worden ontwikkeld zonder beveiligingsprincipes; kwetsbaarheden zijn structureel ingebakken
       in het ontwerp.
@@ -2058,9 +2955,17 @@ items:
     compliance_zorgplicht: 3
     digitale_voordeur: 3
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:8.29.01
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TT01b
+  gevolg:
     operationeel: >-
       Systemen worden in gebruik genomen zonder beveiligingstest; kwetsbaarheden zijn onbekend bij in-productie-stelling.
     bestuurlijk: >-
@@ -2077,9 +2982,16 @@ items:
     compliance_zorgplicht: 3
     digitale_voordeur: 4
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:8.30.01
-  risico:
+  biv:
+  - I
+  - V
+  dreigingen:
+  - TO04
+  gevolg:
     operationeel: >-
       Uitbestede code bevat kwetsbaarheden die niet zijn getest of geëist; risico op backdoors of slechte
       beveiligingspraktijken.
@@ -2095,9 +3007,17 @@ items:
     compliance_zorgplicht: 2
     digitale_voordeur: 2
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:8.31.01
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TT01b
+  gevolg:
     operationeel: >-
       Testen in productie kan data beschadigen, lekken of operatie verstoren; effect op burgergerichte
       diensten is direct.
@@ -2113,9 +3033,17 @@ items:
     compliance_zorgplicht: 2
     digitale_voordeur: 2
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:8.31.02
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TT01b
+  gevolg:
     operationeel: >-
       Ongeteste wijzigingen destabiliseren de productieomgeving; outage of datalekkage is mogelijk.
     bestuurlijk: >-
@@ -2130,9 +3058,17 @@ items:
     compliance_zorgplicht: 3
     digitale_voordeur: 2
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:8.32.01
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TT01b
+  gevolg:
     operationeel: >-
       Zonder wijzigingsbeheer worden wijzigingen niet bijgehouden; rollback is niet mogelijk; impact is
       onbekend.
@@ -2149,9 +3085,17 @@ items:
     compliance_zorgplicht: 3
     digitale_voordeur: 2
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
 - bron: BIO2:8.32.02
-  risico:
+  biv:
+  - B
+  - I
+  - V
+  dreigingen:
+  - TT01b
+  gevolg:
     operationeel: >-
       Ad hoc wijzigingsbeheer leidt tot inconsistentie en fouten; niet-gestandaardiseerde processen zijn
       foutgevoelig.
@@ -2167,4 +3111,6 @@ items:
     compliance_zorgplicht: 2
     digitale_voordeur: 1
   status: concept
-  herkomst: BIO2-1.03-Maatregelen-v1.3.xlsx (risico, mitigatie, scores)
+  herkomst: >-
+    gevolg, mitigatie en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
+    tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
