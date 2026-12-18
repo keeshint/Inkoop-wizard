@@ -36,6 +36,8 @@ bronnen/<kader>.yaml           artikelen en maatregelen per kader (BIO2, Cbw, AV
 vragen/<n>-<stap>.yaml         de vragen per stap, met berekeningen voor TBB en borgingsniveau
 regels/activatie.yaml          wanneer een eis geldt
 model/categorieen.yaml         indeling van de eisen
+model/dreigingen.yaml          generieke dreigingencatalogus met codes (soorten volgens ISO/IEC 27005 bijlage A)
+duiding/<kader>.yaml           duiding per normregel: BIV, dreigingen, risico en (voor de opdrachtnemer) een PvE-tekst
 model/abro-reikwijdte.yaml     welke ABRO-hoofdstukken gelden per aard van de opdracht (ABRO p. 3 en bijlage 11)
 schema/                        JSON-schema per soort bestand
 scripts/build.py               controleert alles en bouwt docs/data/model.json
@@ -106,3 +108,19 @@ Voorstel voor beheer na de pilot: BZK als eigenaar stelt periodiek een versie va
 - **Inhoud** (eisen, bronnen, vragen en regels): [CC BY 4.0](LICENSE-inhoud)
 
 Bij hergebruik van de inhoud: vermeld de bron en geef aan of je iets hebt gewijzigd.
+
+## Duiding per normregel
+
+De normtekst (`bronnen/`) en de duiding (`duiding/`) staan bewust in aparte bestanden. De importscripts
+overschrijven `bronnen/` bij een nieuwe versie van een norm; de duiding blijft dan staan en is per regel
+in de geschiedenis te volgen.
+
+Per normregel:
+
+- **BIV**: welke kwaliteitsaspecten de regel beschermt (B, I en/of V);
+- **dreigingen**: codes uit `model/dreigingen.yaml`. Dreigingen zijn generiek;
+- **risico**: operationeel en bestuurlijk, als vrije tekst. Risico's zijn contextafhankelijk en horen daarom bij de normregel;
+- **PvE-tekst**: alleen bij kaders voor de opdrachtnemer, als WAT-eis (D2 leverancier of D3 product of dienst);
+- **status**: `leeg`, `concept` of `beoordeeld`. De build weigert `beoordeeld` zonder BIV, dreigingen en risico.
+
+Bij `mitigatie` betekent `onderbouwd: false` dat percentages en claims een schatting zonder bron zijn.

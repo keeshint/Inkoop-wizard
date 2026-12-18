@@ -1,0 +1,70 @@
+# Duiding van de ABRO 2026-eisen: BIV, dreigingen, risico en een PvE-voorbeeldtekst voor de opdrachtnemer.
+# Alles staat op 'concept' tot het is beoordeeld.
+kader: ABRO2026
+doelgroep: opdrachtnemer
+items:
+- bron: ABRO2026:1.1.4
+  biv:
+  - V
+  dreigingen:
+  - OR.01
+  - MH.08
+  risico:
+    operationeel: >-
+      Zonder aangewezen Beveiligingsfunctionaris heeft de opdrachtnemer geen aanspreekpunt dat de naleving
+      van de ABRO bewaakt; incidenten met Bijzondere Informatie worden laat of niet gesignaleerd.
+    bestuurlijk: >-
+      De opdrachtgever kan niet aantonen dat de Bijzondere Opdracht onder toezicht van NBIV wordt uitgevoerd;
+      risico op compromittering van gerubriceerde informatie en op stopzetting van de opdracht.
+  pve:
+    domein: D2
+    tekst: >-
+      Opdrachtnemer draagt vóór aanvang van de Bijzondere Opdracht een Beveiligingsfunctionaris voor bij
+      NBIV en laat deze benoemen, conform ABRO 2026 eis 1.1.4. Opdrachtnemer meldt de opdrachtgever wie
+      de benoemde Beveiligingsfunctionaris is.
+  status: concept
+  herkomst: proef 18-12-2026
+- bron: ABRO2026:3.1.10
+  biv:
+  - V
+  - I
+  dreigingen:
+  - FY.05
+  - MH.02
+  risico:
+    operationeel: >-
+      Niet-geautoriseerde medewerkers kunnen zonder begeleiding bij gerubriceerde informatie of middelen
+      in een Compartiment komen; inzage, kopie of manipulatie blijft onopgemerkt.
+    bestuurlijk: >-
+      Compromittering van Bijzondere Informatie bij de opdrachtnemer valt de opdrachtgever aan te rekenen;
+      schade aan het Te Beschermen Belang en aan het vertrouwen van NBIV.
+  pve:
+    domein: D2
+    tekst: >-
+      Opdrachtnemer verleent alleen Geautoriseerde Medewerkers zelfstandig toegang tot een Compartiment,
+      conform ABRO 2026 eis 3.1.10, en toont dit op verzoek van de opdrachtgever aan.
+  status: concept
+  herkomst: proef 18-12-2026
+- bron: ABRO2026:4.13.8
+  biv:
+  - I
+  dreigingen:
+  - MH.02
+  - MH.03
+  - CF.02
+  - CF.04
+  risico:
+    operationeel: >-
+      Een aanvaller of medewerker met beheerrechten wist of wijzigt logbestanden; een incident is achteraf
+      niet te reconstrueren en sporen van misbruik verdwijnen.
+    bestuurlijk: >-
+      De opdrachtgever kan bij een incident niet vaststellen wat er met de Bijzondere Informatie is gebeurd
+      en kan geen verantwoording afleggen aan NBIV.
+  pve:
+    domein: D3
+    tekst: >-
+      De oplossing beschermt logbestanden zodanig dat ze niet kunnen worden aangepast of gemanipuleerd.
+      Het overschrijven of verwijderen van logbestanden wordt vastgelegd in een aparte log, conform ABRO
+      2026 eis 4.13.8. Opdrachtnemer toont dit aan met een technische beschrijving en een testresultaat.
+  status: concept
+  herkomst: proef 18-12-2026

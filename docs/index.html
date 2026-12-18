@@ -76,6 +76,16 @@
   .velden input, .velden select { width:100%; margin:2px 0 10px; }
   table.kv th { width:34%; }
   .verplicht-teken { color:var(--rood); }
+  .biv { display:inline-flex; gap:2px; margin-right:6px; vertical-align:middle; }
+  .biv span { display:inline-block; width:18px; text-align:center; font-size:.72rem; font-weight:700; border-radius:3px; background:#eef0f4; color:#b6bcc8; }
+  .biv span.aan { background:var(--navy); color:#fff; }
+  .dr { display:inline-block; font-size:.72rem; padding:1px 5px; margin:1px 2px; border-radius:3px; background:#FFF1E0; color:#8a4b00; border:1px solid #f3d3ab; cursor:help; }
+  .duiding { margin-top:6px; font-size:.82rem; }
+  .duiding details summary { cursor:pointer; color:var(--navy); }
+  .duiding dl { margin:4px 0; display:grid; grid-template-columns:120px 1fr; gap:2px 10px; }
+  .duiding dt { font-weight:600; color:var(--navy); }
+  .duiding dd { margin:0; }
+  .controleren { background:#FFF6E0; border-left:3px solid #e0a000; padding:2px 6px; }
   @media print { header nav, .knoppen, .stappen, .let-op, .noprint, dialog { display:none !important; } .eis { break-inside:avoid; } details > summary { list-style:none; } }
 </style>
 </head>
@@ -494,15 +504,49 @@
   }
 
   // ---------- bronnenoverzicht ----------
+  // ---------- duiding per normregel ----------
+  const DREIGING = Object.fromEntries((D.dreigingen ? D.dreigingen.dreigingen : []).map(d => [d.code, d]));
+  const bivHtml = (biv) => `<span class="biv" title="Beschikbaarheid, Integriteit, Vertrouwelijkheid">${["B", "I", "V"].map(x => `<span class="${(biv || []).includes(x) ? "aan" : ""}">${x}</span>`).join("")}</span>`;
+  const drHtml = (codes) => (codes || []).map(c => `<span class="dr" title="${esc(DREIGING[c] ? DREIGING[c].naam : c)}">${esc(c)}</span>`).join("");
+  function duidingHtml(id) {
+    const d = (D.duiding || {})[id]; if (!d) return "";
+    const rij = (k, v) => v ? `<dt>${k}</dt><dd>${v}</dd>` : "";
+    const m = d.mitigatie;
+    return `<div class="duiding">${d.biv ? bivHtml(d.biv) : '<span class="mono">BIV nog niet bepaald</span> '}${drHtml(d.dreigingen)}
+      <span class="tag ${d.status === "beoordeeld" ? "verplicht" : "aanbevolen"}">${esc(d.status)}</span>
+      <details><summary>Risico${d.pve ? " en PvE-tekst" : ""}</summary><dl>
+        ${rij("Dreigingen", (d.dreigingen || []).map(c => esc(c + " " + (DREIGING[c] ? DREIGING[c].naam : ""))).join("<br>"))}
+        ${rij("Operationeel risico", d.risico && esc(d.risico.operationeel))}
+        ${rij("Bestuurlijk risico", d.risico && esc(d.risico.bestuurlijk))}
+        ${rij("Mitigatie", m && esc([m.gemitigeerd_risico, m.reductie].filter(Boolean).join(", ") + (m.toelichting ? ": " + m.toelichting : "")) + (m && m.onderbouwd === false ? ' <span class="mono">(schatting zonder bron)</span>' : ""))}
+        ${rij("Scores", d.scores && esc(`compliance/zorgplicht ${d.scores.compliance_zorgplicht}, digitale voordeur ${d.scores.digitale_voordeur} (1-5)`))}
+        ${rij("PvE-tekst", d.pve && `<strong>${esc(d.pve.domein)}</strong> ${esc(d.pve.tekst)}`)}
+        ${rij("Herkomst", d.herkomst && `<span class="mono">${esc(d.herkomst)}</span>`)}
+      </dl>${d.opmerkingen ? `<p class="controleren">${esc(d.opmerkingen)}</p>` : ""}</details></div>`;
+  }
+  function dreigingenHtml() {
+    if (!D.dreigingen) return "";
+    const tel = {}; for (const d of Object.values(D.duiding || {})) for (const c of d.dreigingen || []) tel[c] = (tel[c] || 0) + 1;
+    return `<h3 id="k-dreigingen">Dreigingencatalogus <span class="mono">(${D.dreigingen.dreigingen.length})</span></h3>
+      <p class="uitleg">Generieke dreigingen, ingedeeld naar de dreigingssoorten van ISO/IEC 27005:2022 bijlage A, in eigen formulering. Normregels verwijzen naar deze codes; het risico zelf is contextafhankelijk en staat per normregel.</p>
+      <details><summary>Catalogus tonen</summary><table><tr><th style="width:9%">Code</th><th>Dreiging</th><th style="width:12%">Raakt</th><th style="width:14%">Normregels</th></tr>
+      ${Object.entries(D.dreigingen.soorten).map(([k, naam]) => `<tr><td colspan="4"><strong>${esc(naam)}</strong></td></tr>` + D.dreigingen.dreigingen.filter(d => d.code.startsWith(k + ".")).map(d => `<tr><td class="mono">${esc(d.code)}</td><td>${esc(d.naam)}</td><td>${bivHtml(d.raakt)}</td><td class="mono">${tel[d.code] || ""}</td></tr>`).join("")).join("")}</table></details>`;
+  }
+  function volledigheid(code) {
+    const kd = D.kaders[code]; const items = Object.values(D.bronnen).filter(b => b.kader === code);
+    const n = items.filter(b => b.ouder || !items.some(x => x.ouder)).length;
+    return kd.volledig ? `volledig, met tekst (${n} normregels)` : (n === 1 ? "alleen 1 verwijzing" : `alleen de ${n} verwijzingen`) + " uit de eisen, zonder tekst";
+  }
+
   function bronnenHtml(focus) {
-    let h = `<h2>Bronnen en relaties</h2><p class="uitleg">Elke eis verwijst naar een of meer bronnen. Hier zie je per kader welke artikelen en maatregelen gebruikt worden en door welke eisen.</p>`;
+    let h = `<h2>Bronnen en relaties</h2><p class="uitleg">Elke eis verwijst naar een of meer bronnen. Hier zie je per kader welke artikelen en maatregelen erin staan, hun duiding (BIV, dreigingen, risico en PvE-tekst) en welke eisen eraan hangen.</p>` + dreigingenHtml();
     for (const [code, kd] of Object.entries(D.kaders)) {
       const items = Object.values(D.bronnen).filter(b => b.kader === code);
       const metNiv = items.some(b => b.niveaus);
       const open = !kd.volledig || (focus && D.bronnen[focus] && D.bronnen[focus].kader === code);
-      h += `<h3 id="k-${esc(code)}">${esc(kd.naam)} <span class="mono">(${items.length})</span></h3><p class="uitleg">${esc(kd.publicatie || "")}</p>
+      h += `<h3 id="k-${esc(code)}">${esc(kd.naam)} <span class="mono">(${items.length})</span></h3><p class="uitleg">${esc(kd.publicatie || "")}<br><strong>In de wizard:</strong> ${esc(volledigheid(code))}.</p>
         <details ${open ? "open" : ""}><summary>${kd.volledig ? "Volledig kader tonen" : "Tonen"}</summary>
-        <table><tr><th style="width:${items.some(b => b.tekst) ? 62 : metNiv ? 34 : 30}%">Vindplaats</th>${metNiv ? '<th style="width:16%">Niveaus</th>' : ""}<th>Eisen</th></tr>${items.map(b => `<tr id="b-${esc(b.id)}" ${b.id === focus ? 'style="background:#FFF6E0"' : ""}><td>${b.ouder ? "" : "<strong>"}${esc(bronLabel(b.id))}${b.titel ? " " + esc(b.titel) : ""}${b.ouder ? "" : "</strong>"}${b.status && b.status !== "actief" ? ` <span class="tag aanbevolen">${esc({ geen: "geen overheidsmaatregel", verplaatst: "verplaatst", vervallen: "vervallen" }[b.status])}</span>` : ""}${b.cbw === false ? ' <span class="tag normatief">buiten reikwijdte Cbw</span>' : ""}${b.tekst ? `<br><span style="font-size:.82rem;white-space:pre-line">${esc(b.tekst)}</span>` : ""}${b.toelichting ? `<br><span class="mono">${esc(b.toelichting)}</span>` : ""}</td>
+        <table><tr><th style="width:${items.some(b => b.tekst) ? 62 : metNiv ? 34 : 30}%">Vindplaats</th>${metNiv ? '<th style="width:16%">Niveaus</th>' : ""}<th>Eisen</th></tr>${items.map(b => `<tr id="b-${esc(b.id)}" ${b.id === focus ? 'style="background:#FFF6E0"' : ""}><td>${b.ouder ? "" : "<strong>"}${esc(bronLabel(b.id))}${b.titel ? " " + esc(b.titel) : ""}${b.ouder ? "" : "</strong>"}${b.status && b.status !== "actief" ? ` <span class="tag aanbevolen">${esc({ geen: "geen overheidsmaatregel", verplaatst: "verplaatst", vervallen: "vervallen" }[b.status])}</span>` : ""}${b.cbw === false ? ' <span class="tag normatief">buiten reikwijdte Cbw</span>' : ""}${b.tekst ? `<br><span style="font-size:.82rem;white-space:pre-line">${esc(b.tekst)}</span>` : ""}${b.toelichting ? `<br><span class="mono">${esc(b.toelichting)}</span>` : ""}${duidingHtml(b.id)}</td>
           ${metNiv ? `<td class="mono">${(b.niveaus || []).map(n => TBB_KORT[n] || n).join(", ")}</td>` : ""}
           <td>${(D.eisen_per_bron[b.id] || []).map(id => { const e = D.eisen.find(x => x.id === id); return `<span class="mono">${esc(id)}</span> ${esc(e.titel)}`; }).join("<br>")}</td></tr>`).join("")}</table></details>`;
     }
@@ -568,7 +612,7 @@
   }
   // ---------- startvenster ----------
   function startInhoud() {
-    const kaders = Object.values(D.kaders).map(k => `<li>${esc(k.naam)}${k.publicatie ? ` <span class="mono">(${esc(k.publicatie)})</span>` : ""}</li>`).join("");
+    const kaders = Object.entries(D.kaders).map(([c, k]) => `<li>${esc(k.naam)}: <strong>${esc(volledigheid(c))}</strong></li>`).join("");
     return `
       <h3>Disclaimer</h3>
       <p>Dit is een <strong>pilot</strong> en de opmaat naar ICO 1.5 (Inkoopeisen Cybersecurity Overheid). De inhoud is nog niet vastgesteld door een beheerder. De teksten van de BIO2 en de ABRO 2026 komen uit de vastgestelde publicaties; de koppeling van eisen aan die bronnen en de verwijzingen naar andere kaders worden nog getoetst. De wizard is een hulpmiddel en geen juridisch advies. Hij vervangt de eigen risicoanalyse, de afweging van de inkoper en de vaststelling door bijvoorbeeld NBIV niet. Controleer de uitkomst altijd voordat u eisen in een aanbesteding opneemt.</p>
@@ -584,7 +628,7 @@
         <li><strong>Domeinen.</strong> D1 eigen organisatie, D2 de leverancier als organisatie, D3 het product of de dienst.</li>
       </ul>
       <h3>Bronnen</h3>
-      <p>De eisen verwijzen naar deze kaders. Onder "Bronnen en relaties" ziet u per artikel of maatregel welke eisen eraan hangen.</p>
+      <p>De eisen verwijzen naar deze kaders. Alleen kaders met "volledig" staan er helemaal in; van de andere staan alleen de artikelen waarnaar een eis verwijst. Delen van die kaders zonder eis ziet u dus (nog) niet. Onder "Bronnen en relaties" ziet u per artikel of maatregel de duiding en welke eisen eraan hangen.</p>
       <ul>${kaders}</ul>
       <h3>Gebruik</h3>
       <ol>

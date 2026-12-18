@@ -1,0 +1,50 @@
+# Generieke dreigingencatalogus. Eigen formulering, ingedeeld naar de dreigingssoorten van
+# ISO/IEC 27005:2022 bijlage A (fysiek, natuur, infrastructuur, technisch, menselijk handelen,
+# compromittering van functies of diensten, organisatorisch). Aangevuld met ketendreigingen die bij inkoop spelen.
+# raakt: welke kwaliteitsaspecten de dreiging doorgaans raakt (B = beschikbaarheid, I = integriteit, V = vertrouwelijkheid).
+# Risico's zijn contextafhankelijk en staan daarom niet hier, maar per normregel in duiding/.
+soorten:
+  FY: Fysieke dreigingen
+  NA: Natuurgebeurtenissen
+  IN: Uitval van infrastructuur
+  TE: Technische storingen en zwakheden
+  MH: Menselijk handelen
+  CF: Compromittering van functies of diensten
+  OR: Organisatorische dreigingen
+dreigingen:
+- {code: FY.01, naam: Brand, raakt: [B, I]}
+- {code: FY.02, naam: Water, lekkage of overstroming van een ruimte, raakt: [B, I]}
+- {code: FY.03, naam: Vernieling of sabotage van apparatuur of voorzieningen, raakt: [B, I]}
+- {code: FY.04, naam: Diefstal of verlies van apparatuur of gegevensdragers, raakt: [B, V]}
+- {code: FY.05, naam: Onbevoegde fysieke toegang tot ruimten of apparatuur, raakt: [B, I, V]}
+- {code: NA.01, naam: Extreem weer of andere natuurgebeurtenis, raakt: [B]}
+- {code: NA.02, naam: Pandemie of grootschalige uitval van personeel, raakt: [B]}
+- {code: IN.01, naam: Uitval van stroomvoorziening, raakt: [B]}
+- {code: IN.02, naam: Uitval of verstoring van netwerk of telecommunicatie, raakt: [B]}
+- {code: IN.03, naam: Uitval van klimaatbeheersing of andere gebouwvoorzieningen, raakt: [B]}
+- {code: IN.04, naam: Uitval van een externe dienst, cloudomgeving of leverancier, raakt: [B]}
+- {code: TE.01, naam: Defect of storing van hardware, raakt: [B, I]}
+- {code: TE.02, naam: Softwarefout of mislukte wijziging, raakt: [B, I]}
+- {code: TE.03, naam: Capaciteitstekort of overbelasting, raakt: [B]}
+- {code: TE.04, naam: Kwetsbaarheid in software of configuratie, raakt: [B, I, V]}
+- {code: TE.05, naam: Verouderde systemen zonder ondersteuning of updates, raakt: [B, I, V]}
+- {code: MH.01, naam: Menselijke fout of vergissing, raakt: [B, I, V]}
+- {code: MH.02, naam: Misbruik van bevoegdheden door een eigen medewerker of ingehuurde kracht, raakt: [I, V]}
+- {code: MH.03, naam: Onbevoegde toegang door een externe aanvaller, raakt: [B, I, V]}
+- {code: MH.04, naam: Malware of ransomware, raakt: [B, I, V]}
+- {code: MH.05, naam: Phishing of social engineering, raakt: [I, V]}
+- {code: MH.06, naam: Afluisteren of onderscheppen van gegevens, raakt: [V]}
+- {code: MH.07, naam: Overbelastingsaanval (DDoS), raakt: [B]}
+- {code: MH.08, naam: Spionage door een statelijke of georganiseerde actor, raakt: [V, I]}
+- {code: CF.01, naam: Misbruik van identiteit of inloggegevens, raakt: [I, V]}
+- {code: CF.02, naam: Onbevoegde wijziging of vernietiging van gegevens, raakt: [I, B]}
+- {code: CF.03, naam: Onbevoegde inzage, kopie of verspreiding van gegevens (datalek), raakt: [V]}
+- {code: CF.04, naam: Handelingen zijn niet herleidbaar of worden ontkend, raakt: [I]}
+- {code: CF.05, naam: Aanval via of zwakte in de toeleveringsketen, raakt: [B, I, V]}
+- {code: OR.01, naam: Ontbrekende sturing, beleid of belegde verantwoordelijkheden, raakt: [B, I, V]}
+- {code: OR.02, naam: Onvoldoende kennis of bewustzijn, raakt: [B, I, V]}
+- {code: OR.03, naam: Niet naleven van wet- en regelgeving of contractafspraken, raakt: [B, I, V]}
+- {code: OR.04, naam: Faillissement of discontinuïteit van de leverancier, raakt: [B]}
+- {code: OR.05, naam: Afhankelijkheid van één leverancier (lock-in), raakt: [B]}
+- {code: OR.06, naam: Toegang tot gegevens door een buitenlandse overheid via jurisdictie, raakt: [V]}
+- {code: OR.07, naam: Vertrek of uitval van sleutelpersoneel, raakt: [B]}
