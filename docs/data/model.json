@@ -2,7 +2,7 @@
  "meta": {
   "gebouwd": "2026-12-18",
   "aantal_eisen": 134,
-  "aantal_bronnen": 2422
+  "aantal_bronnen": 2924
  },
  "categorieen": [
   {
@@ -1210,7 +1210,8 @@
    "code": "UV2024-2690",
    "naam": "Uitvoeringsverordening (EU) 2024/2690",
    "soort": "verordening",
-   "publicatie": "EUR-Lex, Uitvoeringsverordening (EU) 2024/2690"
+   "publicatie": "Publicatieblad van de Europese Unie, L-serie, 2024/2690 van 18 oktober 2024 (Uitvoeringsverordening (EU) 2024/2690 van de Commissie van 17 oktober 2024)",
+   "volledig": true
   },
   "AVG": {
    "code": "AVG",
@@ -21064,34 +21065,3560 @@
    "vindplaats": "§8.35",
    "kader": "NEN7510-2"
   },
+  "UV2024-2690:1": {
+   "id": "UV2024-2690:1",
+   "vindplaats": "art. 1",
+   "titel": "Onderwerp",
+   "tekst": "Met betrekking tot DNS-dienstverleners, registers voor topleveldomeinnamen, aanbieders van cloudcomputingdiensten, aanbieders van datacentrumdiensten, aanbieders van netwerken voor de levering van inhoud, aanbieders van beheerde diensten, aanbieders van beheerde beveiligingsdiensten, aanbieders van onlinemarktplaatsen, van onlinezoekmachines en van platforms voor socialenetwerkdiensten, en verleners van vertrouwensdiensten (de relevante entiteiten) worden in deze verordening de technische en methodologische vereisten van de in artikel 21, lid 2, van Richtlijn (EU) 2022/2555 bedoelde maatregelen vastgesteld en worden de gevallen gespecificeerd waarin een incident als significant wordt beschouwd in de zin van artikel 23, lid 3, van Richtlijn (EU) 2022/2555.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:2": {
+   "id": "UV2024-2690:2",
+   "vindplaats": "art. 2",
+   "titel": "Technische en methodologische vereisten",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:2-lid-1": {
+   "id": "UV2024-2690:2-lid-1",
+   "vindplaats": "art. 2 lid 1",
+   "ouder": "UV2024-2690:2",
+   "tekst": "Voor de relevante entiteiten zijn de technische en methodologische vereisten voor de in artikel 21, lid 2, punten a) tot en met j), van Richtlijn (EU) 2022/2555 bedoelde maatregelen voor het beheer van cyberbeveiligingsrisico’s vastgesteld in de bijlage.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:2-lid-2": {
+   "id": "UV2024-2690:2-lid-2",
+   "vindplaats": "art. 2 lid 2",
+   "ouder": "UV2024-2690:2",
+   "tekst": "De relevante entiteiten zorgen voor een beveiligingsniveau van netwerk- en informatiesystemen dat passend is voor de risico’s die zich voordoen bij de uitvoering en de toepassing van de technische en methodologische vereisten van de in de bijlage bij deze verordening uiteengezette maatregelen voor het beheer van cyberbeveiligingsrisico’s. Daartoe houden zij naar behoren rekening met de mate van blootstelling aan risico’s, hun omvang en de waarschijnlijkheid van incidenten en de ernst ervan, met inbegrip van hun maatschappelijke en economische gevolgen, wanneer zij aan de technische en methodologische vereisten van de in de bijlage vastgestelde maatregelen voor het beheer van cyberbeveiligingsrisico’s voldoen. Indien in de bijlage bij deze verordening is bepaald dat een technische of methodologische vereiste van een risicobeheersmaatregel op het gebied van cyberbeveiliging “waar passend”, “indien van toepassing” of “voor zover haalbaar” moet worden toegepast, en indien een relevante entiteit van mening is dat het niet passend, niet van toepassing of niet haalbaar is voor de relevante entiteit om bepaalde van dergelijke technische en methodologische vereisten toe te passen, documenteert de relevante entiteit haar motivering ter zake op begrijpelijke wijze. Indien in de bijlage bij deze verordening is bepaald dat een technische of methodologische vereiste van een risicobeheersmaatregel op het gebied van cyberbeveiliging “waar passend”, “indien van toepassing” of “voor zover haalbaar” moet worden toegepast, en indien een relevante entiteit van mening is dat het niet passend, niet van toepassing of niet haalbaar is voor de relevante entiteit om bepaalde van dergelijke technische en methodologische vereisten toe te passen, documenteert de relevante entiteit haar motivering ter zake op begrijpelijke wijze.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:3": {
+   "id": "UV2024-2690:3",
+   "vindplaats": "art. 3",
+   "titel": "Significante incidenten",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:3-lid-1": {
+   "id": "UV2024-2690:3-lid-1",
+   "vindplaats": "art. 3 lid 1",
+   "ouder": "UV2024-2690:3",
+   "tekst": "Een incident wordt voor de toepassing van artikel 23, lid 3, van Richtlijn (EU) 2022/2555 met betrekking tot de relevante entiteiten als significant beschouwd indien aan een of meer van de volgende criteria is voldaan:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:3-lid-1-sub-a": {
+   "id": "UV2024-2690:3-lid-1-sub-a",
+   "vindplaats": "art. 3 lid 1 sub a",
+   "ouder": "UV2024-2690:3-lid-1",
+   "tekst": "het incident heeft voor de relevante entiteit direct financieel verlies veroorzaakt of kan verlies veroorzaken dat hoger is dan 500 000 EUR of meer dan 5 % van de totale jaaromzet van de relevante entiteit in het voorgaande boekjaar, indien dat lager is;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:3-lid-1-sub-b": {
+   "id": "UV2024-2690:3-lid-1-sub-b",
+   "vindplaats": "art. 3 lid 1 sub b",
+   "ouder": "UV2024-2690:3-lid-1",
+   "tekst": "het incident heeft het uitlekken van bedrijfsgeheimen als bedoeld in artikel 2, punt 1, van Richtlijn (EU) 2016/943 van de relevante entiteit veroorzaakt of kan dit veroorzaken;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:3-lid-1-sub-c": {
+   "id": "UV2024-2690:3-lid-1-sub-c",
+   "vindplaats": "art. 3 lid 1 sub c",
+   "ouder": "UV2024-2690:3-lid-1",
+   "tekst": "het incident heeft de dood van een natuurlijke persoon veroorzaakt of kan dit veroorzaken;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:3-lid-1-sub-d": {
+   "id": "UV2024-2690:3-lid-1-sub-d",
+   "vindplaats": "art. 3 lid 1 sub d",
+   "ouder": "UV2024-2690:3-lid-1",
+   "tekst": "het incident heeft aanzienlijke schade aan de gezondheid van een natuurlijke persoon veroorzaakt of kan dit veroorzaken;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:3-lid-1-sub-e": {
+   "id": "UV2024-2690:3-lid-1-sub-e",
+   "vindplaats": "art. 3 lid 1 sub e",
+   "ouder": "UV2024-2690:3-lid-1",
+   "tekst": "er heeft een succesvolle, vermoedelijk kwaadwillige en ongeoorloofde toegang tot netwerk- en informatiesystemen plaatsgevonden, die ernstige operationele verstoringen kan veroorzaken;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:3-lid-1-sub-f": {
+   "id": "UV2024-2690:3-lid-1-sub-f",
+   "vindplaats": "art. 3 lid 1 sub f",
+   "ouder": "UV2024-2690:3-lid-1",
+   "tekst": "het incident voldoet aan de criteria van artikel 4;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:3-lid-1-sub-g": {
+   "id": "UV2024-2690:3-lid-1-sub-g",
+   "vindplaats": "art. 3 lid 1 sub g",
+   "ouder": "UV2024-2690:3-lid-1",
+   "tekst": "het incident voldoet aan een of meer van de criteria van de artikelen 5 tot en met 14.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:3-lid-2": {
+   "id": "UV2024-2690:3-lid-2",
+   "vindplaats": "art. 3 lid 2",
+   "ouder": "UV2024-2690:3",
+   "tekst": "Geplande dienstonderbrekingen en geplande gevolgen van geplande onderhoudswerkzaamheden die door of namens de relevante entiteiten worden uitgevoerd, worden niet als significante incidenten beschouwd.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:3-lid-3": {
+   "id": "UV2024-2690:3-lid-3",
+   "vindplaats": "art. 3 lid 3",
+   "ouder": "UV2024-2690:3",
+   "tekst": "Bij de berekening van het aantal gebruikers dat door een incident wordt getroffen voor de toepassing van de artikelen 7 en 9 tot en met 14, houden de relevante entiteiten rekening met onderstaande punten:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:3-lid-3-sub-a": {
+   "id": "UV2024-2690:3-lid-3-sub-a",
+   "vindplaats": "art. 3 lid 3 sub a",
+   "ouder": "UV2024-2690:3-lid-3",
+   "tekst": "het aantal klanten dat op basis van een overeenkomst met de relevante entiteit toegang heeft tot haar netwerk- en informatiesystemen of tot diensten van de relevante entiteit die worden aangeboden door of toegankelijk zijn via die netwerk- en informatiesystemen;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:3-lid-3-sub-b": {
+   "id": "UV2024-2690:3-lid-3-sub-b",
+   "vindplaats": "art. 3 lid 3 sub b",
+   "ouder": "UV2024-2690:3-lid-3",
+   "tekst": "het aantal met zakelijke klanten verbonden natuurlijke en rechtspersonen die gebruikmaken van de netwerk- en informatiesystemen of van diensten van de entiteiten die worden aangeboden door of toegankelijk zijn via die netwerk- en informatiesystemen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:4": {
+   "id": "UV2024-2690:4",
+   "vindplaats": "art. 4",
+   "titel": "Terugkerende incidenten",
+   "tekst": "Incidenten die afzonderlijk niet als een significant incident in de zin van artikel 3 worden beschouwd, worden gezamenlijk als één significant incident beschouwd indien zij aan alle volgende criteria voldoen:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:4-sub-a": {
+   "id": "UV2024-2690:4-sub-a",
+   "vindplaats": "art. 4 sub a",
+   "ouder": "UV2024-2690:4",
+   "tekst": "zij hebben zich ten minste tweemaal binnen zes maanden voorgedaan;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:4-sub-b": {
+   "id": "UV2024-2690:4-sub-b",
+   "vindplaats": "art. 4 sub b",
+   "ouder": "UV2024-2690:4",
+   "tekst": "zij hebben dezelfde kennelijk onderliggende oorzaak;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:4-sub-c": {
+   "id": "UV2024-2690:4-sub-c",
+   "vindplaats": "art. 4 sub c",
+   "ouder": "UV2024-2690:4",
+   "tekst": "zij voldoen gezamenlijk aan de criteria van artikel 3, lid 1, punt a).",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:5": {
+   "id": "UV2024-2690:5",
+   "vindplaats": "art. 5",
+   "titel": "Significante incidenten met betrekking tot DNS-dienstverleners",
+   "tekst": "Met betrekking tot DNS-dienstverleners wordt een incident als significant in de zin van artikel 3, lid 1, punt g), beschouwd indien aan een of meer van de volgende criteria is voldaan:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:5-sub-a": {
+   "id": "UV2024-2690:5-sub-a",
+   "vindplaats": "art. 5 sub a",
+   "ouder": "UV2024-2690:5",
+   "tekst": "een recursieve of gezaghebbende domeinnaamomzettingsdienst is meer dan 30 minuten volledig onbeschikbaar;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:5-sub-b": {
+   "id": "UV2024-2690:5-sub-b",
+   "vindplaats": "art. 5 sub b",
+   "ouder": "UV2024-2690:5",
+   "tekst": "gedurende meer dan een uur bedraagt de gemiddelde responstijd van een recursieve of gezaghebbende domeinnaamomzettingsdienst op DNS-verzoeken meer dan 10 seconden;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:5-sub-c": {
+   "id": "UV2024-2690:5-sub-c",
+   "vindplaats": "art. 5 sub c",
+   "ouder": "UV2024-2690:5",
+   "tekst": "de integriteit, de vertrouwelijkheid of de authenticiteit van opgeslagen, verzonden of verwerkte gegevens in verband met de verlening van de gezaghebbende domeinnaamomzettingsdienst is aangetast, behalve in gevallen waarin de gegevens van minder dan 1 000 domeinnamen die door de DNS-dienstverlener worden beheerd en die niet meer dan 1 % uitmaken van de domeinnamen die door de DNS-dienstverlener worden beheerd, niet correct zijn als gevolg van een verkeerde configuratie.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:6": {
+   "id": "UV2024-2690:6",
+   "vindplaats": "art. 6",
+   "titel": "Significante incidenten met betrekking tot registers voor topleveldomeinnamen",
+   "tekst": "Met betrekking tot registers voor topleveldomeinnamen wordt een incident als significant in de zin van artikel 3, lid 1, punt g), beschouwd indien aan een of meer van de volgende criteria is voldaan:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:6-sub-a": {
+   "id": "UV2024-2690:6-sub-a",
+   "vindplaats": "art. 6 sub a",
+   "ouder": "UV2024-2690:6",
+   "tekst": "een gezaghebbende domeinnaamomzettingsdienst is volledig onbeschikbaar;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:6-sub-b": {
+   "id": "UV2024-2690:6-sub-b",
+   "vindplaats": "art. 6 sub b",
+   "ouder": "UV2024-2690:6",
+   "tekst": "gedurende meer dan een uur bedraagt de gemiddelde responstijd van een gezaghebbende domeinnaamomzettingsdienst op DNS-verzoeken meer dan 10 seconden;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:6-sub-c": {
+   "id": "UV2024-2690:6-sub-c",
+   "vindplaats": "art. 6 sub c",
+   "ouder": "UV2024-2690:6",
+   "tekst": "de integriteit, de vertrouwelijkheid of de authenticiteit van opgeslagen, verzonden of verwerkte gegevens in verband met de technische exploitatie van het topleveldomein is aangetast.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:7": {
+   "id": "UV2024-2690:7",
+   "vindplaats": "art. 7",
+   "titel": "Significante incidenten met betrekking tot aanbieders van cloudcomputingdiensten",
+   "tekst": "Met betrekking tot aanbieders van cloudcomputingdiensten wordt een incident als significant in de zin van artikel 3, lid 1, punt g), beschouwd indien aan een of meer van de volgende criteria is voldaan:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:7-sub-a": {
+   "id": "UV2024-2690:7-sub-a",
+   "vindplaats": "art. 7 sub a",
+   "ouder": "UV2024-2690:7",
+   "tekst": "een geleverde cloudcomputingdienst is meer dan 30 minuten volledig niet beschikbaar;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:7-sub-b": {
+   "id": "UV2024-2690:7-sub-b",
+   "vindplaats": "art. 7 sub b",
+   "ouder": "UV2024-2690:7",
+   "tekst": "de beschikbaarheid van een cloudcomputingdienst van een aanbieder is gedurende meer dan één uur beperkt voor meer dan 5 % van de gebruikers van de cloudcomputingdienst in de Unie, of voor meer dan 1 miljoen gebruikers van de cloudcomputingdienst in de Unie, afhankelijk van welk aantal het kleinste is;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:7-sub-c": {
+   "id": "UV2024-2690:7-sub-c",
+   "vindplaats": "art. 7 sub c",
+   "ouder": "UV2024-2690:7",
+   "tekst": "de integriteit, de vertrouwelijkheid of de authenticiteit van opgeslagen, verzonden of verwerkte gegevens in verband met de verlening van een cloudcomputingdienst is aangetast als gevolg van een vermoedelijk kwaadwillige handeling;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:7-sub-d": {
+   "id": "UV2024-2690:7-sub-d",
+   "vindplaats": "art. 7 sub d",
+   "ouder": "UV2024-2690:7",
+   "tekst": "de integriteit, de vertrouwelijkheid of de authenticiteit van opgeslagen, verzonden of verwerkte gegevens in verband met de verlening van een cloudcomputingdienst is aangetast, met gevolgen voor meer dan 5 % van de gebruikers de cloudcomputingdienst in de Unie, of voor meer dan 1 miljoen gebruikers van de cloudcomputingdienst in de Unie, afhankelijk van welk aantal het kleinste is.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:8": {
+   "id": "UV2024-2690:8",
+   "vindplaats": "art. 8",
+   "titel": "Significante incidenten met betrekking tot aanbieders van datacentrumdiensten",
+   "tekst": "Met betrekking tot aanbieders van datacentrumdiensten wordt een incident als significant in de zin van artikel 3, lid 1, punt g), beschouwd indien aan een of meer van de volgende criteria is voldaan:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:8-sub-a": {
+   "id": "UV2024-2690:8-sub-a",
+   "vindplaats": "art. 8 sub a",
+   "ouder": "UV2024-2690:8",
+   "tekst": "een datacentrumdienst van een door de aanbieder beheerd datacentrum is volledig onbeschikbaar;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:8-sub-b": {
+   "id": "UV2024-2690:8-sub-b",
+   "vindplaats": "art. 8 sub b",
+   "ouder": "UV2024-2690:8",
+   "tekst": "de beschikbaarheid van een datacentrumdienst van een datacentrum dat door de aanbieder wordt geëxploiteerd, is meer dan één uur beperkt;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:8-sub-c": {
+   "id": "UV2024-2690:8-sub-c",
+   "vindplaats": "art. 8 sub c",
+   "ouder": "UV2024-2690:8",
+   "tekst": "de integriteit, de vertrouwelijkheid of de authenticiteit van opgeslagen, verzonden of verwerkte gegevens in verband met de verlening van een datacentrumdienst is aangetast als gevolg van een vermoedelijk kwaadwillige handeling;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:8-sub-d": {
+   "id": "UV2024-2690:8-sub-d",
+   "vindplaats": "art. 8 sub d",
+   "ouder": "UV2024-2690:8",
+   "tekst": "de fysieke toegang tot een door de aanbieder geëxploiteerd datacentrum is gecompromitteerd.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:9": {
+   "id": "UV2024-2690:9",
+   "vindplaats": "art. 9",
+   "titel": "Significante incidenten met betrekking tot aanbieders van netwerken voor de levering van inhoud",
+   "tekst": "Met betrekking tot aanbieders van netwerken voor de levering van inhoud wordt een incident als significant in de zin van artikel 3, lid 1, punt g), beschouwd indien aan een of meer van de volgende criteria is voldaan:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:9-sub-a": {
+   "id": "UV2024-2690:9-sub-a",
+   "vindplaats": "art. 9 sub a",
+   "ouder": "UV2024-2690:9",
+   "tekst": "een netwerk voor de levering van inhoud is gedurende meer dan 30 minuten volledig niet beschikbaar;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:9-sub-b": {
+   "id": "UV2024-2690:9-sub-b",
+   "vindplaats": "art. 9 sub b",
+   "ouder": "UV2024-2690:9",
+   "tekst": "de beschikbaarheid van een netwerk voor de levering van inhoud is gedurende meer dan één uur beperkt voor meer dan 5 % van de gebruikers van het netwerk voor de levering van inhoud in de Unie, of voor meer dan 1 miljoen van de gebruikers van het netwerk voor de levering van inhoud in de Unie, afhankelijk van welk aantal het kleinste is;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:9-sub-c": {
+   "id": "UV2024-2690:9-sub-c",
+   "vindplaats": "art. 9 sub c",
+   "ouder": "UV2024-2690:9",
+   "tekst": "de integriteit, de vertrouwelijkheid of de authenticiteit van opgeslagen, verzonden of verwerkte gegevens in verband met de verlening van een netwerk voor de levering van inhoud is aangetast als gevolg van een vermoedelijk kwaadwillige handeling;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:9-sub-d": {
+   "id": "UV2024-2690:9-sub-d",
+   "vindplaats": "art. 9 sub d",
+   "ouder": "UV2024-2690:9",
+   "tekst": "de integriteit, de vertrouwelijkheid of de authenticiteit van opgeslagen, verzonden of verwerkte gegevens in verband met de verlening van een netwerk voor de levering van inhoud is aangetast, met gevolgen voor meer dan 5 % van de gebruikers van een netwerk voor de levering van inhoud in de Unie, of voor meer dan 1 miljoen gebruikers van een netwerk voor de levering van inhoud in de Unie, afhankelijk van welk aantal het kleinste is.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:10": {
+   "id": "UV2024-2690:10",
+   "vindplaats": "art. 10",
+   "titel": "Significante incidenten met betrekking tot aanbieders van beheerde diensten en aanbieders van beheerde beveiligingsdiensten",
+   "tekst": "Met betrekking tot aanbieders van beheerde diensten en aanbieders van beheerde beveiligingsdiensten wordt een incident als significant in de zin van artikel 3, lid 1, punt g), beschouwd indien aan een of meer van de volgende criteria is voldaan:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:10-sub-a": {
+   "id": "UV2024-2690:10-sub-a",
+   "vindplaats": "art. 10 sub a",
+   "ouder": "UV2024-2690:10",
+   "tekst": "een beheerde dienst of beheerde beveiligingsdienst is gedurende meer dan 30 minuten volledig onbeschikbaar;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:10-sub-b": {
+   "id": "UV2024-2690:10-sub-b",
+   "vindplaats": "art. 10 sub b",
+   "ouder": "UV2024-2690:10",
+   "tekst": "de beschikbaarheid van een beheerde dienst of beheerde beveiligingsdienst is gedurende meer dan één uur beperkt voor meer dan 5 % van de gebruikers van de dienst in de Unie, of voor meer dan 1 miljoen van de gebruikers van de dienst in de Unie, afhankelijk van welk aantal het kleinste is;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:10-sub-c": {
+   "id": "UV2024-2690:10-sub-c",
+   "vindplaats": "art. 10 sub c",
+   "ouder": "UV2024-2690:10",
+   "tekst": "de integriteit, de vertrouwelijkheid of de authenticiteit van opgeslagen, verzonden of verwerkte gegevens in verband met de verlening van een beheerde dienst of beheerde beveiligingsdienst is aangetast als gevolg van een vermoedelijk kwaadwillige handeling;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:10-sub-d": {
+   "id": "UV2024-2690:10-sub-d",
+   "vindplaats": "art. 10 sub d",
+   "ouder": "UV2024-2690:10",
+   "tekst": "de integriteit, de vertrouwelijkheid of de authenticiteit van opgeslagen, verzonden of verwerkte gegevens in verband met de verlening van een beheerde dienst of een beheerde beveiligingsdienst is aangetast, met gevolgen voor meer dan 5 % van de gebruikers van een beheerde dienst of een beheerde beveiligingsdienst in de Unie, of voor meer dan 1 miljoen van de gebruikers van de dienst in de Unie, afhankelijk van welk aantal het kleinste is.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:11": {
+   "id": "UV2024-2690:11",
+   "vindplaats": "art. 11",
+   "titel": "Significante incidenten met betrekking tot aanbieders van onlinemarktplaatsen",
+   "tekst": "Met betrekking tot aanbieders van onlinemarktplaatsen wordt een incident als significant in de zin van artikel 3, lid 1, punt g), beschouwd indien het voldoet aan een of meer van de volgende criteria:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:11-sub-a": {
+   "id": "UV2024-2690:11-sub-a",
+   "vindplaats": "art. 11 sub a",
+   "ouder": "UV2024-2690:11",
+   "tekst": "een onlinemarktplaats is volledig niet beschikbaar voor meer dan 5 % van de gebruikers van een onlinemarktplaats in de Unie, of voor meer dan 1 miljoen gebruikers van een onlinemarktplaats in de Unie, afhankelijk van welk aantal het kleinste is;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:11-sub-b": {
+   "id": "UV2024-2690:11-sub-b",
+   "vindplaats": "art. 11 sub b",
+   "ouder": "UV2024-2690:11",
+   "tekst": "meer dan 5 % van de gebruikers van een onlinemarktplaats in de Unie, of meer dan 1 miljoen gebruikers van een onlinemarktplaats in de Unie, afhankelijk van welk aantal het kleinste is, worden getroffen door de beperkte beschikbaarheid van die onlinemarktplaats;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:11-sub-c": {
+   "id": "UV2024-2690:11-sub-c",
+   "vindplaats": "art. 11 sub c",
+   "ouder": "UV2024-2690:11",
+   "tekst": "de integriteit, de vertrouwelijkheid of de authenticiteit van opgeslagen, verzonden of verwerkte gegevens in verband met de verlening van een onlinemarktplaats is aangetast als gevolg van een vermoedelijk kwaadwillige handeling;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:11-sub-d": {
+   "id": "UV2024-2690:11-sub-d",
+   "vindplaats": "art. 11 sub d",
+   "ouder": "UV2024-2690:11",
+   "tekst": "de integriteit, de vertrouwelijkheid of de authenticiteit van opgeslagen, verzonden of verwerkte gegevens in verband met de verlening van een onlinemarktplaats is aangetast, met gevolgen voor meer dan 5 % van de gebruikers van een onlinemarktplaats in de Unie, of voor meer dan 1 miljoen gebruikers van een onlinemarktplaats in de Unie, afhankelijk van welk aantal het kleinste is.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:12": {
+   "id": "UV2024-2690:12",
+   "vindplaats": "art. 12",
+   "titel": "Significante incidenten met betrekking tot aanbieders van onlinezoekmachines",
+   "tekst": "Met betrekking tot aanbieders van onlinezoekmachines wordt een incident als significant in de zin van artikel 3, lid 1, punt g), beschouwd indien aan een of meer van de volgende criteria is voldaan:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:12-sub-a": {
+   "id": "UV2024-2690:12-sub-a",
+   "vindplaats": "art. 12 sub a",
+   "ouder": "UV2024-2690:12",
+   "tekst": "een onlinezoekmachine is volledig niet beschikbaar voor meer dan 5 % van de gebruikers van die onlinezoekmachine in de Unie, of voor meer dan 1 miljoen gebruikers van die onlinezoekmachine in de Unie, afhankelijk van welk aantal het kleinste is;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:12-sub-b": {
+   "id": "UV2024-2690:12-sub-b",
+   "vindplaats": "art. 12 sub b",
+   "ouder": "UV2024-2690:12",
+   "tekst": "meer dan 5 % van de gebruikers van een onlinezoekmachine in de Unie, of meer dan 1 miljoen gebruikers van een onlinezoekmachine in de Unie, afhankelijk van welk aantal het kleinste is, worden getroffen door de beperkte beschikbaarheid van die onlinezoekmachine;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:12-sub-c": {
+   "id": "UV2024-2690:12-sub-c",
+   "vindplaats": "art. 12 sub c",
+   "ouder": "UV2024-2690:12",
+   "tekst": "de integriteit, de vertrouwelijkheid of de authenticiteit van opgeslagen, verzonden of verwerkte gegevens in verband met de verlening van een onlinezoekmachine is aangetast als gevolg van een vermoedelijk kwaadwillige handeling;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:12-sub-d": {
+   "id": "UV2024-2690:12-sub-d",
+   "vindplaats": "art. 12 sub d",
+   "ouder": "UV2024-2690:12",
+   "tekst": "de integriteit, de vertrouwelijkheid of de authenticiteit van opgeslagen, verzonden of verwerkte gegevens in verband met de verlening van een onlinezoekmachine is aangetast, met gevolgen voor meer dan 5 % van de gebruikers van die onlinezoekmachine in de Unie, of voor meer dan 1 miljoen gebruikers van die onlinezoekmachine in de Unie, afhankelijk van welk aantal het kleinste is.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:13": {
+   "id": "UV2024-2690:13",
+   "vindplaats": "art. 13",
+   "titel": "Significante incidenten met betrekking tot aanbieders van platforms voor socialenetwerkdiensten",
+   "tekst": "Met betrekking tot aanbieders van platforms voor socialenetwerkdiensten wordt een incident als significant in de zin van artikel 3, lid 1, punt g), beschouwd indien aan een of meer van de volgende criteria is voldaan:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:13-sub-a": {
+   "id": "UV2024-2690:13-sub-a",
+   "vindplaats": "art. 13 sub a",
+   "ouder": "UV2024-2690:13",
+   "tekst": "een platform voor socialenetwerkdiensten is volledig niet beschikbaar voor meer dan 5 % van de gebruikers van dat platform voor socialenetwerkdiensten in de Unie, of voor meer dan 1 miljoen gebruikers van dat platform voor socialenetwerkdiensten in de Unie, afhankelijk van welk aantal het kleinste is;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:13-sub-b": {
+   "id": "UV2024-2690:13-sub-b",
+   "vindplaats": "art. 13 sub b",
+   "ouder": "UV2024-2690:13",
+   "tekst": "meer dan 5 % van de gebruikers van een platform voor socialenetwerkdiensten in de Unie, of meer dan 1 miljoen gebruikers van een platform voor socialenetwerkdiensten in de Unie, afhankelijk van welk aantal het kleinste is, ondervinden gevolgen van de beperkte beschikbaarheid van dat platform voor socialenetwerkdiensten;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:13-sub-c": {
+   "id": "UV2024-2690:13-sub-c",
+   "vindplaats": "art. 13 sub c",
+   "ouder": "UV2024-2690:13",
+   "tekst": "de integriteit, de vertrouwelijkheid of de authenticiteit van opgeslagen, verzonden of verwerkte gegevens in verband met de verlening van een platform voor socialenetwerkdiensten is aangetast als gevolg van een vermoedelijk kwaadwillige handeling;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:13-sub-d": {
+   "id": "UV2024-2690:13-sub-d",
+   "vindplaats": "art. 13 sub d",
+   "ouder": "UV2024-2690:13",
+   "tekst": "de integriteit, de vertrouwelijkheid of de authenticiteit van opgeslagen, verzonden of verwerkte gegevens in verband met de verlening van een platform voor socialenetwerkdiensten is aangetast, met gevolgen voor meer dan 5 % van de gebruikers van dat platform voor socialenetwerkdiensten in de Unie, of voor meer dan 1 miljoen gebruikers van dat platform voor socialenetwerkdiensten in de Unie, afhankelijk van welk aantal het kleinste is.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:14": {
+   "id": "UV2024-2690:14",
+   "vindplaats": "art. 14",
+   "titel": "Significante incidenten met betrekking tot verleners van vertrouwensdiensten",
+   "tekst": "Met betrekking tot verleners van vertrouwensdiensten wordt een incident als significant in de zin van artikel 3, lid 1, punt g), beschouwd indien aan een of meer van de volgende criteria is voldaan:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:14-sub-a": {
+   "id": "UV2024-2690:14-sub-a",
+   "vindplaats": "art. 14 sub a",
+   "ouder": "UV2024-2690:14",
+   "tekst": "een vertrouwensdienst is gedurende meer dan 20 minuten volledig niet beschikbaar;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:14-sub-b": {
+   "id": "UV2024-2690:14-sub-b",
+   "vindplaats": "art. 14 sub b",
+   "ouder": "UV2024-2690:14",
+   "tekst": "een vertrouwensdienst is gedurende meer dan een uur, berekend per kalenderweek, niet beschikbaar voor gebruikers of vertrouwende partijen;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:14-sub-c": {
+   "id": "UV2024-2690:14-sub-c",
+   "vindplaats": "art. 14 sub c",
+   "ouder": "UV2024-2690:14",
+   "tekst": "meer dan 1 % van de gebruikers of vertrouwende partijen in de Unie, of meer dan 200 000 gebruikers of vertrouwende partijen in de Unie, afhankelijk van welk aantal het kleinste is, worden door de beperkte beschikbaarheid van een vertrouwensdienst getroffen;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:14-sub-d": {
+   "id": "UV2024-2690:14-sub-d",
+   "vindplaats": "art. 14 sub d",
+   "ouder": "UV2024-2690:14",
+   "tekst": "de fysieke toegang tot een gebied waar netwerk- en informatiesystemen zich bevinden en waartoe de toegang is beperkt tot betrouwbaar personeel van de verlener van vertrouwensdiensten, of de bescherming van die fysieke toegang, is aangetast;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:14-sub-e": {
+   "id": "UV2024-2690:14-sub-e",
+   "vindplaats": "art. 14 sub e",
+   "ouder": "UV2024-2690:14",
+   "tekst": "de integriteit, de vertrouwelijkheid of de authenticiteit van opgeslagen, verzonden of verwerkte gegevens in verband met de verlening van een vertrouwensdienst is aangetast, met gevolgen voor meer dan 0,1 % van de gebruikers of vertrouwende partijen, of meer dan 100 gebruikers of vertrouwende partijen, afhankelijk van welk aantal het kleinste is, van de vertrouwensdienst in de Unie.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:15": {
+   "id": "UV2024-2690:15",
+   "vindplaats": "art. 15",
+   "titel": "Intrekking",
+   "tekst": "Uitvoeringsverordening (EU) 2018/151 van de Commissie wordt ingetrokken.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:16": {
+   "id": "UV2024-2690:16",
+   "vindplaats": "art. 16",
+   "titel": "Inwerkingtreding en toepassing",
+   "tekst": "Deze richtlijn treedt in werking op de twintigste dag na die van de bekendmaking ervan in het Publicatieblad van de Europese Unie.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-1": {
+   "id": "UV2024-2690:Bijlage-1",
+   "vindplaats": "Bijlage punt 1",
+   "titel": "Beleid inzake de beveiliging van netwerk- en informatiesystemen (artikel 21, lid 2, punt a), van Richtlijn (EU) 2022/2555)",
+   "hoofdstuk": "Bijlage: Technische en methodologische vereisten als bedoeld in artikel 2 van deze verordening",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-1.1": {
+   "id": "UV2024-2690:Bijlage-1.1",
+   "vindplaats": "Bijlage punt 1.1",
+   "ouder": "UV2024-2690:Bijlage-1",
+   "titel": "Beleid inzake de beveiliging van netwerk- en informatiesystemen",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-1.1.1": {
+   "id": "UV2024-2690:Bijlage-1.1.1",
+   "vindplaats": "Bijlage punt 1.1.1",
+   "ouder": "UV2024-2690:Bijlage-1.1",
+   "tekst": "Voor de toepassing van artikel 21, lid 2, punt a), van Richtlijn (EU) 2022/2555 moet het beleid inzake de beveiliging van netwerk- en informatiesystemen:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-1.1.1-sub-a": {
+   "id": "UV2024-2690:Bijlage-1.1.1-sub-a",
+   "vindplaats": "Bijlage punt 1.1.1 sub a",
+   "ouder": "UV2024-2690:Bijlage-1.1.1",
+   "tekst": "de aanpak van de relevante entiteiten voor het beheer van de beveiliging van hun netwerk- en informatiesystemen vaststellen;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-1.1.1-sub-b": {
+   "id": "UV2024-2690:Bijlage-1.1.1-sub-b",
+   "vindplaats": "Bijlage punt 1.1.1 sub b",
+   "ouder": "UV2024-2690:Bijlage-1.1.1",
+   "tekst": "geschikt zijn voor en een aanvulling vormen op de bedrijfsstrategie en -doelstellingen van de relevante entiteiten;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-1.1.1-sub-c": {
+   "id": "UV2024-2690:Bijlage-1.1.1-sub-c",
+   "vindplaats": "Bijlage punt 1.1.1 sub c",
+   "ouder": "UV2024-2690:Bijlage-1.1.1",
+   "tekst": "doelstellingen op het gebied van netwerk- en informatiebeveiliging vaststellen;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-1.1.1-sub-d": {
+   "id": "UV2024-2690:Bijlage-1.1.1-sub-d",
+   "vindplaats": "Bijlage punt 1.1.1 sub d",
+   "ouder": "UV2024-2690:Bijlage-1.1.1",
+   "tekst": "een verbintenis omvatten om de beveiliging van netwerk- en informatiesystemen voortdurend te verbeteren;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-1.1.1-sub-e": {
+   "id": "UV2024-2690:Bijlage-1.1.1-sub-e",
+   "vindplaats": "Bijlage punt 1.1.1 sub e",
+   "ouder": "UV2024-2690:Bijlage-1.1.1",
+   "tekst": "een verbintenis omvatten om de passende middelen te bieden die nodig zijn voor de uitvoering ervan, met inbegrip van het nodige personeel, en de nodige financiële middelen, processen, instrumenten en technologieën;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-1.1.1-sub-f": {
+   "id": "UV2024-2690:Bijlage-1.1.1-sub-f",
+   "vindplaats": "Bijlage punt 1.1.1 sub f",
+   "ouder": "UV2024-2690:Bijlage-1.1.1",
+   "tekst": "worden meegedeeld aan en onderkend worden door relevante werknemers en belanghebbende externe partijen;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-1.1.1-sub-g": {
+   "id": "UV2024-2690:Bijlage-1.1.1-sub-g",
+   "vindplaats": "Bijlage punt 1.1.1 sub g",
+   "ouder": "UV2024-2690:Bijlage-1.1.1",
+   "tekst": "de taken en verantwoordelijkheden overeenkomstig punt 1.2 vaststellen;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-1.1.1-sub-h": {
+   "id": "UV2024-2690:Bijlage-1.1.1-sub-h",
+   "vindplaats": "Bijlage punt 1.1.1 sub h",
+   "ouder": "UV2024-2690:Bijlage-1.1.1",
+   "tekst": "de te bewaren documentatie en de bewaartermijn van de documentatie vermelden;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-1.1.1-sub-i": {
+   "id": "UV2024-2690:Bijlage-1.1.1-sub-i",
+   "vindplaats": "Bijlage punt 1.1.1 sub i",
+   "ouder": "UV2024-2690:Bijlage-1.1.1",
+   "tekst": "een overzicht geven van de thematische beleidsmaatregelen;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-1.1.1-sub-j": {
+   "id": "UV2024-2690:Bijlage-1.1.1-sub-j",
+   "vindplaats": "Bijlage punt 1.1.1 sub j",
+   "ouder": "UV2024-2690:Bijlage-1.1.1",
+   "tekst": "indicatoren en maatregelen vaststellen om de uitvoering ervan en de huidige status van het maturiteitsniveau van de beveiliging van de netwerk- en informatiesystemen van de relevante entiteiten te monitoren;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-1.1.1-sub-k": {
+   "id": "UV2024-2690:Bijlage-1.1.1-sub-k",
+   "vindplaats": "Bijlage punt 1.1.1 sub k",
+   "ouder": "UV2024-2690:Bijlage-1.1.1",
+   "tekst": "de datum van de formele goedkeuring door de bestuursorganen van de relevante entiteiten (de “bestuursorganen”) vermelden.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-1.1.2": {
+   "id": "UV2024-2690:Bijlage-1.1.2",
+   "vindplaats": "Bijlage punt 1.1.2",
+   "ouder": "UV2024-2690:Bijlage-1.1",
+   "tekst": "Het beveiligingsbeleid inzake netwerk- en informatiesystemen moet ten minste jaarlijks door de bestuursorganen worden geëvalueerd en, waar passend, worden geactualiseerd en als zich significante incidenten of significante wijzigingen in de activiteiten of risico’s voordoen. Het resultaat van de evaluaties moet worden gedocumenteerd.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-1.2": {
+   "id": "UV2024-2690:Bijlage-1.2",
+   "vindplaats": "Bijlage punt 1.2",
+   "ouder": "UV2024-2690:Bijlage-1",
+   "titel": "Taken, verantwoordelijkheden en bevoegdheden",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-1.2.1": {
+   "id": "UV2024-2690:Bijlage-1.2.1",
+   "vindplaats": "Bijlage punt 1.2.1",
+   "ouder": "UV2024-2690:Bijlage-1.2",
+   "tekst": "In het kader van hun beleid inzake de beveiliging van netwerk- en informatiesystemen als bedoeld in punt 1.1, stellen de relevante entiteiten de verantwoordelijkheden en bevoegdheden voor de beveiliging van netwerk- en informatiesystemen vast, wijzen zij deze taken toe overeenkomstig de behoeften van de relevante entiteiten en delen zij die mee aan de bestuursorganen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-1.2.2": {
+   "id": "UV2024-2690:Bijlage-1.2.2",
+   "vindplaats": "Bijlage punt 1.2.2",
+   "ouder": "UV2024-2690:Bijlage-1.2",
+   "tekst": "De relevante entiteiten verlangen van alle personeelsleden en derde partijen dat zij de beveiliging van netwerk- en informatiesystemen toepassen overeenkomstig het vastgestelde beleid inzake netwerk- en informatiebeveiliging, themaspecifieke beleidslijnen en de procedures van de relevante entiteiten.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-1.2.3": {
+   "id": "UV2024-2690:Bijlage-1.2.3",
+   "vindplaats": "Bijlage punt 1.2.3",
+   "ouder": "UV2024-2690:Bijlage-1.2",
+   "tekst": "Ten minste één persoon brengt rechtstreeks verslag uit aan de bestuursorganen over aangelegenheden inzake de beveiliging van netwerk- en informatiesystemen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-1.2.4": {
+   "id": "UV2024-2690:Bijlage-1.2.4",
+   "vindplaats": "Bijlage punt 1.2.4",
+   "ouder": "UV2024-2690:Bijlage-1.2",
+   "tekst": "Afhankelijk van de omvang van de relevante entiteiten wordt de beveiliging van netwerk- en informatiesystemen gedekt door specifieke rollen of taken die naast de bestaande rollen worden uitgevoerd.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-1.2.5": {
+   "id": "UV2024-2690:Bijlage-1.2.5",
+   "vindplaats": "Bijlage punt 1.2.5",
+   "ouder": "UV2024-2690:Bijlage-1.2",
+   "tekst": "Conflicterende taken en conflicterende verantwoordelijkheidsgebieden worden, indien van toepassing, gescheiden.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-1.2.6": {
+   "id": "UV2024-2690:Bijlage-1.2.6",
+   "vindplaats": "Bijlage punt 1.2.6",
+   "ouder": "UV2024-2690:Bijlage-1.2",
+   "tekst": "Taken, verantwoordelijkheden en bevoegdheden worden op geplande tijdstippen en wanneer zich significante incidenten of significante veranderingen in de activiteiten of risico’s voordoen, geëvalueerd en, waar passend, geactualiseerd door de bestuursorganen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-2": {
+   "id": "UV2024-2690:Bijlage-2",
+   "vindplaats": "Bijlage punt 2",
+   "titel": "Risicobeheerbeleid (artikel 21, lid 2, punt a), van Richtlijn (EU) 2022/2555)",
+   "hoofdstuk": "Bijlage: Technische en methodologische vereisten als bedoeld in artikel 2 van deze verordening",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-2.1": {
+   "id": "UV2024-2690:Bijlage-2.1",
+   "vindplaats": "Bijlage punt 2.1",
+   "ouder": "UV2024-2690:Bijlage-2",
+   "titel": "Kader voor risicobeheer",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-2.1.1": {
+   "id": "UV2024-2690:Bijlage-2.1.1",
+   "vindplaats": "Bijlage punt 2.1.1",
+   "ouder": "UV2024-2690:Bijlage-2.1",
+   "tekst": "Voor de toepassing van artikel 21, lid 2, punt a), van Richtlijn (EU) 2022/2555 stellen de relevante entiteiten een passend kader voor risicobeheer vast en houden zij dit in stand om de risico’s voor de beveiliging van netwerk- en informatiesystemen in kaart te brengen en aan te pakken. De relevante entiteiten voeren risicobeoordelingen uit en documenteren die en op basis van de resultaten stellen zij een risicobehandelingsplan vast dat zij uitvoeren en monitoren. De resultaten van de risicobeoordeling en de restrisico’s worden aanvaard door de bestuursorganen of, indien van toepassing, door personen die verantwoordelijk en bevoegd zijn om risico’s te beheren, mits de relevante entiteiten zorgen voor adequate rapportage aan de bestuursorganen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-2.1.2": {
+   "id": "UV2024-2690:Bijlage-2.1.2",
+   "vindplaats": "Bijlage punt 2.1.2",
+   "ouder": "UV2024-2690:Bijlage-2.1",
+   "tekst": "Voor de toepassing van punt 2.1.1 stellen de relevante entiteiten procedures vast voor de bepaling, de analyse, de beoordeling en de behandeling van risico’s (“proces voor het beheer van cyberbeveiligingsrisico’s”). Het proces voor het beheer van cyberbeveiligingsrisico’s maakt, indien van toepassing, integraal deel uit van het algehele risicobeheerproces van de relevante entiteiten. Als onderdeel van het proces voor het beheer van cyberbeveiligingsrisico’s zullen de relevante entiteiten:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-2.1.2-sub-a": {
+   "id": "UV2024-2690:Bijlage-2.1.2-sub-a",
+   "vindplaats": "Bijlage punt 2.1.2 sub a",
+   "ouder": "UV2024-2690:Bijlage-2.1.2",
+   "tekst": "een risicobeheermethode volgen;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-2.1.2-sub-b": {
+   "id": "UV2024-2690:Bijlage-2.1.2-sub-b",
+   "vindplaats": "Bijlage punt 2.1.2 sub b",
+   "ouder": "UV2024-2690:Bijlage-2.1.2",
+   "tekst": "het risicotolerantieniveau vaststellen overeenkomstig de risicobereidheid van de relevante entiteiten;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-2.1.2-sub-c": {
+   "id": "UV2024-2690:Bijlage-2.1.2-sub-c",
+   "vindplaats": "Bijlage punt 2.1.2 sub c",
+   "ouder": "UV2024-2690:Bijlage-2.1.2",
+   "tekst": "relevante risicocriteria vaststellen en handhaven;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-2.1.2-sub-d": {
+   "id": "UV2024-2690:Bijlage-2.1.2-sub-d",
+   "vindplaats": "Bijlage punt 2.1.2 sub d",
+   "ouder": "UV2024-2690:Bijlage-2.1.2",
+   "tekst": "op basis van een benadering die alle gevaren omvat, de risico’s voor de beveiliging van netwerk- en informatiesystemen, met name met betrekking tot derden, en risico’s die kunnen leiden tot verstoringen van de beschikbaarheid, de integriteit, de authenticiteit en de vertrouwelijkheid van de netwerk- en informatiesystemen, met inbegrip van de identificatie van zwakke punten, in kaart brengen en documenteren;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-2.1.2-sub-e": {
+   "id": "UV2024-2690:Bijlage-2.1.2-sub-e",
+   "vindplaats": "Bijlage punt 2.1.2 sub e",
+   "ouder": "UV2024-2690:Bijlage-2.1.2",
+   "tekst": "de risico’s voor de beveiliging van netwerk- en informatiesystemen analyseren, met inbegrip van dreigingen, de waarschijnlijkheid, de impact en het risiconiveau, rekening houdend met inlichtingen over cyberdreigingen en kwetsbaarheden;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-2.1.2-sub-f": {
+   "id": "UV2024-2690:Bijlage-2.1.2-sub-f",
+   "vindplaats": "Bijlage punt 2.1.2 sub f",
+   "ouder": "UV2024-2690:Bijlage-2.1.2",
+   "tekst": "de vastgestelde risico’s evalueren op basis van de risicocriteria;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-2.1.2-sub-g": {
+   "id": "UV2024-2690:Bijlage-2.1.2-sub-g",
+   "vindplaats": "Bijlage punt 2.1.2 sub g",
+   "ouder": "UV2024-2690:Bijlage-2.1.2",
+   "tekst": "passende risicobehandelingsopties en -maatregelen in kaart brengen en prioriteren;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-2.1.2-sub-h": {
+   "id": "UV2024-2690:Bijlage-2.1.2-sub-h",
+   "vindplaats": "Bijlage punt 2.1.2 sub h",
+   "ouder": "UV2024-2690:Bijlage-2.1.2",
+   "tekst": "permanent toezicht houden op de uitvoering van de risicobehandelingsmaatregelen;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-2.1.2-sub-i": {
+   "id": "UV2024-2690:Bijlage-2.1.2-sub-i",
+   "vindplaats": "Bijlage punt 2.1.2 sub i",
+   "ouder": "UV2024-2690:Bijlage-2.1.2",
+   "tekst": "vaststellen wie verantwoordelijk is voor de uitvoering van de risicobehandelingsmaatregelen en wanneer deze moeten worden uitgevoerd;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-2.1.2-sub-j": {
+   "id": "UV2024-2690:Bijlage-2.1.2-sub-j",
+   "vindplaats": "Bijlage punt 2.1.2 sub j",
+   "ouder": "UV2024-2690:Bijlage-2.1.2",
+   "tekst": "de gekozen risicobehandelingsmaatregelen in een risicobehandelingsplan documenteren en de redenen voor de aanvaarding van restrisico’s op begrijpelijke wijze rechtvaardigen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-2.1.3": {
+   "id": "UV2024-2690:Bijlage-2.1.3",
+   "vindplaats": "Bijlage punt 2.1.3",
+   "ouder": "UV2024-2690:Bijlage-2.1",
+   "tekst": "Bij het vaststellen en prioriteren van passende risicobehandelingsopties en -maatregelen houden de relevante entiteiten rekening met de resultaten van de risicobeoordeling, de resultaten van de procedure om de doeltreffendheid van risicobeheersmaatregelen op het gebied van cyberbeveiliging te beoordelen, de uitvoeringskosten in verhouding tot het verwachte voordeel, de in punt 12.1 bedoelde classificatie van activa en de in punt 4.1.3 bedoelde bedrijfsimpactanalyse.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-2.1.4": {
+   "id": "UV2024-2690:Bijlage-2.1.4",
+   "vindplaats": "Bijlage punt 2.1.4",
+   "ouder": "UV2024-2690:Bijlage-2.1",
+   "tekst": "De relevante entiteiten evalueren en actualiseren, waar passend, de resultaten van de risicobeoordeling en het risicobehandelingsplan met geplande tussenpozen en ten minste eenmaal per jaar, en wanneer zich significante veranderingen in de activiteiten of risico’s of significante incidenten voordoen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-2.2": {
+   "id": "UV2024-2690:Bijlage-2.2",
+   "vindplaats": "Bijlage punt 2.2",
+   "ouder": "UV2024-2690:Bijlage-2",
+   "titel": "Toezicht op de naleving",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-2.2.1": {
+   "id": "UV2024-2690:Bijlage-2.2.1",
+   "vindplaats": "Bijlage punt 2.2.1",
+   "ouder": "UV2024-2690:Bijlage-2.2",
+   "tekst": "De relevante entiteiten evalueren regelmatig de naleving van hun beleid inzake netwerk- en informatiebeveiliging, thematische beleidslijnen, regels en normen. De bestuursorganen worden door middel van regelmatige rapportage over de nalevingsbeoordelingen op de hoogte gebracht van de status van de netwerk- en informatiebeveiliging.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-2.2.2": {
+   "id": "UV2024-2690:Bijlage-2.2.2",
+   "vindplaats": "Bijlage punt 2.2.2",
+   "ouder": "UV2024-2690:Bijlage-2.2",
+   "tekst": "De relevante entiteiten zetten een doeltreffend systeem voor nalevingsrapportage op dat is afgestemd op hun structuren, operationele omgevingen en dreigingslandschappen. Met dit systeem voor nalevingsrapportage kunnen de bestuursorganen een geïnformeerd beeld krijgen van de huidige stand van zaken met betrekking tot het risicobeheer van de relevante entiteiten.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-2.2.3": {
+   "id": "UV2024-2690:Bijlage-2.2.3",
+   "vindplaats": "Bijlage punt 2.2.3",
+   "ouder": "UV2024-2690:Bijlage-2.2",
+   "tekst": "De relevante entiteiten voeren de nalevingsmonitoring uit met geplande tussenpozen en wanneer zich significante incidenten of significante wijzigingen in de activiteiten of risico’s voordoen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-2.3": {
+   "id": "UV2024-2690:Bijlage-2.3",
+   "vindplaats": "Bijlage punt 2.3",
+   "ouder": "UV2024-2690:Bijlage-2",
+   "titel": "Onafhankelijke evaluatie van de informatie- en netwerkbeveiliging",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-2.3.1": {
+   "id": "UV2024-2690:Bijlage-2.3.1",
+   "vindplaats": "Bijlage punt 2.3.1",
+   "ouder": "UV2024-2690:Bijlage-2.3",
+   "tekst": "De relevante entiteiten evalueren op onafhankelijke wijze hun aanpak van het beheer van de beveiliging van netwerk- en informatiesystemen en de uitvoering daarvan, met inbegrip van mensen, processen en technologieën.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-2.3.2": {
+   "id": "UV2024-2690:Bijlage-2.3.2",
+   "vindplaats": "Bijlage punt 2.3.2",
+   "ouder": "UV2024-2690:Bijlage-2.3",
+   "tekst": "De relevante entiteiten ontwikkelen en handhaven processen voor het uitvoeren van onafhankelijke evaluaties, die worden uitgevoerd door personen met passende auditcompetentie. Indien de onafhankelijke toetsing wordt uitgevoerd door personeelsleden van de relevante entiteit, mogen de personen die de beoordelingen uitvoeren niet onder het gezag staan van het personeel van het te beoordelen gebied. Indien door de omvang van de relevante entiteiten een dergelijke scheiding van gezag niet mogelijk is, nemen de relevante entiteiten alternatieve maatregelen om de onpartijdigheid van de toetsingen te waarborgen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-2.3.3": {
+   "id": "UV2024-2690:Bijlage-2.3.3",
+   "vindplaats": "Bijlage punt 2.3.3",
+   "ouder": "UV2024-2690:Bijlage-2.3",
+   "tekst": "De resultaten van de onafhankelijke toetsingen, met inbegrip van de resultaten van het toezicht op de naleving overeenkomstig punt 2.2 en de monitoring en de meting overeenkomstig punt 7, worden aan de bestuursorganen gerapporteerd. Er worden corrigerende maatregelen genomen of restrisico's aanvaard overeenkomstig de risicoaanvaardingscriteria van de relevante entiteiten.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-2.3.4": {
+   "id": "UV2024-2690:Bijlage-2.3.4",
+   "vindplaats": "Bijlage punt 2.3.4",
+   "ouder": "UV2024-2690:Bijlage-2.3",
+   "tekst": "De onafhankelijke evaluaties vinden plaats met geplande tussenpozen en wanneer zich significante incidenten of significante veranderingen in de activiteiten of risico’s voordoen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3": {
+   "id": "UV2024-2690:Bijlage-3",
+   "vindplaats": "Bijlage punt 3",
+   "titel": "Incidentenbehandeling (artikel 21, lid 2, punt b), van Richtlijn (EU) 2022/2555)",
+   "hoofdstuk": "Bijlage: Technische en methodologische vereisten als bedoeld in artikel 2 van deze verordening",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.1": {
+   "id": "UV2024-2690:Bijlage-3.1",
+   "vindplaats": "Bijlage punt 3.1",
+   "ouder": "UV2024-2690:Bijlage-3",
+   "titel": "Beleid inzake incidentenbehandeling",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.1.1": {
+   "id": "UV2024-2690:Bijlage-3.1.1",
+   "vindplaats": "Bijlage punt 3.1.1",
+   "ouder": "UV2024-2690:Bijlage-3.1",
+   "tekst": "Voor de toepassing van artikel 21, lid 2, punt b), van Richtlijn (EU) 2022/2555 stellen de relevante entiteiten een beleid inzake incidentenbehandeling vast, waarin de rollen, verantwoordelijkheden en procedures voor het tijdig opsporen, analyseren, beheersen of reageren op, en het herstellen, documenteren en rapporteren van incidenten worden vastgelegd, en voeren zij dit beleid uit.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.1.2": {
+   "id": "UV2024-2690:Bijlage-3.1.2",
+   "vindplaats": "Bijlage punt 3.1.2",
+   "ouder": "UV2024-2690:Bijlage-3.1",
+   "tekst": "Het in punt 3.1.1 bedoelde beleid is in overeenstemming met het in punt 4.1 bedoelde bedrijfscontinuïteits- en noodvoorzieningenplan. Het beleid omvat:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.1.2-sub-a": {
+   "id": "UV2024-2690:Bijlage-3.1.2-sub-a",
+   "vindplaats": "Bijlage punt 3.1.2 sub a",
+   "ouder": "UV2024-2690:Bijlage-3.1.2",
+   "tekst": "een classificatiesysteem voor incidenten dat in overeenstemming is met de volgens punt 3.4.1 uitgevoerde beoordeling en classificatie van gebeurtenissen;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.1.2-sub-b": {
+   "id": "UV2024-2690:Bijlage-3.1.2-sub-b",
+   "vindplaats": "Bijlage punt 3.1.2 sub b",
+   "ouder": "UV2024-2690:Bijlage-3.1.2",
+   "tekst": "doeltreffende communicatieplannen, onder meer voor escalatie en rapportage;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.1.2-sub-c": {
+   "id": "UV2024-2690:Bijlage-3.1.2-sub-c",
+   "vindplaats": "Bijlage punt 3.1.2 sub c",
+   "ouder": "UV2024-2690:Bijlage-3.1.2",
+   "tekst": "een toewijzing van taken aan bekwame werknemers om incidenten op te sporen en op passende wijze te reageren;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.1.2-sub-d": {
+   "id": "UV2024-2690:Bijlage-3.1.2-sub-d",
+   "vindplaats": "Bijlage punt 3.1.2 sub d",
+   "ouder": "UV2024-2690:Bijlage-3.1.2",
+   "tekst": "documenten die moeten worden gebruikt bij de opsporing van en de incidentrespons, zoals handleidingen voor incidentrespons, escalatieschema’s, contactlijsten en modellen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.1.3": {
+   "id": "UV2024-2690:Bijlage-3.1.3",
+   "vindplaats": "Bijlage punt 3.1.3",
+   "ouder": "UV2024-2690:Bijlage-3.1",
+   "tekst": "De in het beleid vastgestelde taken, verantwoordelijkheden en procedures worden getest en geëvalueerd en, waar passend, geactualiseerd met geplande tussenpozen en na significante incidenten of significante wijzigingen in de activiteiten of risico’s.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.2": {
+   "id": "UV2024-2690:Bijlage-3.2",
+   "vindplaats": "Bijlage punt 3.2",
+   "ouder": "UV2024-2690:Bijlage-3",
+   "titel": "Monitoring en logging",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.2.1": {
+   "id": "UV2024-2690:Bijlage-3.2.1",
+   "vindplaats": "Bijlage punt 3.2.1",
+   "ouder": "UV2024-2690:Bijlage-3.2",
+   "tekst": "De relevante entiteiten stellen procedures vast en gebruiken instrumenten om activiteiten in hun netwerk- en informatiesystemen te monitoren en te registreren om gebeurtenissen op te sporen die als incidenten kunnen worden beschouwd, en reageren dienovereenkomstig om de gevolgen te beperken.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.2.2": {
+   "id": "UV2024-2690:Bijlage-3.2.2",
+   "vindplaats": "Bijlage punt 3.2.2",
+   "ouder": "UV2024-2690:Bijlage-3.2",
+   "tekst": "Voor zover haalbaar wordt de monitoring geautomatiseerd en hetzij continu, hetzij met periodieke tussenpozen uitgevoerd, afhankelijk van de bedrijfsmogelijkheden. De relevante entiteiten voeren hun monitoringactiviteiten uit op een wijze die foutpositieve en foutnegatieve uitslagen tot een minimum beperkt.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.2.3": {
+   "id": "UV2024-2690:Bijlage-3.2.3",
+   "vindplaats": "Bijlage punt 3.2.3",
+   "ouder": "UV2024-2690:Bijlage-3.2",
+   "tekst": "Op basis van de in punt 3.2.1 bedoelde procedures houden de relevante entiteiten logbestanden bij, die zij documenteren en evalueren. De relevante entiteiten stellen op basis van de resultaten van de overeenkomstig punt 2.1 uitgevoerde risicobeoordeling een lijst op van de activa die in logbestanden moeten worden bijgehouden. Waar passend bevatten de logbestanden:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.2.3-sub-a": {
+   "id": "UV2024-2690:Bijlage-3.2.3-sub-a",
+   "vindplaats": "Bijlage punt 3.2.3 sub a",
+   "ouder": "UV2024-2690:Bijlage-3.2.3",
+   "tekst": "relevant uitgaand en inkomend netwerkverkeer;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.2.3-sub-b": {
+   "id": "UV2024-2690:Bijlage-3.2.3-sub-b",
+   "vindplaats": "Bijlage punt 3.2.3 sub b",
+   "ouder": "UV2024-2690:Bijlage-3.2.3",
+   "tekst": "de aanmaak, wijziging of verwijdering van gebruikers van de netwerk- en informatiesystemen van de relevante entiteiten en de uitbreiding van de machtigingen;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.2.3-sub-c": {
+   "id": "UV2024-2690:Bijlage-3.2.3-sub-c",
+   "vindplaats": "Bijlage punt 3.2.3 sub c",
+   "ouder": "UV2024-2690:Bijlage-3.2.3",
+   "tekst": "toegang tot systemen en toepassingen;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.2.3-sub-d": {
+   "id": "UV2024-2690:Bijlage-3.2.3-sub-d",
+   "vindplaats": "Bijlage punt 3.2.3 sub d",
+   "ouder": "UV2024-2690:Bijlage-3.2.3",
+   "tekst": "gebeurtenissen in verband met authenticatie;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.2.3-sub-e": {
+   "id": "UV2024-2690:Bijlage-3.2.3-sub-e",
+   "vindplaats": "Bijlage punt 3.2.3 sub e",
+   "ouder": "UV2024-2690:Bijlage-3.2.3",
+   "tekst": "alle bevoorrechte toegang tot systemen en toepassingen, en activiteiten van beheeraccounts;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.2.3-sub-f": {
+   "id": "UV2024-2690:Bijlage-3.2.3-sub-f",
+   "vindplaats": "Bijlage punt 3.2.3 sub f",
+   "ouder": "UV2024-2690:Bijlage-3.2.3",
+   "tekst": "toegang tot of wijzigingen van kritieke configuratie- en back-upbestanden;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.2.3-sub-g": {
+   "id": "UV2024-2690:Bijlage-3.2.3-sub-g",
+   "vindplaats": "Bijlage punt 3.2.3 sub g",
+   "ouder": "UV2024-2690:Bijlage-3.2.3",
+   "tekst": "logbestanden van gebeurtenissen en logbestanden van beveiligingsinstrumenten, zoals antivirus, inbraakdetectiesystemen of firewalls;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.2.3-sub-h": {
+   "id": "UV2024-2690:Bijlage-3.2.3-sub-h",
+   "vindplaats": "Bijlage punt 3.2.3 sub h",
+   "ouder": "UV2024-2690:Bijlage-3.2.3",
+   "tekst": "het gebruik van systeembronnen en de prestaties daarvan;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.2.3-sub-i": {
+   "id": "UV2024-2690:Bijlage-3.2.3-sub-i",
+   "vindplaats": "Bijlage punt 3.2.3 sub i",
+   "ouder": "UV2024-2690:Bijlage-3.2.3",
+   "tekst": "fysieke toegang tot faciliteiten;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.2.3-sub-j": {
+   "id": "UV2024-2690:Bijlage-3.2.3-sub-j",
+   "vindplaats": "Bijlage punt 3.2.3 sub j",
+   "ouder": "UV2024-2690:Bijlage-3.2.3",
+   "tekst": "toegang tot en gebruik van netwerkuitrusting en -apparatuur;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.2.3-sub-k": {
+   "id": "UV2024-2690:Bijlage-3.2.3-sub-k",
+   "vindplaats": "Bijlage punt 3.2.3 sub k",
+   "ouder": "UV2024-2690:Bijlage-3.2.3",
+   "tekst": "het activeren, stoppen en pauzeren van de verschillende logboeken;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.2.3-sub-l": {
+   "id": "UV2024-2690:Bijlage-3.2.3-sub-l",
+   "vindplaats": "Bijlage punt 3.2.3 sub l",
+   "ouder": "UV2024-2690:Bijlage-3.2.3",
+   "tekst": "omgevingsgebeurtenissen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.2.4": {
+   "id": "UV2024-2690:Bijlage-3.2.4",
+   "vindplaats": "Bijlage punt 3.2.4",
+   "ouder": "UV2024-2690:Bijlage-3.2",
+   "tekst": "De logbestanden worden regelmatig nagekeken op ongebruikelijke of ongewenste trends. Waar passend stellen de relevante entiteiten passende waarden voor alarmdrempels vast. Indien de vastgestelde alarmdrempels worden overschreden, wordt waar passend automatisch een alarm geactiveerd. De relevante entiteiten zorgen ervoor dat in geval van een alarm tijdig een gekwalificeerd en passend antwoord wordt gegeven.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.2.5": {
+   "id": "UV2024-2690:Bijlage-3.2.5",
+   "vindplaats": "Bijlage punt 3.2.5",
+   "ouder": "UV2024-2690:Bijlage-3.2",
+   "tekst": "De relevante entiteiten houden gedurende een vooraf bepaalde periode logbestanden bij en beschermen die tegen ongeoorloofde toegang of wijzigingen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.2.6": {
+   "id": "UV2024-2690:Bijlage-3.2.6",
+   "vindplaats": "Bijlage punt 3.2.6",
+   "ouder": "UV2024-2690:Bijlage-3.2",
+   "tekst": "Voor zover haalbaar zorgen de relevante entiteiten ervoor dat alle systemen gesynchroniseerde tijdsbronnen hebben om logbestanden tussen systemen te kunnen correleren voor de beoordeling van gebeurtenissen. De relevante entiteiten stellen een lijst op van alle activa die in logbestanden worden bijgehouden en zorgen ervoor dat monitoring- en loggingsystemen redundant zijn. De beschikbaarheid van de monitoring- en loggingsystemen wordt gemonitord onafhankelijk van de systemen die zij monitoren.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.2.7": {
+   "id": "UV2024-2690:Bijlage-3.2.7",
+   "vindplaats": "Bijlage punt 3.2.7",
+   "ouder": "UV2024-2690:Bijlage-3.2",
+   "tekst": "De procedures en de lijst van activa die worden geregistreerd, worden regelmatig en na significante incidenten geëvalueerd en, waar passend, geactualiseerd.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.3": {
+   "id": "UV2024-2690:Bijlage-3.3",
+   "vindplaats": "Bijlage punt 3.3",
+   "ouder": "UV2024-2690:Bijlage-3",
+   "titel": "Melding van gebeurtenissen",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.3.1": {
+   "id": "UV2024-2690:Bijlage-3.3.1",
+   "vindplaats": "Bijlage punt 3.3.1",
+   "ouder": "UV2024-2690:Bijlage-3.3",
+   "tekst": "De relevante entiteiten zetten een eenvoudig mechanisme op dat hun werknemers, leveranciers en klanten in staat stelt verdachte gebeurtenissen te melden.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.3.2": {
+   "id": "UV2024-2690:Bijlage-3.3.2",
+   "vindplaats": "Bijlage punt 3.3.2",
+   "ouder": "UV2024-2690:Bijlage-3.3",
+   "tekst": "Waar passend delen de relevante entiteiten het mechanisme voor de melding van gebeurtenissen mee aan hun leveranciers en klanten en bieden zij hun werknemers regelmatig opleiding inzake het gebruik van het mechanisme.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.4": {
+   "id": "UV2024-2690:Bijlage-3.4",
+   "vindplaats": "Bijlage punt 3.4",
+   "ouder": "UV2024-2690:Bijlage-3",
+   "titel": "Beoordeling en classificatie van gebeurtenissen",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.4.1": {
+   "id": "UV2024-2690:Bijlage-3.4.1",
+   "vindplaats": "Bijlage punt 3.4.1",
+   "ouder": "UV2024-2690:Bijlage-3.4",
+   "tekst": "De relevante entiteiten beoordelen verdachte gebeurtenissen om te bepalen of het om incidenten gaat en, zo ja, om de aard en de ernst ervan te bepalen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.4.2": {
+   "id": "UV2024-2690:Bijlage-3.4.2",
+   "vindplaats": "Bijlage punt 3.4.2",
+   "ouder": "UV2024-2690:Bijlage-3.4",
+   "tekst": "Voor de toepassing van punt 3.4.1 handelen de relevante entiteiten als volgt:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.4.2-sub-a": {
+   "id": "UV2024-2690:Bijlage-3.4.2-sub-a",
+   "vindplaats": "Bijlage punt 3.4.2 sub a",
+   "ouder": "UV2024-2690:Bijlage-3.4.2",
+   "tekst": "zij voeren de beoordeling uit op basis van vooraf vastgestelde criteria, en op basis van een selectie om de prioritering van het indammen en elimineren van incidenten te bepalen;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.4.2-sub-b": {
+   "id": "UV2024-2690:Bijlage-3.4.2-sub-b",
+   "vindplaats": "Bijlage punt 3.4.2 sub b",
+   "ouder": "UV2024-2690:Bijlage-3.4.2",
+   "tekst": "zij beoordelen op kwartaalbasis het vóórkomen van terugkerende incidenten als bedoeld in artikel 4;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.4.2-sub-c": {
+   "id": "UV2024-2690:Bijlage-3.4.2-sub-c",
+   "vindplaats": "Bijlage punt 3.4.2 sub c",
+   "ouder": "UV2024-2690:Bijlage-3.4.2",
+   "tekst": "zij kijken de passende logbestanden na met het oog op de beoordeling en de classificatie van gebeurtenissen;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.4.2-sub-d": {
+   "id": "UV2024-2690:Bijlage-3.4.2-sub-d",
+   "vindplaats": "Bijlage punt 3.4.2 sub d",
+   "ouder": "UV2024-2690:Bijlage-3.4.2",
+   "tekst": "zij voeren een proces voor logcorrelatie en loganalyse in, en",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.4.2-sub-e": {
+   "id": "UV2024-2690:Bijlage-3.4.2-sub-e",
+   "vindplaats": "Bijlage punt 3.4.2 sub e",
+   "ouder": "UV2024-2690:Bijlage-3.4.2",
+   "tekst": "zij beoordelen en classificeren gebeurtenissen opnieuw wanneer nieuwe informatie beschikbaar komt of na analyse van eerder beschikbare informatie.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.5": {
+   "id": "UV2024-2690:Bijlage-3.5",
+   "vindplaats": "Bijlage punt 3.5",
+   "ouder": "UV2024-2690:Bijlage-3",
+   "titel": "Incidentrespons",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.5.1": {
+   "id": "UV2024-2690:Bijlage-3.5.1",
+   "vindplaats": "Bijlage punt 3.5.1",
+   "ouder": "UV2024-2690:Bijlage-3.5",
+   "tekst": "De relevante entiteiten reageren tijdig en volgens gedocumenteerde procedures op incidenten.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.5.2": {
+   "id": "UV2024-2690:Bijlage-3.5.2",
+   "vindplaats": "Bijlage punt 3.5.2",
+   "ouder": "UV2024-2690:Bijlage-3.5",
+   "tekst": "De procedures voor incidentrespons omvatten de volgende fasen:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.5.2-sub-a": {
+   "id": "UV2024-2690:Bijlage-3.5.2-sub-a",
+   "vindplaats": "Bijlage punt 3.5.2 sub a",
+   "ouder": "UV2024-2690:Bijlage-3.5.2",
+   "tekst": "indamming van incidenten, om te voorkomen dat de gevolgen van het incident zich verspreiden;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.5.2-sub-b": {
+   "id": "UV2024-2690:Bijlage-3.5.2-sub-b",
+   "vindplaats": "Bijlage punt 3.5.2 sub b",
+   "ouder": "UV2024-2690:Bijlage-3.5.2",
+   "tekst": "eliminatie, om te voorkomen dat het incident voortduurt of opnieuw voorvalt;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.5.2-sub-c": {
+   "id": "UV2024-2690:Bijlage-3.5.2-sub-c",
+   "vindplaats": "Bijlage punt 3.5.2 sub c",
+   "ouder": "UV2024-2690:Bijlage-3.5.2",
+   "tekst": "herstel van het incident, indien nodig.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.5.3": {
+   "id": "UV2024-2690:Bijlage-3.5.3",
+   "vindplaats": "Bijlage punt 3.5.3",
+   "ouder": "UV2024-2690:Bijlage-3.5",
+   "tekst": "De relevante entiteiten stellen communicatieplannen en -procedures vast:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.5.3-sub-a": {
+   "id": "UV2024-2690:Bijlage-3.5.3-sub-a",
+   "vindplaats": "Bijlage punt 3.5.3 sub a",
+   "ouder": "UV2024-2690:Bijlage-3.5.3",
+   "tekst": "met de Computer Security Incident Response Teams (CSIRT’s) of, indien van toepassing, de bevoegde autoriteiten, met betrekking tot de melding van incidenten;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.5.3-sub-b": {
+   "id": "UV2024-2690:Bijlage-3.5.3-sub-b",
+   "vindplaats": "Bijlage punt 3.5.3 sub b",
+   "ouder": "UV2024-2690:Bijlage-3.5.3",
+   "tekst": "voor communicatie tussen personeelsleden van de relevante entiteit en voor communicatie met relevante belanghebbenden buiten de relevante entiteit.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.5.4": {
+   "id": "UV2024-2690:Bijlage-3.5.4",
+   "vindplaats": "Bijlage punt 3.5.4",
+   "ouder": "UV2024-2690:Bijlage-3.5",
+   "tekst": "De relevante entiteiten registreren de activiteiten van de incidentrespons overeenkomstig de in punt 3.2.1 bedoelde procedures en leggen bewijsmateriaal vast.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.5.5": {
+   "id": "UV2024-2690:Bijlage-3.5.5",
+   "vindplaats": "Bijlage punt 3.5.5",
+   "ouder": "UV2024-2690:Bijlage-3.5",
+   "tekst": "De relevante entiteiten testen met geplande tussenpozen hun procedures voor incidentrespons.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.6": {
+   "id": "UV2024-2690:Bijlage-3.6",
+   "vindplaats": "Bijlage punt 3.6",
+   "ouder": "UV2024-2690:Bijlage-3",
+   "titel": "Evaluaties na incidenten",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.6.1": {
+   "id": "UV2024-2690:Bijlage-3.6.1",
+   "vindplaats": "Bijlage punt 3.6.1",
+   "ouder": "UV2024-2690:Bijlage-3.6",
+   "tekst": "Na het herstel van incidenten verrichten de relevante entiteiten, waar passend, post-incident-evaluaties. Bij de evaluaties na het incident wordt, waar mogelijk, de onderliggende oorzaak van het incident vastgesteld en worden ervaringen gedocumenteerd om het vóórkomen en de gevolgen van toekomstige incidenten te beperken.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.6.2": {
+   "id": "UV2024-2690:Bijlage-3.6.2",
+   "vindplaats": "Bijlage punt 3.6.2",
+   "ouder": "UV2024-2690:Bijlage-3.6",
+   "tekst": "De relevante entiteiten zorgen ervoor dat post-incident-evaluaties bijdragen tot een betere aanpak van netwerk- en informatiebeveiliging, betere risicobehandelingsmaatregelen en betere procedures voor de behandeling en opsporing van incidenten en incidentrespons.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-3.6.3": {
+   "id": "UV2024-2690:Bijlage-3.6.3",
+   "vindplaats": "Bijlage punt 3.6.3",
+   "ouder": "UV2024-2690:Bijlage-3.6",
+   "tekst": "De relevante entiteiten evalueren met geplande tussenpozen of deze post-incident-evaluaties zijn uitgevoerd.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-4": {
+   "id": "UV2024-2690:Bijlage-4",
+   "vindplaats": "Bijlage punt 4",
+   "titel": "Bedrijfscontinuïteit en crisisbeheer (artikel 21, lid 2, punt c), van Richtlijn (EU) 2022/2555)",
+   "hoofdstuk": "Bijlage: Technische en methodologische vereisten als bedoeld in artikel 2 van deze verordening",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-4.1": {
+   "id": "UV2024-2690:Bijlage-4.1",
+   "vindplaats": "Bijlage punt 4.1",
+   "ouder": "UV2024-2690:Bijlage-4",
+   "titel": "Bedrijfscontinuïteits- en noodvoorzieningenplan",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-4.1.1": {
+   "id": "UV2024-2690:Bijlage-4.1.1",
+   "vindplaats": "Bijlage punt 4.1.1",
+   "ouder": "UV2024-2690:Bijlage-4.1",
+   "tekst": "Voor de toepassing van artikel 21, lid 2, punt c), van Richtlijn (EU) 2022/2555 stellen de relevante entiteiten een bedrijfscontinuïteits- en noodvoorzieningenplan vast dat in geval van incidenten moet worden toegepast.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-4.1.2": {
+   "id": "UV2024-2690:Bijlage-4.1.2",
+   "vindplaats": "Bijlage punt 4.1.2",
+   "ouder": "UV2024-2690:Bijlage-4.1",
+   "tekst": "De activiteiten van de relevante entiteiten worden hersteld overeenkomstig het bedrijfscontinuïteits- en noodvoorzieningenplan. Het plan wordt gebaseerd op de resultaten van de overeenkomstig punt 2.1 uitgevoerde risicobeoordeling en omvat, waar passend, het volgende:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-4.1.2-sub-a": {
+   "id": "UV2024-2690:Bijlage-4.1.2-sub-a",
+   "vindplaats": "Bijlage punt 4.1.2 sub a",
+   "ouder": "UV2024-2690:Bijlage-4.1.2",
+   "tekst": "doel, reikwijdte en publiek;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-4.1.2-sub-b": {
+   "id": "UV2024-2690:Bijlage-4.1.2-sub-b",
+   "vindplaats": "Bijlage punt 4.1.2 sub b",
+   "ouder": "UV2024-2690:Bijlage-4.1.2",
+   "tekst": "taken en verantwoordelijkheden;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-4.1.2-sub-c": {
+   "id": "UV2024-2690:Bijlage-4.1.2-sub-c",
+   "vindplaats": "Bijlage punt 4.1.2 sub c",
+   "ouder": "UV2024-2690:Bijlage-4.1.2",
+   "tekst": "belangrijkste contacten en (interne en externe) communicatiekanalen;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-4.1.2-sub-d": {
+   "id": "UV2024-2690:Bijlage-4.1.2-sub-d",
+   "vindplaats": "Bijlage punt 4.1.2 sub d",
+   "ouder": "UV2024-2690:Bijlage-4.1.2",
+   "tekst": "voorwaarden voor activering en deactivering van het plan;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-4.1.2-sub-e": {
+   "id": "UV2024-2690:Bijlage-4.1.2-sub-e",
+   "vindplaats": "Bijlage punt 4.1.2 sub e",
+   "ouder": "UV2024-2690:Bijlage-4.1.2",
+   "tekst": "opdracht tot hervatting van de activiteiten;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-4.1.2-sub-f": {
+   "id": "UV2024-2690:Bijlage-4.1.2-sub-f",
+   "vindplaats": "Bijlage punt 4.1.2 sub f",
+   "ouder": "UV2024-2690:Bijlage-4.1.2",
+   "tekst": "herstelplannen voor specifieke activiteiten, met inbegrip van hersteldoelstellingen;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-4.1.2-sub-g": {
+   "id": "UV2024-2690:Bijlage-4.1.2-sub-g",
+   "vindplaats": "Bijlage punt 4.1.2 sub g",
+   "ouder": "UV2024-2690:Bijlage-4.1.2",
+   "tekst": "de vereiste middelen, met inbegrip van back-ups en redundanties;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-4.1.2-sub-h": {
+   "id": "UV2024-2690:Bijlage-4.1.2-sub-h",
+   "vindplaats": "Bijlage punt 4.1.2 sub h",
+   "ouder": "UV2024-2690:Bijlage-4.1.2",
+   "tekst": "herstel en hervatting van activiteiten na afloop van tijdelijke maatregelen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-4.1.3": {
+   "id": "UV2024-2690:Bijlage-4.1.3",
+   "vindplaats": "Bijlage punt 4.1.3",
+   "ouder": "UV2024-2690:Bijlage-4.1",
+   "tekst": "De relevante entiteiten voeren een bedrijfsimpactanalyse uit om de mogelijke gevolgen van ernstige verstoringen van hun bedrijfsactiviteiten te beoordelen en stellen, op basis van de resultaten van de bedrijfsimpactanalyse, continuïteitsvereisten voor de netwerk- en informatiesystemen vast.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-4.1.4": {
+   "id": "UV2024-2690:Bijlage-4.1.4",
+   "vindplaats": "Bijlage punt 4.1.4",
+   "ouder": "UV2024-2690:Bijlage-4.1",
+   "tekst": "Het bedrijfscontinuïteitsplan en het noodvoorzieningenplan worden getest, geëvalueerd en, waar passend, bijgewerkt, met geplande tussenpozen of na significante incidenten of significante wijzigingen in de activiteiten of risico’s. De relevante entiteiten zorgen ervoor dat in de plannen rekening wordt gehouden met de lessen die uit dergelijke tests zijn getrokken.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-4.2": {
+   "id": "UV2024-2690:Bijlage-4.2",
+   "vindplaats": "Bijlage punt 4.2",
+   "ouder": "UV2024-2690:Bijlage-4",
+   "titel": "Back-up- en redundantiebeheer",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-4.2.1": {
+   "id": "UV2024-2690:Bijlage-4.2.1",
+   "vindplaats": "Bijlage punt 4.2.1",
+   "ouder": "UV2024-2690:Bijlage-4.2",
+   "tekst": "De relevante entiteiten houden reservekopieën (back-ups) van gegevens bij en stellen voldoende middelen ter beschikking, waaronder faciliteiten, netwerk- en informatiesystemen en personeel, om een passend niveau van redundantie te waarborgen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-4.2.2": {
+   "id": "UV2024-2690:Bijlage-4.2.2",
+   "vindplaats": "Bijlage punt 4.2.2",
+   "ouder": "UV2024-2690:Bijlage-4.2",
+   "tekst": "Op basis van de resultaten van de overeenkomstig punt 2.1 uitgevoerde risicobeoordeling en het bedrijfscontinuïteitsplan stellen de relevante entiteiten back-upplannen vast die het volgende omvatten:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-4.2.2-sub-a": {
+   "id": "UV2024-2690:Bijlage-4.2.2-sub-a",
+   "vindplaats": "Bijlage punt 4.2.2 sub a",
+   "ouder": "UV2024-2690:Bijlage-4.2.2",
+   "tekst": "hersteltijden;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-4.2.2-sub-b": {
+   "id": "UV2024-2690:Bijlage-4.2.2-sub-b",
+   "vindplaats": "Bijlage punt 4.2.2 sub b",
+   "ouder": "UV2024-2690:Bijlage-4.2.2",
+   "tekst": "garantie dat back-ups volledig en nauwkeurig zijn, met inbegrip van configuratiegegevens en gegevens die zijn opgeslagen in cloudcomputingdiensten;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-4.2.2-sub-c": {
+   "id": "UV2024-2690:Bijlage-4.2.2-sub-c",
+   "vindplaats": "Bijlage punt 4.2.2 sub c",
+   "ouder": "UV2024-2690:Bijlage-4.2.2",
+   "tekst": "opslag van back-ups (online of offline) op een veilige locatie of locaties die zich niet in hetzelfde netwerk bevinden als het systeem, en die op voldoende afstand liggen om geen schade te ondervinden van een calamiteit op de hoofdlocatie;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-4.2.2-sub-d": {
+   "id": "UV2024-2690:Bijlage-4.2.2-sub-d",
+   "vindplaats": "Bijlage punt 4.2.2 sub d",
+   "ouder": "UV2024-2690:Bijlage-4.2.2",
+   "tekst": "passende fysieke en logische toegangscontroles tot back-ups, in overeenstemming met het classificatieniveau van de activa;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-4.2.2-sub-e": {
+   "id": "UV2024-2690:Bijlage-4.2.2-sub-e",
+   "vindplaats": "Bijlage punt 4.2.2 sub e",
+   "ouder": "UV2024-2690:Bijlage-4.2.2",
+   "tekst": "herstel van gegevens uit back-ups;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-4.2.2-sub-f": {
+   "id": "UV2024-2690:Bijlage-4.2.2-sub-f",
+   "vindplaats": "Bijlage punt 4.2.2 sub f",
+   "ouder": "UV2024-2690:Bijlage-4.2.2",
+   "tekst": "bewaartermijnen op basis van zakelijke en wettelijke vereisten.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-4.2.3": {
+   "id": "UV2024-2690:Bijlage-4.2.3",
+   "vindplaats": "Bijlage punt 4.2.3",
+   "ouder": "UV2024-2690:Bijlage-4.2",
+   "tekst": "De relevante entiteiten voeren regelmatig integriteitscontroles uit op de back-ups.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-4.2.4": {
+   "id": "UV2024-2690:Bijlage-4.2.4",
+   "vindplaats": "Bijlage punt 4.2.4",
+   "ouder": "UV2024-2690:Bijlage-4.2",
+   "tekst": "Op basis van de resultaten van de overeenkomstig punt 2.1 uitgevoerde risicobeoordeling en het bedrijfscontinuïteitsplan zorgen de relevante entiteiten ervoor dat voldoende middelen beschikbaar zijn door ten minste gedeeltelijke redundantie van:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-4.2.4-sub-a": {
+   "id": "UV2024-2690:Bijlage-4.2.4-sub-a",
+   "vindplaats": "Bijlage punt 4.2.4 sub a",
+   "ouder": "UV2024-2690:Bijlage-4.2.4",
+   "tekst": "netwerk- en informatiesystemen;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-4.2.4-sub-b": {
+   "id": "UV2024-2690:Bijlage-4.2.4-sub-b",
+   "vindplaats": "Bijlage punt 4.2.4 sub b",
+   "ouder": "UV2024-2690:Bijlage-4.2.4",
+   "tekst": "activa, met inbegrip van faciliteiten, uitrusting en benodigdheden;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-4.2.4-sub-c": {
+   "id": "UV2024-2690:Bijlage-4.2.4-sub-c",
+   "vindplaats": "Bijlage punt 4.2.4 sub c",
+   "ouder": "UV2024-2690:Bijlage-4.2.4",
+   "tekst": "personeel met de nodige verantwoordelijkheid, bevoegdheid en bekwaamheid;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-4.2.4-sub-d": {
+   "id": "UV2024-2690:Bijlage-4.2.4-sub-d",
+   "vindplaats": "Bijlage punt 4.2.4 sub d",
+   "ouder": "UV2024-2690:Bijlage-4.2.4",
+   "tekst": "passende communicatiekanalen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-4.2.5": {
+   "id": "UV2024-2690:Bijlage-4.2.5",
+   "vindplaats": "Bijlage punt 4.2.5",
+   "ouder": "UV2024-2690:Bijlage-4.2",
+   "tekst": "Waar passend zorgen de relevante entiteiten ervoor dat de monitoring en de aanpassing van middelen, met inbegrip van faciliteiten, systemen en personeel, naar behoren worden ondersteund door informatie over de vereisten inzake back-ups en redundantie.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-4.2.6": {
+   "id": "UV2024-2690:Bijlage-4.2.6",
+   "vindplaats": "Bijlage punt 4.2.6",
+   "ouder": "UV2024-2690:Bijlage-4.2",
+   "tekst": "De relevante entiteiten testen regelmatig het terugzetten van back-ups en de redundantie om ervoor te zorgen dat zij in herstelomstandigheden kunnen worden ingezet en dat de kopieën, processen en kennis beschikbaar zijn om een doeltreffend herstel uit te voeren. De relevante entiteiten documenteren de resultaten van de tests en nemen zo nodig corrigerende maatregelen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-4.3": {
+   "id": "UV2024-2690:Bijlage-4.3",
+   "vindplaats": "Bijlage punt 4.3",
+   "ouder": "UV2024-2690:Bijlage-4",
+   "titel": "Crisisbeheersing",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-4.3.1": {
+   "id": "UV2024-2690:Bijlage-4.3.1",
+   "vindplaats": "Bijlage punt 4.3.1",
+   "ouder": "UV2024-2690:Bijlage-4.3",
+   "tekst": "De relevante entiteiten voeren een proces voor crisisbeheersing in.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-4.3.2": {
+   "id": "UV2024-2690:Bijlage-4.3.2",
+   "vindplaats": "Bijlage punt 4.3.2",
+   "ouder": "UV2024-2690:Bijlage-4.3",
+   "tekst": "De relevante entiteiten zorgen ervoor dat het crisisbeheersingsproces ten minste betrekking heeft op de volgende elementen: Voor de toepassing van punt b) omvat de informatiestroom tussen de relevante entiteiten en de relevante bevoegde autoriteiten zowel verplichte mededelingen, zoals incidentverslagen en bijbehorende tijdschema’s, als niet-verplichte mededelingen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-4.3.2-sub-a": {
+   "id": "UV2024-2690:Bijlage-4.3.2-sub-a",
+   "vindplaats": "Bijlage punt 4.3.2 sub a",
+   "ouder": "UV2024-2690:Bijlage-4.3.2",
+   "tekst": "taken en verantwoordelijkheden voor het personeel en, waar passend, leveranciers en dienstverleners, met vermelding van de taakverdeling in crisissituaties, met inbegrip van specifiek te volgen stappen;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-4.3.2-sub-b": {
+   "id": "UV2024-2690:Bijlage-4.3.2-sub-b",
+   "vindplaats": "Bijlage punt 4.3.2 sub b",
+   "ouder": "UV2024-2690:Bijlage-4.3.2",
+   "tekst": "passende communicatiemiddelen tussen de relevante entiteiten en de relevante bevoegde autoriteiten;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-4.3.2-sub-c": {
+   "id": "UV2024-2690:Bijlage-4.3.2-sub-c",
+   "vindplaats": "Bijlage punt 4.3.2 sub c",
+   "ouder": "UV2024-2690:Bijlage-4.3.2",
+   "tekst": "toepassing van passende maatregelen om de veiligheid van de netwerk- en informatiesystemen in crisissituaties te waarborgen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-4.3.3": {
+   "id": "UV2024-2690:Bijlage-4.3.3",
+   "vindplaats": "Bijlage punt 4.3.3",
+   "ouder": "UV2024-2690:Bijlage-4.3",
+   "tekst": "De relevante entiteiten voeren een proces in voor het beheer en het gebruik van de CSIRT’s of, indien van toepassing, van de bevoegde autoriteiten ontvangen informatie over incidenten, kwetsbaarheden, dreigingen of mogelijke risicobeperkende maatregelen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-4.3.4": {
+   "id": "UV2024-2690:Bijlage-4.3.4",
+   "vindplaats": "Bijlage punt 4.3.4",
+   "ouder": "UV2024-2690:Bijlage-4.3",
+   "tekst": "De relevante entiteiten testen, evalueren en, waar passend, actualiseren het crisisbeheersingsplan op gezette tijden of naar aanleiding van significante incidenten of significante wijzigingen in operaties of risico’s.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-5": {
+   "id": "UV2024-2690:Bijlage-5",
+   "vindplaats": "Bijlage punt 5",
+   "titel": "Beveiliging van de toeleveringsketen (artikel 21, lid 2, punt d), van Richtlijn (EU) 2022/2555)",
+   "hoofdstuk": "Bijlage: Technische en methodologische vereisten als bedoeld in artikel 2 van deze verordening",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-5.1": {
+   "id": "UV2024-2690:Bijlage-5.1",
+   "vindplaats": "Bijlage punt 5.1",
+   "ouder": "UV2024-2690:Bijlage-5",
+   "titel": "Beleid inzake de beveiliging van de toeleveringsketen",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-5.1.1": {
+   "id": "UV2024-2690:Bijlage-5.1.1",
+   "vindplaats": "Bijlage punt 5.1.1",
+   "ouder": "UV2024-2690:Bijlage-5.1",
+   "tekst": "Voor de toepassing van artikel 21, lid 2, punt d), van Richtlijn (EU) 2022/2555 zorgen de relevante entiteiten voor de vaststelling, de uitvoering en de toepassing van een beleid inzake de beveiliging van de toeleveringsketen dat de betrekkingen met hun directe leveranciers en dienstverleners regelt, teneinde de vastgestelde risico’s voor de beveiliging van netwerk- en informatiesystemen te beperken. In het beleid inzake de beveiliging van de toeleveringsketen bepalen de relevante entiteiten hun rol in de toeleveringsketen en delen zij deze mee aan hun directe leveranciers en dienstverleners.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-5.1.2": {
+   "id": "UV2024-2690:Bijlage-5.1.2",
+   "vindplaats": "Bijlage punt 5.1.2",
+   "ouder": "UV2024-2690:Bijlage-5.1",
+   "tekst": "Als onderdeel van het in punt 5.1.1 bedoelde beleid inzake de beveiliging van de toeleveringsketen stellen de relevante entiteiten criteria vast voor het selecteren en contracteren van leveranciers en dienstverleners. Die criteria omvatten:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-5.1.2-sub-a": {
+   "id": "UV2024-2690:Bijlage-5.1.2-sub-a",
+   "vindplaats": "Bijlage punt 5.1.2 sub a",
+   "ouder": "UV2024-2690:Bijlage-5.1.2",
+   "tekst": "de cyberbeveiligingspraktijken van de leveranciers en dienstverleners, met inbegrip van hun beveiligde ontwikkelingsprocedures;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-5.1.2-sub-b": {
+   "id": "UV2024-2690:Bijlage-5.1.2-sub-b",
+   "vindplaats": "Bijlage punt 5.1.2 sub b",
+   "ouder": "UV2024-2690:Bijlage-5.1.2",
+   "tekst": "het vermogen van de leveranciers en dienstverleners om te voldoen aan de door de relevante entiteiten vastgestelde cyberbeveiligingsspecificaties;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-5.1.2-sub-c": {
+   "id": "UV2024-2690:Bijlage-5.1.2-sub-c",
+   "vindplaats": "Bijlage punt 5.1.2 sub c",
+   "ouder": "UV2024-2690:Bijlage-5.1.2",
+   "tekst": "de algemene kwaliteit en veerkracht van ICT-producten en -diensten en de daarin vervatte maatregelen voor het beheer van cyberbeveiligingsrisico’s, met inbegrip van de risico’s en het classificatieniveau van de ICT-producten en -diensten;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-5.1.2-sub-d": {
+   "id": "UV2024-2690:Bijlage-5.1.2-sub-d",
+   "vindplaats": "Bijlage punt 5.1.2 sub d",
+   "ouder": "UV2024-2690:Bijlage-5.1.2",
+   "tekst": "het vermogen van de relevante entiteiten om de leveringsbronnen te diversifiëren en de afhankelijkheid van verkopers te beperken, indien van toepassing.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-5.1.3": {
+   "id": "UV2024-2690:Bijlage-5.1.3",
+   "vindplaats": "Bijlage punt 5.1.3",
+   "ouder": "UV2024-2690:Bijlage-5.1",
+   "tekst": "Bij het vaststellen van hun beleid inzake de beveiliging van de toeleveringsketen houden de relevante entiteiten, indien van toepassing, rekening met de resultaten van de gecoördineerde beveiligingsrisicobeoordelingen van kritieke toeleveringsketens die zijn uitgevoerd overeenkomstig artikel 22, lid 1, van Richtlijn (EU) 2022/2555.",
+   "kader": "UV2024-2690"
+  },
   "UV2024-2690:Bijlage-5.1.4": {
    "id": "UV2024-2690:Bijlage-5.1.4",
-   "vindplaats": "Bijlage 5.1.4",
+   "vindplaats": "Bijlage punt 5.1.4",
+   "ouder": "UV2024-2690:Bijlage-5.1",
+   "tekst": "Op basis van het beleid inzake de beveiliging van de toeleveringsketen en rekening houdend met de resultaten van de overeenkomstig punt 2.1 van deze bijlage uitgevoerde risicobeoordeling, zorgen de relevante entiteiten ervoor dat hun contracten met de leveranciers en dienstverleners, waar passend door middel van overeenkomsten inzake dienstverleningsniveau, het volgende specificeren:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-5.1.4-sub-a": {
+   "id": "UV2024-2690:Bijlage-5.1.4-sub-a",
+   "vindplaats": "Bijlage punt 5.1.4 sub a",
+   "ouder": "UV2024-2690:Bijlage-5.1.4",
+   "tekst": "cyberbeveiligingsvereisten voor de leveranciers of dienstverleners, met inbegrip van de in punt 6.1 vastgestelde vereisten met betrekking tot de beveiliging bij de verwerving van ICT-diensten of ICT-producten;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-5.1.4-sub-b": {
+   "id": "UV2024-2690:Bijlage-5.1.4-sub-b",
+   "vindplaats": "Bijlage punt 5.1.4 sub b",
+   "ouder": "UV2024-2690:Bijlage-5.1.4",
+   "tekst": "vereisten inzake risicobewustzijn, vaardigheden en opleiding en, waar passend, certificaten die van de werknemers van de leveranciers of dienstverleners worden verlangd;",
    "kader": "UV2024-2690"
   },
   "UV2024-2690:Bijlage-5.1.4-sub-c": {
    "id": "UV2024-2690:Bijlage-5.1.4-sub-c",
-   "vindplaats": "Bijlage 5.1.4 sub c",
+   "vindplaats": "Bijlage punt 5.1.4 sub c",
+   "ouder": "UV2024-2690:Bijlage-5.1.4",
+   "tekst": "vereisten inzake de verificatie van de achtergrond van de werknemers van leveranciers en dienstverleners;",
    "kader": "UV2024-2690"
   },
   "UV2024-2690:Bijlage-5.1.4-sub-d": {
    "id": "UV2024-2690:Bijlage-5.1.4-sub-d",
-   "vindplaats": "Bijlage 5.1.4 sub d",
+   "vindplaats": "Bijlage punt 5.1.4 sub d",
+   "ouder": "UV2024-2690:Bijlage-5.1.4",
+   "tekst": "een verplichting voor leveranciers en dienstverleners om de relevante entiteiten onverwijld in kennis te stellen van incidenten die een risico vormen voor de beveiliging van de netwerk- en informatiesystemen van die entiteiten;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-5.1.4-sub-e": {
+   "id": "UV2024-2690:Bijlage-5.1.4-sub-e",
+   "vindplaats": "Bijlage punt 5.1.4 sub e",
+   "ouder": "UV2024-2690:Bijlage-5.1.4",
+   "tekst": "het recht op controle of het recht om auditverslagen te ontvangen;",
    "kader": "UV2024-2690"
   },
   "UV2024-2690:Bijlage-5.1.4-sub-f": {
    "id": "UV2024-2690:Bijlage-5.1.4-sub-f",
-   "vindplaats": "Bijlage 5.1.4 sub f",
+   "vindplaats": "Bijlage punt 5.1.4 sub f",
+   "ouder": "UV2024-2690:Bijlage-5.1.4",
+   "tekst": "een verplichting voor leveranciers en dienstverleners om kwetsbaarheden aan te pakken die een risico vormen voor de beveiliging van de netwerk- en informatiesystemen van de relevante entiteiten;",
    "kader": "UV2024-2690"
   },
   "UV2024-2690:Bijlage-5.1.4-sub-g": {
    "id": "UV2024-2690:Bijlage-5.1.4-sub-g",
-   "vindplaats": "Bijlage 5.1.4 sub g",
+   "vindplaats": "Bijlage punt 5.1.4 sub g",
+   "ouder": "UV2024-2690:Bijlage-5.1.4",
+   "tekst": "vereisten inzake uitbesteding en, indien de relevante entiteiten onderaanneming toestaan, cyberbeveiligingsvereisten voor onderaannemers in overeenstemming met de in punt a) bedoelde cyberbeveiligingsvereisten;",
    "kader": "UV2024-2690"
   },
   "UV2024-2690:Bijlage-5.1.4-sub-h": {
    "id": "UV2024-2690:Bijlage-5.1.4-sub-h",
-   "vindplaats": "Bijlage 5.1.4 sub h",
+   "vindplaats": "Bijlage punt 5.1.4 sub h",
+   "ouder": "UV2024-2690:Bijlage-5.1.4",
+   "tekst": "verplichtingen voor de leveranciers en dienstverleners bij beëindiging van het contract, zoals het verzamelen en verwijderen van de informatie die de leveranciers en dienstverleners bij de uitoefening van hun taken hebben verkregen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-5.1.5": {
+   "id": "UV2024-2690:Bijlage-5.1.5",
+   "vindplaats": "Bijlage punt 5.1.5",
+   "ouder": "UV2024-2690:Bijlage-5.1",
+   "tekst": "De relevante entiteiten houden rekening met de in de punten 5.1.2 en 5.1.3 bedoelde elementen als onderdeel van het selectieproces van nieuwe leveranciers en dienstverleners, alsook als onderdeel van het in punt 6.1 bedoelde aanbestedingsproces.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-5.1.6": {
+   "id": "UV2024-2690:Bijlage-5.1.6",
+   "vindplaats": "Bijlage punt 5.1.6",
+   "ouder": "UV2024-2690:Bijlage-5.1",
+   "tekst": "De relevante entiteiten evalueren het beleid inzake de beveiliging van de toeleveringsketen en monitoren, evalueren en, indien nodig, handelen in geval van veranderingen in de cyberbeveiligingspraktijken van leveranciers en dienstverleners, met geplande tussenpozen en wanneer zich significante wijzigingen voordoen in de activiteiten of risico’s of significante incidenten in verband met de verlening van ICT-diensten of incidenten met gevolgen voor de beveiliging van ICT-producten van leveranciers en dienstverleners.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-5.1.7": {
+   "id": "UV2024-2690:Bijlage-5.1.7",
+   "vindplaats": "Bijlage punt 5.1.7",
+   "ouder": "UV2024-2690:Bijlage-5.1",
+   "tekst": "Voor de toepassing van punt 5.1.6 zullen de relevante entiteiten:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-5.1.7-sub-a": {
+   "id": "UV2024-2690:Bijlage-5.1.7-sub-a",
+   "vindplaats": "Bijlage punt 5.1.7 sub a",
+   "ouder": "UV2024-2690:Bijlage-5.1.7",
+   "tekst": "indien van toepassing, regelmatig toezicht houden op de verslagen over de uitvoering van de overeenkomsten inzake dienstverleningsniveau;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-5.1.7-sub-b": {
+   "id": "UV2024-2690:Bijlage-5.1.7-sub-b",
+   "vindplaats": "Bijlage punt 5.1.7 sub b",
+   "ouder": "UV2024-2690:Bijlage-5.1.7",
+   "tekst": "incidenten met betrekking tot ICT-producten en -diensten van leveranciers en dienstverleners evalueren;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-5.1.7-sub-c": {
+   "id": "UV2024-2690:Bijlage-5.1.7-sub-c",
+   "vindplaats": "Bijlage punt 5.1.7 sub c",
+   "ouder": "UV2024-2690:Bijlage-5.1.7",
+   "tekst": "de noodzaak van ongeplande evaluaties beoordelen en de bevindingen op begrijpelijke wijze documenteren;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-5.1.7-sub-d": {
+   "id": "UV2024-2690:Bijlage-5.1.7-sub-d",
+   "vindplaats": "Bijlage punt 5.1.7 sub d",
+   "ouder": "UV2024-2690:Bijlage-5.1.7",
+   "tekst": "de risico’s van veranderingen in verband met ICT-producten en -diensten van leveranciers en dienstverleners analyseren en, waar passend, tijdig risicobeperkende maatregelen nemen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-5.2": {
+   "id": "UV2024-2690:Bijlage-5.2",
+   "vindplaats": "Bijlage punt 5.2",
+   "ouder": "UV2024-2690:Bijlage-5",
+   "titel": "Register van leveranciers en dienstverleners",
+   "tekst": "De relevante entiteiten houden een register bij van hun directe leveranciers en dienstverleners, met inbegrip van:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-5.2-sub-a": {
+   "id": "UV2024-2690:Bijlage-5.2-sub-a",
+   "vindplaats": "Bijlage punt 5.2 sub a",
+   "ouder": "UV2024-2690:Bijlage-5.2",
+   "tekst": "contactpunten per directe leverancier en dienstverlener;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-5.2-sub-b": {
+   "id": "UV2024-2690:Bijlage-5.2-sub-b",
+   "vindplaats": "Bijlage punt 5.2 sub b",
+   "ouder": "UV2024-2690:Bijlage-5.2",
+   "tekst": "een lijst van ICT-producten, -diensten en -processen die door de directe leverancier of dienstverlener aan de relevante entiteiten worden geleverd.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6": {
+   "id": "UV2024-2690:Bijlage-6",
+   "vindplaats": "Bijlage punt 6",
+   "titel": "Beveiliging bij het verwerven, ontwikkelen en onderhouden van netwerk- en informatiesystemen (artikel 21, lid 2, punt e), van Richtlijn (EU) 2022/2555)",
+   "hoofdstuk": "Bijlage: Technische en methodologische vereisten als bedoeld in artikel 2 van deze verordening",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.1": {
+   "id": "UV2024-2690:Bijlage-6.1",
+   "vindplaats": "Bijlage punt 6.1",
+   "ouder": "UV2024-2690:Bijlage-6",
+   "titel": "Beveiliging bij het verwerven van ICT-diensten of ICT-producten",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.1.1": {
+   "id": "UV2024-2690:Bijlage-6.1.1",
+   "vindplaats": "Bijlage punt 6.1.1",
+   "ouder": "UV2024-2690:Bijlage-6.1",
+   "tekst": "Voor de toepassing van artikel 21, lid 2, punt e), van Richtlijn (EU) 2022/2555 bepalen en implementeren de relevante entiteiten, op basis van de overeenkomstig punt 2.1 uitgevoerde risicobeoordeling, processen voor het beheer van risico’s die voortvloeien uit het verwerven van ICT-diensten of ICT-producten van leveranciers of dienstverleners voor componenten die van cruciaal belang zijn voor de beveiliging van netwerk- en informatiesystemen van de relevante entiteiten, en dat gedurende hun hele levenscyclus.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.1.2": {
+   "id": "UV2024-2690:Bijlage-6.1.2",
+   "vindplaats": "Bijlage punt 6.1.2",
+   "ouder": "UV2024-2690:Bijlage-6.1",
+   "tekst": "Voor de toepassing van punt 6.1.1 omvatten de in punt 6.1.1 bedoelde processen:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.1.2-sub-a": {
+   "id": "UV2024-2690:Bijlage-6.1.2-sub-a",
+   "vindplaats": "Bijlage punt 6.1.2 sub a",
+   "ouder": "UV2024-2690:Bijlage-6.1.2",
+   "tekst": "beveiligingsvoorschriften die van toepassing zijn op de aan te schaffen ICT-diensten of -producten;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.1.2-sub-b": {
+   "id": "UV2024-2690:Bijlage-6.1.2-sub-b",
+   "vindplaats": "Bijlage punt 6.1.2 sub b",
+   "ouder": "UV2024-2690:Bijlage-6.1.2",
+   "tekst": "vereisten inzake beveiligingsupdates gedurende de gehele levensduur van de ICT-diensten of ICT-producten, of vervanging na het einde van de ondersteuningsperiode;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.1.2-sub-c": {
+   "id": "UV2024-2690:Bijlage-6.1.2-sub-c",
+   "vindplaats": "Bijlage punt 6.1.2 sub c",
+   "ouder": "UV2024-2690:Bijlage-6.1.2",
+   "tekst": "informatie over de hardware- en softwarecomponenten die in de ICT-diensten of ICT-producten worden gebruikt;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.1.2-sub-d": {
+   "id": "UV2024-2690:Bijlage-6.1.2-sub-d",
+   "vindplaats": "Bijlage punt 6.1.2 sub d",
+   "ouder": "UV2024-2690:Bijlage-6.1.2",
+   "tekst": "informatie over de uitgevoerde cyberbeveiligingsfuncties van de ICT-diensten of ICT-producten en de configuratie die nodig is voor de veilige werking ervan;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.1.2-sub-e": {
+   "id": "UV2024-2690:Bijlage-6.1.2-sub-e",
+   "vindplaats": "Bijlage punt 6.1.2 sub e",
+   "ouder": "UV2024-2690:Bijlage-6.1.2",
+   "tekst": "de garantie dat de ICT-diensten of ICT-producten voldoen aan de beveiligingsvereisten overeenkomstig punt a);",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.1.2-sub-f": {
+   "id": "UV2024-2690:Bijlage-6.1.2-sub-f",
+   "vindplaats": "Bijlage punt 6.1.2 sub f",
+   "ouder": "UV2024-2690:Bijlage-6.1.2",
+   "tekst": "methoden om te valideren dat de geleverde ICT-diensten of ICT-producten aan de vermelde beveiligingseisen voldoen, alsmede documentatie van de resultaten van de validering.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.1.3": {
+   "id": "UV2024-2690:Bijlage-6.1.3",
+   "vindplaats": "Bijlage punt 6.1.3",
+   "ouder": "UV2024-2690:Bijlage-6.1",
+   "tekst": "De relevante entiteiten evalueren en, waar passend, actualiseren de processen met geplande tussenpozen en wanneer zich significante incidenten voordoen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.2": {
+   "id": "UV2024-2690:Bijlage-6.2",
+   "vindplaats": "Bijlage punt 6.2",
+   "ouder": "UV2024-2690:Bijlage-6",
+   "titel": "Beveiligde ontwikkelingscyclus",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.2.1": {
+   "id": "UV2024-2690:Bijlage-6.2.1",
+   "vindplaats": "Bijlage punt 6.2.1",
+   "ouder": "UV2024-2690:Bijlage-6.2",
+   "tekst": "Alvorens een netwerk- en informatiesysteem, met inbegrip van software, te ontwikkelen, stellen de relevante entiteiten regels vast voor de beveiligde ontwikkeling van netwerk- en informatiesystemen en passen zij die toe bij de ontwikkeling van interne netwerk- en informatiesystemen of bij de uitbesteding van de ontwikkeling van netwerk- en informatiesystemen. De regels hebben betrekking op alle ontwikkelingsfasen, met inbegrip van specificatie, ontwerp, ontwikkeling, implementatie en tests.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.2.2": {
+   "id": "UV2024-2690:Bijlage-6.2.2",
+   "vindplaats": "Bijlage punt 6.2.2",
+   "ouder": "UV2024-2690:Bijlage-6.2",
+   "tekst": "Voor de toepassing van punt 6.2.1 zullen de relevante entiteiten:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.2.2-sub-a": {
+   "id": "UV2024-2690:Bijlage-6.2.2-sub-a",
+   "vindplaats": "Bijlage punt 6.2.2 sub a",
+   "ouder": "UV2024-2690:Bijlage-6.2.2",
+   "tekst": "een analyse uitvoeren van de beveiligingsvoorschriften in de specificatie- en ontwerpfase van elk ontwikkelings- of overnameproject dat door of namens die entiteiten wordt uitgevoerd;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.2.2-sub-b": {
+   "id": "UV2024-2690:Bijlage-6.2.2-sub-b",
+   "vindplaats": "Bijlage punt 6.2.2 sub b",
+   "ouder": "UV2024-2690:Bijlage-6.2.2",
+   "tekst": "beginselen voor de engineering van veilige systemen en beginselen voor veilige codering toepassen op alle activiteiten voor de ontwikkeling van informatiesystemen, zoals het bevorderen van cyberbeveiliging-by-design of zero trust-architectuur;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.2.2-sub-c": {
+   "id": "UV2024-2690:Bijlage-6.2.2-sub-c",
+   "vindplaats": "Bijlage punt 6.2.2 sub c",
+   "ouder": "UV2024-2690:Bijlage-6.2.2",
+   "tekst": "beveiligingsvoorschriften vaststellen met betrekking tot ontwikkelingsomgevingen;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.2.2-sub-d": {
+   "id": "UV2024-2690:Bijlage-6.2.2-sub-d",
+   "vindplaats": "Bijlage punt 6.2.2 sub d",
+   "ouder": "UV2024-2690:Bijlage-6.2.2",
+   "tekst": "beveiligingstestprocessen vaststellen en toepassen in de ontwikkelingscyclus;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.2.2-sub-e": {
+   "id": "UV2024-2690:Bijlage-6.2.2-sub-e",
+   "vindplaats": "Bijlage punt 6.2.2 sub e",
+   "ouder": "UV2024-2690:Bijlage-6.2.2",
+   "tekst": "gegevens over beveiligingstests op passende wijze selecteren, beschermen en beheren;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.2.2-sub-f": {
+   "id": "UV2024-2690:Bijlage-6.2.2-sub-f",
+   "vindplaats": "Bijlage punt 6.2.2 sub f",
+   "ouder": "UV2024-2690:Bijlage-6.2.2",
+   "tekst": "testgegevens saneren en anonimiseren overeenkomstig de volgens punt 2.1 uitgevoerde risicobeoordeling.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.2.3": {
+   "id": "UV2024-2690:Bijlage-6.2.3",
+   "vindplaats": "Bijlage punt 6.2.3",
+   "ouder": "UV2024-2690:Bijlage-6.2",
+   "tekst": "Voor de uitbestede ontwikkeling van netwerk- en informatiesystemen passen de relevante entiteiten tevens de in de punten 5 en 6.1 bedoelde beleidslijnen en procedures toe.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.2.4": {
+   "id": "UV2024-2690:Bijlage-6.2.4",
+   "vindplaats": "Bijlage punt 6.2.4",
+   "ouder": "UV2024-2690:Bijlage-6.2",
+   "tekst": "Met geplande tussenpozen evalueren en, indien nodig, actualiseren de relevante entiteiten hun voorschriften voor een beveiligde ontwikkeling.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.3": {
+   "id": "UV2024-2690:Bijlage-6.3",
+   "vindplaats": "Bijlage punt 6.3",
+   "ouder": "UV2024-2690:Bijlage-6",
+   "titel": "Configuratiebeheer",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.3.1": {
+   "id": "UV2024-2690:Bijlage-6.3.1",
+   "vindplaats": "Bijlage punt 6.3.1",
+   "ouder": "UV2024-2690:Bijlage-6.3",
+   "tekst": "De relevante entiteiten nemen passende maatregelen om configuraties vast te stellen, te documenteren, uit te voeren en te monitoren, met inbegrip van beveiligingsconfiguraties van hardware, software, diensten en netwerken.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.3.2": {
+   "id": "UV2024-2690:Bijlage-6.3.2",
+   "vindplaats": "Bijlage punt 6.3.2",
+   "ouder": "UV2024-2690:Bijlage-6.3",
+   "tekst": "Voor de toepassing van punt 6.3.1 zullen de relevante entiteiten:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.3.2-sub-a": {
+   "id": "UV2024-2690:Bijlage-6.3.2-sub-a",
+   "vindplaats": "Bijlage punt 6.3.2 sub a",
+   "ouder": "UV2024-2690:Bijlage-6.3.2",
+   "tekst": "de beveiliging in configuraties voor hun hardware, software, diensten en netwerken vaststellen en waarborgen;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.3.2-sub-b": {
+   "id": "UV2024-2690:Bijlage-6.3.2-sub-b",
+   "vindplaats": "Bijlage punt 6.3.2 sub b",
+   "ouder": "UV2024-2690:Bijlage-6.3.2",
+   "tekst": "procedures en instrumenten vaststellen en toepassen om de vastgestelde veilige configuraties te handhaven voor hardware, software, diensten en netwerken, voor nieuw geïnstalleerde systemen en voor systemen in bedrijf, gedurende hun levensduur.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.3.3": {
+   "id": "UV2024-2690:Bijlage-6.3.3",
+   "vindplaats": "Bijlage punt 6.3.3",
+   "ouder": "UV2024-2690:Bijlage-6.3",
+   "tekst": "De relevante entiteiten evalueren en, waar passend, actualiseren configuraties met geplande tussenpozen of wanneer zich significante incidenten of significante wijzigingen in de activiteiten of risico’s voordoen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.4": {
+   "id": "UV2024-2690:Bijlage-6.4",
+   "vindplaats": "Bijlage punt 6.4",
+   "ouder": "UV2024-2690:Bijlage-6",
+   "titel": "Veranderingsbeheer, reparatie en onderhoud",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.4.1": {
+   "id": "UV2024-2690:Bijlage-6.4.1",
+   "vindplaats": "Bijlage punt 6.4.1",
+   "ouder": "UV2024-2690:Bijlage-6.4",
+   "tekst": "De relevante entiteiten passen procedures voor veranderingsbeheer toe om wijzigingen van netwerk- en informatiesystemen te controleren. Indien van toepassing moeten de procedures in overeenstemming zijn met het algemene beleid van de relevante entiteiten inzake veranderingsbeheer.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.4.2": {
+   "id": "UV2024-2690:Bijlage-6.4.2",
+   "vindplaats": "Bijlage punt 6.4.2",
+   "ouder": "UV2024-2690:Bijlage-6.4",
+   "tekst": "De in punt 6.4.1 bedoelde procedures worden toegepast voor releases, wijzigingen en noodwijzigingen van in bedrijf zijnde software en hardware, en wijzigingen in de configuratie. De procedures zorgen ervoor dat die wijzigingen worden gedocumenteerd en, op basis van de overeenkomstig punt 2.1 uitgevoerde risicobeoordeling, worden getest en beoordeeld in het licht van de mogelijke gevolgen voordat zij worden uitgevoerd.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.4.3": {
+   "id": "UV2024-2690:Bijlage-6.4.3",
+   "vindplaats": "Bijlage punt 6.4.3",
+   "ouder": "UV2024-2690:Bijlage-6.4",
+   "tekst": "Indien de reguliere procedures voor veranderingsbeheer niet konden worden gevolgd als gevolg van een noodsituatie, documenteren de relevante entiteiten het resultaat van de wijziging en de uitleg waarom de procedures niet konden worden gevolgd.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.4.4": {
+   "id": "UV2024-2690:Bijlage-6.4.4",
+   "vindplaats": "Bijlage punt 6.4.4",
+   "ouder": "UV2024-2690:Bijlage-6.4",
+   "tekst": "De relevante entiteiten evalueren en, waar passend, actualiseren de procedures met geplande tussenpozen en wanneer significante incidenten of significante wijzigingen in activiteiten of risico’s plaatsvinden.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.5": {
+   "id": "UV2024-2690:Bijlage-6.5",
+   "vindplaats": "Bijlage punt 6.5",
+   "ouder": "UV2024-2690:Bijlage-6",
+   "titel": "Beveiligingstests",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.5.1": {
+   "id": "UV2024-2690:Bijlage-6.5.1",
+   "vindplaats": "Bijlage punt 6.5.1",
+   "ouder": "UV2024-2690:Bijlage-6.5",
+   "tekst": "De relevante entiteiten dragen zorg voor het vaststellen, uitvoeren en toepassen van een beleid en procedures voor beveiligingstests.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.5.2": {
+   "id": "UV2024-2690:Bijlage-6.5.2",
+   "vindplaats": "Bijlage punt 6.5.2",
+   "ouder": "UV2024-2690:Bijlage-6.5",
+   "tekst": "De relevante entiteiten:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.5.2-sub-a": {
+   "id": "UV2024-2690:Bijlage-6.5.2-sub-a",
+   "vindplaats": "Bijlage punt 6.5.2 sub a",
+   "ouder": "UV2024-2690:Bijlage-6.5.2",
+   "tekst": "stellen, op basis van de overeenkomstig punt 2.1 uitgevoerde risicobeoordeling, de noodzaak, de reikwijdte, de frequentie en het type van de beveiligingstests vast;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.5.2-sub-b": {
+   "id": "UV2024-2690:Bijlage-6.5.2-sub-b",
+   "vindplaats": "Bijlage punt 6.5.2 sub b",
+   "ouder": "UV2024-2690:Bijlage-6.5.2",
+   "tekst": "voeren beveiligingstests uit volgens een gedocumenteerde testmethode, die betrekking heeft op de componenten die in een risicoanalyse als relevant voor een veilige werking zijn aangemerkt;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.5.2-sub-c": {
+   "id": "UV2024-2690:Bijlage-6.5.2-sub-c",
+   "vindplaats": "Bijlage punt 6.5.2 sub c",
+   "ouder": "UV2024-2690:Bijlage-6.5.2",
+   "tekst": "documenteren het type, de reikwijdte, het tijdstip en de resultaten van de tests, met inbegrip van de beoordeling van het kritieke karakter en de risicobeperkende maatregelen voor elke bevinding;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.5.2-sub-d": {
+   "id": "UV2024-2690:Bijlage-6.5.2-sub-d",
+   "vindplaats": "Bijlage punt 6.5.2 sub d",
+   "ouder": "UV2024-2690:Bijlage-6.5.2",
+   "tekst": "passen risicobeperkende maatregelen toe in geval van kritieke bevindingen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.5.3": {
+   "id": "UV2024-2690:Bijlage-6.5.3",
+   "vindplaats": "Bijlage punt 6.5.3",
+   "ouder": "UV2024-2690:Bijlage-6.5",
+   "tekst": "De relevante entiteiten evalueren en, waar passend, actualiseren hun beveiligingstestbeleid met geplande tussenpozen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.6": {
+   "id": "UV2024-2690:Bijlage-6.6",
+   "vindplaats": "Bijlage punt 6.6",
+   "ouder": "UV2024-2690:Bijlage-6",
+   "titel": "Beveiligingspatchbeheer",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.6.1": {
+   "id": "UV2024-2690:Bijlage-6.6.1",
+   "vindplaats": "Bijlage punt 6.6.1",
+   "ouder": "UV2024-2690:Bijlage-6.6",
+   "tekst": "De relevante entiteiten specificeren en passen procedures toe die in overeenstemming zijn met de in punt 6.4.1 bedoelde procedures voor veranderingsbeheer en met de procedures voor kwetsbaarheidsbeheer, risicobeheer en andere relevante beheerprocedures, om ervoor te zorgen dat:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.6.1-sub-a": {
+   "id": "UV2024-2690:Bijlage-6.6.1-sub-a",
+   "vindplaats": "Bijlage punt 6.6.1 sub a",
+   "ouder": "UV2024-2690:Bijlage-6.6.1",
+   "tekst": "beveiligingspatches worden toegepast binnen een redelijke termijn nadat zij beschikbaar zijn;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.6.1-sub-b": {
+   "id": "UV2024-2690:Bijlage-6.6.1-sub-b",
+   "vindplaats": "Bijlage punt 6.6.1 sub b",
+   "ouder": "UV2024-2690:Bijlage-6.6.1",
+   "tekst": "beveiligingspatches worden getest voordat zij in productiesystemen worden toegepast;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.6.1-sub-c": {
+   "id": "UV2024-2690:Bijlage-6.6.1-sub-c",
+   "vindplaats": "Bijlage punt 6.6.1 sub c",
+   "ouder": "UV2024-2690:Bijlage-6.6.1",
+   "tekst": "beveiligingspatches afkomstig zijn van betrouwbare bronnen en op integriteit worden gecontroleerd;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.6.1-sub-d": {
+   "id": "UV2024-2690:Bijlage-6.6.1-sub-d",
+   "vindplaats": "Bijlage punt 6.6.1 sub d",
+   "ouder": "UV2024-2690:Bijlage-6.6.1",
+   "tekst": "er aanvullende maatregelen worden genomen en restrisico’s worden aanvaard in gevallen waarin een patch niet beschikbaar is of niet wordt toegepast overeenkomstig punt 6.6.2.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.6.2": {
+   "id": "UV2024-2690:Bijlage-6.6.2",
+   "vindplaats": "Bijlage punt 6.6.2",
+   "ouder": "UV2024-2690:Bijlage-6.6",
+   "tekst": "In afwijking van punt 6.6.1, punt a), kunnen de relevante entiteiten ervoor kiezen geen beveiligingspatches toe te passen wanneer de nadelen van de toepassing van de beveiligingspatches zwaarder wegen dan de voordelen op het gebied van cyberbeveiliging. De relevante entiteiten documenteren en motiveren naar behoren de redenen voor een dergelijk besluit.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.7": {
+   "id": "UV2024-2690:Bijlage-6.7",
+   "vindplaats": "Bijlage punt 6.7",
+   "ouder": "UV2024-2690:Bijlage-6",
+   "titel": "Netwerkbeveiliging",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.7.1": {
+   "id": "UV2024-2690:Bijlage-6.7.1",
+   "vindplaats": "Bijlage punt 6.7.1",
+   "ouder": "UV2024-2690:Bijlage-6.7",
+   "tekst": "De relevante entiteiten nemen passende maatregelen om hun netwerk- en informatiesystemen tegen cyberdreigingen te beschermen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.7.2": {
+   "id": "UV2024-2690:Bijlage-6.7.2",
+   "vindplaats": "Bijlage punt 6.7.2",
+   "ouder": "UV2024-2690:Bijlage-6.7",
+   "tekst": "Voor de toepassing van punt 6.7.1 zullen de relevante entiteiten:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.7.2-sub-a": {
+   "id": "UV2024-2690:Bijlage-6.7.2-sub-a",
+   "vindplaats": "Bijlage punt 6.7.2 sub a",
+   "ouder": "UV2024-2690:Bijlage-6.7.2",
+   "tekst": "de architectuur van het netwerk op begrijpelijke en actuele wijze documenteren;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.7.2-sub-b": {
+   "id": "UV2024-2690:Bijlage-6.7.2-sub-b",
+   "vindplaats": "Bijlage punt 6.7.2 sub b",
+   "ouder": "UV2024-2690:Bijlage-6.7.2",
+   "tekst": "controles vaststellen en toepassen om de interne netwerkdomeinen van de relevante entiteiten te beschermen tegen ongeoorloofde toegang;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.7.2-sub-c": {
+   "id": "UV2024-2690:Bijlage-6.7.2-sub-c",
+   "vindplaats": "Bijlage punt 6.7.2 sub c",
+   "ouder": "UV2024-2690:Bijlage-6.7.2",
+   "tekst": "controles configureren om toegang en netwerkcommunicatie te voorkomen die niet vereist zijn voor de werking van de relevante entiteiten;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.7.2-sub-d": {
+   "id": "UV2024-2690:Bijlage-6.7.2-sub-d",
+   "vindplaats": "Bijlage punt 6.7.2 sub d",
+   "ouder": "UV2024-2690:Bijlage-6.7.2",
+   "tekst": "controles bepalen en toepassen voor toegang op afstand tot netwerk- en informatiesystemen, met inbegrip van dienstenaanbieders;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.7.2-sub-e": {
+   "id": "UV2024-2690:Bijlage-6.7.2-sub-e",
+   "vindplaats": "Bijlage punt 6.7.2 sub e",
+   "ouder": "UV2024-2690:Bijlage-6.7.2",
+   "tekst": "geen systemen voor het beheer van de uitvoering van het beveiligingsbeleid, voor andere doeleinden gebruiken;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.7.2-sub-f": {
+   "id": "UV2024-2690:Bijlage-6.7.2-sub-f",
+   "vindplaats": "Bijlage punt 6.7.2 sub f",
+   "ouder": "UV2024-2690:Bijlage-6.7.2",
+   "tekst": "niet-noodzakelijke aansluitingen en diensten uitdrukkelijk verbieden of deactiveren;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.7.2-sub-g": {
+   "id": "UV2024-2690:Bijlage-6.7.2-sub-g",
+   "vindplaats": "Bijlage punt 6.7.2 sub g",
+   "ouder": "UV2024-2690:Bijlage-6.7.2",
+   "tekst": "waar passend uitsluitend toegang verlenen tot de netwerk- en informatiesystemen van de relevante entiteiten door middel van door die entiteiten gemachtigde apparatuur;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.7.2-sub-h": {
+   "id": "UV2024-2690:Bijlage-6.7.2-sub-h",
+   "vindplaats": "Bijlage punt 6.7.2 sub h",
+   "ouder": "UV2024-2690:Bijlage-6.7.2",
+   "tekst": "aansluitingen van dienstverleners alleen toestaan na een autorisatieverzoek en voor een bepaalde periode, zoals de duur van een onderhoudsactiviteit;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.7.2-sub-i": {
+   "id": "UV2024-2690:Bijlage-6.7.2-sub-i",
+   "vindplaats": "Bijlage punt 6.7.2 sub i",
+   "ouder": "UV2024-2690:Bijlage-6.7.2",
+   "tekst": "zorgen voor communicatie tussen verschillende systemen uitsluitend via betrouwbare kanalen die geïsoleerd zijn door middel van logische, cryptografische of fysieke scheiding van andere communicatiekanalen, en zorgen voor een gegarandeerde bepaling van hun eindpunten en bescherming van de kanaalgegevens tegen wijziging of openbaarmaking;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.7.2-sub-j": {
+   "id": "UV2024-2690:Bijlage-6.7.2-sub-j",
+   "vindplaats": "Bijlage punt 6.7.2 sub j",
+   "ouder": "UV2024-2690:Bijlage-6.7.2",
+   "tekst": "een uitvoeringsplan vaststellen voor de volledige overgang naar communicatieprotocollen van de recentste generatie netwerklaag op een veilige, passende en geleidelijke manier en maatregelen vaststellen om die overgang te versnellen;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.7.2-sub-k": {
+   "id": "UV2024-2690:Bijlage-6.7.2-sub-k",
+   "vindplaats": "Bijlage punt 6.7.2 sub k",
+   "ouder": "UV2024-2690:Bijlage-6.7.2",
+   "tekst": "een uitvoeringsplan vaststellen voor de invoering van internationaal overeengekomen en interoperabele moderne normen voor e-mailcommunicatie om e-mailcommunicatie te beveiligen om kwetsbaarheden in verband met e-mailgerelateerde dreigingen te beperken, en maatregelen vast te stellen om die uitrol te versnellen;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.7.2-sub-l": {
+   "id": "UV2024-2690:Bijlage-6.7.2-sub-l",
+   "vindplaats": "Bijlage punt 6.7.2 sub l",
+   "ouder": "UV2024-2690:Bijlage-6.7.2",
+   "tekst": "beste praktijken toepassen voor de beveiliging van de DNS en voor de routingbeveiliging en routinghygiëne op het internet van het verkeer dat afkomstig is van en bestemd is voor het netwerk.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.7.3": {
+   "id": "UV2024-2690:Bijlage-6.7.3",
+   "vindplaats": "Bijlage punt 6.7.3",
+   "ouder": "UV2024-2690:Bijlage-6.7",
+   "tekst": "De relevante entiteiten evalueren en, waar passend, actualiseren deze maatregelen met geplande tussenpozen en wanneer zich significante incidenten of significante wijzigingen in de activiteiten of risico’s voordoen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.8": {
+   "id": "UV2024-2690:Bijlage-6.8",
+   "vindplaats": "Bijlage punt 6.8",
+   "ouder": "UV2024-2690:Bijlage-6",
+   "titel": "Netwerksegmentatie",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.8.1": {
+   "id": "UV2024-2690:Bijlage-6.8.1",
+   "vindplaats": "Bijlage punt 6.8.1",
+   "ouder": "UV2024-2690:Bijlage-6.8",
+   "tekst": "De relevante entiteiten segmenteren systemen in netwerken of zones overeenkomstig de resultaten van de in punt 2.1 bedoelde risicobeoordeling. Zij segmenteren hun systemen en netwerken van systemen en netwerken van derden.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.8.2": {
+   "id": "UV2024-2690:Bijlage-6.8.2",
+   "vindplaats": "Bijlage punt 6.8.2",
+   "ouder": "UV2024-2690:Bijlage-6.8",
+   "tekst": "Daartoe zullen de relevante entiteiten:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.8.2-sub-a": {
+   "id": "UV2024-2690:Bijlage-6.8.2-sub-a",
+   "vindplaats": "Bijlage punt 6.8.2 sub a",
+   "ouder": "UV2024-2690:Bijlage-6.8.2",
+   "tekst": "rekening houden met de functionele, logische en fysieke relatie, met inbegrip van de locatie, tussen betrouwbare systemen en diensten;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.8.2-sub-b": {
+   "id": "UV2024-2690:Bijlage-6.8.2-sub-b",
+   "vindplaats": "Bijlage punt 6.8.2 sub b",
+   "ouder": "UV2024-2690:Bijlage-6.8.2",
+   "tekst": "toegang verlenen tot een netwerk of zone op basis van een beoordeling van de beveiligingsvoorschriften;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.8.2-sub-c": {
+   "id": "UV2024-2690:Bijlage-6.8.2-sub-c",
+   "vindplaats": "Bijlage punt 6.8.2 sub c",
+   "ouder": "UV2024-2690:Bijlage-6.8.2",
+   "tekst": "systemen behouden die van cruciaal belang zijn voor de werking van de relevante entiteiten of voor de veiligheid in beveiligde zones;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.8.2-sub-d": {
+   "id": "UV2024-2690:Bijlage-6.8.2-sub-d",
+   "vindplaats": "Bijlage punt 6.8.2 sub d",
+   "ouder": "UV2024-2690:Bijlage-6.8.2",
+   "tekst": "een gedemilitariseerde zone in hun communicatienetwerken uitrollen om te waarborgen dat communicatie die afkomstig is van of bestemd is voor hun netwerken, beveiligd is;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.8.2-sub-e": {
+   "id": "UV2024-2690:Bijlage-6.8.2-sub-e",
+   "vindplaats": "Bijlage punt 6.8.2 sub e",
+   "ouder": "UV2024-2690:Bijlage-6.8.2",
+   "tekst": "de toegang tot en de communicatie tussen en binnen zones beperken tot die welke nodig zijn voor de werking van de relevante entiteiten of voor de veiligheid;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.8.2-sub-f": {
+   "id": "UV2024-2690:Bijlage-6.8.2-sub-f",
+   "vindplaats": "Bijlage punt 6.8.2 sub f",
+   "ouder": "UV2024-2690:Bijlage-6.8.2",
+   "tekst": "het specifieke netwerk voor het beheer van netwerk- en informatiesystemen scheiden van het operationele netwerk van de relevante entiteiten;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.8.2-sub-g": {
+   "id": "UV2024-2690:Bijlage-6.8.2-sub-g",
+   "vindplaats": "Bijlage punt 6.8.2 sub g",
+   "ouder": "UV2024-2690:Bijlage-6.8.2",
+   "tekst": "de kanalen voor netwerkbeheer scheiden van ander netwerkverkeer;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.8.2-sub-h": {
+   "id": "UV2024-2690:Bijlage-6.8.2-sub-h",
+   "vindplaats": "Bijlage punt 6.8.2 sub h",
+   "ouder": "UV2024-2690:Bijlage-6.8.2",
+   "tekst": "de productiesystemen voor de diensten van de relevante entiteiten scheiden van de systemen die worden gebruikt voor de ontwikkeling en tests, met inbegrip van back-ups.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.8.3": {
+   "id": "UV2024-2690:Bijlage-6.8.3",
+   "vindplaats": "Bijlage punt 6.8.3",
+   "ouder": "UV2024-2690:Bijlage-6.8",
+   "tekst": "De relevante entiteiten evalueren en, waar passend, actualiseren de netwerksegmentatie met geplande tussenpozen en wanneer significante incidenten of significante wijzigingen in activiteiten of risico’s plaatsvinden.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.9": {
+   "id": "UV2024-2690:Bijlage-6.9",
+   "vindplaats": "Bijlage punt 6.9",
+   "ouder": "UV2024-2690:Bijlage-6",
+   "titel": "Bescherming tegen kwaadaardige en ongeoorloofde software",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.9.1": {
+   "id": "UV2024-2690:Bijlage-6.9.1",
+   "vindplaats": "Bijlage punt 6.9.1",
+   "ouder": "UV2024-2690:Bijlage-6.9",
+   "tekst": "De relevante entiteiten beschermen hun netwerk- en informatiesystemen tegen kwaadaardige en ongeoorloofde software.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.9.2": {
+   "id": "UV2024-2690:Bijlage-6.9.2",
+   "vindplaats": "Bijlage punt 6.9.2",
+   "ouder": "UV2024-2690:Bijlage-6.9",
+   "tekst": "Daartoe implementeren de relevante entiteiten met name maatregelen om het gebruik van kwaadaardige en ongeoorloofde software op te sporen of te voorkomen. De relevante entiteiten zorgen er waar passend voor dat hun netwerk- en informatiesystemen zijn uitgerust met software voor detectie en respons, die regelmatig wordt bijgewerkt overeenkomstig de overeenkomstig punt 2.1 uitgevoerde risicobeoordeling en de contractuele overeenkomsten met de aanbieders.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.10": {
+   "id": "UV2024-2690:Bijlage-6.10",
+   "vindplaats": "Bijlage punt 6.10",
+   "ouder": "UV2024-2690:Bijlage-6",
+   "titel": "Aanpak en openbaarmaking van kwetsbaarheden",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.10.1": {
+   "id": "UV2024-2690:Bijlage-6.10.1",
+   "vindplaats": "Bijlage punt 6.10.1",
+   "ouder": "UV2024-2690:Bijlage-6.10",
+   "tekst": "De relevante entiteiten verkrijgen informatie over technische kwetsbaarheden in hun netwerk- en informatiesystemen, evalueren hun blootstelling aan dergelijke kwetsbaarheden en nemen passende maatregelen om de kwetsbaarheden te beheren.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.10.2": {
+   "id": "UV2024-2690:Bijlage-6.10.2",
+   "vindplaats": "Bijlage punt 6.10.2",
+   "ouder": "UV2024-2690:Bijlage-6.10",
+   "tekst": "Voor de toepassing van punt 6.10.1 zullen de relevante entiteiten:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.10.2-sub-a": {
+   "id": "UV2024-2690:Bijlage-6.10.2-sub-a",
+   "vindplaats": "Bijlage punt 6.10.2 sub a",
+   "ouder": "UV2024-2690:Bijlage-6.10.2",
+   "tekst": "de informatie over kwetsbaarheden monitoren via passende kanalen, zoals aankondigingen van CSIRT’s, bevoegde autoriteiten, of door leveranciers of dienstverleners verstrekte informatie;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.10.2-sub-b": {
+   "id": "UV2024-2690:Bijlage-6.10.2-sub-b",
+   "vindplaats": "Bijlage punt 6.10.2 sub b",
+   "ouder": "UV2024-2690:Bijlage-6.10.2",
+   "tekst": "waar passend kwetsbaarheidsscans uitvoeren en met geplande tussenpozen het bewijs van de resultaten van de scans vastleggen;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.10.2-sub-c": {
+   "id": "UV2024-2690:Bijlage-6.10.2-sub-c",
+   "vindplaats": "Bijlage punt 6.10.2 sub c",
+   "ouder": "UV2024-2690:Bijlage-6.10.2",
+   "tekst": "onverwijld kwetsbaarheden aanpakken die door de relevante entiteiten als kritiek voor hun activiteiten zijn aangemerkt;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.10.2-sub-d": {
+   "id": "UV2024-2690:Bijlage-6.10.2-sub-d",
+   "vindplaats": "Bijlage punt 6.10.2 sub d",
+   "ouder": "UV2024-2690:Bijlage-6.10.2",
+   "tekst": "ervoor zorgen dat hun aanpak van kwetsbaarheden verenigbaar is met hun procedures voor veranderingsbeheer, beveiligingspatchbeheer, risicobeheer en incidentenbeheer;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.10.2-sub-e": {
+   "id": "UV2024-2690:Bijlage-6.10.2-sub-e",
+   "vindplaats": "Bijlage punt 6.10.2 sub e",
+   "ouder": "UV2024-2690:Bijlage-6.10.2",
+   "tekst": "een procedure vaststellen voor de openbaarmaking van kwetsbaarheden overeenkomstig het toepasselijke nationale gecoördineerde beleid inzake openbaarmaking van kwetsbaarheden.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.10.3": {
+   "id": "UV2024-2690:Bijlage-6.10.3",
+   "vindplaats": "Bijlage punt 6.10.3",
+   "ouder": "UV2024-2690:Bijlage-6.10",
+   "tekst": "Indien de potentiële gevolgen van de kwetsbaarheid dit rechtvaardigen, stellen de relevante entiteiten een plan op en voeren zij dit uit om de kwetsbaarheid te beperken. In andere gevallen documenteren en motiveren de relevante entiteiten de reden waarom de kwetsbaarheid geen herstel vereist.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-6.10.4": {
+   "id": "UV2024-2690:Bijlage-6.10.4",
+   "vindplaats": "Bijlage punt 6.10.4",
+   "ouder": "UV2024-2690:Bijlage-6.10",
+   "tekst": "De relevante entiteiten evalueren en, waar passend, actualiseren met geplande tussenpozen de kanalen die zij gebruiken voor het monitoren van de informatie over kwetsbaarheden.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-7": {
+   "id": "UV2024-2690:Bijlage-7",
+   "vindplaats": "Bijlage punt 7",
+   "titel": "Beleid en procedures om de doeltreffendheid van maatregelen voor het beheer van cyberbeveiligingsrisico’s te beoordelen (artikel 21, lid 2, punt f), van Richtlijn (EU) 2022/2555)",
+   "hoofdstuk": "Bijlage: Technische en methodologische vereisten als bedoeld in artikel 2 van deze verordening",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-7.1": {
+   "id": "UV2024-2690:Bijlage-7.1",
+   "vindplaats": "Bijlage punt 7.1",
+   "ouder": "UV2024-2690:Bijlage-7",
+   "tekst": "Voor de toepassing van artikel 21, lid 2, punt f), van Richtlijn (EU) 2022/2555 zorgen de relevante entiteiten voor de vaststelling, uitvoering en toepassing van een beleid en procedures om te beoordelen of de maatregelen voor risicobeheer op het gebied van cyberbeveiliging die door de relevante entiteit zijn genomen, doeltreffend worden uitgevoerd en gehandhaafd.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-7.2": {
+   "id": "UV2024-2690:Bijlage-7.2",
+   "vindplaats": "Bijlage punt 7.2",
+   "ouder": "UV2024-2690:Bijlage-7",
+   "tekst": "In het beleid en de procedures als bedoeld in punt 7.1 wordt rekening gehouden met de resultaten van de risicobeoordeling overeenkomstig punt 2.1 en met significante incidenten uit het verleden. De relevante entiteiten bepalen:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-7.2-sub-a": {
+   "id": "UV2024-2690:Bijlage-7.2-sub-a",
+   "vindplaats": "Bijlage punt 7.2 sub a",
+   "ouder": "UV2024-2690:Bijlage-7.2",
+   "tekst": "welke maatregelen voor het beheer van cyberbeveiligingsrisico’s moeten worden gemonitord en gemeten, met inbegrip van processen en controles;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-7.2-sub-b": {
+   "id": "UV2024-2690:Bijlage-7.2-sub-b",
+   "vindplaats": "Bijlage punt 7.2 sub b",
+   "ouder": "UV2024-2690:Bijlage-7.2",
+   "tekst": "de methoden voor het monitoren, meten, analyseren en evalueren, al naargelang het geval, om te zorgen voor valide resultaten;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-7.2-sub-c": {
+   "id": "UV2024-2690:Bijlage-7.2-sub-c",
+   "vindplaats": "Bijlage punt 7.2 sub c",
+   "ouder": "UV2024-2690:Bijlage-7.2",
+   "tekst": "wanneer de monitoring en de meting moeten worden uitgevoerd;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-7.2-sub-d": {
+   "id": "UV2024-2690:Bijlage-7.2-sub-d",
+   "vindplaats": "Bijlage punt 7.2 sub d",
+   "ouder": "UV2024-2690:Bijlage-7.2",
+   "tekst": "wie verantwoordelijk is voor het monitoren en meten van de doeltreffendheid van de maatregelen voor het beheer van cyberbeveiligingsrisico’s;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-7.2-sub-e": {
+   "id": "UV2024-2690:Bijlage-7.2-sub-e",
+   "vindplaats": "Bijlage punt 7.2 sub e",
+   "ouder": "UV2024-2690:Bijlage-7.2",
+   "tekst": "wanneer de resultaten van de monitoring en meting moeten worden geanalyseerd en geëvalueerd;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-7.2-sub-f": {
+   "id": "UV2024-2690:Bijlage-7.2-sub-f",
+   "vindplaats": "Bijlage punt 7.2 sub f",
+   "ouder": "UV2024-2690:Bijlage-7.2",
+   "tekst": "wie deze resultaten moet analyseren en evalueren.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-7.3": {
+   "id": "UV2024-2690:Bijlage-7.3",
+   "vindplaats": "Bijlage punt 7.3",
+   "ouder": "UV2024-2690:Bijlage-7",
+   "tekst": "De relevante entiteiten evalueren en, waar passend, actualiseren het beleid en de procedures met geplande tussenpozen en bij significante incidenten of significante wijzigingen in activiteiten of risico’s.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-8": {
+   "id": "UV2024-2690:Bijlage-8",
+   "vindplaats": "Bijlage punt 8",
+   "titel": "Basispraktijken op het gebied van cyberhygiëne en opleiding op het gebied van cyberbeveiliging (artikel 21, lid 2, punt g), van Richtlijn (EU) 2022/2555)",
+   "hoofdstuk": "Bijlage: Technische en methodologische vereisten als bedoeld in artikel 2 van deze verordening",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-8.1": {
+   "id": "UV2024-2690:Bijlage-8.1",
+   "vindplaats": "Bijlage punt 8.1",
+   "ouder": "UV2024-2690:Bijlage-8",
+   "titel": "Bewustmaking en basispraktijken op het gebied van cyberhygiëne",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-8.1.1": {
+   "id": "UV2024-2690:Bijlage-8.1.1",
+   "vindplaats": "Bijlage punt 8.1.1",
+   "ouder": "UV2024-2690:Bijlage-8.1",
+   "tekst": "Voor de toepassing van artikel 21, lid 2, punt g), van Richtlijn (EU) 2022/2555 zorgen de relevante entiteiten ervoor dat hun werknemers, met inbegrip van leden van bestuursorganen, alsook directe leveranciers en dienstverleners zich bewust zijn van risico’s, op de hoogte zijn van het belang van cyberbeveiliging en praktijken op het gebied van cyberhygiëne toepassen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-8.1.2": {
+   "id": "UV2024-2690:Bijlage-8.1.2",
+   "vindplaats": "Bijlage punt 8.1.2",
+   "ouder": "UV2024-2690:Bijlage-8.1",
+   "tekst": "Voor de toepassing van punt 8.1.1 bieden de relevante entiteiten aan hun werknemers, met inbegrip van leden van bestuursorganen, alsook aan directe leveranciers en dienstverleners, waar passend overeenkomstig punt 5.1.4, een bewustmakingsprogramma aan dat:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-8.1.2-sub-a": {
+   "id": "UV2024-2690:Bijlage-8.1.2-sub-a",
+   "vindplaats": "Bijlage punt 8.1.2 sub a",
+   "ouder": "UV2024-2690:Bijlage-8.1.2",
+   "tekst": "op regelmatige tijdstippen wordt gepland, zodat de activiteiten worden herhaald en nieuwe werknemers er ook bij worden betrokken;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-8.1.2-sub-b": {
+   "id": "UV2024-2690:Bijlage-8.1.2-sub-b",
+   "vindplaats": "Bijlage punt 8.1.2 sub b",
+   "ouder": "UV2024-2690:Bijlage-8.1.2",
+   "tekst": "wordt vastgesteld in overeenstemming met het beleid inzake netwerk- en informatiebeveiliging, themaspecifieke beleidsmaatregelen en relevante procedures inzake netwerk- en informatiebeveiliging;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-8.1.2-sub-c": {
+   "id": "UV2024-2690:Bijlage-8.1.2-sub-c",
+   "vindplaats": "Bijlage punt 8.1.2 sub c",
+   "ouder": "UV2024-2690:Bijlage-8.1.2",
+   "tekst": "informatie bevat over relevante cyberdreigingen, de bestaande maatregelen voor het beheer van cyberbeveiligingsrisico’s, contactpunten en middelen voor aanvullende informatie en advies over cyberbeveiligingsaangelegenheden, alsook praktijken op het gebied van cyberhygiëne voor gebruikers.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-8.1.3": {
+   "id": "UV2024-2690:Bijlage-8.1.3",
+   "vindplaats": "Bijlage punt 8.1.3",
+   "ouder": "UV2024-2690:Bijlage-8.1",
+   "tekst": "Het bewustmakingsprogramma wordt, waar passend, getest op doeltreffendheid. Het bewustmakingsprogramma wordt geactualiseerd en op geplande tijdstippen aangeboden, rekening houdend met veranderingen in praktijken op het gebied van cyberhygiëne en het huidige dreigingslandschap en risico’s voor de relevante entiteiten.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-8.2": {
+   "id": "UV2024-2690:Bijlage-8.2",
+   "vindplaats": "Bijlage punt 8.2",
+   "ouder": "UV2024-2690:Bijlage-8",
+   "titel": "Beveiligingsopleiding",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-8.2.1": {
+   "id": "UV2024-2690:Bijlage-8.2.1",
+   "vindplaats": "Bijlage punt 8.2.1",
+   "ouder": "UV2024-2690:Bijlage-8.2",
+   "tekst": "De relevante entiteiten duiden werknemers aan wier taken vaardigheden en deskundigheid op het gebied van beveiliging vereisen, en zorgen ervoor dat zij regelmatig opleiding krijgen over de beveiliging van netwerk- en informatiesystemen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-8.2.2": {
+   "id": "UV2024-2690:Bijlage-8.2.2",
+   "vindplaats": "Bijlage punt 8.2.2",
+   "ouder": "UV2024-2690:Bijlage-8.2",
+   "tekst": "De relevante entiteiten dragen zorg voor het opstellen, uitvoeren en toepassen van een opleidingsprogramma in overeenstemming met het beleid inzake netwerk- en informatiebeveiliging, themaspecifieke beleidsmaatregelen en andere relevante procedures inzake netwerk- en informatiebeveiliging, waarin de opleidingsbehoeften voor bepaalde rollen en functies op basis van criteria zijn vastgelegd.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-8.2.3": {
+   "id": "UV2024-2690:Bijlage-8.2.3",
+   "vindplaats": "Bijlage punt 8.2.3",
+   "ouder": "UV2024-2690:Bijlage-8.2",
+   "tekst": "De in punt 8.2.1 bedoelde opleiding moet relevant zijn voor de functie van de werknemer en de doeltreffendheid ervan moet worden beoordeeld. De opleiding moet rekening houden met de bestaande beveiligingsmaatregelen en betrekking hebben op het volgende:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-8.2.3-sub-a": {
+   "id": "UV2024-2690:Bijlage-8.2.3-sub-a",
+   "vindplaats": "Bijlage punt 8.2.3 sub a",
+   "ouder": "UV2024-2690:Bijlage-8.2.3",
+   "tekst": "instructies met betrekking tot de veilige configuratie en werking van de netwerk- en informatiesystemen, met inbegrip van mobiele apparaten;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-8.2.3-sub-b": {
+   "id": "UV2024-2690:Bijlage-8.2.3-sub-b",
+   "vindplaats": "Bijlage punt 8.2.3 sub b",
+   "ouder": "UV2024-2690:Bijlage-8.2.3",
+   "tekst": "een briefing over bekende cyberdreigingen;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-8.2.3-sub-c": {
+   "id": "UV2024-2690:Bijlage-8.2.3-sub-c",
+   "vindplaats": "Bijlage punt 8.2.3 sub c",
+   "ouder": "UV2024-2690:Bijlage-8.2.3",
+   "tekst": "opleiding over het gedrag wanneer zich gebeurtenissen voordoen die relevant zijn voor de beveiliging.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-8.2.4": {
+   "id": "UV2024-2690:Bijlage-8.2.4",
+   "vindplaats": "Bijlage punt 8.2.4",
+   "ouder": "UV2024-2690:Bijlage-8.2",
+   "tekst": "De relevante entiteiten bieden opleiding aan aan personeelsleden die overstappen naar nieuwe functies of rollen die vaardigheden en deskundigheid op beveiligingsgebied vereisen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-8.2.5": {
+   "id": "UV2024-2690:Bijlage-8.2.5",
+   "vindplaats": "Bijlage punt 8.2.5",
+   "ouder": "UV2024-2690:Bijlage-8.2",
+   "tekst": "Het programma wordt bijgewerkt en op gezette tijden uitgevoerd, rekening houdend met het toepasselijke beleid en de toepasselijke regels, de toegewezen taken, de verantwoordelijkheden, evenals met bekende cyberdreigingen en technologische ontwikkelingen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-9": {
+   "id": "UV2024-2690:Bijlage-9",
+   "vindplaats": "Bijlage punt 9",
+   "titel": "Cryptografie (artikel 21, lid 2, punt h), van Richtlijn (EU) 2022/2555)",
+   "hoofdstuk": "Bijlage: Technische en methodologische vereisten als bedoeld in artikel 2 van deze verordening",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-9.1": {
+   "id": "UV2024-2690:Bijlage-9.1",
+   "vindplaats": "Bijlage punt 9.1",
+   "ouder": "UV2024-2690:Bijlage-9",
+   "tekst": "Voor de toepassing van artikel 21, lid 2, punt h), van Richtlijn (EU) 2022/2555 dragen de relevante entiteiten zorg voor het vaststellen, uitvoeren en toepassen van een beleid en procedures met betrekking tot cryptografie, teneinde een adequaat en doeltreffend gebruik van cryptografie te waarborgen ter bescherming van de vertrouwelijkheid, de authenticiteit en de integriteit van gegevens in overeenstemming met het classificatieniveau van de activa van de relevante entiteiten en de resultaten van de overeenkomstig punt 2.1 uitgevoerde risicobeoordeling.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-9.2": {
+   "id": "UV2024-2690:Bijlage-9.2",
+   "vindplaats": "Bijlage punt 9.2",
+   "ouder": "UV2024-2690:Bijlage-9",
+   "tekst": "In het beleid en de procedures als bedoeld in punt 9.1 wordt het volgende vastgesteld:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-9.2-sub-a": {
+   "id": "UV2024-2690:Bijlage-9.2-sub-a",
+   "vindplaats": "Bijlage punt 9.2 sub a",
+   "ouder": "UV2024-2690:Bijlage-9.2",
+   "tekst": "in overeenstemming met de classificatie van activa van de relevante entiteiten, het type, de sterkte en de kwaliteit van de cryptografische maatregelen die nodig zijn om de activa van de relevante entiteiten te beschermen, met inbegrip van inactieve gegevens en gegevens in transit;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-9.2-sub-b": {
+   "id": "UV2024-2690:Bijlage-9.2-sub-b",
+   "vindplaats": "Bijlage punt 9.2 sub b",
+   "ouder": "UV2024-2690:Bijlage-9.2",
+   "tekst": "op basis van punt a), de vast te stellen protocollen of families van protocollen, alsmede cryptografische algoritmen, versleutelingssterkte, cryptografische oplossingen en gebruikspraktijken die moeten worden goedgekeurd en die vereist zijn voor gebruik in de relevante entiteiten, waar passend volgens een crypto-agility-benadering;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-9.2-sub-c": {
+   "id": "UV2024-2690:Bijlage-9.2-sub-c",
+   "vindplaats": "Bijlage punt 9.2 sub c",
+   "ouder": "UV2024-2690:Bijlage-9.2",
+   "tekst": "de benadering van de relevante entiteiten op het gebied van sleutelbeheer, met inbegrip van, waar passend, methoden voor:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-9.2-sub-c-i": {
+   "id": "UV2024-2690:Bijlage-9.2-sub-c-i",
+   "vindplaats": "Bijlage punt 9.2 sub c i",
+   "ouder": "UV2024-2690:Bijlage-9.2-sub-c",
+   "tekst": "het genereren van verschillende sleutels voor cryptografische systemen en toepassingen;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-9.2-sub-c-ii": {
+   "id": "UV2024-2690:Bijlage-9.2-sub-c-ii",
+   "vindplaats": "Bijlage punt 9.2 sub c ii",
+   "ouder": "UV2024-2690:Bijlage-9.2-sub-c",
+   "tekst": "de afgifte en verkrijging van PKI-certificaten;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-9.2-sub-c-iii": {
+   "id": "UV2024-2690:Bijlage-9.2-sub-c-iii",
+   "vindplaats": "Bijlage punt 9.2 sub c iii",
+   "ouder": "UV2024-2690:Bijlage-9.2-sub-c",
+   "tekst": "het uitdelen van sleutels aan beoogde entiteiten, met inbegrip van de wijze waarop sleutels bij ontvangst kunnen worden geactiveerd;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-9.2-sub-c-iv": {
+   "id": "UV2024-2690:Bijlage-9.2-sub-c-iv",
+   "vindplaats": "Bijlage punt 9.2 sub c iv",
+   "ouder": "UV2024-2690:Bijlage-9.2-sub-c",
+   "tekst": "het opslaan van sleutels, met inbegrip van de wijze waarop geautoriseerde gebruikers toegang krijgen tot sleutels;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-9.2-sub-c-v": {
+   "id": "UV2024-2690:Bijlage-9.2-sub-c-v",
+   "vindplaats": "Bijlage punt 9.2 sub c v",
+   "ouder": "UV2024-2690:Bijlage-9.2-sub-c",
+   "tekst": "het wijzigen of bijwerken van sleutels, met inbegrip van regels over wanneer en hoe sleutels moeten worden gewijzigd;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-9.2-sub-c-vi": {
+   "id": "UV2024-2690:Bijlage-9.2-sub-c-vi",
+   "vindplaats": "Bijlage punt 9.2 sub c vi",
+   "ouder": "UV2024-2690:Bijlage-9.2-sub-c",
+   "tekst": "het omgaan met gecompromitteerde sleutels;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-9.2-sub-c-vii": {
+   "id": "UV2024-2690:Bijlage-9.2-sub-c-vii",
+   "vindplaats": "Bijlage punt 9.2 sub c vii",
+   "ouder": "UV2024-2690:Bijlage-9.2-sub-c",
+   "tekst": "het intrekken van sleutels, met inbegrip van het intrekken of deactiveren van sleutels;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-9.2-sub-c-viii": {
+   "id": "UV2024-2690:Bijlage-9.2-sub-c-viii",
+   "vindplaats": "Bijlage punt 9.2 sub c viii",
+   "ouder": "UV2024-2690:Bijlage-9.2-sub-c",
+   "tekst": "het maken van een back-up of het archiveren van sleutels;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-9.2-sub-c-ix": {
+   "id": "UV2024-2690:Bijlage-9.2-sub-c-ix",
+   "vindplaats": "Bijlage punt 9.2 sub c ix",
+   "ouder": "UV2024-2690:Bijlage-9.2-sub-c",
+   "tekst": "het maken van een back-up of het archiveren van sleutels;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-9.2-sub-c-x": {
+   "id": "UV2024-2690:Bijlage-9.2-sub-c-x",
+   "vindplaats": "Bijlage punt 9.2 sub c x",
+   "ouder": "UV2024-2690:Bijlage-9.2-sub-c",
+   "tekst": "het vernietigen van sleutels;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-9.2-sub-c-xi": {
+   "id": "UV2024-2690:Bijlage-9.2-sub-c-xi",
+   "vindplaats": "Bijlage punt 9.2 sub c xi",
+   "ouder": "UV2024-2690:Bijlage-9.2-sub-c",
+   "tekst": "het bijhouden in logbestanden en controleren van sleutelbeheer-activiteiten;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-9.2-sub-c-xii": {
+   "id": "UV2024-2690:Bijlage-9.2-sub-c-xii",
+   "vindplaats": "Bijlage punt 9.2 sub c xii",
+   "ouder": "UV2024-2690:Bijlage-9.2-sub-c",
+   "tekst": "het instellen van activerings- en deactiveringsdata voor sleutels om ervoor te zorgen dat de sleutels alleen gedurende de gespecificeerde periode kunnen worden gebruikt volgens de regels van de organisatie inzake sleutelbeheer.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-9.3": {
+   "id": "UV2024-2690:Bijlage-9.3",
+   "vindplaats": "Bijlage punt 9.3",
+   "ouder": "UV2024-2690:Bijlage-9",
+   "tekst": "De relevante entiteiten evalueren en, waar passend, actualiseren hun beleid en procedures met geplande tussenpozen, rekening houdend met de stand van de techniek op het gebied van cryptografie.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-10": {
+   "id": "UV2024-2690:Bijlage-10",
+   "vindplaats": "Bijlage punt 10",
+   "titel": "Beveiligingsaspecten ten aanzien van personeel (artikel 21, lid 2, punt i), van Richtlijn (EU) 2022/2555)",
+   "hoofdstuk": "Bijlage: Technische en methodologische vereisten als bedoeld in artikel 2 van deze verordening",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-10.1": {
+   "id": "UV2024-2690:Bijlage-10.1",
+   "vindplaats": "Bijlage punt 10.1",
+   "ouder": "UV2024-2690:Bijlage-10",
+   "titel": "Beveiligingsaspecten ten aanzien van personeel",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-10.1.1": {
+   "id": "UV2024-2690:Bijlage-10.1.1",
+   "vindplaats": "Bijlage punt 10.1.1",
+   "ouder": "UV2024-2690:Bijlage-10.1",
+   "tekst": "Voor de toepassing van artikel 21, lid 2, punt i), van Richtlijn (EU) 2022/2555 zorgen de relevante entiteiten ervoor dat hun werknemers en directe leveranciers en dienstverleners, waar van toepassing, hun verantwoordelijkheden op het gebied van beveiliging begrijpen en aanvaarden, voor zover passend voor de aangeboden diensten en de functie en in overeenstemming met het beleid van de relevante entiteiten inzake de beveiliging van netwerk- en informatiesystemen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-10.1.2": {
+   "id": "UV2024-2690:Bijlage-10.1.2",
+   "vindplaats": "Bijlage punt 10.1.2",
+   "ouder": "UV2024-2690:Bijlage-10.1",
+   "tekst": "Het in punt 10.1.1 bedoelde voorschrift omvat het volgende:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-10.1.2-sub-a": {
+   "id": "UV2024-2690:Bijlage-10.1.2-sub-a",
+   "vindplaats": "Bijlage punt 10.1.2 sub a",
+   "ouder": "UV2024-2690:Bijlage-10.1.2",
+   "tekst": "mechanismen om ervoor te zorgen dat alle werknemers, directe leveranciers en dienstverleners, indien van toepassing, de standaardpraktijken op het gebied van cyberhygiëne die de relevante entiteiten overeenkomstig punt 8.1 toepassen, begrijpen en volgen;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-10.1.2-sub-b": {
+   "id": "UV2024-2690:Bijlage-10.1.2-sub-b",
+   "vindplaats": "Bijlage punt 10.1.2 sub b",
+   "ouder": "UV2024-2690:Bijlage-10.1.2",
+   "tekst": "mechanismen om ervoor te zorgen dat alle gebruikers met administratieve of bevoorrechte toegang op de hoogte zijn van en handelen in overeenstemming met hun taken, verantwoordelijkheden en bevoegdheden;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-10.1.2-sub-c": {
+   "id": "UV2024-2690:Bijlage-10.1.2-sub-c",
+   "vindplaats": "Bijlage punt 10.1.2 sub c",
+   "ouder": "UV2024-2690:Bijlage-10.1.2",
+   "tekst": "mechanismen om ervoor te zorgen dat de leden van bestuursorganen hun rol, verantwoordelijkheden en bevoegdheden met betrekking tot de beveiliging van netwerk- en informatiesystemen begrijpen en naleven;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-10.1.2-sub-d": {
+   "id": "UV2024-2690:Bijlage-10.1.2-sub-d",
+   "vindplaats": "Bijlage punt 10.1.2 sub d",
+   "ouder": "UV2024-2690:Bijlage-10.1.2",
+   "tekst": "mechanismen voor het aanwerven van voor de respectieve taken gekwalificeerd personeel, zoals referentiecontroles, screeningprocedures, validering van certificaten of schriftelijke tests.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-10.1.3": {
+   "id": "UV2024-2690:Bijlage-10.1.3",
+   "vindplaats": "Bijlage punt 10.1.3",
+   "ouder": "UV2024-2690:Bijlage-10.1",
+   "tekst": "De relevante entiteiten evalueren op geplande tijdstippen en ten minste eenmaal per jaar de toewijzing van personeel aan specifieke rollen als bedoeld in punt 1.2, evenals hun verbintenis inzake personeel in dat opzicht. Zij werken de toewijzing indien nodig bij.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-10.2": {
+   "id": "UV2024-2690:Bijlage-10.2",
+   "vindplaats": "Bijlage punt 10.2",
+   "ouder": "UV2024-2690:Bijlage-10",
+   "titel": "Verificatie van de achtergrond",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-10.2.1": {
+   "id": "UV2024-2690:Bijlage-10.2.1",
+   "vindplaats": "Bijlage punt 10.2.1",
+   "ouder": "UV2024-2690:Bijlage-10.2",
+   "tekst": "De relevante entiteiten zorgen er binnen de mate van het mogelijke voor dat verificatie van de achtergrond van hun werknemers wordt uitgevoerd en, indien van toepassing, van directe leveranciers en dienstverleners overeenkomstig punt 5.1.4, indien dit noodzakelijk is voor hun rol, verantwoordelijkheden en bevoegdheden.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-10.2.2": {
+   "id": "UV2024-2690:Bijlage-10.2.2",
+   "vindplaats": "Bijlage punt 10.2.2",
+   "ouder": "UV2024-2690:Bijlage-10.2",
+   "tekst": "Voor de toepassing van punt 10.2.1 zullen de relevante entiteiten:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-10.2.2-sub-a": {
+   "id": "UV2024-2690:Bijlage-10.2.2-sub-a",
+   "vindplaats": "Bijlage punt 10.2.2 sub a",
+   "ouder": "UV2024-2690:Bijlage-10.2.2",
+   "tekst": "criteria vaststellen die bepalen welke taken, verantwoordelijkheden en bevoegdheden alleen mogen worden uitgeoefend door personen wier achtergrond is geverifieerd;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-10.2.2-sub-b": {
+   "id": "UV2024-2690:Bijlage-10.2.2-sub-b",
+   "vindplaats": "Bijlage punt 10.2.2 sub b",
+   "ouder": "UV2024-2690:Bijlage-10.2.2",
+   "tekst": "ervoor zorgen dat de in punt 10.2.1. bedoelde verificatie op deze personen wordt toegepast voordat zij deze taken, verantwoordelijkheden en bevoegdheden gaan uitoefenen, waarbij rekening wordt gehouden met de toepasselijke regeltechnische en ethische eisen in verhouding tot de bedrijfsvereisten, de classificatie van de activa als bedoeld in punt 12.1 en de netwerk- en informatiesystemen waartoe toegang moet worden verkregen, en de waargenomen risico’s.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-10.2.3": {
+   "id": "UV2024-2690:Bijlage-10.2.3",
+   "vindplaats": "Bijlage punt 10.2.3",
+   "ouder": "UV2024-2690:Bijlage-10.2",
+   "tekst": "De relevante entiteiten evalueren en, waar passend, actualiseren het beleid met geplande tussenpozen en werken het indien nodig bij.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-10.3": {
+   "id": "UV2024-2690:Bijlage-10.3",
+   "vindplaats": "Bijlage punt 10.3",
+   "ouder": "UV2024-2690:Bijlage-10",
+   "titel": "Beëindiging of wijziging van arbeidsprocedures",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-10.3.1": {
+   "id": "UV2024-2690:Bijlage-10.3.1",
+   "vindplaats": "Bijlage punt 10.3.1",
+   "ouder": "UV2024-2690:Bijlage-10.3",
+   "tekst": "De relevante entiteiten zorgen ervoor dat de verantwoordelijkheden en taken op het gebied van netwerk- en informatiebeveiliging die van kracht blijven na beëindiging of wijziging van het dienstverband van hun werknemers, contractueel worden vastgelegd en gehandhaafd.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-10.3.2": {
+   "id": "UV2024-2690:Bijlage-10.3.2",
+   "vindplaats": "Bijlage punt 10.3.2",
+   "ouder": "UV2024-2690:Bijlage-10.3",
+   "tekst": "Voor de toepassing van punt 10.3.1 nemen de relevante entiteiten in de arbeidsvoorwaarden of overeenkomsten van de betrokkene de verantwoordelijkheden en taken op die na de beëindiging van de arbeidsovereenkomst blijven gelden, zoals vertrouwelijkheidsclausules.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-10.4": {
+   "id": "UV2024-2690:Bijlage-10.4",
+   "vindplaats": "Bijlage punt 10.4",
+   "ouder": "UV2024-2690:Bijlage-10",
+   "titel": "Tuchtprocedure",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-10.4.1": {
+   "id": "UV2024-2690:Bijlage-10.4.1",
+   "vindplaats": "Bijlage punt 10.4.1",
+   "ouder": "UV2024-2690:Bijlage-10.4",
+   "tekst": "De relevante entiteiten zorgen voor het opzetten, communiceren en onderhouden van een tuchtprocedure voor de behandeling van inbreuken op het beleid inzake netwerk- en informatiebeveiliging. Bij deze procedure wordt rekening gehouden met relevante wettelijke, statutaire, contractuele en zakelijke eisen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-10.4.2": {
+   "id": "UV2024-2690:Bijlage-10.4.2",
+   "vindplaats": "Bijlage punt 10.4.2",
+   "ouder": "UV2024-2690:Bijlage-10.4",
+   "tekst": "De relevante entiteiten evalueren en, waar passend, actualiseren de tuchtprocedure met geplande tussenpozen en indien nodig vanwege juridische wijzigingen of ingrijpende wijzigingen in activiteiten of risico’s.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11": {
+   "id": "UV2024-2690:Bijlage-11",
+   "vindplaats": "Bijlage punt 11",
+   "titel": "Toegangscontrole (artikel 21, lid 2, punten i) en j), van Richtlijn (EU) 2022/2555)",
+   "hoofdstuk": "Bijlage: Technische en methodologische vereisten als bedoeld in artikel 2 van deze verordening",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.1": {
+   "id": "UV2024-2690:Bijlage-11.1",
+   "vindplaats": "Bijlage punt 11.1",
+   "ouder": "UV2024-2690:Bijlage-11",
+   "titel": "Beleid inzake toegangscontrole",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.1.1": {
+   "id": "UV2024-2690:Bijlage-11.1.1",
+   "vindplaats": "Bijlage punt 11.1.1",
+   "ouder": "UV2024-2690:Bijlage-11.1",
+   "tekst": "Voor de toepassing van artikel 21, lid 2, punt i), van Richtlijn (EU) 2022/2555 bepalen, documenteren en implementeren de relevante entiteiten een logisch en fysiek toegangscontrolebeleid voor de toegang tot hun netwerk- en informatiesystemen, op basis van bedrijfsvereisten en vereisten inzake de beveiliging van netwerk- en informatiesystemen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.1.2": {
+   "id": "UV2024-2690:Bijlage-11.1.2",
+   "vindplaats": "Bijlage punt 11.1.2",
+   "ouder": "UV2024-2690:Bijlage-11.1",
+   "tekst": "Het in punt 11.1.1 bedoelde beleid:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.1.2-sub-a": {
+   "id": "UV2024-2690:Bijlage-11.1.2-sub-a",
+   "vindplaats": "Bijlage punt 11.1.2 sub a",
+   "ouder": "UV2024-2690:Bijlage-11.1.2",
+   "tekst": "omvat de toegang van personen, met inbegrip van personeel, bezoekers en externe entiteiten zoals leveranciers en dienstverleners;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.1.2-sub-b": {
+   "id": "UV2024-2690:Bijlage-11.1.2-sub-b",
+   "vindplaats": "Bijlage punt 11.1.2 sub b",
+   "ouder": "UV2024-2690:Bijlage-11.1.2",
+   "tekst": "omvat de toegang van netwerk- en informatiesystemen;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.1.2-sub-c": {
+   "id": "UV2024-2690:Bijlage-11.1.2-sub-c",
+   "vindplaats": "Bijlage punt 11.1.2 sub c",
+   "ouder": "UV2024-2690:Bijlage-11.1.2",
+   "tekst": "waarborgt dat alleen toegang wordt verleend aan gebruikers die naar behoren geauthenticeerd zijn.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.1.3": {
+   "id": "UV2024-2690:Bijlage-11.1.3",
+   "vindplaats": "Bijlage punt 11.1.3",
+   "ouder": "UV2024-2690:Bijlage-11.1",
+   "tekst": "De relevante entiteiten evalueren en, waar passend, actualiseren het beleid met geplande tussenpozen en wanneer zich significante incidenten of significante wijzigingen in de bedrijfsactiviteiten of risico’s voordoen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.2": {
+   "id": "UV2024-2690:Bijlage-11.2",
+   "vindplaats": "Bijlage punt 11.2",
+   "ouder": "UV2024-2690:Bijlage-11",
+   "titel": "Beheer van toegangsrechten",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.2.1": {
+   "id": "UV2024-2690:Bijlage-11.2.1",
+   "vindplaats": "Bijlage punt 11.2.1",
+   "ouder": "UV2024-2690:Bijlage-11.2",
+   "tekst": "De relevante entiteiten verstrekken, wijzigen, verwijderen en documenteren toegangsrechten tot netwerk- en informatiesystemen overeenkomstig het in punt 11.1 bedoelde beleid inzake toegangscontrole.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.2.2": {
+   "id": "UV2024-2690:Bijlage-11.2.2",
+   "vindplaats": "Bijlage punt 11.2.2",
+   "ouder": "UV2024-2690:Bijlage-11.2",
+   "tekst": "De relevante entiteiten:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.2.2-sub-a": {
+   "id": "UV2024-2690:Bijlage-11.2.2-sub-a",
+   "vindplaats": "Bijlage punt 11.2.2 sub a",
+   "ouder": "UV2024-2690:Bijlage-11.2.2",
+   "tekst": "wijzen toegangsrechten toe en trekken deze in op basis van de beginselen “need-to-know”, “least privilege” en scheiding van functies;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.2.2-sub-b": {
+   "id": "UV2024-2690:Bijlage-11.2.2-sub-b",
+   "vindplaats": "Bijlage punt 11.2.2 sub b",
+   "ouder": "UV2024-2690:Bijlage-11.2.2",
+   "tekst": "zorgen ervoor dat de toegangsrechten bij beëindiging of verandering van baan dienovereenkomstig worden gewijzigd;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.2.2-sub-c": {
+   "id": "UV2024-2690:Bijlage-11.2.2-sub-c",
+   "vindplaats": "Bijlage punt 11.2.2 sub c",
+   "ouder": "UV2024-2690:Bijlage-11.2.2",
+   "tekst": "zorgen ervoor dat de toegang tot netwerk- en informatiesystemen door de relevante personen wordt toegestaan;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.2.2-sub-d": {
+   "id": "UV2024-2690:Bijlage-11.2.2-sub-d",
+   "vindplaats": "Bijlage punt 11.2.2 sub d",
+   "ouder": "UV2024-2690:Bijlage-11.2.2",
+   "tekst": "zorgen ervoor dat toegangsrechten op passende wijze betrekking hebben op toegang van derden, zoals bezoekers, leveranciers en dienstverleners, met name door de toegangsrechten te beperken in reikwijdte en duur;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.2.2-sub-e": {
+   "id": "UV2024-2690:Bijlage-11.2.2-sub-e",
+   "vindplaats": "Bijlage punt 11.2.2 sub e",
+   "ouder": "UV2024-2690:Bijlage-11.2.2",
+   "tekst": "houden een register bij van de verleende toegangsrechten;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.2.2-sub-f": {
+   "id": "UV2024-2690:Bijlage-11.2.2-sub-f",
+   "vindplaats": "Bijlage punt 11.2.2 sub f",
+   "ouder": "UV2024-2690:Bijlage-11.2.2",
+   "tekst": "loggen het beheer van toegangsrechten.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.2.3": {
+   "id": "UV2024-2690:Bijlage-11.2.3",
+   "vindplaats": "Bijlage punt 11.2.3",
+   "ouder": "UV2024-2690:Bijlage-11.2",
+   "tekst": "De relevante entiteiten evalueren de toegangsrechten met geplande tussenpozen en wijzigen deze op basis van organisatorische wijzigingen. De relevante entiteiten documenteren de resultaten van de evaluatie, met inbegrip van de noodzakelijke wijzigingen van de toegangsrechten.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.3": {
+   "id": "UV2024-2690:Bijlage-11.3",
+   "vindplaats": "Bijlage punt 11.3",
+   "ouder": "UV2024-2690:Bijlage-11",
+   "titel": "Bevoorrechte accounts en systeembeheeraccounts",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.3.1": {
+   "id": "UV2024-2690:Bijlage-11.3.1",
+   "vindplaats": "Bijlage punt 11.3.1",
+   "ouder": "UV2024-2690:Bijlage-11.3",
+   "tekst": "De relevante entiteiten voeren een beleid voor het beheer van bevoorrechte accounts en systeembeheeraccounts als onderdeel van het in punt 11.1 bedoelde beleid inzake toegangscontrole.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.3.2": {
+   "id": "UV2024-2690:Bijlage-11.3.2",
+   "vindplaats": "Bijlage punt 11.3.2",
+   "ouder": "UV2024-2690:Bijlage-11.3",
+   "tekst": "Het in punt 11.3.1 bedoelde beleid:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.3.2-sub-a": {
+   "id": "UV2024-2690:Bijlage-11.3.2-sub-a",
+   "vindplaats": "Bijlage punt 11.3.2 sub a",
+   "ouder": "UV2024-2690:Bijlage-11.3.2",
+   "tekst": "omvat sterke identificatie-, authenticatie-, zoals multifactorauthenticatie, en autorisatieprocedures voor bevoorrechte accounts en systeembeheeraccounts;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.3.2-sub-b": {
+   "id": "UV2024-2690:Bijlage-11.3.2-sub-b",
+   "vindplaats": "Bijlage punt 11.3.2 sub b",
+   "ouder": "UV2024-2690:Bijlage-11.3.2",
+   "tekst": "zet specifieke accounts op die uitsluitend voor systeembeheer worden gebruikt, zoals installatie, configuratie, beheer of onderhoud;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.3.2-sub-c": {
+   "id": "UV2024-2690:Bijlage-11.3.2-sub-c",
+   "vindplaats": "Bijlage punt 11.3.2 sub c",
+   "ouder": "UV2024-2690:Bijlage-11.3.2",
+   "tekst": "individualiseert en beperkt de voorrechten op het gebied van systeembeheer zoveel mogelijk;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.3.2-sub-d": {
+   "id": "UV2024-2690:Bijlage-11.3.2-sub-d",
+   "vindplaats": "Bijlage punt 11.3.2 sub d",
+   "ouder": "UV2024-2690:Bijlage-11.3.2",
+   "tekst": "zorgt ervoor dat systeembeheeraccounts alleen worden gebruikt om te verbinden met de systemen voor systeembeheer.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.3.3": {
+   "id": "UV2024-2690:Bijlage-11.3.3",
+   "vindplaats": "Bijlage punt 11.3.3",
+   "ouder": "UV2024-2690:Bijlage-11.3",
+   "tekst": "De relevante entiteiten toetsen de toegangsrechten van bevoorrechte accounts en systeembeheeraccounts met geplande tussenpozen, passen deze aan op basis van organisatorische wijzigingen en documenteren de resultaten van de evaluatie, met inbegrip van de noodzakelijke wijzigingen van toegangsrechten.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.4": {
+   "id": "UV2024-2690:Bijlage-11.4",
+   "vindplaats": "Bijlage punt 11.4",
+   "ouder": "UV2024-2690:Bijlage-11",
+   "titel": "Beheersystemen",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.4.1": {
+   "id": "UV2024-2690:Bijlage-11.4.1",
+   "vindplaats": "Bijlage punt 11.4.1",
+   "ouder": "UV2024-2690:Bijlage-11.4",
+   "tekst": "De relevante entiteiten beperken en controleren het gebruik van systemen voor systeembeheer overeenkomstig het in punt 11.1 bedoelde beleid inzake toegangscontrole.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.4.2": {
+   "id": "UV2024-2690:Bijlage-11.4.2",
+   "vindplaats": "Bijlage punt 11.4.2",
+   "ouder": "UV2024-2690:Bijlage-11.4",
+   "tekst": "Daartoe zullen de relevante entiteiten:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.4.2-sub-a": {
+   "id": "UV2024-2690:Bijlage-11.4.2-sub-a",
+   "vindplaats": "Bijlage punt 11.4.2 sub a",
+   "ouder": "UV2024-2690:Bijlage-11.4.2",
+   "tekst": "systemen voor systeembeheer uitsluitend gebruiken voor systeembeheerdoeleinden en niet voor andere activiteiten;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.4.2-sub-b": {
+   "id": "UV2024-2690:Bijlage-11.4.2-sub-b",
+   "vindplaats": "Bijlage punt 11.4.2 sub b",
+   "ouder": "UV2024-2690:Bijlage-11.4.2",
+   "tekst": "dergelijke systemen logisch scheiden van applicatiesoftware die niet voor systeembeheerdoeleinden wordt gebruikt;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.4.2-sub-c": {
+   "id": "UV2024-2690:Bijlage-11.4.2-sub-c",
+   "vindplaats": "Bijlage punt 11.4.2 sub c",
+   "ouder": "UV2024-2690:Bijlage-11.4.2",
+   "tekst": "de toegang tot systemen voor systeembeheer beschermen door middel van authenticatie en encryptie.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.5": {
+   "id": "UV2024-2690:Bijlage-11.5",
+   "vindplaats": "Bijlage punt 11.5",
+   "ouder": "UV2024-2690:Bijlage-11",
+   "titel": "Identificatie",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.5.1": {
+   "id": "UV2024-2690:Bijlage-11.5.1",
+   "vindplaats": "Bijlage punt 11.5.1",
+   "ouder": "UV2024-2690:Bijlage-11.5",
+   "tekst": "De relevante entiteiten beheren de volledige levenscyclus van de identiteit van netwerk- en informatiesystemen en hun gebruikers.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.5.2": {
+   "id": "UV2024-2690:Bijlage-11.5.2",
+   "vindplaats": "Bijlage punt 11.5.2",
+   "ouder": "UV2024-2690:Bijlage-11.5",
+   "tekst": "Daartoe zullen de relevante entiteiten:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.5.2-sub-a": {
+   "id": "UV2024-2690:Bijlage-11.5.2-sub-a",
+   "vindplaats": "Bijlage punt 11.5.2 sub a",
+   "ouder": "UV2024-2690:Bijlage-11.5.2",
+   "tekst": "unieke identiteiten creëren voor netwerk- en informatiesystemen en hun gebruikers;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.5.2-sub-b": {
+   "id": "UV2024-2690:Bijlage-11.5.2-sub-b",
+   "vindplaats": "Bijlage punt 11.5.2 sub b",
+   "ouder": "UV2024-2690:Bijlage-11.5.2",
+   "tekst": "de identiteit van gebruikers aan één persoon koppelen;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.5.2-sub-c": {
+   "id": "UV2024-2690:Bijlage-11.5.2-sub-c",
+   "vindplaats": "Bijlage punt 11.5.2 sub c",
+   "ouder": "UV2024-2690:Bijlage-11.5.2",
+   "tekst": "toezicht houden op de identiteiten van de netwerk- en informatiesystemen;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.5.2-sub-d": {
+   "id": "UV2024-2690:Bijlage-11.5.2-sub-d",
+   "vindplaats": "Bijlage punt 11.5.2 sub d",
+   "ouder": "UV2024-2690:Bijlage-11.5.2",
+   "tekst": "het beheer van identiteiten loggen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.5.3": {
+   "id": "UV2024-2690:Bijlage-11.5.3",
+   "vindplaats": "Bijlage punt 11.5.3",
+   "ouder": "UV2024-2690:Bijlage-11.5",
+   "tekst": "De relevante entiteiten staan aan meer personen toegewezen identiteiten, zoals gedeelde identiteiten, alleen toe als die om zakelijke of operationele redenen noodzakelijk zijn en aan een expliciete goedkeuringsprocedure en documentatie onderworpen zijn. De relevante entiteiten houden in het in punt 2.1 bedoelde kader voor het beheer van cyberbeveiligingsrisico’s rekening met de aan meer personen toegewezen identiteiten.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.5.4": {
+   "id": "UV2024-2690:Bijlage-11.5.4",
+   "vindplaats": "Bijlage punt 11.5.4",
+   "ouder": "UV2024-2690:Bijlage-11.5",
+   "tekst": "De relevante entiteiten evalueren regelmatig de identiteiten van netwerk- en informatiesystemen en de gebruikers ervan en deactiveren deze onverwijld zodra zij niet langer nodig zijn.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.6": {
+   "id": "UV2024-2690:Bijlage-11.6",
+   "vindplaats": "Bijlage punt 11.6",
+   "ouder": "UV2024-2690:Bijlage-11",
+   "titel": "Authenticatie",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.6.1": {
+   "id": "UV2024-2690:Bijlage-11.6.1",
+   "vindplaats": "Bijlage punt 11.6.1",
+   "ouder": "UV2024-2690:Bijlage-11.6",
+   "tekst": "De relevante entiteiten passen beveiligde authenticatieprocedures en -technologieën toe op basis van toegangsbeperkingen en het beleid inzake toegangscontrole.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.6.2": {
+   "id": "UV2024-2690:Bijlage-11.6.2",
+   "vindplaats": "Bijlage punt 11.6.2",
+   "ouder": "UV2024-2690:Bijlage-11.6",
+   "tekst": "Daartoe zullen de relevante entiteiten:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.6.2-sub-a": {
+   "id": "UV2024-2690:Bijlage-11.6.2-sub-a",
+   "vindplaats": "Bijlage punt 11.6.2 sub a",
+   "ouder": "UV2024-2690:Bijlage-11.6.2",
+   "tekst": "ervoor zorgen dat de sterkte van de authenticatie passend is voor de classificatie van het actief waartoe toegang moet worden gekregen;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.6.2-sub-b": {
+   "id": "UV2024-2690:Bijlage-11.6.2-sub-b",
+   "vindplaats": "Bijlage punt 11.6.2 sub b",
+   "ouder": "UV2024-2690:Bijlage-11.6.2",
+   "tekst": "de toewijzing aan gebruikers en het beheer van geheime authenticatie-informatie controleren door middel van een proces dat de vertrouwelijkheid van de informatie waarborgt, met inbegrip van het adviseren van het personeel over de juiste behandeling van authenticatie-informatie;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.6.2-sub-c": {
+   "id": "UV2024-2690:Bijlage-11.6.2-sub-c",
+   "vindplaats": "Bijlage punt 11.6.2 sub c",
+   "ouder": "UV2024-2690:Bijlage-11.6.2",
+   "tekst": "in het begin, met vooraf vastgestelde tussenpozen en bij het vermoeden dat de inloggegevens zijn gecompromitteerd, verzoeken om wijziging van de authenticatiegegevens;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.6.2-sub-d": {
+   "id": "UV2024-2690:Bijlage-11.6.2-sub-d",
+   "vindplaats": "Bijlage punt 11.6.2 sub d",
+   "ouder": "UV2024-2690:Bijlage-11.6.2",
+   "tekst": "eisen dat authenticatiegegevens opnieuw worden ingesteld en gebruikers worden geblokkeerd na een vooraf vastgesteld aantal mislukte inlogpogingen;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.6.2-sub-e": {
+   "id": "UV2024-2690:Bijlage-11.6.2-sub-e",
+   "vindplaats": "Bijlage punt 11.6.2 sub e",
+   "ouder": "UV2024-2690:Bijlage-11.6.2",
+   "tekst": "inactieve sessies beëindigen na een vooraf bepaalde periode van inactiviteit, en",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.6.2-sub-f": {
+   "id": "UV2024-2690:Bijlage-11.6.2-sub-f",
+   "vindplaats": "Bijlage punt 11.6.2 sub f",
+   "ouder": "UV2024-2690:Bijlage-11.6.2",
+   "tekst": "afzonderlijke gegevens verlangen om toegang te krijgen tot bevoorrechte accounts of beheeraccounts.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.6.3": {
+   "id": "UV2024-2690:Bijlage-11.6.3",
+   "vindplaats": "Bijlage punt 11.6.3",
+   "ouder": "UV2024-2690:Bijlage-11.6",
+   "tekst": "De relevante entiteiten gebruiken zoveel mogelijk geavanceerde authenticatiemethoden, in overeenstemming met het oordeel over het bijbehorende risico en de classificatie van het actief waartoe toegang moet worden verkregen, en unieke authenticatie-informatie.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.6.4": {
+   "id": "UV2024-2690:Bijlage-11.6.4",
+   "vindplaats": "Bijlage punt 11.6.4",
+   "ouder": "UV2024-2690:Bijlage-11.6",
+   "tekst": "De relevante entiteiten evalueren de authenticatieprocedures en -technologieën met geplande tussenpozen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.7": {
+   "id": "UV2024-2690:Bijlage-11.7",
+   "vindplaats": "Bijlage punt 11.7",
+   "ouder": "UV2024-2690:Bijlage-11",
+   "titel": "Multifactorauthenticatie",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.7.1": {
+   "id": "UV2024-2690:Bijlage-11.7.1",
+   "vindplaats": "Bijlage punt 11.7.1",
+   "ouder": "UV2024-2690:Bijlage-11.7",
+   "tekst": "De relevante entiteiten zorgen ervoor dat gebruikers worden geauthenticeerd door middel van multifactorauthenticatie of continue authenticatiemechanismen om toegang te krijgen tot de netwerk- en informatiesystemen van de relevante entiteit, waar passend, in overeenstemming met de classificatie van het actief waartoe toegang moet worden verkregen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-11.7.2": {
+   "id": "UV2024-2690:Bijlage-11.7.2",
+   "vindplaats": "Bijlage punt 11.7.2",
+   "ouder": "UV2024-2690:Bijlage-11.7",
+   "tekst": "De relevante entiteiten zorgen ervoor dat de sterkte van de authenticatie passend is voor de classificatie van het actief waartoe toegang moet worden verkregen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-12": {
+   "id": "UV2024-2690:Bijlage-12",
+   "vindplaats": "Bijlage punt 12",
+   "titel": "Beheer van activa (artikel 21, lid 2, punt i), van Richtlijn (EU) 2022/2555)",
+   "hoofdstuk": "Bijlage: Technische en methodologische vereisten als bedoeld in artikel 2 van deze verordening",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-12.1": {
+   "id": "UV2024-2690:Bijlage-12.1",
+   "vindplaats": "Bijlage punt 12.1",
+   "ouder": "UV2024-2690:Bijlage-12",
+   "titel": "Classificatie van activa",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-12.1.1": {
+   "id": "UV2024-2690:Bijlage-12.1.1",
+   "vindplaats": "Bijlage punt 12.1.1",
+   "ouder": "UV2024-2690:Bijlage-12.1",
+   "tekst": "Voor de toepassing van artikel 21, lid 2, punt i), van Richtlijn (EU) 2022/2555 stellen de relevante entiteiten classificatieniveaus van alle activa, met inbegrip van informatie, binnen het toepassingsgebied van hun netwerk- en informatiesystemen vast voor het vereiste beschermingsniveau.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-12.1.2": {
+   "id": "UV2024-2690:Bijlage-12.1.2",
+   "vindplaats": "Bijlage punt 12.1.2",
+   "ouder": "UV2024-2690:Bijlage-12.1",
+   "tekst": "Voor de toepassing van punt 12.1.1 zullen de relevante entiteiten:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-12.1.2-sub-a": {
+   "id": "UV2024-2690:Bijlage-12.1.2-sub-a",
+   "vindplaats": "Bijlage punt 12.1.2 sub a",
+   "ouder": "UV2024-2690:Bijlage-12.1.2",
+   "tekst": "een systeem van classificatieniveaus voor activa vaststellen;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-12.1.2-sub-b": {
+   "id": "UV2024-2690:Bijlage-12.1.2-sub-b",
+   "vindplaats": "Bijlage punt 12.1.2 sub b",
+   "ouder": "UV2024-2690:Bijlage-12.1.2",
+   "tekst": "alle activa verbinden met een classificatieniveau op basis van vereisten inzake vertrouwelijkheid, integriteit, authenticiteit en beschikbaarheid, om de vereiste bescherming aan te geven op basis van hun gevoeligheid, kritieke karakter, risico en bedrijfswaarde;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-12.1.2-sub-c": {
+   "id": "UV2024-2690:Bijlage-12.1.2-sub-c",
+   "vindplaats": "Bijlage punt 12.1.2 sub c",
+   "ouder": "UV2024-2690:Bijlage-12.1.2",
+   "tekst": "de beschikbaarheidsvereisten voor de activa afstemmen op de leverings- en hersteldoelstellingen die in hun bedrijfscontinuïteits- en noodvoorzieningenplannen zijn vastgesteld.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-12.1.3": {
+   "id": "UV2024-2690:Bijlage-12.1.3",
+   "vindplaats": "Bijlage punt 12.1.3",
+   "ouder": "UV2024-2690:Bijlage-12.1",
+   "tekst": "De relevante entiteiten verrichten periodieke toetsingen van de classificatieniveaus van activa en werken deze waar passend bij.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-12.2": {
+   "id": "UV2024-2690:Bijlage-12.2",
+   "vindplaats": "Bijlage punt 12.2",
+   "ouder": "UV2024-2690:Bijlage-12",
+   "titel": "Behandeling van activa",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-12.2.1": {
+   "id": "UV2024-2690:Bijlage-12.2.1",
+   "vindplaats": "Bijlage punt 12.2.1",
+   "ouder": "UV2024-2690:Bijlage-12.2",
+   "tekst": "De relevante entiteiten zorgen voor de vaststelling, uitvoering en toepassing van een beleid voor de correcte behandeling van activa, met inbegrip van informatie, in overeenstemming met hun beleid inzake netwerk- en informatiebeveiliging, en delen het beleid inzake de passende behandeling van activa mee aan eenieder die activa gebruikt of behandelt.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-12.2.2": {
+   "id": "UV2024-2690:Bijlage-12.2.2",
+   "vindplaats": "Bijlage punt 12.2.2",
+   "ouder": "UV2024-2690:Bijlage-12.2",
+   "tekst": "Het beleid:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-12.2.2-sub-a": {
+   "id": "UV2024-2690:Bijlage-12.2.2-sub-a",
+   "vindplaats": "Bijlage punt 12.2.2 sub a",
+   "ouder": "UV2024-2690:Bijlage-12.2.2",
+   "tekst": "bestrijkt de volledige levenscyclus van de activa, met inbegrip van de verwerving, het gebruik, de opslag, het vervoer en de vervreemding;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-12.2.2-sub-b": {
+   "id": "UV2024-2690:Bijlage-12.2.2-sub-b",
+   "vindplaats": "Bijlage punt 12.2.2 sub b",
+   "ouder": "UV2024-2690:Bijlage-12.2.2",
+   "tekst": "biedt regels over veilig gebruik, veilige opslag, veilig vervoer en de onherstelbare verwijdering en vernietiging van de activa;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-12.2.2-sub-c": {
+   "id": "UV2024-2690:Bijlage-12.2.2-sub-c",
+   "vindplaats": "Bijlage punt 12.2.2 sub c",
+   "ouder": "UV2024-2690:Bijlage-12.2.2",
+   "tekst": "bepaalt dat de overdracht op een veilige manier plaatsvindt, in overeenstemming met het type actief dat wordt overgedragen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-12.2.3": {
+   "id": "UV2024-2690:Bijlage-12.2.3",
+   "vindplaats": "Bijlage punt 12.2.3",
+   "ouder": "UV2024-2690:Bijlage-12.2",
+   "tekst": "De relevante entiteiten evalueren en, waar passend, actualiseren het beleid met geplande tussenpozen en wanneer zich significante incidenten of significante wijzigingen in de activiteiten of risico’s voordoen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-12.3": {
+   "id": "UV2024-2690:Bijlage-12.3",
+   "vindplaats": "Bijlage punt 12.3",
+   "ouder": "UV2024-2690:Bijlage-12",
+   "titel": "Beleid inzake verwijderbare media",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-12.3.1": {
+   "id": "UV2024-2690:Bijlage-12.3.1",
+   "vindplaats": "Bijlage punt 12.3.1",
+   "ouder": "UV2024-2690:Bijlage-12.3",
+   "tekst": "De relevante entiteiten zorgen voor de vaststelling, de uitvoering en de toepassing van een beleid inzake het beheer van verwijderbare opslagmedia en delen dit beleid mee aan hun werknemers en derden die verwijderbare opslagmedia behandelen in de gebouwen van de relevante entiteiten of op andere locaties waar de verwijderbare media verbonden zijn met de netwerk- en informatiesystemen van de relevante entiteiten.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-12.3.2": {
+   "id": "UV2024-2690:Bijlage-12.3.2",
+   "vindplaats": "Bijlage punt 12.3.2",
+   "ouder": "UV2024-2690:Bijlage-12.3",
+   "tekst": "Het beleid:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-12.3.2-sub-a": {
+   "id": "UV2024-2690:Bijlage-12.3.2-sub-a",
+   "vindplaats": "Bijlage punt 12.3.2 sub a",
+   "ouder": "UV2024-2690:Bijlage-12.3.2",
+   "tekst": "behelst een technisch verbod op de aansluiting van verwijderbare media, tenzij er een organisatorische reden is voor het gebruik ervan;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-12.3.2-sub-b": {
+   "id": "UV2024-2690:Bijlage-12.3.2-sub-b",
+   "vindplaats": "Bijlage punt 12.3.2 sub b",
+   "ouder": "UV2024-2690:Bijlage-12.3.2",
+   "tekst": "regelt de uitschakeling van self-executables vanuit dergelijke media en het scannen van die media op kwaadaardige codes voordat zij in de systemen van de relevante entiteiten worden gebruikt;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-12.3.2-sub-c": {
+   "id": "UV2024-2690:Bijlage-12.3.2-sub-c",
+   "vindplaats": "Bijlage punt 12.3.2 sub c",
+   "ouder": "UV2024-2690:Bijlage-12.3.2",
+   "tekst": "biedt maatregelen voor de controle en de bescherming van draagbare opslagapparaten die gegevens in transit en in opslag bevatten;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-12.3.2-sub-d": {
+   "id": "UV2024-2690:Bijlage-12.3.2-sub-d",
+   "vindplaats": "Bijlage punt 12.3.2 sub d",
+   "ouder": "UV2024-2690:Bijlage-12.3.2",
+   "tekst": "biedt, waar passend, maatregelen voor het gebruik van cryptografische technieken om gegevens op verwijderbare opslagmedia te beschermen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-12.3.3": {
+   "id": "UV2024-2690:Bijlage-12.3.3",
+   "vindplaats": "Bijlage punt 12.3.3",
+   "ouder": "UV2024-2690:Bijlage-12.3",
+   "tekst": "De relevante entiteiten evalueren en, waar passend, actualiseren het beleid met geplande tussenpozen en wanneer zich significante incidenten of significante wijzigingen in de activiteiten of risico’s voordoen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-12.4": {
+   "id": "UV2024-2690:Bijlage-12.4",
+   "vindplaats": "Bijlage punt 12.4",
+   "ouder": "UV2024-2690:Bijlage-12",
+   "titel": "Inventaris van activa",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-12.4.1": {
+   "id": "UV2024-2690:Bijlage-12.4.1",
+   "vindplaats": "Bijlage punt 12.4.1",
+   "ouder": "UV2024-2690:Bijlage-12.4",
+   "tekst": "De relevante entiteiten stellen een volledige, nauwkeurige, actuele en consistente inventaris van hun activa op en houden deze bij. Zij registreren wijzigingen in de inventarisgegevens op traceerbare wijze.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-12.4.2": {
+   "id": "UV2024-2690:Bijlage-12.4.2",
+   "vindplaats": "Bijlage punt 12.4.2",
+   "ouder": "UV2024-2690:Bijlage-12.4",
+   "tekst": "De granulariteit van de inventaris van activa moet afgestemd zijn op de behoeften van de relevante entiteiten. De inventaris omvat het volgende:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-12.4.2-sub-a": {
+   "id": "UV2024-2690:Bijlage-12.4.2-sub-a",
+   "vindplaats": "Bijlage punt 12.4.2 sub a",
+   "ouder": "UV2024-2690:Bijlage-12.4.2",
+   "tekst": "de lijst van verrichtingen en diensten en de beschrijving daarvan;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-12.4.2-sub-b": {
+   "id": "UV2024-2690:Bijlage-12.4.2-sub-b",
+   "vindplaats": "Bijlage punt 12.4.2 sub b",
+   "ouder": "UV2024-2690:Bijlage-12.4.2",
+   "tekst": "de lijst van netwerk- en informatiesystemen en andere bijbehorende activa ter ondersteuning van de activiteiten en diensten van de relevante entiteiten.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-12.4.3": {
+   "id": "UV2024-2690:Bijlage-12.4.3",
+   "vindplaats": "Bijlage punt 12.4.3",
+   "ouder": "UV2024-2690:Bijlage-12.4",
+   "tekst": "De relevante entiteiten evalueren en actualiseren de inventaris en hun activa regelmatig en documenteren de geschiedenis van de wijzigingen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-12.5": {
+   "id": "UV2024-2690:Bijlage-12.5",
+   "vindplaats": "Bijlage punt 12.5",
+   "ouder": "UV2024-2690:Bijlage-12",
+   "titel": "Afgeven, teruggeven of verwijderen van activa bij beëindiging van het dienstverband",
+   "tekst": "De relevante entiteiten dragen zorg voor het vaststellen, het uitvoeren en het toepassen van procedures die waarborgen dat hun activa die onder het gezag van het personeel staan, bij beëindiging van het dienstverband worden afgegeven, teruggegeven of verwijderd, en documenteren het afgeven, teruggeven en verwijderen van die activa. Wanneer het afgeven, teruggeven of verwijderen van activa niet mogelijk is, zorgen de relevante entiteiten ervoor dat de activa geen toegang meer hebben tot de netwerk- en informatiesystemen van de relevante entiteiten in overeenstemming met punt 12.2.2.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-13": {
+   "id": "UV2024-2690:Bijlage-13",
+   "vindplaats": "Bijlage punt 13",
+   "titel": "Milieu- en fysieke beveiliging (artikel 21, lid 2, punten c), e) en i), van Richtlijn (EU) 2022/2555)",
+   "hoofdstuk": "Bijlage: Technische en methodologische vereisten als bedoeld in artikel 2 van deze verordening",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-13.1": {
+   "id": "UV2024-2690:Bijlage-13.1",
+   "vindplaats": "Bijlage punt 13.1",
+   "ouder": "UV2024-2690:Bijlage-13",
+   "titel": "Ondersteunende nutsbedrijven",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-13.1.1": {
+   "id": "UV2024-2690:Bijlage-13.1.1",
+   "vindplaats": "Bijlage punt 13.1.1",
+   "ouder": "UV2024-2690:Bijlage-13.1",
+   "tekst": "Voor de toepassing van artikel 21, lid 2, punt c), van Richtlijn (EU) 2022/2555 voorkomen de relevante entiteiten verlies, beschadiging of compromittering van netwerk- en informatiesystemen of onderbreking van hun activiteiten als gevolg van het falen of de verstoring van ondersteunende nutsvoorzieningen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-13.1.2": {
+   "id": "UV2024-2690:Bijlage-13.1.2",
+   "vindplaats": "Bijlage punt 13.1.2",
+   "ouder": "UV2024-2690:Bijlage-13.1",
+   "tekst": "Daartoe zorgen de relevante entiteiten, waar passend, voor:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-13.1.2-sub-a": {
+   "id": "UV2024-2690:Bijlage-13.1.2-sub-a",
+   "vindplaats": "Bijlage punt 13.1.2 sub a",
+   "ouder": "UV2024-2690:Bijlage-13.1.2",
+   "tekst": "het beschermen van installaties tegen stroomstoringen en andere storingen als gevolg van storingen in ondersteunende nutsvoorzieningen, zoals elektriciteit, telecommunicatie, watervoorziening, gas, riolering, ventilatie en airconditioning;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-13.1.2-sub-b": {
+   "id": "UV2024-2690:Bijlage-13.1.2-sub-b",
+   "vindplaats": "Bijlage punt 13.1.2 sub b",
+   "ouder": "UV2024-2690:Bijlage-13.1.2",
+   "tekst": "het eventuele gebruik van redundantie in nutsvoorzieningen;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-13.1.2-sub-c": {
+   "id": "UV2024-2690:Bijlage-13.1.2-sub-c",
+   "vindplaats": "Bijlage punt 13.1.2 sub c",
+   "ouder": "UV2024-2690:Bijlage-13.1.2",
+   "tekst": "het beschermen van nutsvoorzieningen voor elektriciteit en telecommunicatie, die gegevens transporteren of netwerk- en informatiesystemen van stroom voorzien, tegen onderschepping en beschadiging;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-13.1.2-sub-d": {
+   "id": "UV2024-2690:Bijlage-13.1.2-sub-d",
+   "vindplaats": "Bijlage punt 13.1.2 sub d",
+   "ouder": "UV2024-2690:Bijlage-13.1.2",
+   "tekst": "het monitoren van de in punt c) bedoelde nutsdiensten en het rapporteren aan de bevoegde interne of externe personeelsleden van gebeurtenissen buiten de in punt 13.2.2, b), bedoelde minimum- en maximumcontroledrempels die van invloed zijn op de nutsdiensten;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-13.1.2-sub-e": {
+   "id": "UV2024-2690:Bijlage-13.1.2-sub-e",
+   "vindplaats": "Bijlage punt 13.1.2 sub e",
+   "ouder": "UV2024-2690:Bijlage-13.1.2",
+   "tekst": "het sluiten van contracten voor de noodvoorziening met bijbehorende diensten, zoals de levering van de brandstof voor de noodstroomvoorziening;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-13.1.2-sub-f": {
+   "id": "UV2024-2690:Bijlage-13.1.2-sub-f",
+   "vindplaats": "Bijlage punt 13.1.2 sub f",
+   "ouder": "UV2024-2690:Bijlage-13.1.2",
+   "tekst": "de continue doeltreffendheid, de monitoring, het onderhoud en het testen van de stroomvoorziening van de netwerk- en informatiesystemen die nodig zijn voor de werking van de aangeboden dienst, met name de elektriciteits-, temperatuur- en vochtigheidscontrole, en de telecommunicatie- en internetverbinding.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-13.1.3": {
+   "id": "UV2024-2690:Bijlage-13.1.3",
+   "vindplaats": "Bijlage punt 13.1.3",
+   "ouder": "UV2024-2690:Bijlage-13.1",
+   "tekst": "De relevante entiteiten testen, evalueren en, waar passend, actualiseren de beschermingsmaatregelen regelmatig of naar aanleiding van significante incidenten of significante wijzigingen in activiteiten of risico’s.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-13.2": {
+   "id": "UV2024-2690:Bijlage-13.2",
+   "vindplaats": "Bijlage punt 13.2",
+   "ouder": "UV2024-2690:Bijlage-13",
+   "titel": "Bescherming tegen fysieke en milieudreigingen",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-13.2.1": {
+   "id": "UV2024-2690:Bijlage-13.2.1",
+   "vindplaats": "Bijlage punt 13.2.1",
+   "ouder": "UV2024-2690:Bijlage-13.2",
+   "tekst": "Voor de toepassing van artikel 21, lid 2, punt e), van Richtlijn (EU) 2022/2555 voorkomen of beperken de relevante entiteiten de gevolgen van gebeurtenissen naar aanleiding van fysieke en milieudreigingen, zoals natuurrampen en andere opzettelijke of onopzettelijke bedreigingen, op basis van de resultaten van de overeenkomstig punt 2.1 uitgevoerde risicobeoordeling.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-13.2.2": {
+   "id": "UV2024-2690:Bijlage-13.2.2",
+   "vindplaats": "Bijlage punt 13.2.2",
+   "ouder": "UV2024-2690:Bijlage-13.2",
+   "tekst": "Daartoe zorgen de relevante entiteiten, waar passend, voor:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-13.2.2-sub-a": {
+   "id": "UV2024-2690:Bijlage-13.2.2-sub-a",
+   "vindplaats": "Bijlage punt 13.2.2 sub a",
+   "ouder": "UV2024-2690:Bijlage-13.2.2",
+   "tekst": "het opstellen en uitvoeren van beschermingsmaatregelen tegen fysieke en milieudreigingen;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-13.2.2-sub-b": {
+   "id": "UV2024-2690:Bijlage-13.2.2-sub-b",
+   "vindplaats": "Bijlage punt 13.2.2 sub b",
+   "ouder": "UV2024-2690:Bijlage-13.2.2",
+   "tekst": "het vaststellen van minimum- en maximumcontroledrempels voor fysieke en milieudreigingen;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-13.2.2-sub-c": {
+   "id": "UV2024-2690:Bijlage-13.2.2-sub-c",
+   "vindplaats": "Bijlage punt 13.2.2 sub c",
+   "ouder": "UV2024-2690:Bijlage-13.2.2",
+   "tekst": "het monitoren van milieuparameters en het rapporteren aan de bevoegde interne of externe personeelsleden van gebeurtenissen die buiten de in punt b) bedoelde minimum- en maximumcontroledrempels vallen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-13.2.3": {
+   "id": "UV2024-2690:Bijlage-13.2.3",
+   "vindplaats": "Bijlage punt 13.2.3",
+   "ouder": "UV2024-2690:Bijlage-13.2",
+   "tekst": "De relevante entiteiten testen, evalueren en, waar passend, actualiseren de beschermingsmaatregelen tegen fysieke en milieudreigingen regelmatig of naar aanleiding van significante incidenten of significante wijzigingen in activiteiten of risico’s.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-13.3": {
+   "id": "UV2024-2690:Bijlage-13.3",
+   "vindplaats": "Bijlage punt 13.3",
+   "ouder": "UV2024-2690:Bijlage-13",
+   "titel": "Controle van de perimeter en de fysieke toegang",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-13.3.1": {
+   "id": "UV2024-2690:Bijlage-13.3.1",
+   "vindplaats": "Bijlage punt 13.3.1",
+   "ouder": "UV2024-2690:Bijlage-13.3",
+   "tekst": "Voor de toepassing van artikel 21, lid 2, punt i), van Richtlijn (EU) 2022/2555 voorkomen en monitoren de relevante entiteiten ongeoorloofde fysieke toegang tot, beschadiging van en interferentie met hun netwerk- en informatiesystemen.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-13.3.2": {
+   "id": "UV2024-2690:Bijlage-13.3.2",
+   "vindplaats": "Bijlage punt 13.3.2",
+   "ouder": "UV2024-2690:Bijlage-13.3",
+   "tekst": "Daartoe zullen de relevante entiteiten:",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-13.3.2-sub-a": {
+   "id": "UV2024-2690:Bijlage-13.3.2-sub-a",
+   "vindplaats": "Bijlage punt 13.3.2 sub a",
+   "ouder": "UV2024-2690:Bijlage-13.3.2",
+   "tekst": "op basis van de overeenkomstig punt 2.1 uitgevoerde risicobeoordeling beveiligingsperimeters vaststellen en gebruiken ter bescherming van gebieden waar netwerk- en informatiesystemen en andere bijbehorende activa zich bevinden;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-13.3.2-sub-b": {
+   "id": "UV2024-2690:Bijlage-13.3.2-sub-b",
+   "vindplaats": "Bijlage punt 13.3.2 sub b",
+   "ouder": "UV2024-2690:Bijlage-13.3.2",
+   "tekst": "de in punt a) bedoelde gebieden beschermen door middel van passende toegangscontroles en toegangspunten;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-13.3.2-sub-c": {
+   "id": "UV2024-2690:Bijlage-13.3.2-sub-c",
+   "vindplaats": "Bijlage punt 13.3.2 sub c",
+   "ouder": "UV2024-2690:Bijlage-13.3.2",
+   "tekst": "de fysieke beveiliging van kantoren, ruimten en faciliteiten ontwerpen en implementeren;",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-13.3.2-sub-d": {
+   "id": "UV2024-2690:Bijlage-13.3.2-sub-d",
+   "vindplaats": "Bijlage punt 13.3.2 sub d",
+   "ouder": "UV2024-2690:Bijlage-13.3.2",
+   "tekst": "hun bedrijfsruimten voortdurend monitoren op ongeoorloofde fysieke toegang.",
+   "kader": "UV2024-2690"
+  },
+  "UV2024-2690:Bijlage-13.3.3": {
+   "id": "UV2024-2690:Bijlage-13.3.3",
+   "vindplaats": "Bijlage punt 13.3.3",
+   "ouder": "UV2024-2690:Bijlage-13.3",
+   "tekst": "De relevante entiteiten testen, evalueren en, waar passend, actualiseren de fysieke toegangscontrolemaatregelen regelmatig of naar aanleiding van significante incidenten of significante wijzigingen in activiteiten of risico’s.",
    "kader": "UV2024-2690"
   },
   "Wkkgz:4": {
