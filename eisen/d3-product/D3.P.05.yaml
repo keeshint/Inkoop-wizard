@@ -22,7 +22,7 @@ verificatie:
   n2: TLS-configuratie gedocumenteerd; jaarlijkse verificatie via scan.
   n3: Geautomatiseerde TLS-monitoring; alerting bij downgrade-aanval.
 bronnen:
-- Cbb:11-lid-1
+- Cbb:13-lid-1
 - ISO27002:8.24
 - ISO27002:5.14
 grondslag_oorspronkelijk: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14

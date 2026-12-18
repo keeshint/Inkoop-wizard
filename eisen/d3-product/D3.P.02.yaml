@@ -23,7 +23,7 @@ verificatie:
   n2: Logfunctionaliteit gedemonstreerd; formaat gecontroleerd; retentie aantoonbaar.
   n3: SIEM-koppeling operationeel; geautomatiseerde alerting.
 bronnen:
-- Cbb:11-lid-1
+- Cbb:8-lid-6
 - ISO27002:8.15
 grondslag_oorspronkelijk: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
 status: concept

@@ -18,7 +18,7 @@ verificatie:
   n2: Hardening gedocumenteerd en aantoonbaar via technische configuratiedocumentatie.
   n3: Configuratie-audit via onafhankelijke derde; deviaties geremedieerd.
 bronnen:
-- Cbb:11-lid-1
+- Cbb:11-lid-3
 - ISO27002:8.9
 grondslag_oorspronkelijk: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
 status: concept

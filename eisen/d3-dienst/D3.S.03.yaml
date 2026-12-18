@@ -22,7 +22,7 @@ verificatie:
   n2: SIEM-koppeling operationeel; events gevalideerd.
   n3: Geautomatiseerde alerting; correlatie in SIEM opdrachtgever.
 bronnen:
-- Cbb:11-lid-1
+- Cbb:8-lid-3
 - ISO27002:8.16
 grondslag_oorspronkelijk: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
 status: concept

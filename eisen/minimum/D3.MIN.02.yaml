@@ -18,7 +18,7 @@ verificatie:
   n3: Geautomatiseerde CVE-monitoring; SLA-boete bij overschrijding.
 bronnen:
 - CRA:Bijlage-I
-- Cbb:11-lid-1
+- Cbb:11-lid-3
 - ISO27002:8.8
 grondslag_oorspronkelijk: CRA Bijlage I | Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
 status: concept

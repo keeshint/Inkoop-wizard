@@ -23,7 +23,7 @@ verificatie:
   n3: SAST/DAST geïntegreerd in CI/CD; continue monitoring aantoonbaar.
 bronnen:
 - Cbb:10-lid-2
-- Cbb:11-lid-1
+- Cbb:11-lid-2
 - ISO27002:5.20
 grondslag_oorspronkelijk: Cbb art. 10 lid 2 | Cbb art. 11 lid 1 | ISO 27002:2022 §5.20
 status: concept

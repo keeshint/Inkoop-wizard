@@ -20,7 +20,7 @@ verificatie:
   n2: SAST/DAST-resultaten beschikbaar; tooling aantoonbaar.
   n3: Continue scanning in CI/CD; geen onopgeloste criticals bij oplevering.
 bronnen:
-- Cbb:11-lid-1
+- Cbb:11-lid-2
 - ISO27002:8.28
 grondslag_oorspronkelijk: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
 status: concept

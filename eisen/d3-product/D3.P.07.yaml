@@ -24,7 +24,7 @@ verificatie:
   n3: Continue SBOM-generatie; integratie in CI/CD; automatische CVE-koppeling.
 bronnen:
 - CRA:Bijlage-I
-- Cbb:11-lid-1
+- Cbb:10-lid-1
 - ISO27002:5.21
 grondslag_oorspronkelijk: CRA Bijlage I | Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
 status: concept
