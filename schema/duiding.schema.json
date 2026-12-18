@@ -1,51 +1,154 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Duiding van normregels: BIV, dreigingen, risico en PvE-tekst",
+  "title": "Duiding van normregels: BIV, dreigingen, kwetsbaarheden, gevolg bij ontbreken en PvE-tekst",
   "type": "object",
-  "required": ["kader", "doelgroep", "items"],
+  "required": [
+    "kader",
+    "doelgroep",
+    "items"
+  ],
   "additionalProperties": false,
   "properties": {
-    "kader": { "type": "string", "description": "Code van het kader in bronnen/" },
-    "doelgroep": { "enum": ["opdrachtgever", "opdrachtnemer", "beide"], "description": "Voor wie de normregels van dit kader gelden. Bij 'opdrachtgever' is geen PvE-tekst toegestaan." },
+    "kader": {
+      "type": "string",
+      "description": "Code van het kader in bronnen/"
+    },
+    "doelgroep": {
+      "enum": [
+        "opdrachtgever",
+        "opdrachtnemer",
+        "beide"
+      ],
+      "description": "Voor wie de normregels van dit kader gelden. Bij 'opdrachtgever' is geen PvE-tekst toegestaan."
+    },
     "items": {
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["bron", "status"],
+        "required": [
+          "bron",
+          "status"
+        ],
         "additionalProperties": false,
         "properties": {
-          "bron": { "type": "string", "pattern": "^[A-Za-z0-9-]+:.+$" },
-          "biv": { "type": "array", "items": { "enum": ["B", "I", "V"] }, "uniqueItems": true },
-          "dreigingen": { "type": "array", "items": { "type": "string", "pattern": "^[A-Z]{2}\\.[0-9]{2}$" }, "uniqueItems": true },
-          "risico": {
-            "type": "object", "additionalProperties": false,
-            "properties": { "operationeel": { "type": "string" }, "bestuurlijk": { "type": "string" } }
+          "bron": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9-]+:.+$"
+          },
+          "biv": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "B",
+                "I",
+                "V"
+              ]
+            },
+            "uniqueItems": true
+          },
+          "dreigingen": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[A-Z]{2,3}[0-9]{2}[a-z]?$"
+            },
+            "uniqueItems": true
+          },
+          "kwetsbaarheden": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^V[A-Z][0-9]{2}$"
+            },
+            "uniqueItems": true,
+            "description": "Codes van kwetsbaarheden volgens ISO/IEC 27005:2022 tabel A.11 (VH, VS, VN, VP, VL, VO), voor zover van toepassing."
+          },
+          "gevolg": {
+            "type": "object",
+            "additionalProperties": false,
+            "description": "Wat er gebeurt als de maatregel ontbreekt, zonder context en zonder kans of impact. Het risico zelf (kans en impact) hoort bij de concrete inkoop.",
+            "properties": {
+              "operationeel": {
+                "type": "string"
+              },
+              "bestuurlijk": {
+                "type": "string"
+              }
+            }
           },
           "mitigatie": {
-            "type": "object", "additionalProperties": false,
+            "type": "object",
+            "additionalProperties": false,
             "description": "Effect van de maatregel op het risico. Percentages zijn schattingen zonder bron tot ze zijn onderbouwd.",
             "properties": {
-              "gemitigeerd_risico": { "enum": ["Klein", "Middel", "Groot"] },
-              "reductie": { "type": "string" },
-              "toelichting": { "type": "string" },
-              "onderbouwd": { "type": "boolean" }
+              "gemitigeerd_risico": {
+                "enum": [
+                  "Klein",
+                  "Middel",
+                  "Groot"
+                ]
+              },
+              "reductie": {
+                "type": "string"
+              },
+              "toelichting": {
+                "type": "string"
+              },
+              "onderbouwd": {
+                "type": "boolean"
+              }
             }
           },
           "scores": {
-            "type": "object", "additionalProperties": false,
+            "type": "object",
+            "additionalProperties": false,
             "properties": {
-              "compliance_zorgplicht": { "type": "integer", "minimum": 1, "maximum": 5 },
-              "digitale_voordeur": { "type": "integer", "minimum": 1, "maximum": 5 }
+              "compliance_zorgplicht": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 5
+              },
+              "digitale_voordeur": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 5
+              }
             }
           },
           "pve": {
-            "type": "object", "required": ["tekst", "domein"], "additionalProperties": false,
+            "type": "object",
+            "required": [
+              "tekst",
+              "domein"
+            ],
+            "additionalProperties": false,
             "description": "Voorbeeldtekst voor het programma van eisen, als WAT-eis aan de opdrachtnemer.",
-            "properties": { "tekst": { "type": "string" }, "domein": { "enum": ["D2", "D3"] } }
+            "properties": {
+              "tekst": {
+                "type": "string"
+              },
+              "domein": {
+                "enum": [
+                  "D2",
+                  "D3"
+                ]
+              }
+            }
           },
-          "status": { "enum": ["leeg", "concept", "beoordeeld"] },
-          "herkomst": { "type": "string", "description": "Waar de duiding vandaan komt, bijvoorbeeld een eerder bestand." },
-          "opmerkingen": { "type": "string" }
+          "status": {
+            "enum": [
+              "leeg",
+              "concept",
+              "beoordeeld"
+            ]
+          },
+          "herkomst": {
+            "type": "string",
+            "description": "Waar de duiding vandaan komt, bijvoorbeeld een eerder bestand."
+          },
+          "opmerkingen": {
+            "type": "string"
+          }
         }
       }
     }

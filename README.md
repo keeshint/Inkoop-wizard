@@ -36,8 +36,8 @@ bronnen/<kader>.yaml           artikelen en maatregelen per kader (BIO2, Cbw, AV
 vragen/<n>-<stap>.yaml         de vragen per stap, met berekeningen voor TBB en borgingsniveau
 regels/activatie.yaml          wanneer een eis geldt
 model/categorieen.yaml         indeling van de eisen
-model/dreigingen.yaml          generieke dreigingencatalogus met codes (soorten volgens ISO/IEC 27005 bijlage A)
-duiding/<kader>.yaml           duiding per normregel: BIV, dreigingen, risico en (voor de opdrachtnemer) een PvE-tekst
+model/dreigingen.yaml          dreigingencatalogus: IBD-dreigingenlijst met ISO/IEC 27005-codes als index, plus TX- en AVG-dreigingen
+duiding/<kader>.yaml           duiding per normregel: BIV, dreigingen, gevolg bij ontbreken en (voor de opdrachtnemer) een PvE-tekst
 model/abro-reikwijdte.yaml     welke ABRO-hoofdstukken gelden per aard van de opdracht (ABRO p. 3 en bijlage 11)
 schema/                        JSON-schema per soort bestand
 scripts/build.py               controleert alles en bouwt docs/data/model.json
@@ -118,9 +118,12 @@ in de geschiedenis te volgen.
 Per normregel:
 
 - **BIV**: welke kwaliteitsaspecten de regel beschermt (B, I en/of V);
-- **dreigingen**: codes uit `model/dreigingen.yaml`. Dreigingen zijn generiek;
-- **risico**: operationeel en bestuurlijk, als vrije tekst. Risico's zijn contextafhankelijk en horen daarom bij de normregel;
+- **dreigingen**: codes uit `model/dreigingen.yaml`. Een dreiging is een neutrale, conceptuele beschrijving van wat er mis kan gaan;
+- **kwetsbaarheden** (optioneel): codes uit ISO/IEC 27005 tabel A.11;
+- **gevolg bij ontbreken**: wat er operationeel en bestuurlijk gebeurt als de maatregel ontbreekt, zonder context.
+  Dit is bewust geen risico: een risico is contextafhankelijk en heeft een inschatting (kans en impact).
+  Die inschatting hoort bij de concrete inkoop, niet bij de normregel. Daarom staat hier ook geen generieke kans of impact;
 - **PvE-tekst**: alleen bij kaders voor de opdrachtnemer, als WAT-eis (D2 leverancier of D3 product of dienst);
-- **status**: `leeg`, `concept` of `beoordeeld`. De build weigert `beoordeeld` zonder BIV, dreigingen en risico.
+- **status**: `leeg`, `concept` of `beoordeeld`. De build weigert `beoordeeld` zonder BIV, dreigingen en gevolg bij ontbreken.
 
 Bij `mitigatie` betekent `onderbouwd: false` dat percentages en claims een schatting zonder bron zijn.

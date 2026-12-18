@@ -1,50 +1,876 @@
-# Generieke dreigingencatalogus. Eigen formulering, ingedeeld naar de dreigingssoorten van
-# ISO/IEC 27005:2022 bijlage A (fysiek, natuur, infrastructuur, technisch, menselijk handelen,
-# compromittering van functies of diensten, organisatorisch). Aangevuld met ketendreigingen die bij inkoop spelen.
-# raakt: welke kwaliteitsaspecten de dreiging doorgaans raakt (B = beschikbaarheid, I = integriteit, V = vertrouwelijkheid).
-# Risico's zijn contextafhankelijk en staan daarom niet hier, maar per normregel in duiding/.
-soorten:
-  FY: Fysieke dreigingen
-  NA: Natuurgebeurtenissen
-  IN: Uitval van infrastructuur
-  TE: Technische storingen en zwakheden
-  MH: Menselijk handelen
-  CF: Compromittering van functies of diensten
-  OR: Organisatorische dreigingen
+# Dreigingencatalogus: de IBD-dreigingenlijst van Kees Hintzbergen (dreigingen_23022022.xlsx), met de codes van
+# ISO/IEC 27005:2022 tabel A.10 als index (TP, TN, TI, TH, TT, TC, TO), aangevuld met eigen dreigingen (TX)
+# en privacydreigingen (AVG01 t/m AVG34). Formulering is die van de IBD-lijst, niet de ISO-tekst.
+# raakt: welke kwaliteitsaspecten de dreiging raakt (B = beschikbaarheid, I = integriteit, V = vertrouwelijkheid).
+# afhankelijk_van_risicobron: of de dreiging afhangt van de mogelijkheden van een risicobron (actor).
+# Gecorrigeerd ten opzichte van de bronlijst:
+#   TN04: uitleg 'invlod' -> 'invloed'
+#   TI06: uitleg 'eletromagnetische' -> 'elektromagnetische'
+#   TH07: uitleg 'apparatuur(laptops, telefoons e.d)' -> 'apparatuur (laptops, telefoons e.d.)'
+#   TT02: uitleg 'Overschrijding grenze informatiesysteem, bijvoorbeeld op gebiEd' -> 'Overschrijding van de grenzen van het informatiesysteem, bijvoorbeeld op gebied'
+#   TT01b: uitleg 'specificaties(dus ook kwetsbaarheden)' -> 'specificaties (dus ook kwetsbaarheden)'
+#   TH23: uitleg 'onbruikbaar maken(bv. ransomware)' -> 'onbruikbaar maken (bv. ransomware)'
+#   TC01: categorie 'Compromitering van functies' -> 'Compromittering van functies'
+#   TC02: categorie 'Compromitering van functies' -> 'Compromittering van functies'
+#   TX02: categorie 'Compromitering van functies' -> 'Compromittering van functies'
+#   TC04: categorie 'Compromitering van functies' -> 'Compromittering van functies'
+#   TO01: categorie 'Compromitering van functies' -> 'Compromittering van functies'
+#   AVG02: categorie 'Function Creep' -> 'Function creep'
+#   AVG03: naam 'Geen toestemmingbetrokkene' -> 'Geen toestemming betrokkene'
+#   AVG03: uitleg 'Verwerkenzonder toestemming betrokkenet' -> 'Verwerken zonder toestemming betrokkene'
+#   AVG17: naam 'Teveel vertouwen in systeem' -> 'Te veel vertrouwen in systeem'
+#   AVG21: naam 'Teveel gegevens verwerkt' -> 'Te veel gegevens verwerkt'
+#   AVG22: naam 'Ta lang bewaren gevevens' -> 'Te lang bewaren gegevens'
+#   AVG26: naam 'Teveel toegang tot gegevens' -> 'Te veel toegang tot gegevens'
+#   TC03: categorie 'Compromitering van functies' -> 'Compromittering van functies'
+#   TO02: categorie 'Compromitering van functies' -> 'Compromittering van functies'
+categorieen:
+- Fysieke schade
+- Natuurlijke gebeurtenissen
+- Verlies van essentiële diensten
+- Verstoring door straling
+- Compromittering van informatie
+- Technische storingen
+- Ongeautoriseerde acties
+- Compromittering van functies
+- Leverancier of cloud
+- Grondslag
+- Function creep
+- Sturing
+- Wetgeving
+- Proportionaliteit
+- Rechten van betrokkene
+- Afspraken
+- Algoritme
+- Dataintegriteit
+- Dataminimalisatie
+- Informatieveiligheid
 dreigingen:
-- {code: FY.01, naam: Brand, raakt: [B, I]}
-- {code: FY.02, naam: Water, lekkage of overstroming van een ruimte, raakt: [B, I]}
-- {code: FY.03, naam: Vernieling of sabotage van apparatuur of voorzieningen, raakt: [B, I]}
-- {code: FY.04, naam: Diefstal of verlies van apparatuur of gegevensdragers, raakt: [B, V]}
-- {code: FY.05, naam: Onbevoegde fysieke toegang tot ruimten of apparatuur, raakt: [B, I, V]}
-- {code: NA.01, naam: Extreem weer of andere natuurgebeurtenis, raakt: [B]}
-- {code: NA.02, naam: Pandemie of grootschalige uitval van personeel, raakt: [B]}
-- {code: IN.01, naam: Uitval van stroomvoorziening, raakt: [B]}
-- {code: IN.02, naam: Uitval of verstoring van netwerk of telecommunicatie, raakt: [B]}
-- {code: IN.03, naam: Uitval van klimaatbeheersing of andere gebouwvoorzieningen, raakt: [B]}
-- {code: IN.04, naam: Uitval van een externe dienst, cloudomgeving of leverancier, raakt: [B]}
-- {code: TE.01, naam: Defect of storing van hardware, raakt: [B, I]}
-- {code: TE.02, naam: Softwarefout of mislukte wijziging, raakt: [B, I]}
-- {code: TE.03, naam: Capaciteitstekort of overbelasting, raakt: [B]}
-- {code: TE.04, naam: Kwetsbaarheid in software of configuratie, raakt: [B, I, V]}
-- {code: TE.05, naam: Verouderde systemen zonder ondersteuning of updates, raakt: [B, I, V]}
-- {code: MH.01, naam: Menselijke fout of vergissing, raakt: [B, I, V]}
-- {code: MH.02, naam: Misbruik van bevoegdheden door een eigen medewerker of ingehuurde kracht, raakt: [I, V]}
-- {code: MH.03, naam: Onbevoegde toegang door een externe aanvaller, raakt: [B, I, V]}
-- {code: MH.04, naam: Malware of ransomware, raakt: [B, I, V]}
-- {code: MH.05, naam: Phishing of social engineering, raakt: [I, V]}
-- {code: MH.06, naam: Afluisteren of onderscheppen van gegevens, raakt: [V]}
-- {code: MH.07, naam: Overbelastingsaanval (DDoS), raakt: [B]}
-- {code: MH.08, naam: Spionage door een statelijke of georganiseerde actor, raakt: [V, I]}
-- {code: CF.01, naam: Misbruik van identiteit of inloggegevens, raakt: [I, V]}
-- {code: CF.02, naam: Onbevoegde wijziging of vernietiging van gegevens, raakt: [I, B]}
-- {code: CF.03, naam: Onbevoegde inzage, kopie of verspreiding van gegevens (datalek), raakt: [V]}
-- {code: CF.04, naam: Handelingen zijn niet herleidbaar of worden ontkend, raakt: [I]}
-- {code: CF.05, naam: Aanval via of zwakte in de toeleveringsketen, raakt: [B, I, V]}
-- {code: OR.01, naam: Ontbrekende sturing, beleid of belegde verantwoordelijkheden, raakt: [B, I, V]}
-- {code: OR.02, naam: Onvoldoende kennis of bewustzijn, raakt: [B, I, V]}
-- {code: OR.03, naam: Niet naleven van wet- en regelgeving of contractafspraken, raakt: [B, I, V]}
-- {code: OR.04, naam: Faillissement of discontinuïteit van de leverancier, raakt: [B]}
-- {code: OR.05, naam: Afhankelijkheid van één leverancier (lock-in), raakt: [B]}
-- {code: OR.06, naam: Toegang tot gegevens door een buitenlandse overheid via jurisdictie, raakt: [V]}
-- {code: OR.07, naam: Vertrek of uitval van sleutelpersoneel, raakt: [B]}
+- code: TP01
+  categorie: Fysieke schade
+  naam: Brand
+  uitleg: Brand in of bij een locatie
+  raakt:
+  - B
+  afhankelijk_van_risicobron: false
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TP02
+  categorie: Fysieke schade
+  naam: Waterschade
+  uitleg: Waterschade door binnendringend regenwater of uitstromend leiding- of rioolwater in een locatie
+  raakt:
+  - B
+  afhankelijk_van_risicobron: false
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TP03
+  categorie: Fysieke schade
+  naam: Verontreiniging
+  uitleg: Verontreiniging van de locatie waardoor de locatie niet of beperkt bereikbaar is
+  raakt:
+  - B
+  afhankelijk_van_risicobron: false
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TP04
+  categorie: Fysieke schade
+  naam: Groot ongeluk
+  uitleg: Ongeluk op of nabij de locatie met invloed op de locatie
+  raakt:
+  - B
+  afhankelijk_van_risicobron: false
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TP06
+  categorie: Fysieke schade
+  naam: Stof, corrosie
+  uitleg: Invloed van de omgeving op apparatuur die de werking nadelig beïnvloedt
+  raakt:
+  - B
+  afhankelijk_van_risicobron: false
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TN02
+  categorie: Natuurlijke gebeurtenissen
+  naam: Seismisch fenomeen
+  uitleg: Aardbeving
+  raakt:
+  - B
+  afhankelijk_van_risicobron: false
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TN03
+  categorie: Natuurlijke gebeurtenissen
+  naam: Vulkanisch fenomeen
+  uitleg: Uitstroom van lava, pyroclastische wolk
+  raakt:
+  - B
+  afhankelijk_van_risicobron: false
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TN04
+  categorie: Natuurlijke gebeurtenissen
+  naam: Meteorologisch fenomeen
+  uitleg: Wind, regen, temperatuur met invloed op de locatie
+  raakt:
+  - B
+  afhankelijk_van_risicobron: false
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TN05
+  categorie: Natuurlijke gebeurtenissen
+  naam: Overstroming
+  uitleg: Van zee, rivier of andere waterweg
+  raakt:
+  - B
+  afhankelijk_van_risicobron: false
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TI01
+  categorie: Verlies van essentiële diensten
+  naam: Uitval van airconditioning of watertoevoersysteem
+  uitleg: Uitval van externe airconditioning of watertoevoer
+  raakt:
+  - B
+  afhankelijk_van_risicobron: false
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TI03
+  categorie: Verlies van essentiële diensten
+  naam: Uitval van de openbare elektriciteitsvoorziening
+  uitleg: Uitval van de openbare elektriciteitsvoorziening
+  raakt:
+  - B
+  afhankelijk_van_risicobron: false
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TI05
+  categorie: Verlies van essentiële diensten
+  naam: Uitval van openbare telecommunicatieapparatuur
+  uitleg: Uitval van openbare telecommunicatieapparatuur
+  raakt:
+  - B
+  afhankelijk_van_risicobron: false
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TI06
+  categorie: Verstoring door straling
+  naam: Straling
+  uitleg: Elektromagnetische, thermische straling en elektromagnetische pulsen
+  raakt:
+  - B
+  - I
+  afhankelijk_van_risicobron: false
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TH03
+  categorie: Compromittering van informatie
+  naam: Interferentie
+  uitleg: Signaal niet voldoende te onderscheiden van signalen van andere bronnen.
+  raakt:
+  - B
+  - I
+  afhankelijk_van_risicobron: true
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TH05
+  categorie: Compromittering van informatie
+  naam: Afluisteren
+  uitleg: Afluisteren of spionage op afstand
+  raakt:
+  - V
+  afhankelijk_van_risicobron: true
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TH06
+  categorie: Compromittering van informatie
+  naam: Diefstal van media of documenten
+  uitleg: Diefstal van media of documenten die niet-openbare gegevens bevatten
+  raakt:
+  - B
+  - V
+  afhankelijk_van_risicobron: true
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TH07
+  categorie: Compromittering van informatie
+  naam: Diefstal van apparatuur
+  uitleg: Diefstal van apparatuur (laptops, telefoons e.d.) die niet-openbare gegevens bevat
+  raakt:
+  - B
+  - V
+  afhankelijk_van_risicobron: true
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TH09
+  categorie: Compromittering van informatie
+  naam: Onderschepping van gerecyclede of weggegooide media
+  uitleg: Onderschepping van gerecyclede of weggegooide media die niet-openbare gegevens bevat
+  raakt:
+  - V
+  afhankelijk_van_risicobron: true
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TH11
+  categorie: Compromittering van informatie
+  naam: Compromittering van een betrouwbare bron
+  uitleg: Compromitteren van een bron die normaal gesproken betrouwbaar is
+  raakt:
+  - I
+  afhankelijk_van_risicobron: true
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TH12
+  categorie: Compromittering van informatie
+  naam: Geknoei met hardware
+  uitleg: Aanpassingen doen aan hardware die de veiligheid beïnvloeden
+  raakt:
+  - B
+  - I
+  - V
+  afhankelijk_van_risicobron: true
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TH13
+  categorie: Compromittering van informatie
+  naam: Geknoei met software
+  uitleg: Aanpassingen doen aan software waarbij bugs of ongewenste functies bewust of onbewust aangebracht worden
+  raakt:
+  - B
+  - I
+  - V
+  afhankelijk_van_risicobron: true
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TX01
+  categorie: Compromittering van informatie
+  naam: Geavanceerde aanhoudende dreiging
+  uitleg: Langdurige en doelgerichte cyberaanval waarbij een onbevoegd persoon onopgemerkt en langdurig toegang
+    krijgt tot een netwerk. Het doel is om continu toegang te krijgen en gegevens te stelen.
+  raakt:
+  - B
+  - I
+  - V
+  afhankelijk_van_risicobron: true
+  herkomst: IBD-aanvulling (leverancier, cloud, overig)
+- code: TH02
+  categorie: Compromittering van informatie
+  naam: Social engineering
+  uitleg: Techniek waarbij een computerkraker een aanval op computersystemen tracht te ondernemen door de zwakste
+    schakel in de computerbeveiliging, namelijk de mens, te kraken.
+  raakt:
+  - I
+  - V
+  afhankelijk_van_risicobron: true
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TT01a
+  categorie: Technische storingen
+  naam: Apparatuurstoring
+  uitleg: Apparatuur functioneert niet meer volgens de specificaties
+  raakt:
+  - B
+  - I
+  - V
+  afhankelijk_van_risicobron: false
+  herkomst: IBD-aanvulling (leverancier, cloud, overig)
+- code: TT02
+  categorie: Technische storingen
+  naam: Verzadiging van het informatiesysteem
+  uitleg: Overschrijding van de grenzen van het informatiesysteem, bijvoorbeeld op gebied van opslag of bandbreedte
+  raakt:
+  - B
+  afhankelijk_van_risicobron: false
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TT01b
+  categorie: Technische storingen
+  naam: Softwarestoring
+  uitleg: Software functioneert niet meer volgens de specificaties (dus ook kwetsbaarheden)
+  raakt:
+  - B
+  - I
+  - V
+  afhankelijk_van_risicobron: false
+  herkomst: IBD-aanvulling (leverancier, cloud, overig)
+- code: TT03
+  categorie: Technische storingen
+  naam: Schending van onderhoudbaarheid van informatiesystemen
+  uitleg: Geen ondersteuning/updates meer beschikbaar voor informatiesystemen
+  raakt:
+  - B
+  - V
+  afhankelijk_van_risicobron: false
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TH18
+  categorie: Ongeautoriseerde acties
+  naam: Ongeoorloofd gebruik van apparatuur
+  uitleg: Apparatuur gebruiken op een niet toegestane of onveilige manier
+  raakt:
+  - B
+  - I
+  - V
+  afhankelijk_van_risicobron: true
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TH22
+  categorie: Ongeautoriseerde acties
+  naam: Gebruik van nagemaakte of gekopieerde software
+  uitleg: Gebruik van software die uit een niet betrouwbare bron afkomstig is
+  raakt:
+  - B
+  - V
+  afhankelijk_van_risicobron: true
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TH23
+  categorie: Ongeautoriseerde acties
+  naam: Corruptie van gegevens
+  uitleg: Bewust gegevens wijzigen of onbruikbaar maken (bv. ransomware)
+  raakt:
+  - B
+  - I
+  afhankelijk_van_risicobron: true
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TH24
+  categorie: Ongeautoriseerde acties
+  naam: Illegale verwerking van gegevens
+  uitleg: (Persoons)gegevens verwerken die niet verwerkt mogen worden
+  raakt:
+  - V
+  afhankelijk_van_risicobron: true
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TC01
+  categorie: Compromittering van functies
+  naam: Fout in gebruik
+  uitleg: Fout in het gebruiken van informatiesystemen
+  raakt:
+  - B
+  - I
+  - V
+  afhankelijk_van_risicobron: true
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TC02
+  categorie: Compromittering van functies
+  naam: Misbruik van rechten
+  uitleg: Bewust misbruik maken van toegekende rechten
+  raakt:
+  - I
+  - V
+  afhankelijk_van_risicobron: true
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TX02
+  categorie: Compromittering van functies
+  naam: Samenvoeging van rechten
+  uitleg: Onterechte stapeling van rechten bij een gebruiker. Door slordigheid of bewuste toekenning.
+  raakt:
+  - B
+  - I
+  - V
+  afhankelijk_van_risicobron: false
+  herkomst: IBD-aanvulling (leverancier, cloud, overig)
+- code: TC04
+  categorie: Compromittering van functies
+  naam: Ontkenning van acties mogelijk
+  uitleg: Bewijs voor bepaalde acties niet beschikbaar waardoor niet te bewijzen is dat de actie is uitgevoerd
+  raakt:
+  - I
+  afhankelijk_van_risicobron: false
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TO01
+  categorie: Compromittering van functies
+  naam: Schending beschikbaarheid personeel
+  uitleg: Onvoldoende beschikbaarheid van gekwalificeerde mensen
+  raakt:
+  - B
+  afhankelijk_van_risicobron: true
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TX03
+  categorie: Leverancier of cloud
+  naam: Verlies van controle over gegevens
+  uitleg: Deel van de besturing in handen van de cloud-leverancier, dit betreft ook informatiebeveiliging
+  raakt:
+  - B
+  - I
+  - V
+  afhankelijk_van_risicobron: false
+  herkomst: IBD-aanvulling (leverancier, cloud, overig)
+- code: TX04
+  categorie: Leverancier of cloud
+  naam: Scheidingsfouten als gevolg van activiteiten van medegebruikers
+  uitleg: Mechanismes falen die zorgen voor het scheiden van opslag, geheugen en routering tussen de verschillende
+    afnemers
+  raakt:
+  - V
+  afhankelijk_van_risicobron: true
+  herkomst: IBD-aanvulling (leverancier, cloud, overig)
+- code: TX05
+  categorie: Leverancier of cloud
+  naam: Beveiligingsfout in de cloudservices
+  uitleg: Clouddiensten die via internet kunnen worden benaderd zijn inherent lastiger te beveiligen
+  raakt:
+  - B
+  - I
+  - V
+  afhankelijk_van_risicobron: false
+  herkomst: IBD-aanvulling (leverancier, cloud, overig)
+- code: TO03
+  categorie: Leverancier of cloud
+  naam: Servicefout in de cloudservices
+  uitleg: Afhankelijkheid van internet connectiviteit neemt toe
+  raakt:
+  - B
+  afhankelijk_van_risicobron: false
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TO04
+  categorie: Leverancier of cloud
+  naam: Compliance onduidelijk
+  uitleg: Slecht controle uit te oefenen of er binnen de kaders van bepaalde wetten wordt omgegaan met gegevens
+    van de gemeente
+  raakt:
+  - I
+  - V
+  afhankelijk_van_risicobron: false
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TX06
+  categorie: Leverancier of cloud
+  naam: Ontstaan van Shadow IT
+  uitleg: Oplossingen die buiten het beheer van de normale bedrijfsapplicaties beschikbaar komen
+  raakt:
+  - I
+  - V
+  afhankelijk_van_risicobron: false
+  herkomst: IBD-aanvulling (leverancier, cloud, overig)
+- code: TX07
+  categorie: Leverancier of cloud
+  naam: Leverancier lock-in
+  uitleg: Voor langere tijd vastzit aan die leverancier en dat het lastig wordt om clouddiensten te verhuizen.
+  raakt:
+  - B
+  afhankelijk_van_risicobron: false
+  herkomst: IBD-aanvulling (leverancier, cloud, overig)
+- code: TX08
+  categorie: Leverancier of cloud
+  naam: Onveilige of onvolledige verwijdering van gegevens
+  uitleg: Fysiek verwijderen van data door het vernietigen van het opslagmedium vaak niet te doen omdat andere afnemers
+    van clouddiensten ook gebruik maken van bijvoorbeeld een disk. Daarnaast heeft men geen controle over hergebruik
+    van apparatuur of herinzet van c
+  raakt:
+  - V
+  afhankelijk_van_risicobron: false
+  herkomst: IBD-aanvulling (leverancier, cloud, overig)
+  opmerking: Uitleg is in de bronlijst afgebroken; aanvullen.
+- code: TX09
+  categorie: Leverancier of cloud
+  naam: Uitbreiding perimeter
+  uitleg: Te beveiligen domein wordt groter en moeilijker te controleren (ook fysieke beveiliging)
+  raakt:
+  - B
+  - I
+  - V
+  afhankelijk_van_risicobron: false
+  herkomst: IBD-aanvulling (leverancier, cloud, overig)
+- code: AVG01
+  categorie: Grondslag
+  naam: AVG rol onduidelijk
+  uitleg: Je ziet jezelf als verwerker ipv verantwoordelijke of andersom
+  raakt:
+  - V
+  afhankelijk_van_risicobron: false
+  herkomst: IBD privacy (AVG)
+- code: AVG02
+  categorie: Function creep
+  naam: Function creep
+  uitleg: Functie-uitbreiding waarbij PG voor ander doel verwerkt worden
+  raakt:
+  - V
+  afhankelijk_van_risicobron: false
+  herkomst: IBD privacy (AVG)
+- code: AVG03
+  categorie: Grondslag
+  naam: Geen toestemming betrokkene
+  uitleg: Verwerken zonder toestemming betrokkene terwijl het wel zou moeten
+  raakt:
+  - V
+  afhankelijk_van_risicobron: false
+  herkomst: IBD privacy (AVG)
+- code: AVG04
+  categorie: Sturing
+  naam: Gebrek aan sturing en verantwoordelijkheden
+  uitleg: De directie stuurt niet op informatiebeveiliging en de compliancy is niet belegd
+  raakt:
+  - B
+  - I
+  - V
+  afhankelijk_van_risicobron: false
+  herkomst: IBD privacy (AVG)
+- code: AVG05
+  categorie: Wetgeving
+  naam: Niet voldoen aan wetgeving
+  uitleg: De organisatie voldoet niet aan relevante wetten en regels
+  raakt:
+  - B
+  - I
+  - V
+  afhankelijk_van_risicobron: false
+  herkomst: IBD privacy (AVG)
+- code: AVG06
+  categorie: Grondslag
+  naam: Verwerking zonder grondslag
+  uitleg: Er worden persoonsgegevens verwerkt waarvoor geen grondslag aanwezig is
+  raakt:
+  - V
+  afhankelijk_van_risicobron: false
+  herkomst: IBD privacy (AVG)
+- code: AVG07
+  categorie: Grondslag
+  naam: Verwerking bijzondere persoonsgegevens zonder grondslag
+  uitleg: Er worden bijzondere persoonsgegevens, id bewijs, BSN verwerkt of BRP gegevens gebruikt waarvoor geen
+    wettelijke basis aanwezig is
+  raakt:
+  - V
+  afhankelijk_van_risicobron: false
+  herkomst: IBD privacy (AVG)
+- code: AVG08
+  categorie: Proportionaliteit
+  naam: Doel kan ook op een minder ingrijpende manier worden bereikt
+  uitleg: Het doel kan ook op een (voor betrokkene) minder ingrijpende manier worden bereikt
+  raakt:
+  - V
+  afhankelijk_van_risicobron: false
+  herkomst: IBD privacy (AVG)
+- code: AVG09
+  categorie: Rechten van betrokkene
+  naam: Betrokkene niet goed geïnformeerd over verwerking
+  uitleg: Betrokkene is niet goed geïnformeerd over de verwerking van zijn persoonsgegevens
+  raakt:
+  - V
+  afhankelijk_van_risicobron: false
+  herkomst: IBD privacy (AVG)
+- code: AVG10
+  categorie: Rechten van betrokkene
+  naam: Onduidelijkheid voor betrokkene over uitoefenen rechten
+  uitleg: Het is voor betrokkene niet duidelijk hoe hij zijn rechten kan uitoefenen (bij wie en hoe) en/of binnen
+    de organisatie is niet duidelijk hoe verzoeken moeten worden afgehandeld.
+  raakt:
+  - V
+  afhankelijk_van_risicobron: false
+  herkomst: IBD privacy (AVG)
+- code: AVG11
+  categorie: Afspraken
+  naam: Verwerking in derde landen zonder afdoende aanvullende afspraken
+  uitleg: Er worden gegevens uitgewisseld met landen waar persoonsgegevens onvoldoende zijn beschermd en er zijn
+    onvoldoende aanvullende afspraken gemaakt
+  raakt:
+  - V
+  afhankelijk_van_risicobron: false
+  herkomst: IBD privacy (AVG)
+- code: AVG12
+  categorie: Afspraken
+  naam: Onvoldoende afspraken over gegevensuitwisseling
+  uitleg: Er zijn geen afspraken gemaakt over gegevensuitwisseling (convenanten/verwerkersovereenkomst), men houdt
+    zich niet aan de afgesproken gedragscode, of hier wordt niet op gecontroleerd
+  raakt:
+  - I
+  - V
+  afhankelijk_van_risicobron: false
+  herkomst: IBD privacy (AVG)
+- code: AVG13
+  categorie: Afspraken
+  naam: Onvoldoende inzicht in (sub-)verwerkers
+  uitleg: We weten niet of er gegevens worden uitgewisseld omdat informatie hierover ontbreekt. Leverancier is niet
+    volledig (inzicht in bedrijf ontbreekt bv waar staat het moederbedrijf, en/of inzicht in subverwerkers ontbreekt
+  raakt:
+  - I
+  - V
+  afhankelijk_van_risicobron: false
+  herkomst: IBD privacy (AVG)
+- code: AVG14
+  categorie: Afspraken
+  naam: Onvoldoende inzicht in verwerking door derden
+  uitleg: Er is geen (totaal)overzicht van leveranciers, ketenpartijen en gemeenschappelijke regelingen
+  raakt:
+  - I
+  - V
+  afhankelijk_van_risicobron: false
+  herkomst: IBD privacy (AVG)
+- code: AVG15
+  categorie: Algoritme
+  naam: Geen menselijke tussenkomst
+  uitleg: Geautomatiseerde besluitvorming vindt plaats zonder -substantieel- afwegingsmoment medewerker
+  raakt:
+  - I
+  - V
+  afhankelijk_van_risicobron: false
+  herkomst: IBD privacy (AVG)
+- code: AVG16
+  categorie: Algoritme
+  naam: Gebruikte input niet neutraal
+  uitleg: Bij kunstmatige intelligentie zijn de onderliggende waarden of testgegevens niet neutraal
+  raakt:
+  - I
+  - V
+  afhankelijk_van_risicobron: false
+  herkomst: IBD privacy (AVG)
+- code: AVG17
+  categorie: Algoritme
+  naam: Te veel vertrouwen in systeem
+  uitleg: Medewerker gaat teveel vertrouwen op het systeem, waardoor hij zich als zodanig gaat gedragen, zoals het
+    systeem hem adviseert.
+  raakt:
+  - I
+  - V
+  afhankelijk_van_risicobron: false
+  herkomst: IBD privacy (AVG)
+- code: AVG18
+  categorie: Algoritme
+  naam: Onbekendheid met werking algoritme
+  uitleg: De werkingsprincipes en bijbehorende gegevens van de algoritmen zijn niet bekend en/of niet goed uitgelegd
+    naar de betrokkenen
+  raakt:
+  - I
+  - V
+  afhankelijk_van_risicobron: false
+  herkomst: IBD privacy (AVG)
+- code: AVG19
+  categorie: Dataintegriteit
+  naam: Data moeilijk corrigeerbaar
+  uitleg: De persoonsgegevens zijn niet of slechts met onevenredige inspanningen corrigeerbaar
+  raakt:
+  - I
+  afhankelijk_van_risicobron: false
+  herkomst: IBD privacy (AVG)
+- code: AVG20
+  categorie: Dataintegriteit
+  naam: Onvolledige dossiers
+  uitleg: Dossiers zijn onvolledig of bevatten onjuiste niet actuele informatie
+  raakt:
+  - I
+  afhankelijk_van_risicobron: false
+  herkomst: IBD privacy (AVG)
+- code: AVG21
+  categorie: Dataminimalisatie
+  naam: Te veel gegevens verwerkt
+  uitleg: Er worden te veel persoonsgegevens verwerkt (nice to know ipv need to know)
+  raakt:
+  - V
+  afhankelijk_van_risicobron: false
+  herkomst: IBD privacy (AVG)
+- code: AVG22
+  categorie: Dataminimalisatie
+  naam: Te lang bewaren gegevens
+  uitleg: Persoonsgegevens worden langer dan noodzakelijk bewaard, of langer dan de geldende bewaartermijn (gelijk
+    aan 3)
+  raakt:
+  - V
+  afhankelijk_van_risicobron: false
+  herkomst: IBD privacy (AVG)
+  opmerking: De bronlijst vermeldt '(gelijk aan 3)'; betekenis nagaan.
+- code: AVG23
+  categorie: Function creep
+  naam: Exporteren datasets is te gemakkelijk
+  uitleg: Er kunnen te gemakkelijk rapportages met persoonsgegevens worden gemaakt (en opgeslagen worden in Excel
+    bestanden).
+  raakt:
+  - V
+  afhankelijk_van_risicobron: false
+  herkomst: IBD privacy (AVG)
+- code: AVG24
+  categorie: Function creep
+  naam: Herleidbaarheid mogelijk in management informatie
+  uitleg: Het gebruik van data voor data analyses of statistische doeleinden bevat onvoldoende waarborgen. Resultaten
+    van (ruimtelijke) analyses zijn te herleiden naar -enkele- adressen of personen
+  raakt:
+  - V
+  afhankelijk_van_risicobron: false
+  herkomst: IBD privacy (AVG)
+- code: AVG25
+  categorie: Grondslag
+  naam: Onduidelijkheid over grondslag gegevensdeling
+  uitleg: Door vermenging van taken is niet duidelijk welke grondslag van toepassing is (denk aan sociaal domein
+    waar hulpverlenings- en gemeentelijke taken door elkaar lopen of aan de WPG)
+  raakt:
+  - V
+  afhankelijk_van_risicobron: false
+  herkomst: IBD privacy (AVG)
+- code: AVG26
+  categorie: Grondslag
+  naam: Te veel toegang tot gegevens
+  uitleg: Er wordt teveel, ten onrechte of te lang toegang gegeven tot informatie (waardoor bv teveel mensen toegang
+    hebben)
+  raakt:
+  - V
+  afhankelijk_van_risicobron: false
+  herkomst: IBD privacy (AVG)
+- code: AVG27
+  categorie: Grondslag
+  naam: Testen met persoonsgegevens
+  uitleg: Ontwikkelen en/of testen op echte persoonsgegevens
+  raakt:
+  - I
+  - V
+  afhankelijk_van_risicobron: false
+  herkomst: IBD privacy (AVG)
+- code: AVG28
+  categorie: Informatieveiligheid
+  naam: Gebruik onveilige mail voor uitwisseling persoonsgegevens
+  uitleg: Gebruik onveilige e-mail, waar het -extra- veilig zou moeten (soms ontvangende organisatie er niet op
+    ingericht)
+  raakt:
+  - V
+  afhankelijk_van_risicobron: false
+  herkomst: IBD privacy (AVG)
+- code: AVG29
+  categorie: Proportionaliteit
+  naam: Onnodig volgen betrokkenen
+  uitleg: Personen worden onnodig gevolgd
+  raakt:
+  - V
+  afhankelijk_van_risicobron: false
+  herkomst: IBD privacy (AVG)
+- code: AVG30
+  categorie: Proportionaliteit
+  naam: Onnodige vastlegging locatie
+  uitleg: De applicatie legt locatie vast (in cookies, camerabeelden, 4G/5G-signalen, locatie- en wifi-trackers,
+    GPS e.d.)
+  raakt:
+  - V
+  afhankelijk_van_risicobron: false
+  herkomst: IBD privacy (AVG)
+- code: AVG31
+  categorie: Proportionaliteit
+  naam: Ongeoorloofde gezichts- of kentekenherkenning
+  uitleg: De applicatie werkt met gezichtsherkenning of kentekenherkenning
+  raakt:
+  - V
+  afhankelijk_van_risicobron: false
+  herkomst: IBD privacy (AVG)
+- code: AVG32
+  categorie: Rechten van betrokkene
+  naam: Ongeoorloofd gebruik cookies
+  uitleg: De betrokkene wordt in de webapplicatie of app niet goed geïnformeerd over de gebruikte cookies en/of
+    kan de cookies niet afwijzen zonder gevolgen aangeboden informatie
+  raakt:
+  - V
+  afhankelijk_van_risicobron: false
+  herkomst: IBD privacy (AVG)
+- code: AVG33
+  categorie: Rechten van betrokkene
+  naam: Heimelijke verwerking persoonsgegevens
+  uitleg: Persoonsgegevens worden heimelijk verwerkt, (kenbaarheid laat te wensen over)
+  raakt:
+  - V
+  afhankelijk_van_risicobron: false
+  herkomst: IBD privacy (AVG)
+- code: AVG34
+  categorie: Rechten van betrokkene
+  naam: Verwerking buiten zicht gebruiker
+  uitleg: Er worden persoonsgegevens buiten het zicht gebruiker van de applicatie/app verwerkt (b.v. in metadata
+    of diagnostic)
+  raakt:
+  - V
+  afhankelijk_van_risicobron: false
+  herkomst: IBD privacy (AVG)
+- code: TP05
+  categorie: Fysieke schade
+  naam: Explosie
+  uitleg: Explosie in of nabij een locatie, bijvoorbeeld door gaslekkage, chemicaliën of een aanslag
+  raakt:
+  - B
+  afhankelijk_van_risicobron: false
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TN06
+  categorie: Natuurlijke gebeurtenissen
+  naam: Pandemisch of epidemisch verschijnsel
+  uitleg: Grootschalige uitbraak van een besmettelijke ziekte met gevolgen voor de beschikbaarheid van personeel
+    en dienstverlening
+  raakt:
+  - B
+  afhankelijk_van_risicobron: false
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TI07
+  categorie: Verstoring door straling
+  naam: Thermische straling
+  uitleg: Warmteontwikkeling die apparatuur of opslagmedia beschadigt of buiten werking stelt
+  raakt:
+  - B
+  afhankelijk_van_risicobron: false
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TI08
+  categorie: Verstoring door straling
+  naam: Elektromagnetische pulsen
+  uitleg: Elektromagnetische puls (EMP) die elektronische apparatuur beschadigt of buiten werking stelt
+  raakt:
+  - B
+  afhankelijk_van_risicobron: false
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TH01
+  categorie: Fysieke schade
+  naam: Terroristische aanslag, sabotage
+  uitleg: Doelbewuste aanslag of sabotage gericht op het beschadigen of buiten werking stellen van een locatie of
+    voorziening
+  raakt:
+  - B
+  afhankelijk_van_risicobron: true
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TH08
+  categorie: Compromittering van informatie
+  naam: Diefstal van digitale identiteit of inloggegevens
+  uitleg: Ontvreemden van inloggegevens of digitale identiteit, bijvoorbeeld via phishing, om toegang te krijgen
+    tot systemen of gegevens
+  raakt:
+  - I
+  - V
+  afhankelijk_van_risicobron: true
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TH10
+  categorie: Compromittering van informatie
+  naam: Openbaarmaking van informatie
+  uitleg: Onbedoeld of moedwillig openbaar maken van vertrouwelijke informatie
+  raakt:
+  - V
+  afhankelijk_van_risicobron: true
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TH14
+  categorie: Compromittering van informatie
+  naam: Drive-by-exploits
+  uitleg: Besmetting met malware via een gemanipuleerde of gecompromitteerde website, zonder actieve handeling van
+    de gebruiker
+  raakt:
+  - B
+  - I
+  - V
+  afhankelijk_van_risicobron: true
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TH15
+  categorie: Compromittering van informatie
+  naam: Replay-aanval, man-in-the-middle-aanval
+  uitleg: Onderscheppen, aftappen of opnieuw afspelen van netwerkverkeer om gegevens te bemachtigen of te manipuleren
+  raakt:
+  - I
+  - V
+  afhankelijk_van_risicobron: true
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TH17
+  categorie: Ongeautoriseerde acties
+  naam: Ongeautoriseerde toegang tot faciliteiten
+  uitleg: Fysiek binnendringen van een locatie of ruimte zonder daartoe gerechtigd te zijn
+  raakt:
+  - B
+  - V
+  afhankelijk_van_risicobron: true
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TH20
+  categorie: Ongeautoriseerde acties
+  naam: Beschadiging van apparaten of media
+  uitleg: Moedwillige of onzorgvuldige beschadiging van apparatuur of opslagmedia
+  raakt:
+  - B
+  - I
+  afhankelijk_van_risicobron: true
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TH25
+  categorie: Compromittering van informatie
+  naam: Verzenden of verspreiden van malware
+  uitleg: Verspreiden van schadelijke software, bijvoorbeeld via e-mail, USB-media of kwetsbare systemen
+  raakt:
+  - B
+  - I
+  - V
+  afhankelijk_van_risicobron: true
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TC03
+  categorie: Compromittering van functies
+  naam: Vervalsen van rechten of bevoegdheden
+  uitleg: Onterecht verkrijgen of voorwenden van rechten of bevoegdheden die niet zijn toegekend
+  raakt:
+  - I
+  - V
+  afhankelijk_van_risicobron: true
+  herkomst: ISO/IEC 27005:2022 tabel A.10
+- code: TO02
+  categorie: Compromittering van functies
+  naam: Gebrek aan middelen
+  uitleg: Onvoldoende budget, tijd of hulpmiddelen om informatiebeveiliging adequaat in te richten
+  raakt:
+  - B
+  - I
+  - V
+  afhankelijk_van_risicobron: false
+  herkomst: ISO/IEC 27005:2022 tabel A.10

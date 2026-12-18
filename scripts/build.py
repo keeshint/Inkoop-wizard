@@ -4,11 +4,12 @@ Gebruik:  python scripts/build.py
 Uitvoer:  docs/data/model.json en docs/data/data.js
 Controleert per bestand het schema en daarna de verwijzingen tussen de tabellen:
   eis -> categorie, eis -> activatieregel, eis -> bronnen, ABRO-reikwijdte -> vragen en bronnen,
-  duiding -> normregels en dreigingen,
+  duiding -> normregels en dreigingen (gevolg bij ontbreken, geen generiek risico),
   regel/tonen_als -> vraag en geldige antwoordwaarden, bron -> gekoppelde bronnen.
 Stopt met foutcode 1 bij een fout. Waarschuwingen (bijv. ongebruikte bronnen) stoppen de build niet.
 """
 import json
+import re
 import sys
 from datetime import date
 from pathlib import Path
@@ -170,8 +171,10 @@ def main():
     for d in dr["dreigingen"]:
         if d["code"] in codes:
             fouten.append(f"model/dreigingen.yaml: code {d['code']} komt dubbel voor")
-        if d["code"].split(".")[0] not in dr["soorten"]:
-            fouten.append(f"model/dreigingen.yaml: {d['code']} hoort bij een onbekende soort")
+        if d["categorie"] not in dr["categorieen"]:
+            fouten.append(f"model/dreigingen.yaml: {d['code']} hoort bij een onbekende categorie")
+        if not re.fullmatch(r"[A-Z]{2,3}[0-9]{2}[a-z]?", d["code"]):
+            fouten.append(f"model/dreigingen.yaml: code {d['code']} heeft een ongeldige vorm")
         codes[d["code"]] = d
     duiding = {}
     dv = schema("duiding.schema.json")
@@ -195,8 +198,8 @@ def main():
                     fouten.append(f"{rel}: {b} verwijst naar onbekende dreiging {c}")
             if "pve" in it and du["doelgroep"] == "opdrachtgever":
                 fouten.append(f"{rel}: {b} heeft een PvE-tekst, maar dit kader geldt voor de opdrachtgever")
-            if it["status"] == "beoordeeld" and not (it.get("biv") and it.get("dreigingen") and it.get("risico")):
-                fouten.append(f"{rel}: {b} staat op beoordeeld maar mist BIV, dreigingen of risico")
+            if it["status"] == "beoordeeld" and not (it.get("biv") and it.get("dreigingen") and it.get("gevolg")):
+                fouten.append(f"{rel}: {b} staat op beoordeeld maar mist BIV, dreigingen of gevolg bij ontbreken")
             duiding[b] = {k: v for k, v in it.items() if k != "bron"}
 
     gebruikt = {b for e in eisen for b in e.get("bronnen", [])}
