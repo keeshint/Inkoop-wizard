@@ -16,7 +16,7 @@ afgeleid:
     - n1
     - n2
     - n3
-    berekend_in: plc
+    berekend_in: biv_hoogste
 regels:
 - id: always
   omschrijving: Altijd van toepassing
@@ -85,12 +85,16 @@ regels:
       - tbb3
       - tbb2
       - tbb1
-- id: cada
-  omschrijving: Bestuurlijke keuze om CADA-eisen op te nemen
+- id: soevereiniteit
+  omschrijving: BIA of risicoanalyse toont een risico door locatie of jurisdictie
   voorwaarde:
-    vraag: cada
-    in:
-    - ja
+    alle:
+    - vraag: bia
+      in:
+      - ja
+    - vraag: locatie_risico
+      in:
+      - ja
 - id: n2
   omschrijving: Borgingsniveau N2 of hoger
   voorwaarde:

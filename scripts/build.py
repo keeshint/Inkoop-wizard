@@ -62,7 +62,7 @@ def main():
         for q in st["vragen"]:
             if q["sleutel"] in sleutels:
                 fouten.append(f"vragen/{pad.name}: sleutel {q['sleutel']} bestaat al")
-            sleutels[q["sleutel"]] = [o["waarde"] for o in q["opties"]]
+            sleutels[q["sleutel"]] = None if q.get("invoer") == "tekst" else [o["waarde"] for o in q["opties"]]
         for a in st.get("assen", []):
             for s in a["vragen"]:
                 if s not in [q["sleutel"] for q in st["vragen"]]:
@@ -84,6 +84,9 @@ def main():
         if "vraag" in vw and "in" in vw:
             if vw["vraag"] not in sleutels:
                 fouten.append(f"{waar}: onbekende vraag '{vw['vraag']}'")
+                return
+            if sleutels[vw["vraag"]] is None:
+                fouten.append(f"{waar}: '{vw['vraag']}' is een tekstvraag en kan geen voorwaarde zijn")
                 return
             for w in vw["in"]:
                 if w not in sleutels[vw["vraag"]]:

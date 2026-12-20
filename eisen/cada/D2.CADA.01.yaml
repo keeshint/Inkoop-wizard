@@ -1,5 +1,5 @@
 id: D2.CADA.01
-titel: CADA — Hosting uitsluitend binnen EU (L1)
+titel: 'Soevereiniteit: hosting uitsluitend binnen EU (L1)'
 domein: D2
 categorie: cada
 eis: >-
@@ -12,7 +12,7 @@ pve_tekst: >-
   vereist schriftelijke instemming.
 niveau: normatief
 moscow: must
-activatie: cada
+activatie: soevereiniteit
 verificatie:
   n1: Locatieverklaring aanwezig; EU-locatie aantoonbaar.
   n2: Jaarlijkse bevestiging EU-locatie; sub-verwerkers gedekt.

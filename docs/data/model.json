@@ -1,6 +1,6 @@
 {
  "meta": {
-  "gebouwd": "2026-12-18",
+  "gebouwd": "2026-12-20",
   "aantal_eisen": 134,
   "aantal_bronnen": 3612
  },
@@ -39,7 +39,7 @@
   },
   {
    "id": "cada",
-   "label": "Digitale soevereiniteit (CADA)"
+   "label": "Digitale soevereiniteit"
   },
   {
    "id": "privacy",
@@ -66,7 +66,7 @@
      "n2",
      "n3"
     ],
-    "berekend_in": "plc"
+    "berekend_in": "biv_hoogste"
    }
   },
   "regels": [
@@ -185,12 +185,22 @@
     }
    },
    {
-    "id": "cada",
-    "omschrijving": "Bestuurlijke keuze om CADA-eisen op te nemen",
+    "id": "soevereiniteit",
+    "omschrijving": "BIA of risicoanalyse toont een risico door locatie of jurisdictie",
     "voorwaarde": {
-     "vraag": "cada",
-     "in": [
-      "ja"
+     "alle": [
+      {
+       "vraag": "bia",
+       "in": [
+        "ja"
+       ]
+      },
+      {
+       "vraag": "locatie_risico",
+       "in": [
+        "ja"
+       ]
+      }
      ]
     }
    },
@@ -870,301 +880,172 @@
   },
   {
    "stap": 4,
-   "titel": "PLC-classificatie (borgingsniveau)",
-   "toelichting": "Drie assen (IBD PLC-model), negen vragen. De score van een as is de hoogste score van de drie vragen. Opgeteld (laag 0, midden 1, hoog 2): 0 tot 1 geeft N1, 2 tot 3 geeft N2, 4 tot 6 geeft N3.",
+   "titel": "Onderbouwing (BIA en risicoanalyse)",
+   "toelichting": "Zonder onderbouwing levert de wizard het wettelijk minimum. Zwaardere eisen en eisen over de locatie van gegevens of de jurisdictie van de leverancier moeten terug te voeren zijn op de eigen BIA of risicoanalyse van de opdrachtgever. Die onderbouwing is ook nodig om de eisen bij bezwaar of een aanbestedingsgeschil te kunnen verdedigen.",
    "berekening": {
-    "soort": "plc",
+    "soort": "biv_hoogste",
     "uitkomst": "borgingsniveau",
-    "scores": {
-     "laag": 0,
-     "midden": 1,
-     "hoog": 2
-    },
-    "grenzen": {
-     "n1": 1,
-     "n2": 3
+    "aspecten": [
+     "biv_b",
+     "biv_i",
+     "biv_v"
+    ],
+    "niveau_per_waarde": {
+     "laag": "n1",
+     "midden": "n2",
+     "hoog": "n3"
     }
    },
    "niveaus": [
     {
      "waarde": "n1",
      "label": "N1: basisborging",
-     "toelichting": "Wettelijke vloer volstaat. Geen aanvullende certificeringseisen."
+     "toelichting": "Wettelijk minimum. Geen aanvullende eisen aan het bewijs van de leverancier."
     },
     {
      "waarde": "n2",
      "label": "N2: verhoogde borging",
-     "toelichting": "ISO 27001, auditrecht, exitplan, penetratietest."
+     "toelichting": "Volgt uit een BIA of risicoanalyse met als hoogste classificatie midden."
     },
     {
      "waarde": "n3",
      "label": "N3: maximale borging",
-     "toelichting": "ISAE 3402/SOC 2 Type II, escrow, RTO 4 uur, MFA verplicht."
-    }
-   ],
-   "assen": [
-    {
-     "titel": "Dienstkritiek",
-     "toelichting": "Impact bij uitval of compromittering van de dienst · domein: continuïteit en weerbaarheid",
-     "vragen": [
-      "q3a",
-      "q3b",
-      "q3c"
-     ]
-    },
-    {
-     "titel": "Ketenpositie",
-     "toelichting": "Centraliteit van de leverancier in de informatieketen · domein: leveranciers- en ketenrisico",
-     "vragen": [
-      "q3d",
-      "q3e",
-      "q3f"
-     ]
-    },
-    {
-     "titel": "Digitale autonomie",
-     "toelichting": "Mate van regie bij wegvallen of vertrek van de leverancier · domein: digitale autonomie en veranderbaarheid",
-     "vragen": [
-      "q3g",
-      "q3h",
-      "q3i"
-     ]
+     "toelichting": "Volgt uit een BIA of risicoanalyse met als hoogste classificatie hoog."
     }
    ],
    "vragen": [
     {
-     "sleutel": "q3a",
-     "code": "3a",
-     "vraag": "Overheidstaak die deze dienst ondersteunt?",
-     "opties": [
-      {
-       "waarde": "laag",
-       "label": "Administratief / intern"
-      },
-      {
-       "waarde": "midden",
-       "label": "Publieke dienstverlening regulier"
-      },
-      {
-       "waarde": "hoog",
-       "label": "Kritieke/essentiële overheidstaak"
-      }
-     ]
-    },
-    {
-     "sleutel": "q3b",
-     "code": "3b",
-     "vraag": "Effect op burgers of bedrijven bij uitval >4 uur?",
-     "opties": [
-      {
-       "waarde": "laag",
-       "label": "Geen/verwaarloosbaar"
-      },
-      {
-       "waarde": "midden",
-       "label": "Aanzienlijk maar herstelbaar"
-      },
-      {
-       "waarde": "hoog",
-       "label": "Kritiek / maatschappelijk risico"
-      }
-     ]
-    },
-    {
-     "sleutel": "q3c",
-     "code": "3c",
-     "vraag": "Alternatief werkproces bij uitval?",
-     "opties": [
-      {
-       "waarde": "laag",
-       "label": "Volledig handmatig alternatief"
-      },
-      {
-       "waarde": "midden",
-       "label": "Beperkt handmatig alternatief"
-      },
-      {
-       "waarde": "hoog",
-       "label": "Geen alternatief beschikbaar"
-      }
-     ]
-    },
-    {
-     "sleutel": "q3d",
-     "code": "3d",
-     "vraag": "Toegang van de leverancier tot systemen/data?",
-     "opties": [
-      {
-       "waarde": "laag",
-       "label": "Geen directe toegang"
-      },
-      {
-       "waarde": "midden",
-       "label": "Beperkte/gecontroleerde toegang"
-      },
-      {
-       "waarde": "hoog",
-       "label": "Volledige beheertoegang"
-      }
-     ]
-    },
-    {
-     "sleutel": "q3e",
-     "code": "3e",
-     "vraag": "Afhankelijkheid van andere diensten van deze leverancier?",
-     "opties": [
-      {
-       "waarde": "laag",
-       "label": "Geen andere afhankelijke diensten"
-      },
-      {
-       "waarde": "midden",
-       "label": "1–2 afhankelijke diensten"
-      },
-      {
-       "waarde": "hoog",
-       "label": "Meerdere/centrale afhankelijke diensten"
-      }
-     ]
-    },
-    {
-     "sleutel": "q3f",
-     "code": "3f",
-     "vraag": "Subverwerkers of cloud van derden gebruikt door leverancier?",
-     "opties": [
-      {
-       "waarde": "laag",
-       "label": "Nee / alles in eigen beheer"
-      },
-      {
-       "waarde": "midden",
-       "label": "Ja, uitsluitend binnen EU"
-      },
-      {
-       "waarde": "hoog",
-       "label": "Ja, (deels) buiten EU"
-      }
-     ]
-    },
-    {
-     "sleutel": "q3g",
-     "code": "3g",
-     "vraag": "Data exporteerbaar in open/standaard formaat?",
-     "opties": [
-      {
-       "waarde": "laag",
-       "label": "Ja, volledig en gedocumenteerd"
-      },
-      {
-       "waarde": "midden",
-       "label": "Gedeeltelijk / met beperkingen"
-      },
-      {
-       "waarde": "hoog",
-       "label": "Nee / vendor-specifiek formaat"
-      }
-     ]
-    },
-    {
-     "sleutel": "q3h",
-     "code": "3h",
-     "vraag": "Dienst vervangbaar door alternatief binnen 6 maanden?",
-     "opties": [
-      {
-       "waarde": "laag",
-       "label": "Ja, meerdere alternatieven beschikbaar"
-      },
-      {
-       "waarde": "midden",
-       "label": "Ja, maar met aanzienlijke inspanning"
-      },
-      {
-       "waarde": "hoog",
-       "label": "Nee / geen reëel alternatief"
-      }
-     ]
-    },
-    {
-     "sleutel": "q3i",
-     "code": "3i",
-     "vraag": "Mate van vendor lock-in?",
-     "opties": [
-      {
-       "waarde": "laag",
-       "label": "Nauwelijks — open standaarden, lage overstapkosten"
-      },
-      {
-       "waarde": "midden",
-       "label": "Enigszins — enige propriëtaire afhankelijkheid"
-      },
-      {
-       "waarde": "hoog",
-       "label": "Zwaar / totaal — hoge overstapkosten of uniek product"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "stap": 5,
-   "titel": "Digitale soevereiniteit",
-   "toelichting": "CADA is nog niet formeel in werking in Nederland. Opnemen van CADA-eisen is een bestuurlijke keuze, relevant bij hosting buiten de EU of bij een leverancier onder niet-EU-jurisdictie.",
-   "vragen": [
-    {
-     "sleutel": "locatie",
-     "code": "S1",
-     "vraag": "Waar worden de gegevens gehost?",
-     "opties": [
-      {
-       "waarde": "nl",
-       "label": "Nederland"
-      },
-      {
-       "waarde": "eu",
-       "label": "Binnen de EU"
-      },
-      {
-       "waarde": "buiten",
-       "label": "Buiten de EU"
-      },
-      {
-       "waarde": "gemengd",
-       "label": "Gemengd of onbekend"
-      }
-     ]
-    },
-    {
-     "sleutel": "jurisdictie",
-     "code": "S2",
-     "vraag": "Onder welke jurisdictie valt de leverancier?",
-     "opties": [
-      {
-       "waarde": "eu",
-       "label": "EU-jurisdictie"
-      },
-      {
-       "waarde": "niet_eu",
-       "label": "Niet-EU-jurisdictie"
-      },
-      {
-       "waarde": "onbekend",
-       "label": "Onbekend"
-      }
-     ]
-    },
-    {
-     "sleutel": "cada",
-     "code": "S3",
-     "vraag": "CADA-eisen opnemen in het programma van eisen?",
-     "toelichting": "EU-only hosting, klantbeheerde encryptie, exitstrategie CSP, geen niet-EU-toegang. Bij 'nee' de opt-out motiveren.",
+     "sleutel": "bia",
+     "code": "O1",
+     "vraag": "Is er voor deze dienst of deze informatie een BIA of risicoanalyse?",
+     "toelichting": "Alleen bij ja tellen de vragen O2 tot en met O4 mee. Bij nee of in voorbereiding geldt borgingsniveau N1.",
      "opties": [
       {
        "waarde": "ja",
-       "label": "Ja, CADA-eisen opnemen"
+       "label": "Ja"
+      },
+      {
+       "waarde": "voorbereiding",
+       "label": "In voorbereiding"
       },
       {
        "waarde": "nee",
-       "label": "Nee, bestuurlijke opt-out"
+       "label": "Nee"
+      }
+     ]
+    },
+    {
+     "sleutel": "bia_verwijzing",
+     "code": "O2",
+     "vraag": "Verwijzing naar de BIA of risicoanalyse",
+     "toelichting": "Titel, versie en datum. De verwijzing komt bovenaan het programma van eisen en in de export.",
+     "invoer": "tekst",
+     "placeholder": "Bijvoorbeeld: BIA zaaksysteem, versie 1.2, 3 november 2026",
+     "tonen_als": {
+      "vraag": "bia",
+      "in": [
+       "ja"
+      ]
+     }
+    },
+    {
+     "sleutel": "biv_b",
+     "code": "O3a",
+     "vraag": "Classificatie uit de BIA: beschikbaarheid",
+     "tonen_als": {
+      "vraag": "bia",
+      "in": [
+       "ja"
+      ]
+     },
+     "opties": [
+      {
+       "waarde": "laag",
+       "label": "Laag"
+      },
+      {
+       "waarde": "midden",
+       "label": "Midden"
+      },
+      {
+       "waarde": "hoog",
+       "label": "Hoog"
+      }
+     ]
+    },
+    {
+     "sleutel": "biv_i",
+     "code": "O3b",
+     "vraag": "Classificatie uit de BIA: integriteit",
+     "tonen_als": {
+      "vraag": "bia",
+      "in": [
+       "ja"
+      ]
+     },
+     "opties": [
+      {
+       "waarde": "laag",
+       "label": "Laag"
+      },
+      {
+       "waarde": "midden",
+       "label": "Midden"
+      },
+      {
+       "waarde": "hoog",
+       "label": "Hoog"
+      }
+     ]
+    },
+    {
+     "sleutel": "biv_v",
+     "code": "O3c",
+     "vraag": "Classificatie uit de BIA: vertrouwelijkheid",
+     "tonen_als": {
+      "vraag": "bia",
+      "in": [
+       "ja"
+      ]
+     },
+     "opties": [
+      {
+       "waarde": "laag",
+       "label": "Laag"
+      },
+      {
+       "waarde": "midden",
+       "label": "Midden"
+      },
+      {
+       "waarde": "hoog",
+       "label": "Hoog"
+      }
+     ]
+    },
+    {
+     "sleutel": "locatie_risico",
+     "code": "O4",
+     "vraag": "Blijkt uit de BIA of risicoanalyse een risico door de locatie van de gegevens of de jurisdictie van de leverancier?",
+     "toelichting": "Alleen bij ja worden de soevereiniteitseisen opgenomen.",
+     "tonen_als": {
+      "vraag": "bia",
+      "in": [
+       "ja"
+      ]
+     },
+     "opties": [
+      {
+       "waarde": "ja",
+       "label": "Ja"
+      },
+      {
+       "waarde": "nee",
+       "label": "Nee"
+      },
+      {
+       "waarde": "niet_onderzocht",
+       "label": "Niet onderzocht"
       }
      ]
     }
@@ -26422,8 +26303,8 @@
   "UV2024-2690:Bijlage-1": {
    "id": "UV2024-2690:Bijlage-1",
    "vindplaats": "Bijlage punt 1",
-   "hoofdstuk": "Bijlage: Technische en methodologische vereisten als bedoeld in artikel 2 van deze verordening",
    "titel": "Beleid inzake de beveiliging van netwerk- en informatiesystemen (artikel 21, lid 2, punt a), van Richtlijn (EU) 2022/2555)",
+   "hoofdstuk": "Bijlage: Technische en methodologische vereisten als bedoeld in artikel 2 van deze verordening",
    "kader": "UV2024-2690"
   },
   "UV2024-2690:Bijlage-1.1": {
@@ -26576,8 +26457,8 @@
   "UV2024-2690:Bijlage-2": {
    "id": "UV2024-2690:Bijlage-2",
    "vindplaats": "Bijlage punt 2",
-   "hoofdstuk": "Bijlage: Technische en methodologische vereisten als bedoeld in artikel 2 van deze verordening",
    "titel": "Risicobeheerbeleid (artikel 21, lid 2, punt a), van Richtlijn (EU) 2022/2555)",
+   "hoofdstuk": "Bijlage: Technische en methodologische vereisten als bedoeld in artikel 2 van deze verordening",
    "kader": "UV2024-2690"
   },
   "UV2024-2690:Bijlage-2.1": {
@@ -26751,8 +26632,8 @@
   "UV2024-2690:Bijlage-3": {
    "id": "UV2024-2690:Bijlage-3",
    "vindplaats": "Bijlage punt 3",
-   "hoofdstuk": "Bijlage: Technische en methodologische vereisten als bedoeld in artikel 2 van deze verordening",
    "titel": "Incidentenbehandeling (artikel 21, lid 2, punt b), van Richtlijn (EU) 2022/2555)",
+   "hoofdstuk": "Bijlage: Technische en methodologische vereisten als bedoeld in artikel 2 van deze verordening",
    "kader": "UV2024-2690"
   },
   "UV2024-2690:Bijlage-3.1": {
@@ -27136,8 +27017,8 @@
   "UV2024-2690:Bijlage-4": {
    "id": "UV2024-2690:Bijlage-4",
    "vindplaats": "Bijlage punt 4",
-   "hoofdstuk": "Bijlage: Technische en methodologische vereisten als bedoeld in artikel 2 van deze verordening",
    "titel": "Bedrijfscontinuïteit en crisisbeheer (artikel 21, lid 2, punt c), van Richtlijn (EU) 2022/2555)",
+   "hoofdstuk": "Bijlage: Technische en methodologische vereisten als bedoeld in artikel 2 van deze verordening",
    "kader": "UV2024-2690"
   },
   "UV2024-2690:Bijlage-4.1": {
@@ -27409,8 +27290,8 @@
   "UV2024-2690:Bijlage-5": {
    "id": "UV2024-2690:Bijlage-5",
    "vindplaats": "Bijlage punt 5",
-   "hoofdstuk": "Bijlage: Technische en methodologische vereisten als bedoeld in artikel 2 van deze verordening",
    "titel": "Beveiliging van de toeleveringsketen (artikel 21, lid 2, punt d), van Richtlijn (EU) 2022/2555)",
+   "hoofdstuk": "Bijlage: Technische en methodologische vereisten als bedoeld in artikel 2 van deze verordening",
    "kader": "UV2024-2690"
   },
   "UV2024-2690:Bijlage-5.1": {
@@ -27606,8 +27487,8 @@
   "UV2024-2690:Bijlage-6": {
    "id": "UV2024-2690:Bijlage-6",
    "vindplaats": "Bijlage punt 6",
-   "hoofdstuk": "Bijlage: Technische en methodologische vereisten als bedoeld in artikel 2 van deze verordening",
    "titel": "Beveiliging bij het verwerven, ontwikkelen en onderhouden van netwerk- en informatiesystemen (artikel 21, lid 2, punt e), van Richtlijn (EU) 2022/2555)",
+   "hoofdstuk": "Bijlage: Technische en methodologische vereisten als bedoeld in artikel 2 van deze verordening",
    "kader": "UV2024-2690"
   },
   "UV2024-2690:Bijlage-6.1": {
@@ -28229,8 +28110,8 @@
   "UV2024-2690:Bijlage-7": {
    "id": "UV2024-2690:Bijlage-7",
    "vindplaats": "Bijlage punt 7",
-   "hoofdstuk": "Bijlage: Technische en methodologische vereisten als bedoeld in artikel 2 van deze verordening",
    "titel": "Beleid en procedures om de doeltreffendheid van maatregelen voor het beheer van cyberbeveiligingsrisico’s te beoordelen (artikel 21, lid 2, punt f), van Richtlijn (EU) 2022/2555)",
+   "hoofdstuk": "Bijlage: Technische en methodologische vereisten als bedoeld in artikel 2 van deze verordening",
    "kader": "UV2024-2690"
   },
   "UV2024-2690:Bijlage-7.1": {
@@ -28299,8 +28180,8 @@
   "UV2024-2690:Bijlage-8": {
    "id": "UV2024-2690:Bijlage-8",
    "vindplaats": "Bijlage punt 8",
-   "hoofdstuk": "Bijlage: Technische en methodologische vereisten als bedoeld in artikel 2 van deze verordening",
    "titel": "Basispraktijken op het gebied van cyberhygiëne en opleiding op het gebied van cyberbeveiliging (artikel 21, lid 2, punt g), van Richtlijn (EU) 2022/2555)",
+   "hoofdstuk": "Bijlage: Technische en methodologische vereisten als bedoeld in artikel 2 van deze verordening",
    "kader": "UV2024-2690"
   },
   "UV2024-2690:Bijlage-8.1": {
@@ -28418,8 +28299,8 @@
   "UV2024-2690:Bijlage-9": {
    "id": "UV2024-2690:Bijlage-9",
    "vindplaats": "Bijlage punt 9",
-   "hoofdstuk": "Bijlage: Technische en methodologische vereisten als bedoeld in artikel 2 van deze verordening",
    "titel": "Cryptografie (artikel 21, lid 2, punt h), van Richtlijn (EU) 2022/2555)",
+   "hoofdstuk": "Bijlage: Technische en methodologische vereisten als bedoeld in artikel 2 van deze verordening",
    "kader": "UV2024-2690"
   },
   "UV2024-2690:Bijlage-9.1": {
@@ -28551,8 +28432,8 @@
   "UV2024-2690:Bijlage-10": {
    "id": "UV2024-2690:Bijlage-10",
    "vindplaats": "Bijlage punt 10",
-   "hoofdstuk": "Bijlage: Technische en methodologische vereisten als bedoeld in artikel 2 van deze verordening",
    "titel": "Beveiligingsaspecten ten aanzien van personeel (artikel 21, lid 2, punt i), van Richtlijn (EU) 2022/2555)",
+   "hoofdstuk": "Bijlage: Technische en methodologische vereisten als bedoeld in artikel 2 van deze verordening",
    "kader": "UV2024-2690"
   },
   "UV2024-2690:Bijlage-10.1": {
@@ -28698,8 +28579,8 @@
   "UV2024-2690:Bijlage-11": {
    "id": "UV2024-2690:Bijlage-11",
    "vindplaats": "Bijlage punt 11",
-   "hoofdstuk": "Bijlage: Technische en methodologische vereisten als bedoeld in artikel 2 van deze verordening",
    "titel": "Toegangscontrole (artikel 21, lid 2, punten i) en j), van Richtlijn (EU) 2022/2555)",
+   "hoofdstuk": "Bijlage: Technische en methodologische vereisten als bedoeld in artikel 2 van deze verordening",
    "kader": "UV2024-2690"
   },
   "UV2024-2690:Bijlage-11.1": {
@@ -29083,8 +28964,8 @@
   "UV2024-2690:Bijlage-12": {
    "id": "UV2024-2690:Bijlage-12",
    "vindplaats": "Bijlage punt 12",
-   "hoofdstuk": "Bijlage: Technische en methodologische vereisten als bedoeld in artikel 2 van deze verordening",
    "titel": "Beheer van activa (artikel 21, lid 2, punt i), van Richtlijn (EU) 2022/2555)",
+   "hoofdstuk": "Bijlage: Technische en methodologische vereisten als bedoeld in artikel 2 van deze verordening",
    "kader": "UV2024-2690"
   },
   "UV2024-2690:Bijlage-12.1": {
@@ -29294,8 +29175,8 @@
   "UV2024-2690:Bijlage-13": {
    "id": "UV2024-2690:Bijlage-13",
    "vindplaats": "Bijlage punt 13",
-   "hoofdstuk": "Bijlage: Technische en methodologische vereisten als bedoeld in artikel 2 van deze verordening",
    "titel": "Milieu- en fysieke beveiliging (artikel 21, lid 2, punten c), e) en i), van Richtlijn (EU) 2022/2555)",
+   "hoofdstuk": "Bijlage: Technische en methodologische vereisten als bedoeld in artikel 2 van deze verordening",
    "kader": "UV2024-2690"
   },
   "UV2024-2690:Bijlage-13.1": {
@@ -30439,14 +30320,14 @@
   },
   {
    "id": "D2.CADA.01",
-   "titel": "CADA — Hosting uitsluitend binnen EU (L1)",
+   "titel": "Soevereiniteit: hosting uitsluitend binnen EU (L1)",
    "domein": "D2",
    "categorie": "cada",
    "eis": "De leverancier verwerkt en slaat alle data van de opdrachtgever uitsluitend op in infrastructuur die zich fysiek in de Europese Unie bevindt, inclusief back-ups en replica's. Datacenters worden bij contractsluiting met naam en locatie opgegeven. Wijziging vereist voorafgaande schriftelijke instemming van de opdrachtgever.",
    "pve_tekst": "Opdrachtnemer garandeert dat alle data van opdrachtgever inclusief back-ups en replica's uitsluitend in de EU wordt verwerkt en opgeslagen. Datacenters bij naam opgegeven bij contractsluiting. Wijziging vereist schriftelijke instemming.",
    "niveau": "normatief",
    "moscow": "must",
-   "activatie": "cada",
+   "activatie": "soevereiniteit",
    "verificatie": {
     "n1": "Locatieverklaring aanwezig; EU-locatie aantoonbaar.",
     "n2": "Jaarlijkse bevestiging EU-locatie; sub-verwerkers gedekt.",
@@ -30467,14 +30348,14 @@
   },
   {
    "id": "D2.CADA.02",
-   "titel": "CADA — Onafhankelijkheid overheidsinstanties derde landen (L2)",
+   "titel": "Soevereiniteit: onafhankelijkheid overheidsinstanties derde landen (L2)",
    "domein": "D2",
    "categorie": "cada",
    "eis": "De leverancier toont aantoonbaar aan onafhankelijk te zijn van overheidsinstanties in derde landen (buiten de EU) en transparant te zijn over zijn eigendomsstructuur en softwareketen. Verklaring jaarlijks te actualiseren.",
    "pve_tekst": "Opdrachtnemer overlegt een verklaring van onafhankelijkheid van derde-landoverheden. Verklaring omvat: eigendomsstructuur, supply chain transparantie en toepasselijk recht. Jaarlijks te actualiseren.",
    "niveau": "normatief",
    "moscow": "should",
-   "activatie": "cada",
+   "activatie": "soevereiniteit",
    "verificatie": {
     "n1": "Verklaring ontvangen.",
     "n2": "Verklaring beoordeeld; eigendomsstructuur gecontroleerd.",
@@ -30488,14 +30369,14 @@
   },
   {
    "id": "D3.CADA.01",
-   "titel": "CADA — Data technisch uitsluitend in EU (L1)",
+   "titel": "Soevereiniteit: data technisch uitsluitend in EU (L1)",
    "domein": "D3",
    "categorie": "cada",
    "eis": "Het product verwerkt en slaat data technisch uitsluitend op in EU-locaties; replicatie, back-ups en disaster recovery vinden uitsluitend in de EU plaats. Jurisdictierisico (CLOUD Act, FISA) is beoordeeld en contractueel geadresseerd.",
    "pve_tekst": "Opdrachtnemer garandeert technisch en contractueel dat alle dataverwerking, opslag, back-up en replicatie uitsluitend in de EU plaatsvindt. Jurisdictierisico-beoordeling (CLOUD Act, FISA) aanwezig bij contractsluiting.",
    "niveau": "normatief",
    "moscow": "must",
-   "activatie": "cada",
+   "activatie": "soevereiniteit",
    "verificatie": {
     "n1": "EU-locatie technisch aantoonbaar.",
     "n2": "Sub-verwerkers eveneens EU-only; locaties opgegeven.",

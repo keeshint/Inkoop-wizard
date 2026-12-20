@@ -15,6 +15,7 @@
   header nav button { background:transparent; color:#fff; border:1px solid rgba(255,255,255,.5); }
   header nav button.actief { background:#fff; color:var(--navy); }
   main { max-width:1000px; margin:0 auto; padding:20px 24px 40px; }
+  .melding-pve { background:#FFF6E0; border:1px solid #F0D58A; padding:10px 14px; border-radius:6px; font-size:.9rem; margin:10px 0 18px; }
   .let-op { background:#FFF6E0; border:1px solid #F0D58A; padding:10px 14px; border-radius:6px; font-size:.9rem; margin-bottom:18px; }
   .stappen { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:18px; }
   .stappen span { font-size:.85rem; padding:5px 10px; border-radius:14px; background:var(--licht); color:var(--grijs); }
@@ -139,15 +140,15 @@
 
   // ---------- toestand ----------
   const vandaag = () => new Date().toISOString().slice(0, 10);
-  const leegProject = () => ({ invuller: "", datum: vandaag(), projectnaam: "", soort_inkoop: "", organisatie: "", afdeling: "" });
-  let T = { p: leegProject(), a: {}, handmatig: "", handmatigTbb: "", keuze: {}, stap: 0, voor: "beide", filter: { kaders: [], moscow: [] } };
+  const leegProject = () => ({ invuller: "", datum: vandaag(), projectnaam: "", organisatie: "", afdeling: "" });
+  let T = { p: leegProject(), a: {}, handmatigTbb: "", keuze: {}, stap: 0, voor: "beide", filter: { kaders: [], moscow: [] } };
   function normaliseer(x) {
-    const n = Object.assign({ p: leegProject(), a: {}, handmatig: "", handmatigTbb: "", keuze: {}, stap: 0, voor: "beide" }, x);
+    const n = Object.assign({ p: leegProject(), a: {}, handmatigTbb: "", keuze: {}, stap: 0, voor: "beide" }, x);
     n.p = Object.assign(leegProject(), n.p || {});
     n.filter = Object.assign({ kaders: [], moscow: [] }, n.filter || {});
     if (x && x.org && !n.p.organisatie) n.p.organisatie = x.org;          // oude opslag
     if (x && x.onderwerp && !n.p.projectnaam) n.p.projectnaam = x.onderwerp;
-    delete n.org; delete n.onderwerp;
+    delete n.org; delete n.onderwerp; delete n.p.soort_inkoop; delete n.handmatig;   // vervallen velden
     return n;
   }
   try { const s = localStorage.getItem(OPSLAG); if (s) T = normaliseer(JSON.parse(s)); } catch (e) {}
@@ -157,9 +158,6 @@
     { k: "invuller", label: "Naam invuller", type: "text" },
     { k: "datum", label: "Datum", type: "date" },
     { k: "projectnaam", label: "Projectnaam", type: "text" },
-    { k: "soort_inkoop", label: "Soort inkoop", type: "select", opties: [
-      "Europese aanbesteding", "Nationale aanbesteding", "Meervoudig onderhandse procedure", "Enkelvoudig onderhandse procedure",
-      "Nadere opdracht binnen raamovereenkomst of DAS", "Wijziging of verlenging van bestaand contract", "Anders"] },
     { k: "organisatie", label: "Organisatienaam", type: "text" },
     { k: "afdeling", label: "Afdelingsnaam", type: "text" }
   ];
@@ -180,21 +178,34 @@
     const nrs = st.vragen.map(q => T.a[q.sleutel]).filter(w => w && w !== "geen").map(w => parseInt(w.replace("tbb", ""), 10));
     return nrs.length ? "tbb" + Math.min(...nrs) : "geen";
   }
-  function plc() {
-    const st = D.stappen.find(s => s.berekening && s.berekening.soort === "plc");
-    const sc = st.berekening.scores, gr = st.berekening.grenzen;
-    const assen = st.assen.map(a => {
-      const w = a.vragen.map(k => T.a[k]).filter(Boolean);
-      return w.length === a.vragen.length ? Math.max(...w.map(x => sc[x])) : null;
-    });
-    if (assen.some(x => x === null)) return { assen, niveau: null };
-    const tot = assen.reduce((a, b) => a + b, 0);
-    return { assen, totaal: tot, niveau: tot <= gr.n1 ? "n1" : tot <= gr.n2 ? "n2" : "n3" };
+  // borgingsniveau: zonder BIA of risicoanalyse N1 (wettelijk minimum), anders het hoogste BIV-aspect uit de BIA
+  const ORD = { n1: 1, n2: 2, n3: 3 };
+  function borging() {
+    const st = D.stappen.find(s => s.berekening && s.berekening.soort === "biv_hoogste");
+    if (!st) return { niveau: null, onderbouwd: false };
+    const b = st.berekening;
+    if (!T.a.bia) return { niveau: null, onderbouwd: false };
+    if (T.a.bia !== "ja") return { niveau: "n1", onderbouwd: false };
+    const nv = b.aspecten.map(k => b.niveau_per_waarde[T.a[k]]);
+    if (nv.some(x => !x)) return { niveau: null, onderbouwd: true };
+    return { niveau: nv.reduce((a, x) => ORD[x] > ORD[a] ? x : a, "n1"), onderbouwd: true };
+  }
+  const MELDING_ZONDER_BIA = "Zonder BIA of risicoanalyse bevat deze eisenset alleen het wettelijk minimum. Zwaardere eisen kunnen pas worden opgenomen als de opdrachtgever ze onderbouwt.";
+  function meldingOnderbouwing() {
+    if (T.a.bia === "nee") return MELDING_ZONDER_BIA;
+    if (T.a.bia === "voorbereiding") return MELDING_ZONDER_BIA + " Doorloop de wizard opnieuw als de BIA of risicoanalyse klaar is.";
+    return "";
+  }
+  function onderbouwingTekst() {
+    const w = waarden(); const niv = (w.borgingsniveau || "n1").toUpperCase();
+    if (T.a.bia !== "ja") return `Geen BIA of risicoanalyse${T.a.bia === "voorbereiding" ? " (in voorbereiding)" : ""}; borgingsniveau ${niv} (wettelijk minimum)`;
+    const biv = [["B", "biv_b"], ["I", "biv_i"], ["V", "biv_v"]].map(([l, k]) => `${l} ${T.a[k] || "?"}`).join(", ");
+    return `${String(T.a.bia_verwijzing || "").trim() || "verwijzing ontbreekt"}; BIV: ${biv}; borgingsniveau ${niv}`;
   }
   function waarden() {
     const w = Object.assign({}, T.a);
     w.tbb = tbbNiveau();
-    w.borgingsniveau = T.handmatig || plc().niveau || undefined;
+    w.borgingsniveau = borging().niveau || undefined;
     return w;
   }
   function voldoet(vw, w) {
@@ -240,8 +251,7 @@
     if (!voldoet(regels[e.activatie].voorwaarde, w)) return false;
     const vt = e.van_toepassing || {};
     if (vt.type && w.type && !vt.type.includes(w.type)) return false;
-    const ord = { n1: 1, n2: 2, n3: 3 };
-    if (vt.borging_min && w.borgingsniveau && ord[w.borgingsniveau] < ord[vt.borging_min]) return false;
+    if (vt.borging_min && w.borgingsniveau && ORD[w.borgingsniveau] < ORD[vt.borging_min]) return false;
     if (vt.tbb && w.tbb && w.tbb !== "geen" && !vt.tbb.includes(w.tbb)) return false;
     if (e.categorie === "abro") {
       const st = abroStatus(w); const refs = e.bronnen.filter(b => b.startsWith("ABRO2026:"));
@@ -257,14 +267,15 @@
     if (st.resultaat) return true;
     if (st.project) return projectKlaar();
     if (st.berekening && st.berekening.soort === "tbb_hoogste") return true;
-    if (st.berekening && st.berekening.soort === "plc") return !!(T.handmatig || plc().niveau);
-    return zichtbareVragen(st).every(q => q.meerkeuze ? (T.a[q.sleutel] || []).length : T.a[q.sleutel]);
+    return zichtbareVragen(st).every(q => q.meerkeuze ? (T.a[q.sleutel] || []).length : String(T.a[q.sleutel] || "").trim());
   }
 
   function vraagHtml(q) {
     return `<fieldset><legend><span class="code">${esc(q.code)}</span>${esc(q.vraag)}</legend>
       ${q.toelichting ? `<p class="uitleg">${esc(q.toelichting)}</p>` : ""}
-      ${q.meerkeuze
+      ${q.invoer === "tekst"
+        ? `<input type="text" data-tekst="${esc(q.sleutel)}" value="${esc(T.a[q.sleutel] || "")}" placeholder="${esc(q.placeholder || "")}">`
+        : q.meerkeuze
         ? `<div class="opties" style="flex-direction:column">${q.opties.map(o => `<label><input type="checkbox" data-meer="${esc(q.sleutel)}" value="${esc(o.waarde)}" ${(T.a[q.sleutel] || []).includes(o.waarde) ? "checked" : ""}>${esc(o.label)}${o.toelichting ? `<span class="mono" style="display:block;margin-left:22px">${esc(o.toelichting)}</span>` : ""}</label>`).join("")}</div>`
         : `<div class="opties">${q.opties.map(o => `<label title="${esc(o.toelichting || "")}"><input type="radio" name="${esc(q.sleutel)}" value="${esc(o.waarde)}" ${T.a[q.sleutel] === o.waarde ? "checked" : ""}>${esc(o.label)}</label>`).join("")}</div>`}
     </fieldset>`;
@@ -285,15 +296,13 @@
         <div class="knoppen"><button id="terug" disabled>Vorige</button><button class="primair" id="verder" ${projectKlaar() ? "" : "disabled"}>Volgende</button></div>`;
     } else {
       h += `<h2>${esc(st.titel)}</h2>${st.toelichting ? `<p class="uitleg">${esc(st.toelichting)}</p>` : ""}`;
-      if (st.assen) {
-        const p = plc(); const sc = ["laag", "midden", "hoog"];
-        h += st.assen.map((a, i) => `<div class="as"><h4>As ${i + 1}: ${esc(a.titel)} ${p.assen[i] !== null ? `<span class="tag ${["aanbevolen","normatief","verplicht"][p.assen[i]]}">${sc[p.assen[i]]}</span>` : ""}</h4>
-          <p class="uitleg">${esc(a.toelichting || "")}</p>${a.vragen.map(k => vraagHtml(st.vragen.find(q => q.sleutel === k))).join("")}</div>`).join("");
-        const niv = st.niveaus.find(n => n.waarde === (T.handmatig || p.niveau));
-        h += `<div class="uitkomst"><strong>Borgingsniveau:</strong> ${niv ? esc(niv.label) + " · " + esc(niv.toelichting || "") : "nog niet te berekenen"}${p.niveau && T.handmatig && T.handmatig !== p.niveau ? ` <em>(handmatig; berekend: ${p.niveau.toUpperCase()})</em>` : ""}
-          <div class="rij">Handmatig vaststellen: <select id="handmatig"><option value="">berekend niveau gebruiken</option>${st.niveaus.map(n => `<option value="${n.waarde}" ${T.handmatig === n.waarde ? "selected" : ""}>${esc(n.label)}</option>`).join("")}</select></div></div>`;
-      } else {
+      {
         h += zichtbareVragen(st).map(vraagHtml).join("");
+        if (st.berekening && st.berekening.soort === "biv_hoogste") {
+          const b = borging(); const n = st.niveaus.find(x => x.waarde === b.niveau); const m = meldingOnderbouwing();
+          h += `<div class="uitkomst"><strong>Borgingsniveau:</strong> ${n ? esc(n.label) + " · " + esc(n.toelichting || "") : "nog niet te bepalen"}</div>`;
+          if (m) h += `<p class="let-op">${esc(m)}</p>`;
+        }
         if (st.berekening && st.berekening.soort === "tbb_hoogste") {
           const n = st.niveaus.find(x => x.waarde === tbbNiveau());
           const ber = tbbBerekend();
@@ -339,7 +348,8 @@
 
   function vraagDef(sleutel) { for (const st of D.stappen) { const q = st.vragen.find(x => x.sleutel === sleutel); if (q) return q; } return null; }
   function antwoordLabel(q) {
-    const a = T.a[q.sleutel]; const lab = (x) => (q.opties.find(o => o.waarde === x) || {}).label || x;
+    const a = T.a[q.sleutel]; if (q.invoer === "tekst") return String(a || "").trim();
+    const lab = (x) => (q.opties.find(o => o.waarde === x) || {}).label || x;
     return Array.isArray(a) ? a.map(lab).join("; ") : a ? lab(a) : "";
   }
   function niveauLabel(soort, waarde) {
@@ -353,17 +363,17 @@
       for (const q of zichtbareVragen(st)) if (antwoordLabel(q)) rijen.push([st.titel, q.code, q.vraag, antwoordLabel(q)]);
       if (st.berekening && st.berekening.soort === "tbb_hoogste")
         rijen.push([st.titel, "", "Uitkomst TBB-niveau", niveauLabel("tbb_hoogste", w.tbb) + (T.handmatigTbb && T.handmatigTbb !== tbbBerekend() ? ` (handmatig vastgesteld; berekend: ${niveauLabel("tbb_hoogste", tbbBerekend())})` : "")]);
-      if (st.berekening && st.berekening.soort === "plc") {
-        const p = plc().niveau;
-        rijen.push([st.titel, "", "Uitkomst borgingsniveau", niveauLabel("plc", w.borgingsniveau) + (T.handmatig && T.handmatig !== p ? ` (handmatig vastgesteld; berekend: ${niveauLabel("plc", p) || "onvolledig"})` : "")]);
-      }
+      if (st.berekening && st.berekening.soort === "biv_hoogste")
+        rijen.push([st.titel, "", "Uitkomst borgingsniveau", niveauLabel("biv_hoogste", w.borgingsniveau || "n1") + (T.a.bia === "ja" ? "" : " (geen BIA of risicoanalyse: wettelijk minimum)")]);
     }
     return rijen;
   }
   function kopHtml() {
-    const kv = `<tr><th>Eisenset voor</th><td><strong>${esc(VOOR[voor()].label)}</strong></td></tr>` + (filterActief() ? `<tr><th>Filter</th><td><strong>${esc(filterTekst())}</strong></td></tr>` : "") + PROJECTVELDEN.map(v => `<tr><th>${esc(v.label)}</th><td>${esc(v.k === "datum" && T.p.datum ? new Date(T.p.datum + "T12:00").toLocaleDateString("nl-NL", { day: "numeric", month: "long", year: "numeric" }) : T.p[v.k])}</td></tr>`).join("");
+    const kv = `<tr><th>Eisenset voor</th><td><strong>${esc(VOOR[voor()].label)}</strong></td></tr>` + (filterActief() ? `<tr><th>Filter</th><td><strong>${esc(filterTekst())}</strong></td></tr>` : "") + PROJECTVELDEN.map(v => `<tr><th>${esc(v.label)}</th><td>${esc(v.k === "datum" && T.p.datum ? new Date(T.p.datum + "T12:00").toLocaleDateString("nl-NL", { day: "numeric", month: "long", year: "numeric" }) : T.p[v.k])}</td></tr>`).join("")
+      + `<tr><th>Onderbouwing</th><td><strong>${esc(onderbouwingTekst())}</strong></td></tr>`;
     const rijen = keuzeRijen();
-    return `<h3>Projectgegevens</h3><table class="kv">${kv}</table>
+    const m = meldingOnderbouwing();
+    return `<h3>Projectgegevens</h3><table class="kv">${kv}</table>${m ? `<p class="melding-pve"><strong>Let op.</strong> ${esc(m)}</p>` : ""}
       <h3>Gemaakte keuzes</h3><table><tr><th style="width:18%">Stap</th><th style="width:6%">Code</th><th>Vraag</th><th style="width:30%">Antwoord</th></tr>
       ${rijen.map(r => `<tr><td>${esc(r[0])}</td><td class="mono">${esc(r[1])}</td><td>${esc(r[2])}</td><td><strong>${esc(r[3])}</strong></td></tr>`).join("")}</table>
       <p class="uitleg" style="margin-top:6px">Wizardversie: data gebouwd op ${esc(D.meta.gebouwd)}.</p>`;
@@ -565,7 +575,7 @@
     const kol = ["id", "domein", "categorie", "titel", "eis", "pve_tekst", "niveau", "moscow", "toepassen", "motivering", "verificatie", "bronnen"];
     const cel = (x) => `"${String(x ?? "").replace(/"/g, '""')}"`;
     const doms = VOOR[voor()].domeinen;
-    const regelsCsv = ["Projectgegevens", ["Eisenset voor", VOOR[voor()].label].map(cel).join(";")].concat(filterActief() ? [["Filter", filterTekst()].map(cel).join(";")] : [],PROJECTVELDEN.map(v => [v.label, T.p[v.k]].map(cel).join(";")),
+    const regelsCsv = ["Projectgegevens", ["Eisenset voor", VOOR[voor()].label].map(cel).join(";")].concat(filterActief() ? [["Filter", filterTekst()].map(cel).join(";")] : [],PROJECTVELDEN.map(v => [v.label, T.p[v.k]].map(cel).join(";")), [["Onderbouwing", onderbouwingTekst()].map(cel).join(";")], meldingOnderbouwing() ? [["Let op", meldingOnderbouwing()].map(cel).join(";")] : [],
       ["", "Gemaakte keuzes", ["stap", "code", "vraag", "antwoord"].join(";")], keuzeRijen().map(r => r.map(cel).join(";")),
       ["", "Eisenset", kol.join(";")]).concat(selectie().filter(e => doms.includes(e.domein)).filter(filterOk).map(e => {
       const k = keuze(e);
@@ -592,7 +602,8 @@
       const q = vraagDef(k); T.a[k] = q.opties.map(o => o.waarde).filter(x => lijst.has(x)); bewaar(); render(); }));
     w.querySelectorAll("[data-project]").forEach(i => i.addEventListener(i.tagName === "SELECT" ? "change" : "input", () => {
       T.p[i.dataset.project] = i.value; bewaar(); const v = $("verder"); if (v) v.disabled = !projectKlaar(); }));
-    const hm = $("handmatig"); if (hm) hm.addEventListener("change", () => { T.handmatig = hm.value; bewaar(); render(); });
+    w.querySelectorAll("input[data-tekst]").forEach(i => i.addEventListener("input", () => {
+      T.a[i.dataset.tekst] = i.value; bewaar(); const st = zichtbareStappen()[T.stap]; const v = $("verder"); if (v && st) v.disabled = !stapKlaar(st); }));
     const ht = $("handmatigTbb"); if (ht) ht.addEventListener("change", () => { T.handmatigTbb = ht.value; bewaar(); render(); });
     const t = $("terug"); if (t) t.addEventListener("click", () => { T.stap = Math.max(0, T.stap - 1); bewaar(); render(); window.scrollTo(0, 0); });
     const v = $("verder"); if (v) v.addEventListener("click", () => { T.stap++; bewaar(); render(); window.scrollTo(0, 0); });
@@ -623,7 +634,7 @@
       <ul>
         <li><strong>Verplicht, normatief, aanbevolen.</strong> Verplichte eisen volgen uit wet- of regelgeving en gelden altijd. Normatieve eisen kunt u met motivering buiten toepassing laten. Aanbevolen eisen zijn goede praktijk.</li>
         <li><strong>MoSCoW.</strong> Per eis kunt u must, should, could of won't kiezen voor het programma van eisen.</li>
-        <li><strong>Borgingsniveau N1 tot en met N3.</strong> Volgt uit de PLC-classificatie en bepaalt hoe zwaar de verificatie bij de leverancier is.</li>
+        <li><strong>Borgingsniveau N1 tot en met N3.</strong> Volgt uit de BIA of risicoanalyse van de opdrachtgever (stap Onderbouwing): het hoogste BIV-aspect laag, midden of hoog geeft N1, N2 of N3. Zonder BIA geldt N1, het wettelijk minimum. Het niveau bepaalt hoe zwaar de verificatie bij de leverancier is.</li>
         <li><strong>TBB-niveau (ABRO 2026).</strong> TBB4 Departementaal VERTROUWELIJK, TBB3 Stg. CONFIDENTIEEL, TBB2 Stg. GEHEIM, TBB1 Stg. ZEER GEHEIM. Het niveau en de aard van de opdracht bepalen welke ABRO-eisen gelden. Eisen met een open bolletje uit bijlage 11 waarvan de voorwaarde nog onbekend is, staan op should.</li>
         <li><strong>Domeinen.</strong> D1 eigen organisatie, D2 de leverancier als organisatie, D3 het product of de dienst.</li>
       </ul>

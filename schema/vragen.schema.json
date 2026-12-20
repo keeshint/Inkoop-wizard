@@ -15,18 +15,21 @@
     "toelichting": { "type": "string" },
     "tonen_als": { "$ref": "#/$defs/voorwaarde" },
     "berekening": { "type": "object", "required": ["soort", "uitkomst"],
-      "properties": { "soort": { "enum": ["tbb_hoogste", "plc"] }, "uitkomst": { "type": "string" } } },
+      "properties": { "soort": { "enum": ["tbb_hoogste", "biv_hoogste"] }, "uitkomst": { "type": "string" } } },
     "niveaus": { "type": "array", "items": { "$ref": "#/$defs/optie" } },
     "assen": { "type": "array", "items": { "type": "object", "additionalProperties": false, "required": ["titel", "vragen"],
       "properties": { "titel": { "type": "string" }, "toelichting": { "type": "string" }, "vragen": { "type": "array", "items": { "type": "string" } } } } },
     "vragen": { "type": "array", "minItems": 1, "items": {
-      "type": "object", "additionalProperties": false, "required": ["sleutel", "code", "vraag", "opties"],
+      "type": "object", "additionalProperties": false, "required": ["sleutel", "code", "vraag"],
+      "if": { "not": { "required": ["invoer"] } }, "then": { "required": ["opties"] },
       "properties": {
         "sleutel": { "type": "string", "pattern": "^[a-z][a-z0-9_]*$" },
         "code": { "type": "string" },
         "vraag": { "type": "string" },
         "toelichting": { "type": "string" },
         "meerkeuze": { "type": "boolean" },
+        "invoer": { "enum": ["tekst"] },
+        "placeholder": { "type": "string" },
         "tonen_als": { "$ref": "#/$defs/voorwaarde" },
         "opties": { "type": "array", "minItems": 2, "items": { "$ref": "#/$defs/optie" } }
       } } }
