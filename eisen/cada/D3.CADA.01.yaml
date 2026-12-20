@@ -1,5 +1,5 @@
 id: D3.CADA.01
-titel: CADA — Data technisch uitsluitend in EU (L1)
+titel: 'Soevereiniteit: data technisch uitsluitend in EU (L1)'
 domein: D3
 categorie: cada
 eis: >-
@@ -11,7 +11,7 @@ pve_tekst: >-
   uitsluitend in de EU plaatsvindt. Jurisdictierisico-beoordeling (CLOUD Act, FISA) aanwezig bij contractsluiting.
 niveau: normatief
 moscow: must
-activatie: cada
+activatie: soevereiniteit
 verificatie:
   n1: EU-locatie technisch aantoonbaar.
   n2: Sub-verwerkers eveneens EU-only; locaties opgegeven.

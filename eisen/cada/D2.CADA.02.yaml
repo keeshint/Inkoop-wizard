@@ -1,5 +1,5 @@
 id: D2.CADA.02
-titel: CADA — Onafhankelijkheid overheidsinstanties derde landen (L2)
+titel: 'Soevereiniteit: onafhankelijkheid overheidsinstanties derde landen (L2)'
 domein: D2
 categorie: cada
 eis: >-
@@ -11,7 +11,7 @@ pve_tekst: >-
   eigendomsstructuur, supply chain transparantie en toepasselijk recht. Jaarlijks te actualiseren.
 niveau: normatief
 moscow: should
-activatie: cada
+activatie: soevereiniteit
 verificatie:
   n1: Verklaring ontvangen.
   n2: Verklaring beoordeeld; eigendomsstructuur gecontroleerd.

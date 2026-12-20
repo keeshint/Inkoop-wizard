@@ -12,8 +12,8 @@ De wizard ondersteunt stap 1 (initiatief en behoefte) en stap 2 (voorbereiden en
 
 1. **Organisatiecontext**: BIO2, Cbw, persoonsgegevens, zorg, ABRO, soort product of dienst, inkoopvoorwaarden, AI.
 2. **TBB-classificatie**: alleen als de ABRO van toepassing is.
-3. **PLC-classificatie**: drie assen, negen vragen; levert borgingsniveau N1, N2 of N3.
-4. **Digitale soevereiniteit**: hosting, jurisdictie en de keuze voor CADA-eisen.
+3. **Reikwijdte ABRO**: alleen als de ABRO van toepassing is.
+4. **Onderbouwing (BIA en risicoanalyse)**: is er een BIA of risicoanalyse, de verwijzing ernaar, de BIV-classificatie en of locatie of jurisdictie een risico is. Het hoogste BIV-aspect bepaalt het borgingsniveau (laag N1, midden N2, hoog N3). Zonder BIA geldt N1, het wettelijk minimum, met een melding bovenaan de eisenset. De soevereiniteitseisen gelden alleen als de BIA een risico door locatie of jurisdictie aantoont.
 5. **Eisen en export**: de eisen die van toepassing zijn, per domein, met MoSCoW, toepassingsafweging, verificatie per borgingsniveau en bronnen. Export als CSV of PDF; antwoorden opslaan en later weer laden.
 
 | Domein | Betekenis | Waar de eis terechtkomt |
