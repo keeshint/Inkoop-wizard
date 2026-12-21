@@ -194,3 +194,30 @@ regels:
     - vraag: borgingsniveau
       in:
       - n1
+- id: internet
+  omschrijving: Systeem dat via internet bereikbaar is
+  voorwaarde:
+    vraag: internet
+    in:
+    - ja
+- id: internet_overheid
+  omschrijving: Systeem dat via internet bereikbaar is, bij een BIO2-organisatie
+  voorwaarde:
+    alle:
+    - vraag: internet
+      in:
+      - ja
+    - vraag: bio2
+      in:
+      - ja
+- id: beveiligingstest
+  omschrijving: Systeem dat via internet bereikbaar is (BIO2 8.08.05, elk niveau) of borgingsniveau N2 of hoger
+  voorwaarde:
+    een_van:
+    - vraag: internet
+      in:
+      - ja
+    - vraag: borgingsniveau
+      in:
+      - n2
+      - n3

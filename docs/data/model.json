@@ -1,6 +1,6 @@
 {
  "meta": {
-  "gebouwd": "2026-12-21",
+  "gebouwd": "2026-12-22",
   "aantal_eisen": 75,
   "vervallen_eisen": [
    "D2.ABRO.01",
@@ -466,6 +466,57 @@
       }
      ]
     }
+   },
+   {
+    "id": "internet",
+    "omschrijving": "Systeem dat via internet bereikbaar is",
+    "voorwaarde": {
+     "vraag": "internet",
+     "in": [
+      "ja"
+     ]
+    }
+   },
+   {
+    "id": "internet_overheid",
+    "omschrijving": "Systeem dat via internet bereikbaar is, bij een BIO2-organisatie",
+    "voorwaarde": {
+     "alle": [
+      {
+       "vraag": "internet",
+       "in": [
+        "ja"
+       ]
+      },
+      {
+       "vraag": "bio2",
+       "in": [
+        "ja"
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "beveiligingstest",
+    "omschrijving": "Systeem dat via internet bereikbaar is (BIO2 8.08.05, elk niveau) of borgingsniveau N2 of hoger",
+    "voorwaarde": {
+     "een_van": [
+      {
+       "vraag": "internet",
+       "in": [
+        "ja"
+       ]
+      },
+      {
+       "vraag": "borgingsniveau",
+       "in": [
+        "n2",
+        "n3"
+       ]
+      }
+     ]
+    }
    }
   ]
  },
@@ -645,6 +696,22 @@
        "ot"
       ]
      }
+    },
+    {
+     "sleutel": "internet",
+     "code": "F2",
+     "vraag": "Is het systeem via internet bereikbaar?",
+     "toelichting": "Bijvoorbeeld een website, een klantportaal, een koppelvlak (API) of een inlogpagina die zonder besloten verbinding te openen is. Bij SaaS is het antwoord bijna altijd ja. Bij ja geldt de penetratietest op elk niveau (BIO2 8.08.05).",
+     "opties": [
+      {
+       "waarde": "ja",
+       "label": "Ja"
+      },
+      {
+       "waarde": "nee",
+       "label": "Nee"
+      }
+     ]
     },
     {
      "sleutel": "ot_object",
@@ -42017,6 +42084,12 @@
    "categorie": "d3-dienst",
    "eis": "Alle communicatie met de dienst verloopt via TLS 1.2 of hoger (Forced TLS). Forward secrecy is ingeschakeld. Verouderde protocollen zijn uitgeschakeld.",
    "pve_tekst": "Alle communicatie met de dienst via Forced TLS 1.2+. Forward secrecy ingeschakeld. Verouderde protocollen uitgeschakeld. TLS-configuratie aantoonbaar.",
+   "aanvullingen": [
+    {
+     "als": "internet_overheid",
+     "tekst": "De dienst voldoet aan de verplichte beveiligingsstandaarden van Forum Standaardisatie voor internet en e-mail, aan te tonen met een meting van internet.nl."
+    }
+   ],
    "niveau": "verplicht",
    "moscow": "must",
    "activatie": "always",
@@ -42039,7 +42112,8 @@
     "ISO27002:5.14",
     "Cbw:21-lid-3-sub-h",
     "BIO2:8.21.04",
-    "AVG:32-lid-1-sub-a"
+    "AVG:32-lid-1-sub-a",
+    "BIO2:5.14.01"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
    "status": "concept"
@@ -42407,6 +42481,12 @@
    "categorie": "d3-product",
    "eis": "Alle communicatie van en naar het product verloopt via TLS 1.2 of hoger. Verouderde protocollen (SSL, TLS 1.0/1.1) zijn standaard uitgeschakeld. Forward secrecy is ingeschakeld.",
    "pve_tekst": "Alle communicatie van en naar het product verloopt via TLS 1.2+. Verouderde protocollen uitgeschakeld. Forward secrecy ingeschakeld. TLS-configuratie aantoonbaar via technische documentatie.",
+   "aanvullingen": [
+    {
+     "als": "internet_overheid",
+     "tekst": "Het product voldoet aan de verplichte beveiligingsstandaarden van Forum Standaardisatie voor internet en e-mail, aan te tonen met een meting van internet.nl."
+    }
+   ],
    "niveau": "verplicht",
    "moscow": "must",
    "activatie": "always",
@@ -42429,7 +42509,8 @@
     "ISO27002:5.14",
     "Cbw:21-lid-3-sub-h",
     "BIO2:8.21.04",
-    "AVG:32-lid-1-sub-a"
+    "AVG:32-lid-1-sub-a",
+    "BIO2:5.14.01"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
    "status": "concept"
@@ -42985,17 +43066,21 @@
    "eis": "De leverancier laat het product of de dienst minimaal jaarlijks testen op kwetsbaarheden door een onafhankelijke, aantoonbaar gekwalificeerde tester (bijvoorbeeld OSCP, CREST of gelijkwaardig). De opdrachtgever krijgt de bevindingen en de status van het herstel. Kritieke bevindingen zijn binnen 30 dagen opgelost en opnieuw getest.",
    "pve_tekst": "Opdrachtnemer laat het product of de dienst minimaal jaarlijks testen op kwetsbaarheden door een onafhankelijke, aantoonbaar gekwalificeerde tester (bijvoorbeeld OSCP, CREST of gelijkwaardig). Opdrachtgever krijgt de bevindingen en de status van het herstel. Kritieke bevindingen zijn binnen 30 dagen opgelost en opnieuw getest.",
    "per_niveau": {
+    "n1": "De test omvat ten minste alles wat via internet bereikbaar is.",
     "n2": "De test omvat de applicatie en de onderliggende infrastructuur.",
     "n3": "De test omvat de applicatie en de onderliggende infrastructuur. De opdrachtgever mag zelf een testpartij aanwijzen; scope en kosten worden vooraf afgesproken."
    },
+   "aanvullingen": [
+    {
+     "als": "internet",
+     "tekst": "Bij elke nieuwe release of grote update vindt ook een penetratietest plaats, waar mogelijk geautomatiseerd. Een release met een bevinding met een hoog risico gaat niet in productie, tenzij dat risico op een andere manier is beperkt."
+    }
+   ],
    "niveau": "normatief",
    "moscow": "must",
-   "activatie": "always",
-   "van_toepassing": {
-    "borging_min": "n2"
-   },
+   "activatie": "beveiligingstest",
    "verificatie": {
-    "n1": "N.v.t.",
+    "n1": "Laatste testrapport en herstelstatus ontvangen.",
     "n2": "Laatste testrapport en herstelstatus beoordeeld; kwalificatie van de tester gecontroleerd.",
     "n3": "Testrapport beoordeeld; herstel van kritieke en hoge bevindingen met een hertest bevestigd."
    },
@@ -43003,6 +43088,7 @@
     "Cbw:21-lid-3-sub-f",
     "Cbb:11-lid-1",
     "BIO2:8.08.04",
+    "BIO2:8.08.05",
     "AVG:32-lid-1-sub-d",
     "ISO27002:8.8",
     "ISO27002:8.29"
@@ -43804,6 +43890,10 @@
    "D3.P.05",
    "D3.P.06"
   ],
+  "BIO2:5.14.01": [
+   "D3.S.08",
+   "D3.P.05"
+  ],
   "BIO2:8.24.01": [
    "D3.S.09",
    "D3.P.06"
@@ -43931,6 +44021,9 @@
    "D3.MIN.02"
   ],
   "BIO2:8.08.04": [
+   "D3.MIN.04"
+  ],
+  "BIO2:8.08.05": [
    "D3.MIN.04"
   ],
   "ISO27002:8.29": [

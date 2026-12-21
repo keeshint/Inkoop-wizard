@@ -11,17 +11,22 @@ pve_tekst: >-
   aantoonbaar gekwalificeerde tester (bijvoorbeeld OSCP, CREST of gelijkwaardig). Opdrachtgever krijgt de bevindingen
   en de status van het herstel. Kritieke bevindingen zijn binnen 30 dagen opgelost en opnieuw getest.
 per_niveau:
+  n1: De test omvat ten minste alles wat via internet bereikbaar is.
   n2: De test omvat de applicatie en de onderliggende infrastructuur.
   n3: >-
     De test omvat de applicatie en de onderliggende infrastructuur. De opdrachtgever mag zelf een testpartij
     aanwijzen; scope en kosten worden vooraf afgesproken.
+aanvullingen:
+- als: internet
+  tekst: >-
+    Bij elke nieuwe release of grote update vindt ook een penetratietest plaats, waar mogelijk geautomatiseerd.
+    Een release met een bevinding met een hoog risico gaat niet in productie, tenzij dat risico op een andere
+    manier is beperkt.
 niveau: normatief
 moscow: must
-activatie: always
-van_toepassing:
-  borging_min: n2
+activatie: beveiligingstest
 verificatie:
-  n1: N.v.t.
+  n1: Laatste testrapport en herstelstatus ontvangen.
   n2: Laatste testrapport en herstelstatus beoordeeld; kwalificatie van de tester gecontroleerd.
   n3: >-
     Testrapport beoordeeld; herstel van kritieke en hoge bevindingen met een hertest bevestigd.
@@ -29,6 +34,7 @@ bronnen:
 - Cbw:21-lid-3-sub-f
 - Cbb:11-lid-1
 - BIO2:8.08.04
+- BIO2:8.08.05
 - AVG:32-lid-1-sub-d
 - ISO27002:8.8
 - ISO27002:8.29

@@ -92,6 +92,10 @@ eis(not {"D1.16", "D1.17", "D3.AI.02"} & laag and {"D1.14", "D1.15", "D2.AI.03",
 eis("D1.17" not in selectie(**{**AI, "ai_risico": "bijlage1", "ai_personen": "nee"}), "beoordeling grondrechten hoort niet bij bijlage I")
 eis({i for i in selectie(**{**AI, "ai": "onbekend"}) if ".AI." in i} == {"D2.AI.03", "D2.AI.04"}, "bij onbekend hoort alleen de opgave en het verbod op training")
 eis(not {i for i in selectie(**{**AI, "ai": "nee"}) if ".AI." in i or i in ("D1.14", "D1.15", "D1.16", "D1.17")}, "AI-eis zonder AI")
+# 5e. een systeem op internet krijgt op elk niveau een penetratietest (BIO2 8.08.05); anders vanaf N2
+for t, n in product(TYPEN, ORDE):
+    eis("D3.MIN.04" in selectie(**BASIS, internet="ja", type=t, borgingsniveau=n), f"{t} {n}: penetratietest ontbreekt bij een systeem op internet")
+    eis(("D3.MIN.04" in selectie(**BASIS, internet="nee", type=t, borgingsniveau=n)) == (n != "n1"), f"{t} {n}: penetratietest zonder internet hoort vanaf N2")
 # 6. alle 21 aspecten van de baselinetoets tellen mee (bijlage 2 Cbr kent geen uitzondering)
 aspecten = [q for s in M["stappen"] for q in s["vragen"] if q.get("impact")]
 eis(len(aspecten) == 21 and all(q["telt_mee"] for q in aspecten), "niet alle 21 aspecten van de baselinetoets tellen mee")
