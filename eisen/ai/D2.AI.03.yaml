@@ -1,0 +1,40 @@
+id: D2.AI.03
+titel: Opgave van AI en risicocategorie
+domein: D2
+categorie: ai
+eis: >-
+  De leverancier geeft bij inschrijving op of de levering AI bevat, wie de aanbieder van het AI-systeem is,
+  waarvoor het bedoeld is en of het een hoog risico heeft volgens de AI-verordening, met onderbouwing. Gaan
+  er tijdens het contract verplichtingen uit de AI-verordening gelden voor het systeem, dan zorgt de leverancier
+  dat het systeem op tijd voldoet, zonder extra kosten.
+pve_tekst: >-
+  Opdrachtnemer geeft bij inschrijving op of de levering AI bevat, wie de aanbieder van het AI-systeem is,
+  waarvoor het bedoeld is en of het een hoog risico heeft volgens de AI-verordening, met onderbouwing. Gaan
+  er tijdens het contract verplichtingen uit de AI-verordening gelden voor het systeem, dan zorgt opdrachtnemer
+  dat het systeem op tijd voldoet, zonder extra kosten.
+aanvullingen:
+- als: ai_overheid
+  tekst: >-
+    De leverancier levert de informatie die de opdrachtgever nodig heeft voor het algoritmeregister.
+- als: ai_bijlage3
+  tekst: >-
+    De leverancier levert de informatie die de opdrachtgever nodig heeft om de gevolgen voor de grondrechten
+    te beoordelen.
+niveau: normatief
+moscow: must
+activatie: ai_of_onbekend
+verificatie:
+  n1: Opgave ontvangen bij inschrijving.
+  n2: Opgave en onderbouwing beoordeeld door de CISO en de functionaris gegevensbescherming.
+  n3: Opgave en onderbouwing beoordeeld en jaarlijks opnieuw bevestigd.
+bronnen:
+- AIAct:6
+- AIAct:111-lid-2
+- AIAct:113-sub-c
+- ISO27002:5.20
+opmerkingen:
+- >-
+  De plichten bij hoog risico gelden vanaf 2 december 2027 (bijlage III) of 2 augustus 2028 (bijlage I). Systemen
+  voor overheidsinstanties die al eerder in gebruik waren, moeten uiterlijk op 2 augustus 2030 voldoen (art.
+  111 lid 2).
+status: concept

@@ -158,18 +158,55 @@ vragen:
     label: Onbekend
 - sleutel: ai
   code: I
-  vraag: Bevat het product of de dienst een algoritme of AI-systeem?
+  vraag: Bevat het product of de dienst een AI-systeem?
   toelichting: >-
-    Ondersteunend: het systeem adviseert, een mens beslist. (Mede)besluitvormend: het systeem neemt zelf
-    een besluit of levert een advies dat in de praktijk bepalend is. Bij "ja" wordt het AI-eisencluster
-    geactiveerd (EU AI Act); bij (mede)besluitvormend gelden de zwaarste eisen (menselijke tussenkomst,
-    hoogrisico-conformiteit).
+    Een AI-systeem leidt uit invoer af hoe het voorspellingen, inhoud, aanbevelingen of beslissingen maakt (art. 3,
+    punt 1, AI-verordening). Kies Onbekend als de leverancier dit nog moet opgeven.
   opties:
+  - waarde: ja
+    label: Ja
   - waarde: nee
     label: Nee
-  - waarde: ja-ondersteunend
-    label: Ja, ondersteunend (mens beslist)
-  - waarde: ja-besluitvormend
-    label: Ja, (mede)besluitvormend
   - waarde: onbekend
     label: Onbekend
+- sleutel: ai_risico
+  code: I1
+  vraag: Valt het gebruik onder de AI-systemen met een hoog risico?
+  toelichting: >-
+    Het gebruiksdoel bepaalt het risico, niet of het systeem zelf beslist. Een systeem in een gebied uit bijlage III
+    dat personen profileert, heeft altijd een hoog risico, ook als een medewerker het besluit neemt (art. 6, derde lid,
+    AI-verordening).
+  lijst: true
+  tonen_als:
+    vraag: ai
+    in:
+    - ja
+  opties:
+  - waarde: bijlage3
+    label: Ja, een gebied uit bijlage III
+    toelichting: >-
+      Biometrie; kritieke infrastructuur (digitaal, wegverkeer, water, gas, warmte, elektriciteit); onderwijs;
+      werving en personeelsbeheer; toegang tot uitkeringen, overheidsdiensten en zorg, kredietwaardigheid,
+      noodoproepen; rechtshandhaving; migratie, asiel en grenzen; rechtsbedeling en democratische processen.
+  - waarde: bijlage1
+    label: Ja, veiligheidscomponent van een product uit bijlage I
+    toelichting: Bijvoorbeeld AI in liften, medische hulpmiddelen of andere producten die een onafhankelijke keuring nodig hebben.
+  - waarde: nee
+    label: Nee
+    toelichting: Geen van beide. De leverancier bevestigt dit bij inschrijving met een onderbouwing.
+  - waarde: onbekend
+    label: Nog niet vastgesteld
+    toelichting: De wizard gaat voorlopig uit van een hoog risico.
+- sleutel: ai_personen
+  code: I2
+  vraag: Wordt de uitkomst gebruikt voor besluiten over personen?
+  toelichting: Ook als een medewerker het besluit neemt en het systeem alleen adviseert, een score geeft of een selectie maakt.
+  tonen_als:
+    vraag: ai
+    in:
+    - ja
+  opties:
+  - waarde: ja
+    label: Ja
+  - waarde: nee
+    label: Nee

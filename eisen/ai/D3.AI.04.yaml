@@ -10,7 +10,7 @@ pve_tekst: >-
   en risicoclassificatie; opdrachtnemer levert de benodigde informatie aan.
 niveau: aanbevolen
 moscow: must
-activatie: ai_besluit_overheid
+activatie: ai_overheid
 verificatie:
   n1: Registratie voorbereid.
   n2: Registratie gepubliceerd en actueel.
@@ -19,4 +19,6 @@ bronnen:
 - Algoritmeregister:algemeen
 - AIAct:71
 grondslag_oorspronkelijk: Rijksbreed algoritmeregister | AI Act art. 71
-status: concept
+opmerkingen:
+- 'Vervallen op 21 december 2026: registratie is een taak van de opdrachtgever (D1.14). De leverancier levert de informatie via D2.AI.03.'
+status: vervallen

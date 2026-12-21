@@ -12,6 +12,10 @@ pve_tekst: >-
 aanvullingen:
 - als: nen7510
   tekst: De leverancier werkt mee aan toezicht door de IGJ, ook bij onaangekondigd bezoek.
+- als: ai
+  tekst: >-
+    Het auditrecht omvat ook het AI-systeem: de documentatie, de testresultaten en de manier waarop risico's
+    worden beheerst.
 niveau: verplicht
 moscow: must
 activatie: always

@@ -33,6 +33,7 @@
         "vraag": { "type": "string" },
         "toelichting": { "type": "string" },
         "meerkeuze": { "type": "boolean" },
+        "lijst": { "type": "boolean", "description": "Opties onder elkaar, met de toelichting zichtbaar" },
         "invoer": { "enum": ["tekst", "getal"] },
         "placeholder": { "type": "string" },
         "verplicht": { "type": "boolean" },

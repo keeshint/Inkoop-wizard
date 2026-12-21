@@ -89,6 +89,20 @@
         "wont"
       ]
     },
+    "moscow_als": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["als", "moscow"],
+        "properties": {
+          "als": { "type": "string", "description": "Id van een regel in regels/activatie.yaml" },
+          "moscow": { "enum": ["must", "should", "could", "wont"] }
+        }
+      },
+      "description": "Andere MoSCoW-waarde in een bepaalde situatie; de eerste regel die geldt, telt."
+    },
     "activatie": {
       "type": "string",
       "description": "Id van een regel in regels/activatie.yaml."

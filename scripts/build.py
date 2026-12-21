@@ -173,9 +173,9 @@ def main():
             fouten.append(f"{rel}: staat in map {pad.parent.name} maar heeft categorie {e['categorie']}")
         if e.get("activatie") not in regel_ids:
             fouten.append(f"{rel}: onbekende activatieregel {e.get('activatie')}")
-        for a in e.get("aanvullingen", []):
+        for a in e.get("aanvullingen", []) + e.get("moscow_als", []):
             if a.get("als") not in regel_ids:
-                fouten.append(f"{rel}: aanvulling met onbekende regel {a.get('als')}")
+                fouten.append(f"{rel}: aanvullingen of moscow_als met onbekende regel {a.get('als')}")
         for b in e.get("bronnen", []):
             if b not in bronnen:
                 fouten.append(f"{rel}: onbekende bron {b}")

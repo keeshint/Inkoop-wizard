@@ -78,11 +78,20 @@ for t, n in product(TYPEN, ORDE):
         eis(len(ids) == 1 or ids <= MAG_SAMEN.get(naam, set()) and ids, f"{t} {n}: onderwerp {naam} heeft geen of dubbele eisen: {sorted(ids)}")
     # een verwerking van persoonsgegevens heeft altijd een eis voor een verwerkersovereenkomst
     eis("D2.P.12" in alles, f"{t} {n}: verwerkersovereenkomst ontbreekt")
-# 5c. geen wettelijke plicht van de fabrikant herhalen: een leverancierseis steunt niet alleen op de CRA
+# 5c. geen wettelijke plicht van de fabrikant herhalen: een leverancierseis steunt niet alleen op de CRA of de AI-verordening
 for e in M["eisen"]:
-    eis(e["domein"] == "D1" or any(not b.startswith("CRA:") for b in e["bronnen"]), f"{e['id']}: steunt alleen op de CRA")
+    eis(e["domein"] == "D1" or any(not b.startswith(("CRA:", "AIAct:")) for b in e["bronnen"]), f"{e['id']}: steunt alleen op een plicht van de leverancier")
 for t, n in product(TYPEN, ORDE):
     eis(("D3.P.08" in selectie(**BASIS, type=t, borgingsniveau=n)) == (t in ("cots", "maatwerk", "ot")), f"{t} {n}: ondersteuning gedurende de gebruiksduur hoort bij elk product")
+# 5d. AI: het gebruiksdoel bepaalt het risico, niet of het systeem zelf beslist
+AI = {**BASIS, "bio2": "ja", "ai": "ja", "type": "saas", "borgingsniveau": "n1"}
+adviserend_hoog = selectie(**{**AI, "ai_risico": "bijlage3", "ai_personen": "nee"})
+eis({"D1.15", "D1.16", "D1.17", "D3.AI.02"} <= adviserend_hoog, "adviserend AI-systeem met hoog risico mist eigen plichten of menselijk toezicht")
+laag = selectie(**{**AI, "ai_risico": "nee", "ai_personen": "nee"})
+eis(not {"D1.16", "D1.17", "D3.AI.02"} & laag and {"D1.14", "D1.15", "D2.AI.03", "D2.AI.04"} <= laag, "verkeerde eisen bij AI zonder hoog risico")
+eis("D1.17" not in selectie(**{**AI, "ai_risico": "bijlage1", "ai_personen": "nee"}), "beoordeling grondrechten hoort niet bij bijlage I")
+eis({i for i in selectie(**{**AI, "ai": "onbekend"}) if ".AI." in i} == {"D2.AI.03", "D2.AI.04"}, "bij onbekend hoort alleen de opgave en het verbod op training")
+eis(not {i for i in selectie(**{**AI, "ai": "nee"}) if ".AI." in i or i in ("D1.14", "D1.15", "D1.16", "D1.17")}, "AI-eis zonder AI")
 # 6. alle 21 aspecten van de baselinetoets tellen mee (bijlage 2 Cbr kent geen uitzondering)
 aspecten = [q for s in M["stappen"] for q in s["vragen"] if q.get("impact")]
 eis(len(aspecten) == 21 and all(q["telt_mee"] for q in aspecten), "niet alle 21 aspecten van de baselinetoets tellen mee")

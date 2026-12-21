@@ -57,28 +57,77 @@ regels:
     in:
     - ja
 - id: ai
-  omschrijving: Algoritme of AI-systeem
+  omschrijving: De levering bevat een AI-systeem
   voorwaarde:
     vraag: ai
     in:
-    - ja-ondersteunend
-    - ja-besluitvormend
-- id: ai_besluit
-  omschrijving: AI-systeem dat (mede) besluit
+    - ja
+- id: ai_of_onbekend
+  omschrijving: De levering bevat een AI-systeem, of dat is nog onbekend
   voorwaarde:
     vraag: ai
     in:
-    - ja-besluitvormend
-- id: ai_besluit_overheid
-  omschrijving: Besluitvormend AI-systeem bij een BIO2-organisatie
+    - ja
+    - onbekend
+- id: ai_overheid
+  omschrijving: AI-systeem bij een BIO2-organisatie
   voorwaarde:
     alle:
     - vraag: ai
       in:
-      - ja-besluitvormend
+      - ja
     - vraag: bio2
       in:
       - ja
+- id: ai_personen
+  omschrijving: AI-systeem dat wordt gebruikt voor besluiten over personen
+  voorwaarde:
+    alle:
+    - vraag: ai
+      in:
+      - ja
+    - vraag: ai_personen
+      in:
+      - ja
+- id: ai_hoog
+  omschrijving: AI-systeem met een hoog risico (bijlage III of I van de AI-verordening), of nog niet vastgesteld
+  voorwaarde:
+    alle:
+    - vraag: ai
+      in:
+      - ja
+    - vraag: ai_risico
+      in:
+      - bijlage3
+      - bijlage1
+      - onbekend
+- id: ai_bijlage3
+  omschrijving: AI-systeem in een gebied uit bijlage III van de AI-verordening, of nog niet vastgesteld
+  voorwaarde:
+    alle:
+    - vraag: ai
+      in:
+      - ja
+    - vraag: ai_risico
+      in:
+      - bijlage3
+      - onbekend
+- id: ai_toezicht
+  omschrijving: AI-systeem met een hoog risico of voor besluiten over personen
+  voorwaarde:
+    alle:
+    - vraag: ai
+      in:
+      - ja
+    - een_van:
+      - vraag: ai_risico
+        in:
+        - bijlage3
+        - bijlage1
+        - onbekend
+      - vraag: ai_personen
+        in:
+        - ja
 - id: abro
   omschrijving: ABRO verplicht of vrijwillig van toepassing
   voorwaarde:

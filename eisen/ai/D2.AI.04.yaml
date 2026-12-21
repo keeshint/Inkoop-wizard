@@ -1,0 +1,27 @@
+id: D2.AI.04
+titel: Geen training met gegevens van de opdrachtgever
+domein: D2
+categorie: ai
+eis: >-
+  De leverancier gebruikt gegevens van de opdrachtgever, waaronder invoer en uitkomsten, niet om AI-modellen
+  te trainen of te verbeteren, tenzij de opdrachtgever daar vooraf schriftelijk mee instemt. Dit geldt ook
+  voor onderaannemers en voor de aanbieder van het onderliggende model.
+pve_tekst: >-
+  Opdrachtnemer gebruikt gegevens van opdrachtgever, waaronder invoer en uitkomsten, niet om AI-modellen te
+  trainen of te verbeteren, tenzij opdrachtgever daar vooraf schriftelijk mee instemt. Dit geldt ook voor onderaannemers
+  en voor de aanbieder van het onderliggende model.
+niveau: normatief
+moscow: must
+activatie: ai_of_onbekend
+verificatie:
+  n1: Contractbepaling aanwezig.
+  n2: Instellingen en voorwaarden van het onderliggende model gecontroleerd.
+  n3: Naleving jaarlijks aangetoond, ook door de aanbieder van het onderliggende model.
+bronnen:
+- ISO27002:5.10
+- ISO27002:5.14
+- AVG:5-lid-1-sub-b
+- AVG:28-lid-3-sub-a
+opmerkingen:
+- Eigen eis van de opdrachtgever; volgt niet rechtstreeks uit de AI-verordening.
+status: concept
