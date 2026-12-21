@@ -78,6 +78,11 @@ for t, n in product(TYPEN, ORDE):
         eis(len(ids) == 1 or ids <= MAG_SAMEN.get(naam, set()) and ids, f"{t} {n}: onderwerp {naam} heeft geen of dubbele eisen: {sorted(ids)}")
     # een verwerking van persoonsgegevens heeft altijd een eis voor een verwerkersovereenkomst
     eis("D2.P.12" in alles, f"{t} {n}: verwerkersovereenkomst ontbreekt")
+# 5c. geen wettelijke plicht van de fabrikant herhalen: een leverancierseis steunt niet alleen op de CRA
+for e in M["eisen"]:
+    eis(e["domein"] == "D1" or any(not b.startswith("CRA:") for b in e["bronnen"]), f"{e['id']}: steunt alleen op de CRA")
+for t, n in product(TYPEN, ORDE):
+    eis(("D3.P.08" in selectie(**BASIS, type=t, borgingsniveau=n)) == (t in ("cots", "maatwerk", "ot")), f"{t} {n}: ondersteuning gedurende de gebruiksduur hoort bij elk product")
 # 6. alle 21 aspecten van de baselinetoets tellen mee (bijlage 2 Cbr kent geen uitzondering)
 aspecten = [q for s in M["stappen"] for q in s["vragen"] if q.get("impact")]
 eis(len(aspecten) == 21 and all(q["telt_mee"] for q in aspecten), "niet alle 21 aspecten van de baselinetoets tellen mee")

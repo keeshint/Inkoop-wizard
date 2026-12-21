@@ -33,7 +33,7 @@
         "vraag": { "type": "string" },
         "toelichting": { "type": "string" },
         "meerkeuze": { "type": "boolean" },
-        "invoer": { "enum": ["tekst"] },
+        "invoer": { "enum": ["tekst", "getal"] },
         "placeholder": { "type": "string" },
         "verplicht": { "type": "boolean" },
         "tonen_als": { "$ref": "#/$defs/voorwaarde" },

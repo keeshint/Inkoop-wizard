@@ -1,21 +1,41 @@
 id: D1.13
-titel: CRA-conformiteit beoordelen
+titel: CRA meewegen bij de aankoop van producten
 domein: D1
 categorie: d1-eigen-organisatie
 eis: >-
-  Beoordeel bij verwerving van producten met digitale elementen de CRA-conformiteit van de leverancier
-  (CE-markering, SBOM, kwetsbaarhedenbeheer). Let op: CRA is formeel van kracht per 11-12-2027; overgangsbepalingen
-  gelden.
+  De organisatie controleert bij de aankoop van een product met digitale elementen drie punten: draagt het
+  product een CE-markering (verplicht voor producten die vanaf 11 december 2027 in de handel komen), is er
+  een EU-conformiteitsverklaring, en past de einddatum van de ondersteuning bij de verwachte gebruiksduur.
+  De organisatie beoordeelt de conformiteit niet zelf; dat is de taak van de fabrikant en de markttoezichtautoriteit.
+  Bij twijfel vraagt zij de leverancier om uitleg.
 niveau: verplicht
 moscow: must
 activatie: always
+van_toepassing:
+  type:
+  - cots
+  - maatwerk
+  - ot
 verificatie:
-  n1: CRA-status leverancier gedocumenteerd; verwachte inwerkingtredingsdatum bewaakt.
+  n1: Drie punten gecontroleerd en vastgelegd bij de aankoop.
   n2: >-
-    CRA-roadmap leverancier aanwezig; CE-markering of gelijkwaardige verklaring aanwezig dan wel gepland.
-  n3: SBOM beschikbaar en beoordeeld; kwetsbaarhedenbeheer leverancier aantoonbaar operationeel.
+    Drie punten gecontroleerd en vastgelegd; einddatum van de ondersteuning staat in het overzicht van bedrijfsmiddelen.
+  n3: >-
+    Drie punten gecontroleerd en vastgelegd; einddatum staat in het overzicht van bedrijfsmiddelen en wordt
+    jaarlijks gevolgd.
 bronnen:
-- CRA:13
 - ISO27002:5.21
+- CRA:5-lid-2
+- CRA:13-lid-19
+- CRA:13-lid-20
+- Cbw:21-lid-4-sub-b
+- Cbb:11-lid-1
+opmerkingen:
+- >-
+  CE-markering volgens de CRA is verplicht voor producten die vanaf 11 december 2027 in de handel komen. Oudere
+  producten vallen er alleen onder na een ingrijpende wijziging (art. 69 lid 2).
+- >-
+  Brengt de organisatie zelf software op de markt, of wijzigt zij een product ingrijpend en biedt zij het aan
+  anderen aan, dan kan zij zelf fabrikant zijn (art. 22).
 grondslag_oorspronkelijk: CRA art. 13 | ISO 27002:2022 §5.14
 status: concept
