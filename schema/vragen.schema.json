@@ -16,6 +16,10 @@
     "tonen_als": { "$ref": "#/$defs/voorwaarde" },
     "berekening": { "type": "object", "required": ["soort", "uitkomst"],
       "properties": { "soort": { "enum": ["tbb_hoogste", "impact_hoogste"] }, "uitkomst": { "type": "string" } } },
+    "baselinetoets": { "type": "string", "description": "Pad naar de aspecten van de baselinetoets; build.py maakt daaruit per aspect een vraag" },
+    "afwijkingen": { "type": "object", "description": "Bewuste afwijkingen van de baselinetoets per aspectnummer, met reden", "additionalProperties": {
+      "type": "object", "additionalProperties": false, "required": ["reden"], "properties": { "telt_mee": { "type": "boolean" }, "vraag": { "type": "string" },
+        "biv": { "type": "array", "items": { "enum": ["B", "I", "V"] } }, "reden": { "type": "string" } } } },
     "impacttabel": { "type": "string", "description": "Pad naar de impacttabel; build.py maakt daaruit per categorie een vraag" },
     "niveaus": { "type": "array", "items": { "$ref": "#/$defs/optie" } },
     "assen": { "type": "array", "items": { "type": "object", "additionalProperties": false, "required": ["titel", "vragen"],

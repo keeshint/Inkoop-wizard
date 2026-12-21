@@ -1,14 +1,21 @@
 id: D3.S.06
-titel: MFA verplicht voor beheerders en eindgebruikers (afdwingbaar)
+titel: Multifactorauthenticatie (MFA), centraal afdwingbaar
 domein: D3
 categorie: d3-dienst
 eis: >-
-  MFA is verplicht voor alle toegang tot de dienst: beheerders, functioneel beheerders en eindgebruikers.
-  MFA is centraal afdwingbaar. Beheeraccess door de leverancier is eveneens via MFA beveiligd en gelogd
-  voor de opdrachtgever.
+  De dienst dwingt multifactorauthenticatie (MFA) af, met een eigen voorziening of via koppeling met de identiteitsvoorziening
+  van de opdrachtgever. De opdrachtgever kan MFA centraal verplichten.
 pve_tekst: >-
-  MFA verplicht voor alle toegang tot de dienst (beheerders, functioneel beheerders, eindgebruikers).
-  MFA centraal afdwingbaar. Beheeraccess door leverancier via MFA beveiligd en gelogd.
+  Opdrachtnemer levert een dienst die multifactorauthenticatie (MFA) afdwingt, met een eigen voorziening of
+  via koppeling met de identiteitsvoorziening van opdrachtgever. Opdrachtgever kan MFA centraal verplichten.
+per_niveau:
+  n1: >-
+    Dit geldt ten minste voor beheerders, voor personeel van de leverancier met toegang en voor alle accounts
+    die via internet bereikbaar zijn.
+  n2: Dit geldt voor alle gebruikers en beheerders.
+  n3: >-
+    Dit geldt voor alle gebruikers en beheerders. Beheerders gebruiken een vorm die bestand is tegen phishing,
+    zoals een hardwaretoken of passkey.
 niveau: normatief
 moscow: must
 activatie: always
@@ -17,14 +24,17 @@ van_toepassing:
   - saas
   - iaas
   - managed
-  borging_min: n2
+  borging_min: n1
 verificatie:
-  n1: N.v.t.
+  n1: MFA voor beheer en toegang via internet gedemonstreerd.
   n2: MFA-verplichting aanwezig; centrale afdwinging gedemonstreerd.
   n3: >-
     MFA voor alle accounts verplicht; leverancier-toegang gelogd en beschikbaar voor opdrachtgever.
 bronnen:
 - Cbb:15-lid-1
 - ISO27002:8.5
+- Cbw:21-lid-3-sub-j
+- BIO2:5.17.01
+- AVG:32-lid-1-sub-b
 grondslag_oorspronkelijk: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
 status: concept

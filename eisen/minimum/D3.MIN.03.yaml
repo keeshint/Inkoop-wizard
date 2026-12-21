@@ -1,16 +1,23 @@
 id: D3.MIN.03
-titel: CRA-conformiteit en CE-markering (per 11-12-2027)
+titel: CE-markering volgens de Cyber Resilience Act (vanaf 11 december 2027)
 domein: D3
 categorie: minimum
 eis: >-
-  Per 11 december 2027: het geleverde product draagt de CE-markering conform de Cyber Resilience Act.
-  Voor kritieke/belangrijke producten (CRA Bijlage III/IV) is een notified body betrokken bij de conformiteitsbeoordeling.
+  Een product dat vanaf 11 december 2027 op de markt wordt gebracht en onder de Cyber Resilience Act valt,
+  draagt de CE-markering. De EU-conformiteitsverklaring is op verzoek beschikbaar en vermeldt welke conformiteitsbeoordeling
+  is gevolgd.
 pve_tekst: >-
-  Opdrachtnemer garandeert CE-markering conform CRA per 11-12-2027. Het conformiteitsbesluit is op verzoek
-  beschikbaar. Voor producten in CRA Bijlage III/IV is een notified body vereist.
+  Een product dat vanaf 11 december 2027 op de markt wordt gebracht en onder de Cyber Resilience Act valt,
+  draagt de CE-markering. De EU-conformiteitsverklaring is op verzoek beschikbaar en vermeldt welke conformiteitsbeoordeling
+  is gevolgd.
 niveau: normatief
 moscow: should
 activatie: always
+van_toepassing:
+  type:
+  - cots
+  - maatwerk
+  - ot
 verificatie:
   n1: Verklaring beschikbaar; tijdpad CRA-conformiteit.
   n2: Conformiteitstraject gedocumenteerd; mijlpalen bewaakt.
@@ -19,6 +26,9 @@ bronnen:
 - CRA:13
 - CRA:28
 - CRA:Bijlage-I
+- CRA:32
+- CRA:Bijlage-III
+- CRA:Bijlage-IV
 opmerkingen:
 - 'Inwerkingtredingsdatum: 11-12-2027'
 grondslag_oorspronkelijk: 'CRA art. 13, 28, Bijlage I | Inwerkingtredingsdatum: 11-12-2027'

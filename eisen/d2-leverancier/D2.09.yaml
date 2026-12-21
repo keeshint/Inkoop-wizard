@@ -4,8 +4,8 @@ domein: D2
 categorie: d2-leverancier
 eis: >-
   De leverancier beschikt over een Business Continuity Plan voor de gecontracteerde dienst met gedocumenteerde
-  RTO- en RPO-doelstellingen, aansluitend op de beschikbaarheidseisen in de SLA. Het BCP is jaarlijks
-  getest; testresultaten zijn beschikbaar op verzoek.
+  RTO- en RPO-doelstellingen, aansluitend op de beschikbaarheidseisen in de SLA. Het BCP is jaarlijks getest;
+  testresultaten zijn beschikbaar op verzoek.
 pve_tekst: >-
   Opdrachtnemer beschikt over een BCP voor de geleverde dienst met gedocumenteerde RTO/RPO-doelstellingen.
   BCP wordt jaarlijks getest; testresultaten beschikbaar op verzoek. Bij activatie BCP met impact op opdrachtgever:
@@ -24,5 +24,6 @@ bronnen:
 - Cbb:10-lid-2
 - BIO2:5.20.01
 - ISO27002:5.20
+- Cbw:21-lid-3-sub-c
 grondslag_oorspronkelijk: Cbb art. 10 lid 2 | BIO2 5.20.01 | ISO 27002:2022 §5.20
 status: concept

@@ -10,10 +10,10 @@ Open set eisen voor veilig inkopen door de overheid, met een wizard die per inko
 
 De wizard ondersteunt stap 1 (initiatief en behoefte) en stap 2 (voorbereiden en selecteren) van een inkoop. Na contractering gebruiken organisaties hun eigen tooling voor contract- en leveranciersmanagement.
 
-1. **Organisatiecontext**: BIO2, Cbw, persoonsgegevens, zorg, ABRO, soort product of dienst, inkoopvoorwaarden, AI.
-2. **TBB-classificatie**: alleen als de ABRO van toepassing is.
+1. **Organisatiecontext**: BIO2, bestuurslaag, Cbw, persoonsgegevens, zorg, ABRO, soort product of dienst, inkoopvoorwaarden, AI.
+2. **TBB-classificatie**: voor het Rijk (bijlage 1 Cbr) en als de ABRO van toepassing is.
 3. **Reikwijdte ABRO**: alleen als de ABRO van toepassing is.
-4. **Baselinetoets**: per categorie uit bijlage 2 van de Cyberbeveiligingsregeling sector overheid (21 categorieën, vijf impactniveaus, letterlijke teksten) de impact bepalen. De hoogste categorie geeft het impactniveau; hoog of zeer hoog betekent een cruciaal systeem (art. 4, derde lid). Zeer laag of laag geeft borgingsniveau N1, middel N2, hoog of zeer hoog N3. RPO en RTO uit de toets komen als hersteldoelen in het PvE. De soevereiniteitseisen gelden alleen als de toets of een BIA een risico door locatie of jurisdictie toont.
+4. **Belang voor de organisatie (BIA of baselinetoets)**: kies de uitkomst van een eigen BIA (zeer laag t/m zeer hoog, met verplichte verwijzing) of vul de baselinetoets in als alternatieve BIA. De baselinetoets volgt de Generieke Baselinetoets BIO2 3.2 (21 aspecten; aspect 21, privacy, is in de toets informatief maar telt hier mee omdat bijlage 2 Cbr geen uitzondering kent); bij elk niveau staat de omschrijving uit bijlage 2 van de Cyberbeveiligingsregeling als grondslag. Het hoogste aspect geeft het belang; hoog of zeer hoog vraagt volgens de toets een aanvullende risicoanalyse. Of het systeem cruciaal is, hangt af van de bestuurslaag: decentraal bij hoog of zeer hoog (art. 4, derde lid, Cbr), Rijk bij TBB3 of hoger (tweede lid); voor waterschappen geldt de Cbr niet. Zeer laag of laag geeft borgingsniveau N1, middel N2, hoog of zeer hoog N3. De toets geeft ook een indicatief BIV-profiel en de hersteldoelen RPO en RTO. De soevereiniteitseisen gelden alleen als de BIA of de toets een risico door locatie of jurisdictie toont.
 5. **Eisen en export**: de eisen die van toepassing zijn, per domein, met MoSCoW, toepassingsafweging, verificatie per borgingsniveau en bronnen. Export als CSV of PDF; antwoorden opslaan en later weer laden.
 
 | Domein | Betekenis | Waar de eis terechtkomt |
@@ -22,6 +22,16 @@ De wizard ondersteunt stap 1 (initiatief en behoefte) en stap 2 (voorbereiden en
 | D2 | Leverancier als organisatie | Contract of verwerkersovereenkomst |
 | D3 | Product of dienst | Programma van eisen |
 
+### N1 is de ondergrens voor iedereen
+
+De eisen op N1 zijn gelijk voor elke organisatie. Alleen de grondslag verschilt: de Cbw (art. 21) en het Cbb, de BIO2, de AVG of de eigen risicoanalyse. De tien zorgplichtmaatregelen zijn een plicht van de opdrachtgever; de leverancierseisen helpen om eraan te voldoen. N1 bepaalt dat een maatregel er is, N2 en N3 bepalen hoe zwaar die is en hoe die wordt bewezen (`per_niveau` in de eis). Eén uitzondering: BIO2-organisaties vragen ook op N1 bewijs van een onafhankelijke derde (5.20.03), andere organisaties een eigen verklaring.
+
+### Normen worden samengevoegd, niet gestapeld
+
+Elk onderwerp heeft één eis, met alle normen die hetzelfde vragen als bron. Zo werkt een ISMS ook: één maatregel dekt meer normen af. Vraagt een norm echt meer, dan staat dat als `aanvullingen` bij dezelfde eis en verschijnt het alleen als die norm geldt (bijvoorbeeld bij persoonsgegevens of zorggegevens). Bij verschillende termijnen geldt de strengste termijn die uit een norm volgt. De ABRO 2026 blijft als letterlijke set apart, omdat die tekst niet wordt herschreven.
+
+`scripts/test_ondergrens.py` controleert dat op N1 alle tien maatregelen een leverancierseis hebben, bij elk soort product of dienst.
+
 De wizard vervangt de eigen risicoanalyse niet.
 
 ## Datamodel
@@ -29,7 +39,7 @@ De wizard vervangt de eigen risicoanalyse niet.
 Alle inhoud staat in YAML-bestanden. Het build-script maakt er één JSON-bestand van voor de wizard.
 
 ```
-eisen/<categorie>/<id>.yaml    één bestand per eis (134)
+eisen/<categorie>/<id>.yaml    één bestand per eis; vervallen eisen blijven staan maar gaan niet mee naar de wizard
 bronnen/<kader>.yaml           artikelen en maatregelen per kader (BIO2, Cbw, AVG, ABRO, ...)
                                ABRO2026.yaml bevat de volledige ABRO 2026 met de TBB-niveaus per eis
                                BIO2.yaml bevat alle overheidsmaatregelen uit deel 2 van BIO2 v1.3, Staatscourant 2026, 7416 (alleen de Staatscourant-versie is officieel)
@@ -47,6 +57,7 @@ scripts/import_wet.py          leest Cbw (Stb. 2026, 187), Cbb (Stb. 2026, 189) 
 scripts/import_avg.py          leest de AVG (PB L 119, 4.5.2016) in en past de rectificaties van 2018 en 2021 toe
 scripts/import_eu.py           leest een EU-verordening uit het Publicatieblad (L-serie) in: UV 2024/2690 en CRA (Verordening (EU) 2024/2847, met rectificaties)
 scripts/import_cbr_bijlage2.py leest bijlage 2 (impactniveaus decentrale overheden) van de Cbr letterlijk in naar model/impacttabel.yaml
+scripts/import_baselinetoets.py leest de impactaspecten uit de Generieke Baselinetoets BIO2 3.2 (xlsx) naar model/baselinetoets.yaml
 docs/index.html                de wizard (GitHub Pages)
 ```
 
@@ -63,30 +74,30 @@ Het build-script controleert elke relatie, zoals een database met foreign keys d
 Een eis ziet er zo uit:
 
 ```yaml
-id: D2.07
-titel: SOC 2 Type II aanvullend op ISO 27001 (cloud)
+id: D2.09
+titel: Business Continuity Plan (BCP) voor de geleverde dienst
 domein: D2
 categorie: d2-leverancier
-eis: De leverancier overlegt een actueel SOC 2 Type II-rapport ...
+eis: De leverancier beschikt over een Business Continuity Plan ...
 niveau: normatief          # verplicht, normatief of aanbevolen
 moscow: must
 activatie: always          # regel-id uit regels/activatie.yaml
 van_toepassing:
-  borging_min: n3          # alleen bij borgingsniveau N3
+  borging_min: n2          # vanaf borgingsniveau N2
 verificatie:
   n1: N.v.t.
-  n2: N.v.t.
-  n3: Rapport ontvangen; scope en periode gecontroleerd; ...
+  n2: BCP aanwezig; RTO/RPO gedocumenteerd.
+  n3: Jaarlijkse BCP-test aantoonbaar; ...
 bronnen:
 - Cbb:10-lid-2
+- BIO2:5.20.01
 - ISO27002:5.20
-grondslag_oorspronkelijk: Cbb art. 10 lid 2 | ISO 27002:2022 §5.20
 status: concept
 ```
 
 ## Bronteksten
 
-Teksten uit de BIO2, wetten en EU-verordeningen zijn openbaar gepubliceerd (Staatscourant, Staatsblad, EUR-Lex) en mogen in `bronnen/` worden opgenomen. Van ISO- en NEN-normen staan alleen de nummers in de repository, behalve voor zover de tekst via de BIO2 in de Staatscourant is gepubliceerd.
+Teksten uit de BIO2, wetten en EU-verordeningen zijn openbaar gepubliceerd (Staatscourant, Staatsblad, EUR-Lex) en mogen in `bronnen/` worden opgenomen. Van ISO 27002 staan de nummers en titels in de repository, van NEN 7510 alleen de nummers, behalve voor zover de tekst via de BIO2 in de Staatscourant is gepubliceerd.
 
 ## Bijdragen
 
@@ -97,6 +108,7 @@ Zie [CONTRIBUTING.md](CONTRIBUTING.md). Via **Issues** kun je zonder Git-kennis 
 ```bash
 pip install -r scripts/requirements.txt
 python scripts/build.py
+python scripts/test_ondergrens.py
 open docs/index.html
 ```
 
@@ -112,6 +124,8 @@ Voorstel voor beheer na de pilot: BZK als eigenaar stelt periodiek een versie va
 - **Inhoud** (eisen, bronnen, vragen en regels): [CC BY 4.0](LICENSE-inhoud)
 
 Bij hergebruik van de inhoud: vermeld de bron en geef aan of je iets hebt gewijzigd.
+
+De licentie geldt niet voor materiaal van derden, zoals de titels van ISO- en NEN-normen. Daarvoor blijven de voorwaarden van de rechthebbende gelden.
 
 ## Normteksten worden niet gewijzigd
 

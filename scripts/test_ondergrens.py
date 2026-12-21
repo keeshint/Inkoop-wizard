@@ -1,0 +1,93 @@
+"""Test de inhoudelijke afspraken over de ondergrens N1 op de gebouwde data (docs/data/model.json).
+
+Gebruik: python scripts/build.py && python scripts/test_ondergrens.py
+Stopt met foutcode 1 als een afspraak niet klopt.
+"""
+import json
+import sys
+from itertools import product
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+M = json.loads((ROOT / "docs/data/model.json").read_text(encoding="utf-8"))
+REGELS = {r["id"]: r["voorwaarde"] for r in M["regels"]["regels"]}
+EISEN = {e["id"]: e for e in M["eisen"]}
+ORDE = ["n1", "n2", "n3"]
+TYPEN = ["cots", "maatwerk", "saas", "iaas", "managed", "ot"]
+fouten = []
+
+
+def voldoet(vw, w):
+    if vw.get("altijd"):
+        return True
+    if "alle" in vw:
+        return all(voldoet(x, w) for x in vw["alle"])
+    if "een_van" in vw:
+        return any(voldoet(x, w) for x in vw["een_van"])
+    return w.get(vw["vraag"]) in vw["in"]
+
+
+def selectie(**w):
+    uit = set()
+    for e in M["eisen"]:
+        vt = e.get("van_toepassing") or {}
+        if not voldoet(REGELS[e["activatie"]], w) or w["type"] not in vt.get("type", [w["type"]]):
+            continue
+        if ORDE.index(w["borgingsniveau"]) >= ORDE.index(vt.get("borging_min", "n1")):
+            uit.add(e["id"])
+    return uit
+
+
+def eis(voorwaarde, melding):
+    if not voorwaarde:
+        fouten.append(melding)
+
+
+BASIS = {"bio2": "nee", "cbw": "nee", "privacy": "nee", "nen7510": "nee", "abro": "nee-nee", "ai": "nee", "locatie_risico": "nee"}
+BEWIJS = {"D2.MIN.04", "D2.MIN.09"}
+for t, n in product(TYPEN, ORDE):
+    zonder = selectie(**BASIS, type=t, borgingsniveau=n)
+    # 1. elke zorgplichtmaatregel (Cbw art. 21 lid 3 sub a t/m j) heeft op elk niveau een leverancierseis
+    for sub in "abcdefghij":
+        eis(any(f"Cbw:21-lid-3-sub-{sub}" in EISEN[i]["bronnen"] for i in zonder if not i.startswith("D1")),
+            f"{t} {n}: geen leverancierseis voor zorgplichtmaatregel {sub}")
+    # 2. dezelfde ondergrens met en zonder Cbw en BIO2; alleen het bewijs en het weren op last van de minister verschillen
+    met = selectie(**{**BASIS, "bio2": "ja", "cbw": "ess"}, type=t, borgingsniveau=n)
+    verschil = {i for i in met ^ zonder if not i.startswith("D1")} - BEWIJS - {"D2.MIN.08"}
+    eis(not verschil, f"{t} {n}: ondergrens verschilt met en zonder Cbw/BIO2: {sorted(verschil)}")
+    # 3. precies één bewijseis; bij de BIO2 altijd onafhankelijk (5.20.03)
+    eis(met & BEWIJS == {"D2.MIN.04"}, f"{t} {n}: BIO2-organisatie zonder onafhankelijk bewijs")
+    eis(zonder & BEWIJS == ({"D2.MIN.09"} if n == "n1" else {"D2.MIN.04"}), f"{t} {n}: verkeerde bewijseis buiten de BIO2")
+    # 4. opslag binnen de EU alleen eisen bij een aangetoond locatierisico, ook bij zorggegevens
+    locatie = {"D2.CADA.02", "D3.CADA.01"}
+    zorg = {**BASIS, "nen7510": "ja"}
+    eis(not selectie(**zorg, type=t, borgingsniveau=n) & locatie, f"{t} {n}: locatie-eis zonder aangetoond risico")
+    eis("D3.CADA.01" in selectie(**{**zorg, "locatie_risico": "ja"}, type=t, borgingsniveau=n), f"{t} {n}: locatie-eis ontbreekt bij aangetoond risico")
+    # 5. de tekst en de verificatie van een getoonde eis horen bij het niveau
+    for i in zonder | met:
+        pn = EISEN[i].get("per_niveau")
+        eis(not pn or n in pn, f"{i}: per_niveau mist {n}")
+        eis(not EISEN[i]["verificatie"][n].lower().startswith("n.v.t"), f"{i}: getoond op {n}, maar verificatie is n.v.t.")
+# 5b. samenvoegen, niet stapelen: bij gebruik van alle normen komt geen onderwerp dubbel voor
+ONDERWERPEN = {"mfa": "8.5", "autorisaties": "8.3", "logging": "8.15", "back-up": "8.13", "configuratie": "8.9", "kwetsbaarheden": "8.8"}
+MAG_SAMEN = {"kwetsbaarheden": {"D3.MIN.02", "D3.MIN.04"}, "autorisaties": {"D3.S.07", "D3.S.11"}, "logging": {"D3.S.02", "D3.S.12"}}
+for t, n in product(TYPEN, ORDE):
+    alles = selectie(bio2="ja", cbw="ess", privacy="bijzonder", nen7510="ja", abro="nee-nee", ai="nee", locatie_risico="ja", type=t, borgingsniveau=n)
+    for naam, nr in ONDERWERPEN.items():
+        ids = {i for i in alles if not i.startswith("D1") and f"ISO27002:{nr}" in EISEN[i]["bronnen"]}
+        eis(len(ids) == 1 or ids <= MAG_SAMEN.get(naam, set()) and ids, f"{t} {n}: onderwerp {naam} heeft geen of dubbele eisen: {sorted(ids)}")
+    # een verwerking van persoonsgegevens heeft altijd een eis voor een verwerkersovereenkomst
+    eis("D2.P.12" in alles, f"{t} {n}: verwerkersovereenkomst ontbreekt")
+# 6. alle 21 aspecten van de baselinetoets tellen mee (bijlage 2 Cbr kent geen uitzondering)
+aspecten = [q for s in M["stappen"] for q in s["vragen"] if q.get("impact")]
+eis(len(aspecten) == 21 and all(q["telt_mee"] for q in aspecten), "niet alle 21 aspecten van de baselinetoets tellen mee")
+# 7. geen paginavoet van een publicatieblad in de normtekst
+for b in M["bronnen"].values():
+    eis("Staatscourant 2026 nr. 27679 5 augustus" not in (b.get("tekst") or ""), f"{b['id']}: paginavoet in de normtekst")
+
+if fouten:
+    print(f"{len(fouten)} fout(en):")
+    for f in fouten:
+        print("  -", f)
+    sys.exit(1)
+print(f"OK: ondergrens N1 getest voor {len(TYPEN)} soorten product of dienst op 3 niveaus.")

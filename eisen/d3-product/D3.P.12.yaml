@@ -3,19 +3,18 @@ titel: Security-by-design bewijs (N3)
 domein: D3
 categorie: d3-product
 eis: >-
-  De leverancier toont aan dat het product is ontwikkeld conform security-by-design-principes. Bewijslast
-  omvat: documentatie van threat modeling per releasecyclus, S-SDLC-beschrijving, en bewijs van aantoonbaar
-  secure coding-processen.
+  De leverancier toont aan dat het product is ontwikkeld conform security-by-design-principes. Bewijslast omvat:
+  documentatie van threat modeling per releasecyclus, S-SDLC-beschrijving, en bewijs van aantoonbaar secure
+  coding-processen.
 pve_tekst: >-
-  Opdrachtnemer toont security-by-design aan via: threat modeling per releasecyclus, S-SDLC-beschrijving,
-  en bewijs van secure coding-processen. Documentatie beschikbaar op verzoek.
+  Opdrachtnemer toont security-by-design aan via: threat modeling per releasecyclus, S-SDLC-beschrijving, en
+  bewijs van secure coding-processen. Documentatie beschikbaar op verzoek.
 niveau: normatief
 moscow: must
 activatie: always
 van_toepassing:
   type:
   - cots
-  - maatwerk
   - ot
   borging_min: n3
 verificatie:

@@ -1,18 +1,22 @@
 id: D2.11
-titel: Transparantie wijzigingen in dienst of product
+titel: Wijzigingen in het product vooraf gemeld
 domein: D2
 categorie: d2-leverancier
 eis: >-
   Significante wijzigingen in de dienst of het product worden minimaal 30 dagen vooraf schriftelijk gemeld.
-  De leverancier onderhoudt een wijzigingsregister dat op verzoek beschikbaar is. De opdrachtgever heeft
-  het recht bezwaar te maken tegen wijzigingen met beveiligingsimpact.
+  De leverancier onderhoudt een wijzigingsregister dat op verzoek beschikbaar is. De opdrachtgever heeft het
+  recht bezwaar te maken tegen wijzigingen met beveiligingsimpact.
 pve_tekst: >-
-  Opdrachtnemer meldt significante wijzigingen minimaal 30 dagen vooraf schriftelijk. Wijzigingsregister
-  is beschikbaar op verzoek. Opdrachtgever heeft bezwaarrecht bij wijzigingen met beveiligingsimpact.
+  Opdrachtnemer meldt significante wijzigingen minimaal 30 dagen vooraf schriftelijk. Wijzigingsregister is
+  beschikbaar op verzoek. Opdrachtgever heeft bezwaarrecht bij wijzigingen met beveiligingsimpact.
 niveau: normatief
 moscow: must
 activatie: always
 van_toepassing:
+  type:
+  - cots
+  - maatwerk
+  - ot
   borging_min: n2
 verificatie:
   n1: N.v.t.

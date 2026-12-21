@@ -49,6 +49,31 @@
       "type": "string",
       "description": "Tekst voor het programma van eisen."
     },
+    "per_niveau": {
+      "type": "object",
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "n1": { "type": "string" },
+        "n2": { "type": "string" },
+        "n3": { "type": "string" }
+      },
+      "description": "Aanvulling op eis en pve_tekst voor het gekozen borgingsniveau. {hersteldoelen} wordt vervangen door RPO en RTO uit de baselinetoets."
+    },
+    "aanvullingen": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["als", "tekst"],
+        "properties": {
+          "als": { "type": "string", "description": "Id van een regel in regels/activatie.yaml" },
+          "tekst": { "type": "string", "minLength": 10 }
+        }
+      },
+      "description": "Wat een norm of wet in een bepaalde situatie extra vraagt boven de eis zelf. Alleen gebruiken als de norm echt meer vraagt; is de norm gelijkwaardig, voeg dan alleen de bron toe."
+    },
     "niveau": {
       "enum": [
         "verplicht",

@@ -1,0 +1,41 @@
+id: D3.S.15
+titel: Back-up en herstel binnen de hersteldoelen
+domein: D3
+categorie: d3-dienst
+eis: >-
+  De leverancier maakt back-ups van gegevens en configuratie en kan de dienst herstellen binnen de hersteldoelen
+  van de opdrachtgever: {hersteldoelen}. Back-ups staan op een andere locatie en zijn beschermd tegen ransomware.
+pve_tekst: >-
+  Opdrachtnemer maakt back-ups van gegevens en configuratie en herstelt de dienst binnen deze hersteldoelen:
+  {hersteldoelen}. Back-ups staan op een andere locatie dan de productiegegevens en zijn beschermd tegen ransomware.
+per_niveau:
+  n1: De leverancier test het herstel minimaal jaarlijks en na een grote wijziging.
+  n2: >-
+    De leverancier test het herstel minimaal jaarlijks en na een grote wijziging, en deelt de resultaten met
+    de opdrachtgever.
+  n3: >-
+    De leverancier test het herstel minimaal elke 6 maanden en na een grote wijziging, samen met de opdrachtgever,
+    en toont aan dat de hersteldoelen worden gehaald.
+niveau: normatief
+moscow: must
+activatie: always
+van_toepassing:
+  type:
+  - saas
+  - iaas
+  - managed
+  borging_min: n1
+verificatie:
+  n1: Back-up- en herstelprocedure ontvangen; hersteldoelen in de SLA.
+  n2: Resultaat van de laatste hersteltest beoordeeld.
+  n3: Hersteltest bijgewoond; hersteldoelen aantoonbaar gehaald.
+bronnen:
+- Cbw:21-lid-3-sub-c
+- Cbb:9-lid-2
+- BIO2:8.13.01
+- BIO2:8.13.02
+- BIO2:8.13.03
+- BIO2:8.13.04
+- AVG:32-lid-1-sub-c
+- ISO27002:8.13
+status: concept

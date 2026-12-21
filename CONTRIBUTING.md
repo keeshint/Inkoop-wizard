@@ -14,7 +14,7 @@ Vanuit de wizard opent de link "Wijziging voorstellen" het formulier met de code
 
 1. Maak een branch.
 2. Pas een bestand aan of voeg er een toe (zie hieronder).
-3. Draai `python scripts/build.py` en los eventuele fouten op.
+3. Draai `python scripts/build.py` en `python scripts/test_ondergrens.py` en los eventuele fouten op.
 4. Open een pull request en verwijs naar het bijbehorende issue. De controle moet slagen voordat de wijziging kan worden samengevoegd.
 
 ### Waar staat wat
@@ -46,11 +46,13 @@ Een nieuwe vraag die een eis activeert, krijgt een regel in `regels/activatie.ya
 - **Juiste domein.** Een maatregel van de eigen organisatie (D1) gaat niet naar de leverancier. Eis niet dat een leverancier "voldoet aan de BIO2": de BIO2 is het kader van de overheidsorganisatie zelf.
 - **Bron verplicht.** Elke eis verwijst naar minimaal één bron. Bij BIO2-verwijzingen alleen de officiële versie gebruiken: de Staatscourant (Stcrt. 2026, 7416).
 - **Proportioneel.** Gebruik `activatie` en `van_toepassing` (soort dienst, minimaal borgingsniveau) om aan te geven wanneer een eis geldt.
+- **Samenvoegen, niet stapelen.** Bestaat er al een eis over het onderwerp, voeg dan de norm als bron toe. Vraagt de norm meer, gebruik dan `aanvullingen`. Maak alleen een nieuwe eis voor een nieuw onderwerp.
+- **Verschil per niveau.** Verschilt de eis per borgingsniveau, zet dat dan in `per_niveau`; de wizard toont alleen de tekst van het gekozen niveau.
 - **Verificatie per niveau.** Geef voor N1, N2 en N3 aan hoe de eis wordt aangetoond.
 
 ## Codes
 
-Eisen: `<domein>[.<cluster>].<nummer>`, bijvoorbeeld `D1.03`, `D2.ABRO.12`, `D3.P.04`. De code begint altijd met het domein.
+Eisen: `<domein>[.<cluster>].<nummer>`, bijvoorbeeld `D1.03`, `D2.MIN.04`, `D3.P.04`. De code begint altijd met het domein.
 
 Bronnen: `<kader>:<vindplaats>`, bijvoorbeeld `BIO2:5.19.01`, `AVG:28-lid-3-sub-g`, `ABRO2026:4.3.11`.
 

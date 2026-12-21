@@ -1,0 +1,33 @@
+id: D2.13
+titel: Geheimhouding en training van personeel met toegang
+domein: D2
+categorie: d2-leverancier
+eis: >-
+  Personeel van de leverancier, inclusief ingehuurd personeel en dat van onderaannemers, dat toegang heeft
+  tot gegevens of systemen van de opdrachtgever is gebonden aan geheimhouding, ook na afloop van het werk,
+  en is aantoonbaar getraind in informatiebeveiliging. Verwerkt dit personeel persoonsgegevens, dan omvat de
+  training ook de omgang daarmee.
+pve_tekst: >-
+  Opdrachtnemer zorgt dat al het personeel met toegang tot gegevens of systemen van opdrachtgever, ook bij
+  onderaannemers, schriftelijk aan geheimhouding is gebonden en jaarlijks training volgt over informatiebeveiliging
+  en, waar van toepassing, persoonsgegevens. De geheimhouding blijft na afloop van het werk gelden. Deelname
+  wordt geregistreerd.
+niveau: normatief
+moscow: must
+activatie: always
+verificatie:
+  n1: Contractbepaling aanwezig; leverancier bevestigt geheimhouding en training.
+  n2: Registratie van geheimhouding en training op verzoek ingezien.
+  n3: Registratie jaarlijks gecontroleerd; opvolging van achterstanden aantoonbaar.
+bronnen:
+- Cbw:21-lid-3-sub-g
+- Cbw:21-lid-3-sub-i
+- Cbb:12
+- Cbb:14
+- BIO2:5.10.02
+- BIO2:6.03.01
+- AVG:28-lid-3-sub-b
+- AVG:32-lid-4
+- ISO27002:6.3
+- ISO27002:6.6
+status: concept

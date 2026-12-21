@@ -1,25 +1,39 @@
 id: D2.MIN.06
-titel: Exit-strategie en datavernietiging
+titel: 'Exit: export en vernietiging van gegevens'
 domein: D2
 categorie: minimum
 eis: >-
-  Het contract bevat een exit-strategie als vast onderdeel: procedure voor overdracht of export van data
-  in open formaat binnen 30 dagen, termijnen, maximaal kostendekkende overdrachtskosten, en afspraken
-  over vernietiging van data inclusief back-ups binnen 90 dagen, bevestigd via schriftelijk vernietigingscertificaat.
+  Gegevens blijven van de opdrachtgever. Bij het einde van het contract levert de leverancier alle gegevens,
+  inclusief metadata, binnen 30 dagen zonder extra kosten in een open en gedocumenteerd formaat. Daarna vernietigt
+  de leverancier binnen 90 dagen alle kopieën, inclusief back-ups, en bevestigt dat schriftelijk. Verdere hulp
+  bij de overdracht is hooguit kostendekkend.
 pve_tekst: >-
-  Bij contractbeëindiging levert opdrachtnemer alle data in open formaat (CSV, JSON, XML) binnen 30 kalenderdagen.
-  Daarna vernietigt opdrachtnemer alle kopieën inclusief back-ups binnen 90 dagen en verstrekt een schriftelijk
-  vernietigingscertificaat.
+  Gegevens blijven van opdrachtgever. Bij het einde van het contract levert opdrachtnemer alle gegevens, inclusief
+  metadata, binnen 30 dagen zonder extra kosten in een open en gedocumenteerd formaat. Daarna vernietigt opdrachtnemer
+  binnen 90 dagen alle kopieën, inclusief back-ups, en bevestigt dat schriftelijk. Verdere hulp bij de overdracht
+  is hooguit kostendekkend.
+per_niveau:
+  n1: De exitprocedure staat in het contract.
+  n2: De exitprocedure staat in het contract en de export is bij acceptatie getest.
+  n3: >-
+    De exitprocedure staat in het contract en de export wordt jaarlijks samen met de opdrachtgever getest.
+aanvullingen:
+- als: privacy
+  tekst: >-
+    Persoonsgegevens worden, naar keuze van de opdrachtgever, teruggegeven of gewist, tenzij een wet bewaring
+    verplicht.
 niveau: verplicht
 moscow: must
 activatie: always
 verificatie:
-  n1: Contractbepaling aanwezig; formaten gespecificeerd.
-  n2: Exit-procedure gedocumenteerd; vernietigingstermijnen contractueel.
-  n3: Exit-test uitgevoerd; vernietigingsprocedure gecertificeerd.
+  n1: Contractbepaling aanwezig; formaten benoemd.
+  n2: Export getest bij acceptatie.
+  n3: Jaarlijkse exporttest geslaagd; volledigheid gecontroleerd.
 bronnen:
 - Cbb:10-lid-2
 - BIO2:5.20.06
 - UV2024-2690:Bijlage-5.1.4-sub-h
+- AVG:28-lid-3-sub-g
+- ISO27002:5.23
 grondslag_oorspronkelijk: Cbb art. 10 lid 2 | BIO2 5.20.06 | UV 2024/2690 Bijlage 5.1.4 sub h
 status: concept

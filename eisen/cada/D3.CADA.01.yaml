@@ -1,14 +1,15 @@
 id: D3.CADA.01
-titel: 'Soevereiniteit: data technisch uitsluitend in EU (L1)'
+titel: Opslag en verwerking uitsluitend binnen de EU/EER
 domein: D3
 categorie: cada
 eis: >-
-  Het product verwerkt en slaat data technisch uitsluitend op in EU-locaties; replicatie, back-ups en
-  disaster recovery vinden uitsluitend in de EU plaats. Jurisdictierisico (CLOUD Act, FISA) is beoordeeld
-  en contractueel geadresseerd.
+  De leverancier slaat alle gegevens van de opdrachtgever op en verwerkt ze uitsluitend binnen de EU/EER, inclusief
+  back-ups, replica's, uitwijk en onderaannemers. De leverancier beschrijft het risico dat overheden van landen
+  buiten de EU toegang krijgen en welke maatregelen daartegen zijn genomen.
 pve_tekst: >-
-  Opdrachtnemer garandeert technisch en contractueel dat alle dataverwerking, opslag, back-up en replicatie
-  uitsluitend in de EU plaatsvindt. Jurisdictierisico-beoordeling (CLOUD Act, FISA) aanwezig bij contractsluiting.
+  Opdrachtnemer slaat alle gegevens van opdrachtgever op en verwerkt ze uitsluitend binnen de EU/EER, inclusief
+  back-ups, replica's, uitwijk en onderaannemers. Opdrachtnemer beschrijft het risico dat overheden van landen
+  buiten de EU toegang krijgen en welke maatregelen daartegen zijn genomen.
 niveau: normatief
 moscow: must
 activatie: soevereiniteit
@@ -25,5 +26,7 @@ bronnen:
 - AVG:48
 - AVG:49
 - Besluit:algemeen
+- Wkkgz:4
+- NEN7510-2:5.14
 grondslag_oorspronkelijk: CADA art. 4 | AVG art. 44–49 | bestuurlijk soevereiniteitsbesluit
 status: concept

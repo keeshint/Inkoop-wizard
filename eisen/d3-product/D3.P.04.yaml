@@ -1,24 +1,46 @@
 id: D3.P.04
-titel: RBAC — least privilege aantoonbaar
+titel: Autorisaties op basis van rollen en minimale rechten
 domein: D3
 categorie: d3-product
 eis: >-
-  Het product beschikt over rolgebaseerd toegangsbeheer (RBAC) op basis van het least-privilege-principe.
-  Rollen zijn configureerbaar per functionarisprofiel. Alle rechtentoewijzingen zijn gelogd en auditeerbaar.
+  Het product regelt toegang op basis van rollen. De opdrachtgever beheert zelf wie welke rol heeft.
 pve_tekst: >-
-  Opdrachtnemer levert product met RBAC op least-privilege basis. Rollen zijn configureerbaar per functie.
-  Alle rechtentoewijzingen zijn gelogd en auditeerbaar.
+  Het product regelt toegang op basis van rollen. Opdrachtgever kan zelf rollen toekennen, wijzigen en intrekken.
+per_niveau:
+  n1: >-
+    Rollen en rechten zijn in te stellen volgens het principe van minimale rechten; wijzigingen in rechten
+    worden gelogd.
+  n2: >-
+    Rollen en rechten zijn in te stellen volgens het principe van minimale rechten; wijzigingen in rechten
+    worden gelogd. Overzichten voor de periodieke controle van rechten zijn beschikbaar.
+  n3: >-
+    Rollen en rechten zijn in te stellen volgens het principe van minimale rechten; wijzigingen in rechten
+    worden gelogd. Overzichten voor de controle van rechten per kwartaal zijn beschikbaar en ongebruikte rechten
+    worden gesignaleerd.
+aanvullingen:
+- als: privacy
+  tekst: >-
+    De leverancier heeft alleen toegang tot persoonsgegevens na voorafgaande toestemming van de opdrachtgever;
+    elke toegang wordt gelogd.
+- als: privacy_bijzonder
+  tekst: >-
+    Voor bijzondere persoonsgegevens vraagt het wijzigen van rechten en het exporteren van grote hoeveelheden
+    gegevens goedkeuring door een tweede persoon.
+- als: nen7510
+  tekst: >-
+    Elke handeling op patiëntgegevens is te herleiden tot één persoon; toegangsrechten worden minimaal jaarlijks
+    beoordeeld.
 niveau: normatief
-moscow: should
+moscow: must
 activatie: always
 van_toepassing:
   type:
   - cots
   - maatwerk
   - ot
-  borging_min: n2
+  borging_min: n1
 verificatie:
-  n1: N.v.t.
+  n1: Rollen en rechten gedemonstreerd.
   n2: RBAC-documentatie aanwezig; rechtenmodel gecontroleerd.
   n3: RBAC-audit jaarlijks; niet-gebruikte rechten tijdig ingetrokken.
 bronnen:
@@ -26,5 +48,14 @@ bronnen:
 - ISO27002:5.15
 - ISO27002:8.2
 - ISO27002:8.3
+- Cbw:21-lid-3-sub-i
+- BIO2:8.02.01
+- AVG:32-lid-1-sub-b
+- BIO2:5.18.01
+- AVG:28-lid-3-sub-a
+- AVG:32-lid-4
+- Wkkgz:7
+- NEN7510-2:5.15
+- NEN7510-2:5.18
 grondslag_oorspronkelijk: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
 status: concept

@@ -24,7 +24,8 @@ KADERS = {
     "Cbb": ("Cyberbeveiligingsbesluit", "amvb", "Staatsblad 2026, 189"),
     "Cbr": ("Cyberbeveiligingsregeling sector overheid", "regeling", "Staatscourant 2026, 27679 (Regeling van 3 juli 2026)"),
 }
-VOET = re.compile(r"^\s*(Staatsblad|Staatscourant) \d{4}\s+(nr\.\s*)?\d+.*$")
+# de paginavoet kan met het paginanummer beginnen: "1   Staatscourant 2026 nr. 27679    5 augustus 2026"
+VOET = re.compile(r"^\s*(\d{1,3}\s+)?(Staatsblad|Staatscourant) \d{4}\s+(nr\.\s*)?\d+.*$")
 HFD = re.compile(r"^\s*HOOFDSTUK (\d+[A-Za-z]?)\.?\s+(.*)$")
 PAR = re.compile(r"^\s*(?:§|Paragraaf)\s*(\d+(?:\.\d+)*)\.?\s*(.*)$")
 ART = re.compile(r"^\s*Artikel (\d+[a-z]?(?:\.\d+)?)\s*(\(.*)?$")

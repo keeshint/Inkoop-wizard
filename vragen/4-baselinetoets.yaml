@@ -1,13 +1,11 @@
 stap: 4
-titel: Baselinetoets (impact volgens bijlage 2 Cbr)
+titel: Belang voor de organisatie (BIA of baselinetoets)
 toelichting: >-
-  Bepaal per categorie de impact als de beschikbaarheid, integriteit of vertrouwelijkheid van het systeem of de
-  dienst wordt aangetast. Categorieën en omschrijvingen komen letterlijk uit bijlage 2 van de
-  Cyberbeveiligingsregeling sector overheid (Stcrt. 2026, 27679). De categorie met de hoogste impact bepaalt het
-  impactniveau; bij 'hoog' of 'zeer hoog' is het een cruciaal netwerk- en informatiesysteem (art. 4, derde lid).
-  Het impactniveau bepaalt het borgingsniveau van de eisen: zeer laag of laag geeft N1, middel N2, hoog of zeer
-  hoog N3. Deze toets is de onderbouwing van de eisen; neem hem op in het inkoopdossier. Centrale overheden
-  gebruiken bijlage 1 (te beschermen belangen); die classificatie staat in de stap TBB.
+  Bepaal hoe belangrijk het proces of de applicatie is voor de organisatie. Dat kan met de uitkomst van een eigen
+  BIA, of met de baselinetoets als alternatieve BIA. De baselinetoets volgt de Generieke Baselinetoets BIO2
+  (versie 3.2) en de impactniveaus uit bijlage 2 van de Cyberbeveiligingsregeling sector overheid (Stcrt. 2026,
+  27679); bij elk niveau staat de omschrijving uit de regeling. Het hoogste aspect bepaalt het belang, en het belang
+  bepaalt het borgingsniveau: zeer laag of laag geeft N1, middel N2, hoog of zeer hoog N3.
 berekening:
   soort: impact_hoogste
   uitkomst: borgingsniveau
@@ -17,33 +15,80 @@ berekening:
     middel: n2
     hoog: n3
     zeer_hoog: n3
+baselinetoets: model/baselinetoets.yaml
+afwijkingen:
+  '21':
+    telt_mee: true
+    biv:
+    - V
+    vraag: Hoe ernstig is de privacyinbreuk voor betrokkenen bij een incident? Een hoog privacyrisico vraagt daarnaast een DPIA (AVG art. 35).
+    reden: >-
+      In de Generieke Baselinetoets 3.2 is dit aspect informatief. Bijlage 2 van de Cbr kent die uitzondering niet: de
+      categorie met de hoogste impact bepaalt de uitkomst. In de wizard telt het aspect daarom mee.
 impacttabel: model/impacttabel.yaml
 niveaus:
 - waarde: n1
   label: 'N1: basisborging'
-  toelichting: Impactniveau zeer laag of laag.
+  toelichting: Belang zeer laag of laag.
 - waarde: n2
   label: 'N2: verhoogde borging'
-  toelichting: Impactniveau middel.
+  toelichting: Belang middel.
 - waarde: n3
   label: 'N3: maximale borging'
-  toelichting: Impactniveau hoog of zeer hoog; cruciaal netwerk- en informatiesysteem (art. 4, derde lid, Cbr).
+  toelichting: Belang hoog of zeer hoog, of een cruciaal systeem.
 vragen:
-- sleutel: bia_verwijzing
+- sleutel: belang_bron
   code: B0
-  vraag: Verwijzing naar een eigen BIA of risicoanalyse (optioneel)
-  toelichting: Vul in als er naast deze toets een BIA of risicoanalyse is. De verwijzing komt bovenaan het programma van eisen en in de export.
+  vraag: Hoe bepaal je het belang van het proces of de applicatie?
+  opties:
+  - waarde: eigen_bia
+    label: Uit een eigen BIA
+    toelichting: Vul de uitkomst van de BIA in en verwijs naar het document.
+  - waarde: baselinetoets
+    label: Met de baselinetoets als alternatieve BIA
+    toelichting: Beoordeel per aspect de impact bij uitval, manipulatie of openbaarmaking.
+- sleutel: belang_bia
+  code: B0a
+  vraag: Uitkomst van de BIA (hoogste impact)
+  toelichting: Gebruik de schaal van bijlage 2 van de Cyberbeveiligingsregeling. Gebruikt de BIA een andere schaal, kies dan het niveau dat daar het best bij past.
+  tonen_als:
+    vraag: belang_bron
+    in:
+    - eigen_bia
+  opties:
+  - waarde: zeer_laag
+    label: Zeer laag
+  - waarde: laag
+    label: Laag
+  - waarde: middel
+    label: Middel
+  - waarde: hoog
+    label: Hoog
+  - waarde: zeer_hoog
+    label: Zeer hoog
+- sleutel: bia_verwijzing
+  code: B0b
+  vraag: Verwijzing naar de BIA
+  toelichting: Titel, versie en datum. De verwijzing komt bovenaan het programma van eisen en in de export.
   invoer: tekst
-  verplicht: false
   placeholder: 'Bijvoorbeeld: BIA zaaksysteem, versie 1.2, 3 november 2026'
+  tonen_als:
+    vraag: belang_bron
+    in:
+    - eigen_bia
 - sleutel: locatie_risico
   code: B99
   vraag: >-
-    Blijkt uit deze toets of uit de BIA of risicoanalyse een risico door de locatie van de gegevens of de
-    jurisdictie van de leverancier?
+    Blijkt uit de BIA of de baselinetoets een risico door de locatie van de gegevens of de jurisdictie van de
+    leverancier?
   toelichting: >-
     Alleen bij ja worden de soevereiniteitseisen opgenomen. Geen wet verplicht deze eisen; zonder onderbouwing zijn
     ze bij een aanbestedingsgeschil moeilijk te verdedigen.
+  tonen_als:
+    vraag: belang_bron
+    in:
+    - eigen_bia
+    - baselinetoets
   opties:
   - waarde: ja
     label: Ja
