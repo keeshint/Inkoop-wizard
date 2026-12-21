@@ -59,6 +59,19 @@ def main():
         if not st:
             continue
         st["_bestand"] = pad.name
+        if st.get("tbbtabel"):
+            # categorie en celteksten letterlijk uit bijlage 1 Cbr; een lege cel is geen keuze, behalve onder de drempel ("geen")
+            tab = yaml.safe_load((ROOT / st["tbbtabel"]).read_text(encoding="utf-8"))
+            if sorted(q.get("bijlage1", 0) for q in st["vragen"]) != list(range(1, len(tab["categorieen"]) + 1)):
+                fouten.append(f"vragen/{pad.name}: niet elke rij van {st['tbbtabel']} heeft precies één vraag")
+            else:
+                for q in st["vragen"]:
+                    cat = tab["categorieen"][q.pop("bijlage1") - 1]
+                    q.update({"vraag": cat["categorie"].rstrip("."), "tabel": True, "opties": [
+                        {"waarde": k, "label": "Geen" if k == "geen" else k.upper(), "toelichting": cat["niveaus"].get(k, "")}
+                        for k in ["geen", "tbb4", "tbb3", "tbb2", "tbb1"] if k == "geen" or k in cat["niveaus"]]})
+            st["tabelbron"] = tab["bron"]
+            del st["tbbtabel"]
         if st.get("baselinetoets"):
             # één vraag per aspect van de baselinetoets; bij elk niveau de omschrijving uit bijlage 2 Cbr als grondslag
             bt = yaml.safe_load((ROOT / st["baselinetoets"]).read_text(encoding="utf-8"))
@@ -75,8 +88,8 @@ def main():
                 cat = tab["categorieen"][a["bijlage2"] - 1]
                 impact.append({
                     "sleutel": f"imp_{a['nr']:02d}", "code": f"B{a['nr']}",
-                    "vraag": a["aspect"] + ("" if a["telt_mee"] else " (informatief, telt niet mee)"),
-                    "toelichting": a["vraag"], **({"afwijking": x["reden"]} if x else {}), "lijst": True, "impact": True, "telt_mee": a["telt_mee"], "biv": a["biv"],
+                    "vraag": a["aspect"].replace(" — ", ": ") + ("" if a["telt_mee"] else " (informatief, telt niet mee)"),
+                    "toelichting": a["vraag"], **({"afwijking": x["reden"]} if x else {}), "tabel": True, "impact": True, "telt_mee": a["telt_mee"], "biv": a["biv"],
                     "bijlage2": cat["categorie"],
                     "tonen_als": {"vraag": "belang_bron", "in": ["baselinetoets"]},
                     "opties": [{"waarde": k, "label": v, "toelichting": a["niveaus"][k],

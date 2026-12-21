@@ -87,6 +87,27 @@
   .duiding dt { font-weight:600; color:var(--navy); }
   .duiding dd { margin:0; }
   .controleren { background:#FFF6E0; border-left:3px solid #e0a000; padding:2px 6px; }
+  body.breed main { max-width:1500px; }
+  .niv-tabel { table-layout:fixed; font-size:.84rem; border:1px solid var(--rand); margin:0 0 12px; }
+  .niv-tabel th, .niv-tabel td { border:1px solid #d5dae6; padding:0; }
+  .niv-tabel thead th { position:sticky; top:0; z-index:2; padding:7px 8px; background:#D9E2F3; color:var(--navy); }
+  .niv-tabel thead small { display:block; font-weight:400; }
+  .niv-tabel .c-nr { width:44px; } .niv-tabel .c-asp { width:23%; } .niv-tabel .c-toel { width:15%; }
+  .niv-tabel tbody th { background:#fff; padding:7px 8px; font-weight:400; }
+  .niv-tabel tbody th strong { display:block; color:var(--navy); }
+  .niv-tabel tbody th em { display:block; font-size:.78rem; color:var(--grijs); margin-top:3px; }
+  .niv-tabel .n0 { background:#E2EFDA; } .niv-tabel .n1 { background:#D3F0D8; } .niv-tabel .n2 { background:#FFF2CC; } .niv-tabel .n3 { background:#FCE4D6; } .niv-tabel .n4 { background:#FFD9D9; }
+  .niv-tabel td { height:1px; }
+  .niv-tabel td label { display:block; height:100%; min-height:44px; padding:7px 8px; cursor:pointer; overflow-wrap:break-word; }
+  .niv-tabel td label:hover { box-shadow:inset 0 0 0 2px #8fa3cf; }
+  .niv-tabel td label:has(input:checked) { background:var(--navy); color:#fff; font-weight:600; }
+  .niv-tabel td label:has(input:focus-visible) { box-shadow:inset 0 0 0 3px var(--oranje); }
+  .niv-tabel td input { margin:0 6px 0 0; }
+  .niv-tabel .cbr { display:block; white-space:pre-line; font-weight:400; font-size:.76rem; margin-top:5px; padding-top:4px; border-top:1px dotted currentColor; }
+  .niv-tabel td.leegcel { background:#f3f4f7; color:var(--grijs); padding:7px 8px; font-style:italic; }
+  .niv-tabel tr.open .c-nr { box-shadow:inset 4px 0 0 var(--oranje); }
+  .niv-tabel textarea { width:100%; height:100%; min-height:58px; border:0; border-radius:0; resize:vertical; background:#FFFFE8; font-size:.82rem; display:block; }
+  @media (max-width:1100px) { .niv-wrap { overflow-x:auto; } .niv-tabel { min-width:1050px; } .niv-tabel thead th { position:static; } }
   @media print { header nav, .knoppen, .stappen, .let-op, .noprint, dialog { display:none !important; } .eis { break-inside:avoid; } details > summary { list-style:none; } }
 </style>
 </head>
@@ -142,14 +163,18 @@
   // ---------- toestand ----------
   const vandaag = () => new Date().toISOString().slice(0, 10);
   const leegProject = () => ({ invuller: "", datum: vandaag(), projectnaam: "", organisatie: "", afdeling: "" });
-  let T = { p: leegProject(), a: {}, handmatigTbb: "", keuze: {}, stap: 0, voor: "beide", filter: { kaders: [], moscow: [] } };
+  let T = { p: leegProject(), a: {}, toel: {}, tabelversie: 2, handmatigTbb: "", keuze: {}, stap: 0, voor: "beide", filter: { kaders: [], moscow: [] } };
   function normaliseer(x) {
-    const n = Object.assign({ p: leegProject(), a: {}, handmatigTbb: "", keuze: {}, stap: 0, voor: "beide" }, x);
+    const n = Object.assign({ p: leegProject(), a: {}, toel: {}, handmatigTbb: "", keuze: {}, stap: 0, voor: "beide" }, x);
     n.p = Object.assign(leegProject(), n.p || {});
     n.filter = Object.assign({ kaders: [], moscow: [] }, n.filter || {});
     if (x && x.org && !n.p.organisatie) n.p.organisatie = x.org;          // oude opslag
     if (x && x.onderwerp && !n.p.projectnaam) n.p.projectnaam = x.onderwerp;
     if (n.a.ai === "ja-besluitvormend") { n.a.ai = "ja"; n.a.ai_personen = "ja"; }   // oude antwoorden op vraag I
+    if (n.tabelversie !== 2) {   // de betrouwbaarheidseisen volgen nu bijlage 1 Cbr: "alle aspecten zeer hoog" is TBB2, "meerdere" bestaat niet
+      if (n.a.tbb_10 === "tbb1") n.a.tbb_10 = "tbb2"; else if (n.a.tbb_10 === "tbb2") delete n.a.tbb_10;
+      n.tabelversie = 2;
+    }
     if (n.a.ai === "ja-ondersteunend") n.a.ai = "ja";
     delete n.org; delete n.onderwerp; delete n.p.soort_inkoop; delete n.handmatig;   // vervallen velden
     return n;
@@ -344,11 +369,34 @@
         : q.invoer === "tekst"
         ? `<input type="text" data-tekst="${esc(q.sleutel)}" value="${esc(T.a[q.sleutel] || "")}" placeholder="${esc(q.placeholder || "")}">`
         : q.lijst
-        ? `<div class="opties" style="flex-direction:column">${q.opties.map(o => `<label><input type="radio" name="${esc(q.sleutel)}" value="${esc(o.waarde)}" ${T.a[q.sleutel] === o.waarde ? "checked" : ""}><strong>${esc(o.label)}</strong><span style="display:block;margin-left:22px;white-space:pre-line;font-size:.85rem">${esc(o.toelichting || "")}</span>${"grondslag" in o ? `<span class="mono" style="display:block;margin-left:22px;white-space:pre-line">Bijlage 2 Cbr: ${o.grondslag ? esc(o.grondslag) : "dit niveau is voor deze categorie niet ingevuld"}</span>` : ""}</label>`).join("")}</div>`
+        ? `<div class="opties" style="flex-direction:column">${q.opties.map(o => `<label><input type="radio" name="${esc(q.sleutel)}" value="${esc(o.waarde)}" ${T.a[q.sleutel] === o.waarde ? "checked" : ""}><strong>${esc(o.label)}</strong><span style="display:block;margin-left:22px;white-space:pre-line;font-size:.85rem">${esc(o.toelichting || "")}</span></label>`).join("")}</div>`
         : q.meerkeuze
         ? `<div class="opties" style="flex-direction:column">${q.opties.map(o => `<label><input type="checkbox" data-meer="${esc(q.sleutel)}" value="${esc(o.waarde)}" ${(T.a[q.sleutel] || []).includes(o.waarde) ? "checked" : ""}>${esc(o.label)}${o.toelichting ? `<span class="mono" style="display:block;margin-left:22px">${esc(o.toelichting)}</span>` : ""}</label>`).join("")}</div>`
         : `<div class="opties">${q.opties.map(o => `<label title="${esc(o.toelichting || "")}"><input type="radio" name="${esc(q.sleutel)}" value="${esc(o.waarde)}" ${T.a[q.sleutel] === o.waarde ? "checked" : ""}>${esc(o.label)}</label>`).join("")}</div>`}
     </fieldset>`;
+  }
+
+  // aspect 5 van de baselinetoets hoort bij de uitkomst van stap TBB te passen (bijlage 2 Cbr: TBB4 laag of middel, TBB3 hoog, TBB2 en TBB1 zeer hoog)
+  function tbbWijktAf() {
+    const past = { geen: ["zeer_laag"], tbb4: ["laag", "middel"], tbb3: ["hoog"], tbb2: ["zeer_hoog"], tbb1: ["zeer_hoog"] };
+    return !!T.a.imp_05 && tbbBeoordeeld() && !(past[tbbNiveau()] || []).includes(T.a.imp_05);
+  }
+  // tabel zoals in de Generieke Baselinetoets: per aspect een rij, per niveau een kolom; de hele cel is aan te klikken
+  function tabelHtml(st, qs) {
+    const imp = st.berekening.soort === "impact_hoogste"; const letterlijk = imp && T.letterlijk;
+    const cruciaal = (w) => T.a.cbw === "ess" && (imp ? laag() === "decentraal" && ["hoog", "zeer_hoog"].includes(w) : laag() === "rijk" && TBB_CRUCIAAL.includes(w));
+    const kolommen = imp ? IMPACT_ORDE.map((w, i) => [w, `${i + 1}. ${qs[0].opties[i].label}`]) : [["geen", "Geen"], ["tbb4", "TBB4"], ["tbb3", "TBB3"], ["tbb2", "TBB2"], ["tbb1", "TBB1"]];
+    const rubr = { geen: "onder de drempel", tbb4: "laagste", tbb1: "hoogste" };
+    const tbbSt = D.stappen.find(s => s.berekening && s.berekening.soort === "tbb_hoogste");
+    return `${imp ? `<p class="rij noprint"><label><input type="checkbox" id="letterlijk" ${T.letterlijk ? "checked" : ""}> Toon in elke cel ook de letterlijke tekst van bijlage 2 van de Cbr</label></p>` : ""}
+      <div class="niv-wrap"><table class="niv-tabel"><thead><tr><th class="c-nr">Nr</th><th class="c-asp">Aspect en beoordelingsvraag</th>
+      ${kolommen.map(([w, l], i) => `<th class="n${i}">${esc(l)}<small>${cruciaal(w) ? "cruciaal systeem" : imp ? "" : rubr[w] || ""}</small></th>`).join("")}<th class="c-toel">Toelichting</th></tr></thead><tbody>
+      ${qs.map(q => `<tr class="${T.a[q.sleutel] ? "" : "open"}"><th class="c-nr" scope="row">${esc(q.code)}</th><th class="c-asp" id="asp-${esc(q.sleutel)}"><strong>${esc(q.vraag)}</strong>${esc(q.toelichting || "")}
+        ${q.afwijking ? `<em>${esc(q.afwijking)}</em>` : ""}${q.sleutel === "imp_05" && voldoet(tbbSt.tonen_als) ? `<em><b>Uitkomst van stap TBB: ${tbbBeoordeeld() ? esc(niveauLabel("tbb_hoogste", tbbNiveau())) : "nog niet volledig ingevuld"}</b></em>${tbbWijktAf() ? '<em class="controleren">Uw keuze past niet bij die uitkomst. Controleer dit.</em>' : ""}` : ""}</th>
+        ${kolommen.map(([w, l], i) => { const o = q.opties.find(x => x.waarde === w); if (!o) return '<td class="leegcel">niet ingevuld in de regeling</td>';
+          return `<td class="n${i}"><label><input type="radio" name="${esc(q.sleutel)}" value="${w}" aria-label="${esc(q.vraag + ": " + l + ", " + (o.toelichting || ""))}" ${T.a[q.sleutel] === w ? "checked" : ""}>${esc(o.toelichting || "Niet van toepassing").replace(/\//g, "/<wbr>")}${letterlijk ? `<span class="cbr">Bijlage 2 Cbr: ${o.grondslag ? esc(o.grondslag) : "niet ingevuld"}</span>` : ""}</label></td>`; }).join("")}
+        <td class="c-toel"><textarea data-toel="${esc(q.sleutel)}" aria-label="Toelichting bij ${esc(q.vraag)}">${esc(T.toel[q.sleutel] || "")}</textarea></td></tr>`).join("")}
+      </tbody></table></div>${st.tabelbron ? `<p class="uitleg">Bron: ${esc(st.tabelbron)}; celteksten letterlijk overgenomen. "Niet van toepassing" staat waar de regeling de eerste cel leeg laat.</p>` : ""}`;
   }
 
   function render() {
@@ -368,7 +416,8 @@
       h += `<h2>${esc(st.titel)}</h2>${st.toelichting ? `<p class="uitleg">${esc(st.toelichting)}</p>` : ""}`;
       if (st.berekening && st.berekening.soort === "impact_hoogste") h += `<p class="let-op">${esc(tabelTekst())}</p>`;
       {
-        h += zichtbareVragen(st).map(vraagHtml).join("");
+        const zicht = zichtbareVragen(st); const inTabel = zicht.filter(q => q.tabel);
+        h += zicht.map(q => !q.tabel ? vraagHtml(q) : q === inTabel[0] ? tabelHtml(st, inTabel) : "").join("");
         if (st.berekening && st.berekening.soort === "impact_hoogste") {
           const b = borging(); const n = st.niveaus.find(x => x.waarde === b.niveau); const m = meldingOnderbouwing();
           h += `<div class="uitkomst"><strong>Belang voor de organisatie:</strong> ${b.impact ? esc(impactTekst(b)) : b.bron === "baselinetoets" ? `nog ${b.totaal - b.ingevuld} van ${b.totaal} aspecten in te vullen` : "nog niet bepaald"}
@@ -388,6 +437,7 @@
       }
       h += `<div class="knoppen"><button id="terug" ${T.stap === 0 ? "disabled" : ""}>Vorige</button><button class="primair" id="verder" ${stapKlaar(st) ? "" : "disabled"}>Volgende</button></div>`;
     }
+    document.body.classList.toggle("breed", !st.project && !st.resultaat && zichtbareVragen(st).some(q => q.tabel));
     $("wizard").innerHTML = h;
     koppel();
   }
@@ -425,6 +475,10 @@
   function vraagDef(sleutel) { for (const st of D.stappen) { const q = st.vragen.find(x => x.sleutel === sleutel); if (q) return q; } return null; }
   function antwoordLabel(q) {
     const a = T.a[q.sleutel]; if (q.invoer) return String(a || "").trim();
+    if (q.tabel && a) {
+      const o = q.opties.find(x => x.waarde === a) || { label: a }; const toel = String(T.toel[q.sleutel] || "").trim();
+      return o.label + (o.toelichting && o.toelichting.replace(".", "") !== o.label ? ": " + o.toelichting : "") + (toel ? ` (toelichting: ${toel})` : "");
+    }
     const lab = (x) => (q.opties.find(o => o.waarde === x) || {}).label || x;
     return Array.isArray(a) ? a.map(lab).join("; ") : a ? lab(a) : "";
   }
@@ -792,7 +846,11 @@
   // ---------- events ----------
   function koppel() {
     const w = $("wizard");
-    w.querySelectorAll("input[type=radio]:not([name=voor])").forEach(r => r.addEventListener("change", () => { T.a[r.name] = r.value; bewaar(); render(); }));
+    w.querySelectorAll("input[type=radio]:not([name=voor])").forEach(r => r.addEventListener("change", () => { 
+      T.a[r.name] = r.value; bewaar(); const y = window.scrollY; render(); window.scrollTo(0, y);
+      const n = w.querySelector(`input[name="${r.name}"][value="${r.value}"]`); if (n) n.focus({ preventScroll: true }); }));   // toetsenbord: blijf op dezelfde plek
+    w.querySelectorAll("textarea[data-toel]").forEach(i => i.addEventListener("input", () => { T.toel[i.dataset.toel] = i.value; bewaar(); }));
+    const lt = $("letterlijk"); if (lt) lt.addEventListener("change", () => { T.letterlijk = lt.checked; bewaar(); render(); });
     w.querySelectorAll("input[data-meer]").forEach(c => c.addEventListener("change", () => {
       const k = c.dataset.meer; const lijst = new Set(T.a[k] || []); c.checked ? lijst.add(c.value) : lijst.delete(c.value);
       const q = vraagDef(k); T.a[k] = q.opties.map(o => o.waarde).filter(x => lijst.has(x)); bewaar(); render(); }));
