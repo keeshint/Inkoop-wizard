@@ -1,0 +1,21 @@
+id: D1.15
+titel: AI-geletterdheid van gebruikers
+domein: D1
+categorie: d1-eigen-organisatie
+eis: >-
+  De organisatie ondersteunt medewerkers die met het AI-systeem werken om het systeem en de beperkingen ervan
+  te begrijpen, passend bij hun kennis en de situatie waarin zij het gebruiken.
+niveau: verplicht
+moscow: must
+activatie: ai
+verificatie:
+  n1: Uitleg of instructie beschikbaar voor gebruikers.
+  n2: Instructie gevolgd vóór het eerste gebruik; deelname geregistreerd.
+  n3: Instructie jaarlijks herhaald en aangepast aan wijzigingen in het systeem.
+bronnen:
+- AIAct:4-lid-1
+opmerkingen:
+- >-
+  Geldt sinds 2 februari 2025. Verordening (EU) 2026/1744 heeft de plicht aangepast: ondersteunen, geen bepaald
+  kennisniveau garanderen.
+status: concept

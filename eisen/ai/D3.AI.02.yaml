@@ -1,22 +1,25 @@
 id: D3.AI.02
-titel: Menselijke tussenkomst vóór een definitief besluit
+titel: Menselijk toezicht mogelijk
 domein: D3
 categorie: ai
 eis: >-
-  Een bevoegde medewerker kan de output van het systeem beoordelen en corrigeren voordat deze leidt tot
-  een besluit met rechtsgevolg voor de betrokkene.
+  Een bevoegde medewerker kan de uitkomst van het systeem beoordelen, corrigeren of negeren voordat die gevolgen
+  heeft, en kan het gebruik van het systeem stoppen. Het systeem legt vast wanneer van de uitkomst is afgeweken.
 pve_tekst: >-
-  Het systeem voorziet in een controlepunt waarop een bevoegde medewerker de output beoordeelt en kan
-  corrigeren voordat een besluit met rechtsgevolg ontstaat.
+  Een bevoegde medewerker kan de uitkomst van het systeem beoordelen, corrigeren of negeren voordat die gevolgen
+  heeft, en kan het gebruik van het systeem stoppen. Het systeem legt vast wanneer van de uitkomst is afgeweken.
 niveau: verplicht
 moscow: must
-activatie: ai_besluit
+activatie: ai_toezicht
 verificatie:
-  n1: Controlepunt ingericht.
-  n2: Controlepunt aantoonbaar gebruikt; overrides gelogd.
-  n3: Effectiviteit van menselijke tussenkomst periodiek geëvalueerd.
+  n1: Mogelijkheid tot beoordelen, corrigeren en stoppen gedemonstreerd.
+  n2: Mogelijkheid gedemonstreerd bij acceptatie; afwijkingen van de uitkomst worden vastgelegd.
+  n3: >-
+    Mogelijkheid gedemonstreerd bij acceptatie; vastgelegde afwijkingen worden periodiek geëvalueerd.
 bronnen:
 - AIAct:14
+- AIAct:26-lid-2
 - AVG:22
+- ISO27002:5.4
 grondslag_oorspronkelijk: AI Act art. 14 | AVG art. 22
 status: concept

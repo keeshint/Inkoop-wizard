@@ -10,7 +10,7 @@ pve_tekst: >-
   CE-markering van het AI-systeem aan conform de AI Act.
 niveau: verplicht
 moscow: must
-activatie: ai_besluit
+activatie: ai_hoog
 verificatie:
   n1: Documentatie op verzoek beschikbaar.
   n2: Documentatie vooraf overlegd en beoordeeld.
@@ -20,4 +20,6 @@ bronnen:
 - AIAct:43
 - AIAct:48
 grondslag_oorspronkelijk: AI Act art. 16, 43 en 48
-status: concept
+opmerkingen:
+- 'Vervallen op 21 december 2026: conformiteitsbeoordeling, technische documentatie en CE-markering zijn wettelijke plichten van de aanbieder. De opdrachtgever controleert dit bij aankoop en gebruik via D1.16.'
+status: vervallen

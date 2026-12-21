@@ -1,0 +1,24 @@
+id: D1.14
+titel: Opname in het algoritmeregister
+domein: D1
+categorie: d1-eigen-organisatie
+eis: >-
+  De organisatie neemt het systeem op in het algoritmeregister, met een actuele beschrijving van doel, werking
+  en risico.
+niveau: aanbevolen
+moscow: should
+moscow_als:
+- als: ai_toezicht
+  moscow: must
+activatie: ai_overheid
+verificatie:
+  n1: Registratie voorbereid.
+  n2: Registratie gepubliceerd en actueel.
+  n3: Registratie bijgewerkt bij elke ingrijpende wijziging.
+bronnen:
+- Algoritmeregister:algemeen
+opmerkingen:
+- >-
+  Dit is het Nederlandse algoritmeregister. Registratie in de EU-databank bij hoog risico is een aparte wettelijke
+  plicht (D1.16).
+status: concept

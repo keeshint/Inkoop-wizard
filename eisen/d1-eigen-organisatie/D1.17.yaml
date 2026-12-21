@@ -1,0 +1,22 @@
+id: D1.17
+titel: Gevolgen voor grondrechten beoordelen (FRIA)
+domein: D1
+categorie: d1-eigen-organisatie
+eis: >-
+  De organisatie beoordeelt vóór het eerste gebruik de gevolgen van het systeem voor de grondrechten: in welk
+  proces en hoe vaak het wordt gebruikt, wie er gevolgen van ondervindt, welke schade kan ontstaan, hoe het
+  menselijk toezicht werkt en wat er gebeurt als het misgaat. Onderdelen die al in de DPIA staan, hoeven niet
+  opnieuw. De plicht geldt vanaf 2 december 2027 voor overheden en aanbieders van openbare diensten, behalve
+  bij AI voor kritieke infrastructuur.
+niveau: verplicht
+moscow: must
+activatie: ai_bijlage3
+verificatie:
+  n1: Beoordeling aanwezig vóór het eerste gebruik.
+  n2: Beoordeling aanwezig en afgestemd met de functionaris gegevensbescherming.
+  n3: Beoordeling jaarlijks en bij wijzigingen herzien.
+bronnen:
+- AIAct:27-lid-1
+- AIAct:27-lid-2
+- AIAct:27-lid-4
+status: concept

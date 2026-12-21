@@ -148,6 +148,8 @@
     n.filter = Object.assign({ kaders: [], moscow: [] }, n.filter || {});
     if (x && x.org && !n.p.organisatie) n.p.organisatie = x.org;          // oude opslag
     if (x && x.onderwerp && !n.p.projectnaam) n.p.projectnaam = x.onderwerp;
+    if (n.a.ai === "ja-besluitvormend") { n.a.ai = "ja"; n.a.ai_personen = "ja"; }   // oude antwoorden op vraag I
+    if (n.a.ai === "ja-ondersteunend") n.a.ai = "ja";
     delete n.org; delete n.onderwerp; delete n.p.soort_inkoop; delete n.handmatig;   // vervallen velden
     return n;
   }
@@ -231,7 +233,10 @@
   const gebruiksduurTekst = () => T.a.gebruiksduur ? `${T.a.gebruiksduur} jaar` : "[aantal] jaar";
   function meldingen() {
     const open = PRODUCT.includes(T.a.type) && !T.a.gebruiksduur ? "De verwachte gebruiksduur (vraag F1) is niet ingevuld. Vul het aantal jaren nog in bij de eis over ondersteuning (D3.P.08)." : "";
-    return [meldingOnderbouwing(), meldingGebruiksduur(), open].filter(Boolean);
+    const ai = T.a.ai === "onbekend" ? "Het is niet bekend of de levering AI bevat. De leverancier moet dit bij inschrijving opgeven (D2.AI.03); vul de wizard daarna opnieuw in."
+      : T.a.ai === "ja" && !T.a.ai_risico ? "Vraag I1 (hoog risico bij AI) is niet ingevuld. De eisen voor AI met een hoog risico ontbreken daardoor mogelijk."
+      : T.a.ai === "ja" && T.a.ai_risico === "onbekend" ? "Het risico van het AI-systeem is nog niet vastgesteld. De wizard gaat uit van een hoog risico; stel het risico vast vóór de aankoop." : "";
+    return [meldingOnderbouwing(), meldingGebruiksduur(), open, ai].filter(Boolean);
   }
   function tabelTekst() {
     const l = laag();
@@ -453,7 +458,8 @@
 
   // ---------- filters op norm en MoSCoW (leeg = alles) ----------
   const MOSCOW = ["must", "should", "could", "wont"];
-  const effMoscow = (e) => keuze(e).moscow || e.moscow;
+  const basisMoscow = (e) => ((e.moscow_als || []).find(m => voldoet(regels[m.als].voorwaarde)) || e).moscow;
+  const effMoscow = (e) => keuze(e).moscow || basisMoscow(e);
   const kadersVan = (e) => [...new Set(bronnenVan(e).map(b => D.bronnen[b].kader))];
   const kaderOk = (codes) => !T.filter.kaders.length || codes.some(c => T.filter.kaders.includes(c));
   const moscowOk = (m) => !T.filter.moscow.length || T.filter.moscow.includes(m);
@@ -519,7 +525,7 @@
     const k = D.bronnen[id].kader;
     if (["Cbw", "Cbb", "UV2024-2690"].includes(k)) return metCbw();
     if (k === "Cbr") return T.a.cbw === "ess" && ["rijk", "decentraal"].includes(laag());
-    if (k === "BIO2") return T.a.bio2 === "ja";
+    if (["BIO2", "Awb", "Grondwet", "Algoritmeregister"].includes(k)) return T.a.bio2 === "ja";
     if (k === "AVG" || k === "IBD-BP-AVG") return T.a.privacy !== "nee" || T.a.nen7510 === "ja";
     if (["NEN7510-1", "NEN7510-2", "NCS7510", "Wkkgz", "Begz"].includes(k)) return T.a.nen7510 === "ja";
     return true;
@@ -534,6 +540,7 @@
     if (metCbw()) d.push("Cyberbeveiligingswet (zorgplicht art. 21) en Cyberbeveiligingsbesluit" + (T.a.cbw === "onbekend" ? " (nog vast te stellen of de Cbw geldt)" : ""));
     if (T.a.bio2 === "ja") d.push("BIO2");
     if (!d.length) d.push("eigen risicoanalyse");
+    if (T.a.ai === "ja") d.push("AI-verordening");
     if (voldoet(regels.privacy.voorwaarde)) d.push("AVG (art. 28 en 32)");
     if (T.a.nen7510 === "ja") d.push("NEN 7510");
     return d.join("; ");
@@ -589,8 +596,8 @@
       ${filterActief() ? `<p class="let-op"><strong>Gefilterde eisenset.</strong> ${esc(filterTekst())}. ${sel.length} van ${basis.length} eisen getoond.</p>` : ""}
       <div class="samenvatting">
         <div><b>${sel.length}</b>${filterActief() ? `getoond (van ${basis.length} van toepassing)` : `van toepassing (van ${D.eisen.length})`}</div>
-        <div><b>${aan.filter(e => (keuze(e).moscow || e.moscow) === "must").length}</b>must</div>
-        <div><b>${aan.filter(e => (keuze(e).moscow || e.moscow) === "should").length}</b>should</div>
+        <div><b>${aan.filter(e => effMoscow(e) === "must").length}</b>must</div>
+        <div><b>${aan.filter(e => effMoscow(e) === "should").length}</b>should</div>
         <div><b>${sel.length - aan.length}</b>niet toegepast</div>
         <div><b>${(w.borgingsniveau || "-").toUpperCase()}</b>borgingsniveau</div>
         <div><b>${w.tbb ? w.tbb.toUpperCase() : "-"}</b>TBB${w.tbb && TBB_KORT[w.tbb] ? " (" + TBB_KORT[w.tbb] + ")" : ""}</div>
@@ -612,7 +619,7 @@
     return h;
   }
 
-  const EXTRA = { privacy: "persoonsgegevens", privacy_bijzonder: "bijzondere persoonsgegevens", nen7510: "zorggegevens" };
+  const EXTRA = { ai: "AI", ai_overheid: "AI in de overheid", ai_personen: "besluiten over personen", ai_bijlage3: "AI met een hoog risico", privacy: "persoonsgegevens", privacy_bijzonder: "bijzondere persoonsgegevens", nen7510: "zorggegevens" };
   function kaart(e, niv) {
     const k = keuze(e); const aan = toegepast(e); const nv = effNiveau(e);
     const issue = `${REPO}/issues/new?template=eis-wijzigen.yml&title=${encodeURIComponent("Wijziging " + e.id)}&eis-id=${encodeURIComponent(e.id)}`;
@@ -623,7 +630,7 @@
       <p><span class="label">Verificatie (${niv.toUpperCase()}):</span> ${esc(e.verificatie[niv])}</p>
       <div>${heeftGrondslag(e) ? "" : `<span class="label">Grondslag: eigen risicoanalyse.</span> `}${bronnenVan(e).map(b => `<button class="bron" data-bron="${esc(b)}" title="${esc(((D.kaders[D.bronnen[b].kader] || {}).naam || "") + (D.bronnen[b].tekst ? ": " + D.bronnen[b].tekst : ""))}">${esc(bronLabel(b))}</button>`).join("")}</div>
       <div class="rij noprint">
-        MoSCoW <select data-moscow="${esc(e.id)}">${["must", "should", "could", "wont"].map(m => `<option ${(k.moscow || e.moscow) === m ? "selected" : ""}>${m}</option>`).join("")}</select>
+        MoSCoW <select data-moscow="${esc(e.id)}">${["must", "should", "could", "wont"].map(m => `<option ${effMoscow(e) === m ? "selected" : ""}>${m}</option>`).join("")}</select>
         ${nv !== "verplicht" ? `<label><input type="checkbox" data-toepassen="${esc(e.id)}" ${aan ? "checked" : ""}> toepassen</label>
           ${aan ? "" : `<input type="text" data-motivering="${esc(e.id)}" placeholder="Motivering voor niet toepassen" value="${esc(k.motivering || "")}" style="flex:1;margin:0">`}` : ""}
         <a href="${issue}" target="_blank" rel="noopener">Wijziging voorstellen</a>
@@ -633,7 +640,7 @@
 
   function bronLabel(id) {
     const b = D.bronnen[id]; const kd = D.kaders[b.kader];
-    const kort = { "ISO27002": "ISO 27002", "UV2024-2690": "UV 2024/2690", "AIAct": "AI Act", "ABRO2026": "ABRO 2026", "NEN7510-1": "NEN 7510-1", "NEN7510-2": "NEN 7510-2", "IBD-BP-AVG": "Borgingsproduct AVG" }[b.kader] || b.kader;
+    const kort = { "ISO27002": "ISO 27002", "UV2024-2690": "UV 2024/2690", "AIAct": "AI-verordening", "ABRO2026": "ABRO 2026", "NEN7510-1": "NEN 7510-1", "NEN7510-2": "NEN 7510-2", "IBD-BP-AVG": "Borgingsproduct AVG" }[b.kader] || b.kader;
     return `${kort} ${b.vindplaats === "algemeen" ? "" : b.vindplaats}${b.kenmerk ? " " + b.kenmerk : ""}`.trim();
   }
 
@@ -711,7 +718,7 @@
       ["", "Gemaakte keuzes", ["stap", "code", "vraag", "antwoord"].join(";")], keuzeRijen().map(r => r.map(cel).join(";")),
       ["", "Eisenset", kol.join(";")]).concat(selectie().filter(e => doms.includes(e.domein)).filter(filterOk).map(e => {
       const k = keuze(e);
-      return [e.id, e.domein, catLabel[e.categorie], e.titel, tekstVan(e, "eis"), tekstVan(e, "pve_tekst"), effNiveau(e), k.moscow || e.moscow,
+      return [e.id, e.domein, catLabel[e.categorie], e.titel, tekstVan(e, "eis"), tekstVan(e, "pve_tekst"), effNiveau(e), effMoscow(e),
         toegepast(e) ? "ja" : "nee", k.motivering, e.verificatie[niv], (heeftGrondslag(e) ? [] : ["eigen risicoanalyse"]).concat(bronnenVan(e).map(bronLabel)).join(" | ")].map(cel).join(";");
     }));
     if (metOpdrachtgever()) for (const b of bio2Gefilterd(w) || []) {
