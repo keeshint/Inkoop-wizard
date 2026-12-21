@@ -1,14 +1,17 @@
 id: D3.P.08
-titel: Ondersteuningsperiode minimaal 5 jaar (CRA)
+titel: Ondersteuning gedurende de verwachte gebruiksduur
 domein: D3
 categorie: d3-product
 eis: >-
-  De leverancier garandeert beveiligingsupdates voor de aangeboden productversie gedurende minimaal 5
-  jaar na levering (CRA art. 13 lid 8). De end-of-life datum is vooraf schriftelijk vastgesteld. Verlening
-  van ondersteuning is contractueel te bedingen.
+  De leverancier levert beveiligingsupdates gedurende de verwachte gebruiksduur van het product: {gebruiksduur}
+  vanaf levering. De leverancier vermeldt bij inschrijving de einddatum van de ondersteuning (maand en jaar).
+  Eindigt de ondersteuning eerder, dan beschrijft de leverancier hoe het product daarna veilig in gebruik blijft
+  of wordt vervangen, en tegen welke kosten.
 pve_tekst: >-
-  Opdrachtnemer garandeert beveiligingsupdates voor minimaal 5 jaar na levering (CRA art. 13 lid 8). End-of-life
-  datum vooraf schriftelijk vastgesteld. Verlening ondersteuning contractueel bedingbaar.
+  Opdrachtnemer levert beveiligingsupdates gedurende de verwachte gebruiksduur van het product: {gebruiksduur}
+  vanaf levering. Opdrachtnemer vermeldt bij inschrijving de einddatum van de ondersteuning (maand en jaar).
+  Eindigt de ondersteuning eerder, dan beschrijft opdrachtnemer hoe het product daarna veilig in gebruik blijft
+  of wordt vervangen, en tegen welke kosten.
 niveau: normatief
 moscow: must
 activatie: always
@@ -17,14 +20,21 @@ van_toepassing:
   - cots
   - maatwerk
   - ot
-  borging_min: n2
+  borging_min: n1
 verificatie:
-  n1: N.v.t.
-  n2: Ondersteuningsperiode contractueel; EoL-datum vastgelegd.
-  n3: Productlevenscyclus gedocumenteerd; mijlpalen bewaakt.
+  n1: Einddatum van de ondersteuning opgegeven en vergeleken met de verwachte gebruiksduur.
+  n2: Einddatum in het contract; voorstel beoordeeld als de ondersteuning eerder eindigt.
+  n3: >-
+    Einddatum in het contract; jaarlijks beoordeeld of ondersteuning en gebruiksduur nog op elkaar aansluiten.
 bronnen:
-- CRA:13-lid-8
 - Cbb:11-lid-1
 - ISO27002:5.21
+- CRA:13-lid-19
+- Cbw:21-lid-3-sub-e
+opmerkingen:
+- >-
+  De CRA koppelt de ondersteuning aan de verwachte gebruiksduur; vijf jaar is alleen de ondergrens (art. 13
+  lid 8, overweging 60). De opdrachtgever bepaalt de gebruiksduur zelf, omdat de CRA niet geldt voor alle producten
+  die nu worden gekocht (art. 69 lid 2).
 grondslag_oorspronkelijk: CRA art. 13 lid 8 | Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
 status: concept

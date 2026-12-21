@@ -20,11 +20,14 @@ van_toepassing:
 verificatie:
   n1: N.v.t.
   n2: N.v.t.
-  n3: Documentatie beoordeeld door CISO; threat models actueel; CRA Bijlage I-conformiteit.
+  n3: Documentatie beoordeeld door de CISO; dreigingsanalyse actueel.
 bronnen:
-- CRA:Bijlage-I
 - Cbb:11-lid-2
 - ISO27002:8.27
 - ISO27002:8.25
+opmerkingen:
+- >-
+  Eigen eis van de opdrachtgever bij N3. De CRA verplicht de fabrikant tot veilig ontwerp, maar geeft de koper
+  geen recht op dit bewijs.
 grondslag_oorspronkelijk: CRA Bijlage I | Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
 status: concept

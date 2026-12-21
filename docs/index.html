@@ -221,6 +221,18 @@
     return !!T.handmatigTbb || st.vragen.every(q => T.a[q.sleutel]);
   }
   // uitleg in stap 4 en bij de uitkomst: welke tabel van de Cbr geldt voor deze organisatie
+  const PRODUCT = ["cots", "maatwerk", "ot"];
+  function meldingGebruiksduur() {
+    if (!PRODUCT.includes(T.a.type)) return "";
+    const n = parseInt(T.a.gebruiksduur, 10);
+    if (!n) return "";
+    return T.a.type === "ot" && n <= 5 ? `U verwacht het OT-systeem ${n} jaar te gebruiken. OT gaat meestal veel langer mee; controleer of dit klopt, want daarna loopt de afspraak over beveiligingsupdates af.` : "";
+  }
+  const gebruiksduurTekst = () => T.a.gebruiksduur ? `${T.a.gebruiksduur} jaar` : "[aantal] jaar";
+  function meldingen() {
+    const open = PRODUCT.includes(T.a.type) && !T.a.gebruiksduur ? "De verwachte gebruiksduur (vraag F1) is niet ingevuld. Vul het aantal jaren nog in bij de eis over ondersteuning (D3.P.08)." : "";
+    return [meldingOnderbouwing(), meldingGebruiksduur(), open].filter(Boolean);
+  }
   function tabelTekst() {
     const l = laag();
     if (l === "decentraal") return T.a.cbw === "ess" ? "Bijlage 2 van de Cbr geldt voor uw organisatie. Bij hoog of zeer hoog is het systeem cruciaal (art. 4, derde lid, Cbr)." : "Bijlage 2 van de Cbr geldt voor essentiële entiteiten; hier is de tabel alleen een meetlat.";
@@ -319,7 +331,9 @@
   function vraagHtml(q) {
     return `<fieldset><legend><span class="code">${esc(q.code)}</span>${esc(q.vraag)}</legend>
       ${q.toelichting ? `<p class="uitleg">${esc(q.toelichting)}</p>` : ""}${q.afwijking ? `<p class="uitleg"><em>${esc(q.afwijking)}</em></p>` : ""}
-      ${q.invoer === "tekst"
+      ${q.invoer === "getal"
+        ? `<input type="number" min="1" max="60" step="1" data-getal="${esc(q.sleutel)}" value="${esc(T.a[q.sleutel] || "")}" placeholder="${esc(q.placeholder || "")}" style="max-width:200px">${q.sleutel === "gebruiksduur" && meldingGebruiksduur() ? `<p class="let-op">${esc(meldingGebruiksduur())}</p>` : ""}`
+        : q.invoer === "tekst"
         ? `<input type="text" data-tekst="${esc(q.sleutel)}" value="${esc(T.a[q.sleutel] || "")}" placeholder="${esc(q.placeholder || "")}">`
         : q.lijst
         ? `<div class="opties" style="flex-direction:column">${q.opties.map(o => `<label><input type="radio" name="${esc(q.sleutel)}" value="${esc(o.waarde)}" ${T.a[q.sleutel] === o.waarde ? "checked" : ""}><strong>${esc(o.label)}</strong><span style="display:block;margin-left:22px;white-space:pre-line;font-size:.85rem">${esc(o.toelichting || "")}</span>${"grondslag" in o ? `<span class="mono" style="display:block;margin-left:22px;white-space:pre-line">Bijlage 2 Cbr: ${o.grondslag ? esc(o.grondslag) : "dit niveau is voor deze categorie niet ingevuld"}</span>` : ""}</label>`).join("")}</div>`
@@ -402,7 +416,7 @@
 
   function vraagDef(sleutel) { for (const st of D.stappen) { const q = st.vragen.find(x => x.sleutel === sleutel); if (q) return q; } return null; }
   function antwoordLabel(q) {
-    const a = T.a[q.sleutel]; if (q.invoer === "tekst") return String(a || "").trim();
+    const a = T.a[q.sleutel]; if (q.invoer) return String(a || "").trim();
     const lab = (x) => (q.opties.find(o => o.waarde === x) || {}).label || x;
     return Array.isArray(a) ? a.map(lab).join("; ") : a ? lab(a) : "";
   }
@@ -431,8 +445,7 @@
     const kv = `<tr><th>Eisenset voor</th><td><strong>${esc(VOOR[voor()].label)}</strong></td></tr>` + (filterActief() ? `<tr><th>Filter</th><td><strong>${esc(filterTekst())}</strong></td></tr>` : "") + PROJECTVELDEN.map(v => `<tr><th>${esc(v.label)}</th><td>${esc(v.k === "datum" && T.p.datum ? new Date(T.p.datum + "T12:00").toLocaleDateString("nl-NL", { day: "numeric", month: "long", year: "numeric" }) : T.p[v.k])}</td></tr>`).join("")
       + `<tr><th>Onderbouwing</th><td><strong>${esc(onderbouwingTekst())}</strong></td></tr><tr><th>Grondslag</th><td><strong>${esc(grondslagTekst())}</strong></td></tr>`;
     const rijen = keuzeRijen();
-    const m = meldingOnderbouwing();
-    return `<h3>Projectgegevens</h3><table class="kv">${kv}</table>${m ? `<p class="melding-pve"><strong>Let op.</strong> ${esc(m)}</p>` : ""}
+    return `<h3>Projectgegevens</h3><table class="kv">${kv}</table>${meldingen().map(m => `<p class="melding-pve"><strong>Let op.</strong> ${esc(m)}</p>`).join("")}
       <h3>Gemaakte keuzes</h3><table><tr><th style="width:18%">Stap</th><th style="width:6%">Code</th><th>Vraag</th><th style="width:30%">Antwoord</th></tr>
       ${rijen.map(r => `<tr><td>${esc(r[0])}</td><td class="mono">${esc(r[1])}</td><td>${esc(r[2])}</td><td><strong>${esc(r[3])}</strong></td></tr>`).join("")}</table>
       <p class="uitleg" style="margin-top:6px">Wizardversie: data gebouwd op ${esc(D.meta.gebouwd)}.</p>`;
@@ -536,7 +549,7 @@
     const niv = waarden().borgingsniveau; const pn = e.per_niveau || {};
     const extra = niv ? pn[niv] || "" : Object.entries(pn).map(([n, x]) => `${n.toUpperCase()}: ${x}`).join(" ");
     const meer = metAanvulling ? aanvullingen(e).map(a => a.tekst).join(" ") : "";
-    return `${e[veld] || ""} ${extra} ${meer}`.replace(/ {2,}/g, " ").trim().replaceAll("{hersteldoelen}", hersteldoelen());
+    return `${e[veld] || ""} ${extra} ${meer}`.replace(/ {2,}/g, " ").trim().replaceAll("{hersteldoelen}", hersteldoelen()).replaceAll("{gebruiksduur}", gebruiksduurTekst());
   }
   // dekking van de tien zorgplichtmaatregelen (art. 21, derde lid, Cbw) door de leverancierseisen
   const ZORGPLICHT = Object.values(D.bronnen).filter(b => /^Cbw:21-lid-3-sub-[a-j]$/.test(b.id));
@@ -694,7 +707,7 @@
     const kol = ["id", "domein", "categorie", "titel", "eis", "pve_tekst", "niveau", "moscow", "toepassen", "motivering", "verificatie", "bronnen"];
     const cel = (x) => `"${String(x ?? "").replace(/"/g, '""')}"`;
     const doms = VOOR[voor()].domeinen;
-    const regelsCsv = ["Projectgegevens", ["Eisenset voor", VOOR[voor()].label].map(cel).join(";")].concat(filterActief() ? [["Filter", filterTekst()].map(cel).join(";")] : [],PROJECTVELDEN.map(v => [v.label, T.p[v.k]].map(cel).join(";")), [["Onderbouwing", onderbouwingTekst()].map(cel).join(";"), ["Grondslag", grondslagTekst()].map(cel).join(";")], meldingOnderbouwing() ? [["Let op", meldingOnderbouwing()].map(cel).join(";")] : [],
+    const regelsCsv = ["Projectgegevens", ["Eisenset voor", VOOR[voor()].label].map(cel).join(";")].concat(filterActief() ? [["Filter", filterTekst()].map(cel).join(";")] : [],PROJECTVELDEN.map(v => [v.label, T.p[v.k]].map(cel).join(";")), [["Onderbouwing", onderbouwingTekst()].map(cel).join(";"), ["Grondslag", grondslagTekst()].map(cel).join(";")], meldingen().map(m => ["Let op", m].map(cel).join(";")),
       ["", "Gemaakte keuzes", ["stap", "code", "vraag", "antwoord"].join(";")], keuzeRijen().map(r => r.map(cel).join(";")),
       ["", "Eisenset", kol.join(";")]).concat(selectie().filter(e => doms.includes(e.domein)).filter(filterOk).map(e => {
       const k = keuze(e);
@@ -721,6 +734,11 @@
       const q = vraagDef(k); T.a[k] = q.opties.map(o => o.waarde).filter(x => lijst.has(x)); bewaar(); render(); }));
     w.querySelectorAll("[data-project]").forEach(i => i.addEventListener(i.tagName === "SELECT" ? "change" : "input", () => {
       T.p[i.dataset.project] = i.value; bewaar(); const v = $("verder"); if (v) v.disabled = !projectKlaar(); }));
+    w.querySelectorAll("input[data-getal]").forEach(i => {
+      const lees = () => { const n = parseInt(i.value, 10); return n >= 1 && n <= 60 ? String(n) : ""; };
+      i.addEventListener("input", () => { T.a[i.dataset.getal] = lees(); bewaar(); const st = zichtbareStappen()[T.stap]; const v = $("verder"); if (v && st) v.disabled = !stapKlaar(st); });
+      i.addEventListener("blur", () => { if (i.dataset.oud !== i.value) setTimeout(() => { const f = document.activeElement; const m = i.parentElement.querySelector(".let-op"); const s = meldingGebruiksduur(); if (m) m.remove(); if (s) i.insertAdjacentHTML("afterend", `<p class="let-op">${esc(s)}</p>`); if (f && f.focus) f.focus(); }, 150); });
+    });
     w.querySelectorAll("input[data-tekst]").forEach(i => i.addEventListener("input", () => {
       T.a[i.dataset.tekst] = i.value; bewaar(); const st = zichtbareStappen()[T.stap]; const v = $("verder"); if (v && st) v.disabled = !stapKlaar(st); }));
     const ht = $("handmatigTbb"); if (ht) ht.addEventListener("change", () => { T.handmatigTbb = ht.value; bewaar(); render(); });

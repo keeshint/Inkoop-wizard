@@ -95,6 +95,20 @@ vragen:
     label: Managed service
   - waarde: ot
     label: OT-systeem
+- sleutel: gebruiksduur
+  code: F1
+  vraag: Hoe lang verwacht u het product te gebruiken (in jaren)?
+  toelichting: >-
+    Het aantal jaren komt in de eis over beveiligingsupdates. Ga uit van het werkelijke gebruik, niet van de
+    contractduur. Industriële systemen (OT) en netwerkapparatuur gaan vaak veel langer mee dan 5 jaar.
+  invoer: getal
+  placeholder: 'Bijvoorbeeld: 15'
+  tonen_als:
+    vraag: type
+    in:
+    - cots
+    - maatwerk
+    - ot
 - sleutel: ot_object
   code: G
   vraag: OT-objecttype (alleen bij GIBIT 2025 / gemeente)?
