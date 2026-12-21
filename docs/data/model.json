@@ -1,8 +1,8 @@
 {
  "meta": {
-  "gebouwd": "2026-12-20",
+  "gebouwd": "2026-12-21",
   "aantal_eisen": 134,
-  "aantal_bronnen": 3612
+  "aantal_bronnen": 3713
  },
  "categorieen": [
   {
@@ -1064,7 +1064,8 @@
    "code": "ISO27002",
    "naam": "ISO/IEC 27002:2022",
    "soort": "norm",
-   "publicatie": "ISO/IEC; alleen nummers en titels, de normtekst zelf wordt niet gepubliceerd"
+   "publicatie": "NEN-EN-ISO/IEC 27002:2022 NL; alle 93 beheersmaatregelen met nummer en titel volgens de inhoudsopgave, de normtekst zelf wordt niet gepubliceerd",
+   "volledig": true
   },
   "Cbw": {
    "code": "Cbw",
@@ -1100,6 +1101,13 @@
    "soort": "verordening",
    "publicatie": "Publicatieblad van de Europese Unie L 119 van 4 mei 2016 (Verordening (EU) 2016/679), met rectificaties PB L 127 van 23 mei 2018 en PB L 74 van 4 maart 2021",
    "volledig": true
+  },
+  "IBD-BP-AVG": {
+   "code": "IBD-BP-AVG",
+   "naam": "IBD Borgingsproduct AVG 3.1",
+   "soort": "overig",
+   "volledig": true,
+   "publicatie": "Informatiebeveiligingsdienst (IBD, VNG), Borgingsproduct AVG versie 3.1, toetsingskader, november 2025; hoofdstukken en paragrafen"
   },
   "CRA": {
    "code": "CRA",
@@ -25566,6 +25574,432 @@
    "vindplaats": "art. 1",
    "kader": "Grondwet"
   },
+  "IBD-BP-AVG:1": {
+   "id": "IBD-BP-AVG:1",
+   "vindplaats": "hoofdstuk 1",
+   "titel": "Beleid",
+   "kader": "IBD-BP-AVG"
+  },
+  "IBD-BP-AVG:1.1": {
+   "id": "IBD-BP-AVG:1.1",
+   "vindplaats": "§1.1",
+   "titel": "Beleid vaststellen",
+   "ouder": "IBD-BP-AVG:1",
+   "hoofdstuk": "1. Beleid",
+   "koppelingen": [
+    "AVG:24-lid-2"
+   ],
+   "kader": "IBD-BP-AVG"
+  },
+  "IBD-BP-AVG:1.2": {
+   "id": "IBD-BP-AVG:1.2",
+   "vindplaats": "§1.2",
+   "titel": "Privacybeleid",
+   "ouder": "IBD-BP-AVG:1",
+   "hoofdstuk": "1. Beleid",
+   "koppelingen": [
+    "AVG:24-lid-2"
+   ],
+   "kader": "IBD-BP-AVG"
+  },
+  "IBD-BP-AVG:1.3": {
+   "id": "IBD-BP-AVG:1.3",
+   "vindplaats": "§1.3",
+   "titel": "Verantwoordelijkheden",
+   "ouder": "IBD-BP-AVG:1",
+   "hoofdstuk": "1. Beleid",
+   "koppelingen": [
+    "AVG:38"
+   ],
+   "kader": "IBD-BP-AVG"
+  },
+  "IBD-BP-AVG:2": {
+   "id": "IBD-BP-AVG:2",
+   "vindplaats": "hoofdstuk 2",
+   "titel": "Processen",
+   "kader": "IBD-BP-AVG"
+  },
+  "IBD-BP-AVG:2.1": {
+   "id": "IBD-BP-AVG:2.1",
+   "vindplaats": "§2.1",
+   "titel": "Werkprocessen",
+   "ouder": "IBD-BP-AVG:2",
+   "hoofdstuk": "2. Processen",
+   "koppelingen": [
+    "AVG:24-lid-1"
+   ],
+   "kader": "IBD-BP-AVG"
+  },
+  "IBD-BP-AVG:2.2": {
+   "id": "IBD-BP-AVG:2.2",
+   "vindplaats": "§2.2",
+   "titel": "Verwerkingsregister",
+   "ouder": "IBD-BP-AVG:2",
+   "hoofdstuk": "2. Processen",
+   "koppelingen": [
+    "AVG:30"
+   ],
+   "kader": "IBD-BP-AVG"
+  },
+  "IBD-BP-AVG:2.3": {
+   "id": "IBD-BP-AVG:2.3",
+   "vindplaats": "§2.3",
+   "titel": "Pre-DPIA's",
+   "ouder": "IBD-BP-AVG:2",
+   "hoofdstuk": "2. Processen",
+   "koppelingen": [
+    "AVG:35"
+   ],
+   "kader": "IBD-BP-AVG"
+  },
+  "IBD-BP-AVG:2.4": {
+   "id": "IBD-BP-AVG:2.4",
+   "vindplaats": "§2.4",
+   "titel": "DPIA's",
+   "ouder": "IBD-BP-AVG:2",
+   "hoofdstuk": "2. Processen",
+   "koppelingen": [
+    "AVG:35"
+   ],
+   "kader": "IBD-BP-AVG"
+  },
+  "IBD-BP-AVG:2.5": {
+   "id": "IBD-BP-AVG:2.5",
+   "vindplaats": "§2.5",
+   "titel": "Bewaar- en vernietigingsbeleid",
+   "ouder": "IBD-BP-AVG:2",
+   "hoofdstuk": "2. Processen",
+   "koppelingen": [
+    "AVG:5-lid-1-sub-c"
+   ],
+   "kader": "IBD-BP-AVG"
+  },
+  "IBD-BP-AVG:3": {
+   "id": "IBD-BP-AVG:3",
+   "vindplaats": "hoofdstuk 3",
+   "titel": "Organisatorische inbedding",
+   "kader": "IBD-BP-AVG"
+  },
+  "IBD-BP-AVG:3.1": {
+   "id": "IBD-BP-AVG:3.1",
+   "vindplaats": "§3.1",
+   "titel": "Privacyteam",
+   "ouder": "IBD-BP-AVG:3",
+   "hoofdstuk": "3. Organisatorische inbedding",
+   "kader": "IBD-BP-AVG"
+  },
+  "IBD-BP-AVG:3.2": {
+   "id": "IBD-BP-AVG:3.2",
+   "vindplaats": "§3.2",
+   "titel": "Aanstelling, positie en taken FG",
+   "ouder": "IBD-BP-AVG:3",
+   "hoofdstuk": "3. Organisatorische inbedding",
+   "koppelingen": [
+    "AVG:37",
+    "AVG:38",
+    "AVG:39"
+   ],
+   "kader": "IBD-BP-AVG"
+  },
+  "IBD-BP-AVG:3.3": {
+   "id": "IBD-BP-AVG:3.3",
+   "vindplaats": "§3.3",
+   "titel": "Informeren OR",
+   "ouder": "IBD-BP-AVG:3",
+   "hoofdstuk": "3. Organisatorische inbedding",
+   "kader": "IBD-BP-AVG"
+  },
+  "IBD-BP-AVG:3.4": {
+   "id": "IBD-BP-AVG:3.4",
+   "vindplaats": "§3.4",
+   "titel": "Bewustwording",
+   "ouder": "IBD-BP-AVG:3",
+   "hoofdstuk": "3. Organisatorische inbedding",
+   "kader": "IBD-BP-AVG"
+  },
+  "IBD-BP-AVG:4": {
+   "id": "IBD-BP-AVG:4",
+   "vindplaats": "hoofdstuk 4",
+   "titel": "Rechten van de betrokkene",
+   "kader": "IBD-BP-AVG"
+  },
+  "IBD-BP-AVG:4.1": {
+   "id": "IBD-BP-AVG:4.1",
+   "vindplaats": "§4.1",
+   "titel": "Recht op informatie",
+   "ouder": "IBD-BP-AVG:4",
+   "hoofdstuk": "4. Rechten van de betrokkene",
+   "koppelingen": [
+    "AVG:13",
+    "AVG:14"
+   ],
+   "kader": "IBD-BP-AVG"
+  },
+  "IBD-BP-AVG:4.2": {
+   "id": "IBD-BP-AVG:4.2",
+   "vindplaats": "§4.2",
+   "titel": "Processen rechten van betrokkenen",
+   "ouder": "IBD-BP-AVG:4",
+   "hoofdstuk": "4. Rechten van de betrokkene",
+   "koppelingen": [
+    "AVG:16",
+    "AVG:17",
+    "AVG:18",
+    "AVG:19",
+    "AVG:21"
+   ],
+   "kader": "IBD-BP-AVG"
+  },
+  "IBD-BP-AVG:4.3": {
+   "id": "IBD-BP-AVG:4.3",
+   "vindplaats": "§4.3",
+   "titel": "Toestemming",
+   "ouder": "IBD-BP-AVG:4",
+   "hoofdstuk": "4. Rechten van de betrokkene",
+   "koppelingen": [
+    "AVG:6-lid-1-sub-a",
+    "AVG:7",
+    "AVG:9-lid-2-sub-a"
+   ],
+   "kader": "IBD-BP-AVG"
+  },
+  "IBD-BP-AVG:4.4": {
+   "id": "IBD-BP-AVG:4.4",
+   "vindplaats": "§4.4",
+   "titel": "Geautomatiseerde individuele besluitvorming",
+   "ouder": "IBD-BP-AVG:4",
+   "hoofdstuk": "4. Rechten van de betrokkene",
+   "koppelingen": [
+    "AVG:22"
+   ],
+   "kader": "IBD-BP-AVG"
+  },
+  "IBD-BP-AVG:4.5": {
+   "id": "IBD-BP-AVG:4.5",
+   "vindplaats": "§4.5",
+   "titel": "Websites en applicaties",
+   "ouder": "IBD-BP-AVG:4",
+   "hoofdstuk": "4. Rechten van de betrokkene",
+   "koppelingen": [
+    "AVG:13",
+    "AVG:14"
+   ],
+   "kader": "IBD-BP-AVG"
+  },
+  "IBD-BP-AVG:4.6": {
+   "id": "IBD-BP-AVG:4.6",
+   "vindplaats": "§4.6",
+   "titel": "Technische ondersteuning",
+   "ouder": "IBD-BP-AVG:4",
+   "hoofdstuk": "4. Rechten van de betrokkene",
+   "koppelingen": [
+    "AVG:16",
+    "AVG:17",
+    "AVG:18",
+    "AVG:19",
+    "AVG:21"
+   ],
+   "kader": "IBD-BP-AVG"
+  },
+  "IBD-BP-AVG:5": {
+   "id": "IBD-BP-AVG:5",
+   "vindplaats": "hoofdstuk 5",
+   "titel": "Samenwerking",
+   "kader": "IBD-BP-AVG"
+  },
+  "IBD-BP-AVG:5.1": {
+   "id": "IBD-BP-AVG:5.1",
+   "vindplaats": "§5.1",
+   "titel": "AVG rollen",
+   "ouder": "IBD-BP-AVG:5",
+   "hoofdstuk": "5. Samenwerking",
+   "koppelingen": [
+    "AVG:26",
+    "AVG:28"
+   ],
+   "kader": "IBD-BP-AVG"
+  },
+  "IBD-BP-AVG:5.2": {
+   "id": "IBD-BP-AVG:5.2",
+   "vindplaats": "§5.2",
+   "titel": "Gegevensverstrekking",
+   "ouder": "IBD-BP-AVG:5",
+   "hoofdstuk": "5. Samenwerking",
+   "kader": "IBD-BP-AVG"
+  },
+  "IBD-BP-AVG:6": {
+   "id": "IBD-BP-AVG:6",
+   "vindplaats": "hoofdstuk 6",
+   "titel": "Gegevensbescherming",
+   "kader": "IBD-BP-AVG"
+  },
+  "IBD-BP-AVG:6.1": {
+   "id": "IBD-BP-AVG:6.1",
+   "vindplaats": "§6.1",
+   "titel": "Risico's",
+   "ouder": "IBD-BP-AVG:6",
+   "hoofdstuk": "6. Gegevensbescherming",
+   "koppelingen": [
+    "AVG:32"
+   ],
+   "kader": "IBD-BP-AVG"
+  },
+  "IBD-BP-AVG:6.2": {
+   "id": "IBD-BP-AVG:6.2",
+   "vindplaats": "§6.2",
+   "titel": "Gegevensbescherming door ontwerp",
+   "ouder": "IBD-BP-AVG:6",
+   "hoofdstuk": "6. Gegevensbescherming",
+   "koppelingen": [
+    "AVG:25-lid-1"
+   ],
+   "kader": "IBD-BP-AVG"
+  },
+  "IBD-BP-AVG:6.3": {
+   "id": "IBD-BP-AVG:6.3",
+   "vindplaats": "§6.3",
+   "titel": "Gegevensbescherming door standaardinstellingen",
+   "ouder": "IBD-BP-AVG:6",
+   "hoofdstuk": "6. Gegevensbescherming",
+   "koppelingen": [
+    "AVG:25-lid-2"
+   ],
+   "kader": "IBD-BP-AVG"
+  },
+  "IBD-BP-AVG:6.4": {
+   "id": "IBD-BP-AVG:6.4",
+   "vindplaats": "§6.4",
+   "titel": "Informatiebeveiliging",
+   "ouder": "IBD-BP-AVG:6",
+   "hoofdstuk": "6. Gegevensbescherming",
+   "koppelingen": [
+    "AVG:32"
+   ],
+   "kader": "IBD-BP-AVG"
+  },
+  "IBD-BP-AVG:6.5": {
+   "id": "IBD-BP-AVG:6.5",
+   "vindplaats": "§6.5",
+   "titel": "Privacyincidenten en datalekken",
+   "ouder": "IBD-BP-AVG:6",
+   "hoofdstuk": "6. Gegevensbescherming",
+   "koppelingen": [
+    "AVG:33",
+    "AVG:34"
+   ],
+   "kader": "IBD-BP-AVG"
+  },
+  "IBD-BP-AVG:7": {
+   "id": "IBD-BP-AVG:7",
+   "vindplaats": "hoofdstuk 7",
+   "titel": "Verantwoording",
+   "kader": "IBD-BP-AVG"
+  },
+  "IBD-BP-AVG:7.1": {
+   "id": "IBD-BP-AVG:7.1",
+   "vindplaats": "§7.1",
+   "titel": "Evaluatie naleving AVG",
+   "ouder": "IBD-BP-AVG:7",
+   "hoofdstuk": "7. Verantwoording",
+   "kader": "IBD-BP-AVG"
+  },
+  "IBD-BP-AVG:7.2": {
+   "id": "IBD-BP-AVG:7.2",
+   "vindplaats": "§7.2",
+   "titel": "Evaluatie informatiebeveiliging",
+   "ouder": "IBD-BP-AVG:7",
+   "hoofdstuk": "7. Verantwoording",
+   "kader": "IBD-BP-AVG"
+  },
+  "IBD-BP-AVG:7.3": {
+   "id": "IBD-BP-AVG:7.3",
+   "vindplaats": "§7.3",
+   "titel": "Rapportage",
+   "ouder": "IBD-BP-AVG:7",
+   "hoofdstuk": "7. Verantwoording",
+   "koppelingen": [
+    "AVG:39"
+   ],
+   "kader": "IBD-BP-AVG"
+  },
+  "ISO27002:5.1": {
+   "id": "ISO27002:5.1",
+   "vindplaats": "§5.1",
+   "titel": "Beleidsregels voor informatiebeveiliging",
+   "kader": "ISO27002"
+  },
+  "ISO27002:5.2": {
+   "id": "ISO27002:5.2",
+   "vindplaats": "§5.2",
+   "titel": "Rollen en verantwoordelijkheden bij informatiebeveiliging",
+   "kader": "ISO27002"
+  },
+  "ISO27002:5.3": {
+   "id": "ISO27002:5.3",
+   "vindplaats": "§5.3",
+   "titel": "Functiescheiding",
+   "kader": "ISO27002"
+  },
+  "ISO27002:5.4": {
+   "id": "ISO27002:5.4",
+   "vindplaats": "§5.4",
+   "titel": "Managementverantwoordelijkheden",
+   "kader": "ISO27002"
+  },
+  "ISO27002:5.5": {
+   "id": "ISO27002:5.5",
+   "vindplaats": "§5.5",
+   "titel": "Contact met overheidsinstanties",
+   "kader": "ISO27002"
+  },
+  "ISO27002:5.6": {
+   "id": "ISO27002:5.6",
+   "vindplaats": "§5.6",
+   "titel": "Contact met speciale belangengroepen",
+   "kader": "ISO27002"
+  },
+  "ISO27002:5.7": {
+   "id": "ISO27002:5.7",
+   "vindplaats": "§5.7",
+   "titel": "Informatie en analyses over dreigingen",
+   "kader": "ISO27002"
+  },
+  "ISO27002:5.8": {
+   "id": "ISO27002:5.8",
+   "vindplaats": "§5.8",
+   "titel": "Informatiebeveiliging in projectmanagement",
+   "kader": "ISO27002"
+  },
+  "ISO27002:5.9": {
+   "id": "ISO27002:5.9",
+   "vindplaats": "§5.9",
+   "titel": "Inventarisatie van informatie en andere gerelateerde bedrijfsmiddelen",
+   "kader": "ISO27002"
+  },
+  "ISO27002:5.10": {
+   "id": "ISO27002:5.10",
+   "vindplaats": "§5.10",
+   "titel": "Aanvaardbaar gebruik van informatie en andere gerelateerde bedrijfsmiddelen",
+   "kader": "ISO27002"
+  },
+  "ISO27002:5.11": {
+   "id": "ISO27002:5.11",
+   "vindplaats": "§5.11",
+   "titel": "Retourneren van bedrijfsmiddelen",
+   "kader": "ISO27002"
+  },
+  "ISO27002:5.12": {
+   "id": "ISO27002:5.12",
+   "vindplaats": "§5.12",
+   "titel": "Classificeren van informatie",
+   "kader": "ISO27002"
+  },
+  "ISO27002:5.13": {
+   "id": "ISO27002:5.13",
+   "vindplaats": "§5.13",
+   "titel": "Labelen van informatie",
+   "kader": "ISO27002"
+  },
   "ISO27002:5.14": {
    "id": "ISO27002:5.14",
    "vindplaats": "§5.14",
@@ -25576,6 +26010,24 @@
    "id": "ISO27002:5.15",
    "vindplaats": "§5.15",
    "titel": "Toegangsbeveiliging",
+   "kader": "ISO27002"
+  },
+  "ISO27002:5.16": {
+   "id": "ISO27002:5.16",
+   "vindplaats": "§5.16",
+   "titel": "Identiteitsbeheer",
+   "kader": "ISO27002"
+  },
+  "ISO27002:5.17": {
+   "id": "ISO27002:5.17",
+   "vindplaats": "§5.17",
+   "titel": "Authenticatie-informatie",
+   "kader": "ISO27002"
+  },
+  "ISO27002:5.18": {
+   "id": "ISO27002:5.18",
+   "vindplaats": "§5.18",
+   "titel": "Toegangsrechten",
    "kader": "ISO27002"
   },
   "ISO27002:5.19": {
@@ -25614,10 +26066,34 @@
    "titel": "Plannen en voorbereiden van het beheer van informatiebeveiligingsincidenten",
    "kader": "ISO27002"
   },
+  "ISO27002:5.25": {
+   "id": "ISO27002:5.25",
+   "vindplaats": "§5.25",
+   "titel": "Beoordelen van en besluiten over informatiebeveiligingsgebeurtenissen",
+   "kader": "ISO27002"
+  },
   "ISO27002:5.26": {
    "id": "ISO27002:5.26",
    "vindplaats": "§5.26",
    "titel": "Reageren op informatiebeveiligingsincidenten",
+   "kader": "ISO27002"
+  },
+  "ISO27002:5.27": {
+   "id": "ISO27002:5.27",
+   "vindplaats": "§5.27",
+   "titel": "Leren van informatiebeveiligingsincidenten",
+   "kader": "ISO27002"
+  },
+  "ISO27002:5.28": {
+   "id": "ISO27002:5.28",
+   "vindplaats": "§5.28",
+   "titel": "Verzamelen van bewijsmateriaal",
+   "kader": "ISO27002"
+  },
+  "ISO27002:5.29": {
+   "id": "ISO27002:5.29",
+   "vindplaats": "§5.29",
+   "titel": "Informatiebeveiliging tijdens een verstoring",
    "kader": "ISO27002"
   },
   "ISO27002:5.30": {
@@ -25626,10 +26102,184 @@
    "titel": "ICT-gereedheid voor bedrijfscontinuïteit",
    "kader": "ISO27002"
   },
+  "ISO27002:5.31": {
+   "id": "ISO27002:5.31",
+   "vindplaats": "§5.31",
+   "titel": "Wettelijke, statutaire, regelgevende en contractuele eisen",
+   "kader": "ISO27002"
+  },
+  "ISO27002:5.32": {
+   "id": "ISO27002:5.32",
+   "vindplaats": "§5.32",
+   "titel": "Intellectuele-eigendomsrechten",
+   "kader": "ISO27002"
+  },
+  "ISO27002:5.33": {
+   "id": "ISO27002:5.33",
+   "vindplaats": "§5.33",
+   "titel": "Beschermen van registraties",
+   "kader": "ISO27002"
+  },
   "ISO27002:5.34": {
    "id": "ISO27002:5.34",
    "vindplaats": "§5.34",
    "titel": "Privacy en bescherming van persoonsgegevens",
+   "kader": "ISO27002"
+  },
+  "ISO27002:5.35": {
+   "id": "ISO27002:5.35",
+   "vindplaats": "§5.35",
+   "titel": "Onafhankelijke beoordeling van informatiebeveiliging",
+   "kader": "ISO27002"
+  },
+  "ISO27002:5.36": {
+   "id": "ISO27002:5.36",
+   "vindplaats": "§5.36",
+   "titel": "Naleving van beleid, regels en normen voor informatiebeveiliging",
+   "kader": "ISO27002"
+  },
+  "ISO27002:5.37": {
+   "id": "ISO27002:5.37",
+   "vindplaats": "§5.37",
+   "titel": "Gedocumenteerde bedieningsprocedures",
+   "kader": "ISO27002"
+  },
+  "ISO27002:6.1": {
+   "id": "ISO27002:6.1",
+   "vindplaats": "§6.1",
+   "titel": "Screening",
+   "kader": "ISO27002"
+  },
+  "ISO27002:6.2": {
+   "id": "ISO27002:6.2",
+   "vindplaats": "§6.2",
+   "titel": "Arbeidsovereenkomst",
+   "kader": "ISO27002"
+  },
+  "ISO27002:6.3": {
+   "id": "ISO27002:6.3",
+   "vindplaats": "§6.3",
+   "titel": "Bewustwording van, opleiding en training in informatiebeveiliging",
+   "kader": "ISO27002"
+  },
+  "ISO27002:6.4": {
+   "id": "ISO27002:6.4",
+   "vindplaats": "§6.4",
+   "titel": "Disciplinaire procedure",
+   "kader": "ISO27002"
+  },
+  "ISO27002:6.5": {
+   "id": "ISO27002:6.5",
+   "vindplaats": "§6.5",
+   "titel": "Verantwoordelijkheden na beëindiging of wijziging van het dienstverband",
+   "kader": "ISO27002"
+  },
+  "ISO27002:6.6": {
+   "id": "ISO27002:6.6",
+   "vindplaats": "§6.6",
+   "titel": "Vertrouwelijkheids- of geheimhoudingsovereenkomsten",
+   "kader": "ISO27002"
+  },
+  "ISO27002:6.7": {
+   "id": "ISO27002:6.7",
+   "vindplaats": "§6.7",
+   "titel": "Werken op afstand",
+   "kader": "ISO27002"
+  },
+  "ISO27002:6.8": {
+   "id": "ISO27002:6.8",
+   "vindplaats": "§6.8",
+   "titel": "Melden van informatiebeveiligingsgebeurtenissen",
+   "kader": "ISO27002"
+  },
+  "ISO27002:7.1": {
+   "id": "ISO27002:7.1",
+   "vindplaats": "§7.1",
+   "titel": "Fysieke beveiligingszones",
+   "kader": "ISO27002"
+  },
+  "ISO27002:7.2": {
+   "id": "ISO27002:7.2",
+   "vindplaats": "§7.2",
+   "titel": "Fysieke toegangsbeveiliging",
+   "kader": "ISO27002"
+  },
+  "ISO27002:7.3": {
+   "id": "ISO27002:7.3",
+   "vindplaats": "§7.3",
+   "titel": "Beveiligen van kantoren, ruimten en faciliteiten",
+   "kader": "ISO27002"
+  },
+  "ISO27002:7.4": {
+   "id": "ISO27002:7.4",
+   "vindplaats": "§7.4",
+   "titel": "Monitoren van de fysieke beveiliging",
+   "kader": "ISO27002"
+  },
+  "ISO27002:7.5": {
+   "id": "ISO27002:7.5",
+   "vindplaats": "§7.5",
+   "titel": "Beschermen tegen fysieke en omgevingsdreigingen",
+   "kader": "ISO27002"
+  },
+  "ISO27002:7.6": {
+   "id": "ISO27002:7.6",
+   "vindplaats": "§7.6",
+   "titel": "Werken in beveiligde zones",
+   "kader": "ISO27002"
+  },
+  "ISO27002:7.7": {
+   "id": "ISO27002:7.7",
+   "vindplaats": "§7.7",
+   "titel": "'Clear desk' en 'clear screen'",
+   "kader": "ISO27002"
+  },
+  "ISO27002:7.8": {
+   "id": "ISO27002:7.8",
+   "vindplaats": "§7.8",
+   "titel": "Plaatsen en beschermen van apparatuur",
+   "kader": "ISO27002"
+  },
+  "ISO27002:7.9": {
+   "id": "ISO27002:7.9",
+   "vindplaats": "§7.9",
+   "titel": "Beveiligen van bedrijfsmiddelen buiten het terrein",
+   "kader": "ISO27002"
+  },
+  "ISO27002:7.10": {
+   "id": "ISO27002:7.10",
+   "vindplaats": "§7.10",
+   "titel": "Opslagmedia",
+   "kader": "ISO27002"
+  },
+  "ISO27002:7.11": {
+   "id": "ISO27002:7.11",
+   "vindplaats": "§7.11",
+   "titel": "Nutsvoorzieningen",
+   "kader": "ISO27002"
+  },
+  "ISO27002:7.12": {
+   "id": "ISO27002:7.12",
+   "vindplaats": "§7.12",
+   "titel": "Beveiligen van bekabeling",
+   "kader": "ISO27002"
+  },
+  "ISO27002:7.13": {
+   "id": "ISO27002:7.13",
+   "vindplaats": "§7.13",
+   "titel": "Onderhoud van apparatuur",
+   "kader": "ISO27002"
+  },
+  "ISO27002:7.14": {
+   "id": "ISO27002:7.14",
+   "vindplaats": "§7.14",
+   "titel": "Veilig verwijderen of hergebruiken van apparatuur",
+   "kader": "ISO27002"
+  },
+  "ISO27002:8.1": {
+   "id": "ISO27002:8.1",
+   "vindplaats": "§8.1",
+   "titel": "'User endpoint devices'",
    "kader": "ISO27002"
   },
   "ISO27002:8.2": {
@@ -25644,10 +26294,28 @@
    "titel": "Beperking toegang tot informatie",
    "kader": "ISO27002"
   },
+  "ISO27002:8.4": {
+   "id": "ISO27002:8.4",
+   "vindplaats": "§8.4",
+   "titel": "Toegangsbeveiliging op broncode",
+   "kader": "ISO27002"
+  },
   "ISO27002:8.5": {
    "id": "ISO27002:8.5",
    "vindplaats": "§8.5",
    "titel": "Beveiligde authenticatie",
+   "kader": "ISO27002"
+  },
+  "ISO27002:8.6": {
+   "id": "ISO27002:8.6",
+   "vindplaats": "§8.6",
+   "titel": "Capaciteitsbeheer",
+   "kader": "ISO27002"
+  },
+  "ISO27002:8.7": {
+   "id": "ISO27002:8.7",
+   "vindplaats": "§8.7",
+   "titel": "Bescherming tegen malware",
    "kader": "ISO27002"
   },
   "ISO27002:8.8": {
@@ -25660,6 +26328,30 @@
    "id": "ISO27002:8.9",
    "vindplaats": "§8.9",
    "titel": "Configuratiebeheer",
+   "kader": "ISO27002"
+  },
+  "ISO27002:8.10": {
+   "id": "ISO27002:8.10",
+   "vindplaats": "§8.10",
+   "titel": "Wissen van informatie",
+   "kader": "ISO27002"
+  },
+  "ISO27002:8.11": {
+   "id": "ISO27002:8.11",
+   "vindplaats": "§8.11",
+   "titel": "Maskeren van gegevens",
+   "kader": "ISO27002"
+  },
+  "ISO27002:8.12": {
+   "id": "ISO27002:8.12",
+   "vindplaats": "§8.12",
+   "titel": "Voorkomen van gegevenslekken (data leakage prevention)",
+   "kader": "ISO27002"
+  },
+  "ISO27002:8.13": {
+   "id": "ISO27002:8.13",
+   "vindplaats": "§8.13",
+   "titel": "Back-up van informatie",
    "kader": "ISO27002"
   },
   "ISO27002:8.14": {
@@ -25680,10 +26372,46 @@
    "titel": "Monitoren van activiteiten",
    "kader": "ISO27002"
   },
+  "ISO27002:8.17": {
+   "id": "ISO27002:8.17",
+   "vindplaats": "§8.17",
+   "titel": "Kloksynchronisatie",
+   "kader": "ISO27002"
+  },
+  "ISO27002:8.18": {
+   "id": "ISO27002:8.18",
+   "vindplaats": "§8.18",
+   "titel": "Gebruik van speciale systeemhulpmiddelen",
+   "kader": "ISO27002"
+  },
+  "ISO27002:8.19": {
+   "id": "ISO27002:8.19",
+   "vindplaats": "§8.19",
+   "titel": "Installeren van software op operationele systemen",
+   "kader": "ISO27002"
+  },
+  "ISO27002:8.20": {
+   "id": "ISO27002:8.20",
+   "vindplaats": "§8.20",
+   "titel": "Beveiliging netwerkcomponenten",
+   "kader": "ISO27002"
+  },
+  "ISO27002:8.21": {
+   "id": "ISO27002:8.21",
+   "vindplaats": "§8.21",
+   "titel": "Beveiliging van netwerkdiensten",
+   "kader": "ISO27002"
+  },
   "ISO27002:8.22": {
    "id": "ISO27002:8.22",
    "vindplaats": "§8.22",
    "titel": "Netwerksegmentatie",
+   "kader": "ISO27002"
+  },
+  "ISO27002:8.23": {
+   "id": "ISO27002:8.23",
+   "vindplaats": "§8.23",
+   "titel": "Toepassen van webfilters",
    "kader": "ISO27002"
   },
   "ISO27002:8.24": {
@@ -25696,6 +26424,12 @@
    "id": "ISO27002:8.25",
    "vindplaats": "§8.25",
    "titel": "Beveiligen tijdens de ontwikkelcyclus",
+   "kader": "ISO27002"
+  },
+  "ISO27002:8.26": {
+   "id": "ISO27002:8.26",
+   "vindplaats": "§8.26",
+   "titel": "Toepassingsbeveiligingseisen",
    "kader": "ISO27002"
   },
   "ISO27002:8.27": {
@@ -25716,6 +26450,12 @@
    "titel": "Testen van de beveiliging tijdens ontwikkeling en acceptatie",
    "kader": "ISO27002"
   },
+  "ISO27002:8.30": {
+   "id": "ISO27002:8.30",
+   "vindplaats": "§8.30",
+   "titel": "Uitbestede systeemontwikkeling",
+   "kader": "ISO27002"
+  },
   "ISO27002:8.31": {
    "id": "ISO27002:8.31",
    "vindplaats": "§8.31",
@@ -25726,6 +26466,18 @@
    "id": "ISO27002:8.32",
    "vindplaats": "§8.32",
    "titel": "Wijzigingsbeheer",
+   "kader": "ISO27002"
+  },
+  "ISO27002:8.33": {
+   "id": "ISO27002:8.33",
+   "vindplaats": "§8.33",
+   "titel": "Testgegevens",
+   "kader": "ISO27002"
+  },
+  "ISO27002:8.34": {
+   "id": "ISO27002:8.34",
+   "vindplaats": "§8.34",
+   "titel": "Bescherming van informatiesystemen tijdens audits",
    "kader": "ISO27002"
   },
   "NCS7510:algemeen": {
@@ -33822,7 +34574,14 @@
      "B"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "ISO/IEC 27005:2022 tabel A.10"
+    "herkomst": "ISO/IEC 27005:2022 tabel A.10",
+    "beheerst_door": [
+     "ISO27002:7.5"
+    ],
+    "koppeling": {
+     "status": "beoordeeld",
+     "herkomst": "Kees Hintzbergen, 21-12-2026"
+    }
    },
    {
     "code": "TP03",
@@ -33833,7 +34592,14 @@
      "B"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "ISO/IEC 27005:2022 tabel A.10"
+    "herkomst": "ISO/IEC 27005:2022 tabel A.10",
+    "beheerst_door": [
+     "ISO27002:7.5"
+    ],
+    "koppeling": {
+     "status": "beoordeeld",
+     "herkomst": "Kees Hintzbergen, 21-12-2026"
+    }
    },
    {
     "code": "TP04",
@@ -33844,7 +34610,14 @@
      "B"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "ISO/IEC 27005:2022 tabel A.10"
+    "herkomst": "ISO/IEC 27005:2022 tabel A.10",
+    "beheerst_door": [
+     "ISO27002:7.5"
+    ],
+    "koppeling": {
+     "status": "beoordeeld",
+     "herkomst": "Kees Hintzbergen, 21-12-2026"
+    }
    },
    {
     "code": "TP06",
@@ -33855,7 +34628,14 @@
      "B"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "ISO/IEC 27005:2022 tabel A.10"
+    "herkomst": "ISO/IEC 27005:2022 tabel A.10",
+    "beheerst_door": [
+     "ISO27002:7.5"
+    ],
+    "koppeling": {
+     "status": "beoordeeld",
+     "herkomst": "Kees Hintzbergen, 21-12-2026"
+    }
    },
    {
     "code": "TN02",
@@ -33866,7 +34646,14 @@
      "B"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "ISO/IEC 27005:2022 tabel A.10"
+    "herkomst": "ISO/IEC 27005:2022 tabel A.10",
+    "beheerst_door": [
+     "ISO27002:7.5"
+    ],
+    "koppeling": {
+     "status": "beoordeeld",
+     "herkomst": "Kees Hintzbergen, 21-12-2026"
+    }
    },
    {
     "code": "TN03",
@@ -33877,7 +34664,14 @@
      "B"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "ISO/IEC 27005:2022 tabel A.10"
+    "herkomst": "ISO/IEC 27005:2022 tabel A.10",
+    "beheerst_door": [
+     "ISO27002:7.5"
+    ],
+    "koppeling": {
+     "status": "beoordeeld",
+     "herkomst": "Kees Hintzbergen, 21-12-2026"
+    }
    },
    {
     "code": "TN04",
@@ -33888,7 +34682,14 @@
      "B"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "ISO/IEC 27005:2022 tabel A.10"
+    "herkomst": "ISO/IEC 27005:2022 tabel A.10",
+    "beheerst_door": [
+     "ISO27002:7.5"
+    ],
+    "koppeling": {
+     "status": "beoordeeld",
+     "herkomst": "Kees Hintzbergen, 21-12-2026"
+    }
    },
    {
     "code": "TN05",
@@ -33910,7 +34711,14 @@
      "B"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "ISO/IEC 27005:2022 tabel A.10"
+    "herkomst": "ISO/IEC 27005:2022 tabel A.10",
+    "beheerst_door": [
+     "ISO27002:7.11"
+    ],
+    "koppeling": {
+     "status": "beoordeeld",
+     "herkomst": "voorstel Claude, akkoord Kees Hintzbergen, 21-12-2026 (was 7.5)"
+    }
    },
    {
     "code": "TI03",
@@ -33932,7 +34740,14 @@
      "B"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "ISO/IEC 27005:2022 tabel A.10"
+    "herkomst": "ISO/IEC 27005:2022 tabel A.10",
+    "beheerst_door": [
+     "ISO27002:7.11"
+    ],
+    "koppeling": {
+     "status": "beoordeeld",
+     "herkomst": "Kees Hintzbergen, 21-12-2026"
+    }
    },
    {
     "code": "TI06",
@@ -33944,7 +34759,14 @@
      "I"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "ISO/IEC 27005:2022 tabel A.10"
+    "herkomst": "ISO/IEC 27005:2022 tabel A.10",
+    "beheerst_door": [
+     "ISO27002:7.12"
+    ],
+    "koppeling": {
+     "status": "beoordeeld",
+     "herkomst": "Kees Hintzbergen, 21-12-2026"
+    }
    },
    {
     "code": "TH03",
@@ -33956,7 +34778,14 @@
      "I"
     ],
     "afhankelijk_van_risicobron": true,
-    "herkomst": "ISO/IEC 27005:2022 tabel A.10"
+    "herkomst": "ISO/IEC 27005:2022 tabel A.10",
+    "beheerst_door": [
+     "ISO27002:7.12"
+    ],
+    "koppeling": {
+     "status": "beoordeeld",
+     "herkomst": "Kees Hintzbergen, 21-12-2026"
+    }
    },
    {
     "code": "TH05",
@@ -34113,7 +34942,15 @@
      "V"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "ISO/IEC 27005:2022 tabel A.10"
+    "herkomst": "ISO/IEC 27005:2022 tabel A.10",
+    "beheerst_door": [
+     "ISO27002:8.8",
+     "ISO27002:8.32"
+    ],
+    "koppeling": {
+     "status": "beoordeeld",
+     "herkomst": "Kees Hintzbergen, 21-12-2026"
+    }
    },
    {
     "code": "TH18",
@@ -34161,7 +34998,15 @@
      "V"
     ],
     "afhankelijk_van_risicobron": true,
-    "herkomst": "ISO/IEC 27005:2022 tabel A.10"
+    "herkomst": "ISO/IEC 27005:2022 tabel A.10",
+    "beheerst_door": [
+     "ISO27002:5.13",
+     "ISO27002:5.34"
+    ],
+    "koppeling": {
+     "status": "beoordeeld",
+     "herkomst": "Kees Hintzbergen, 21-12-2026 (5.13 preventief, 5.34)"
+    }
    },
    {
     "code": "TC01",
@@ -34221,7 +35066,14 @@
      "B"
     ],
     "afhankelijk_van_risicobron": true,
-    "herkomst": "ISO/IEC 27005:2022 tabel A.10"
+    "herkomst": "ISO/IEC 27005:2022 tabel A.10",
+    "beheerst_door": [
+     "ISO27002:5.30"
+    ],
+    "koppeling": {
+     "status": "beoordeeld",
+     "herkomst": "Kees Hintzbergen, 21-12-2026"
+    }
    },
    {
     "code": "TX03",
@@ -34245,7 +35097,17 @@
      "V"
     ],
     "afhankelijk_van_risicobron": true,
-    "herkomst": "IBD-aanvulling (leverancier, cloud, overig)"
+    "herkomst": "IBD-aanvulling (leverancier, cloud, overig)",
+    "beheerst_door": [
+     "ISO27002:8.22",
+     "ISO27002:8.21",
+     "ISO27002:8.25",
+     "ISO27002:5.23"
+    ],
+    "koppeling": {
+     "status": "beoordeeld",
+     "herkomst": "voorstel Claude, akkoord Kees Hintzbergen, 21-12-2026 (5.3 vervangen door 5.23)"
+    }
    },
    {
     "code": "TX05",
@@ -34258,7 +35120,16 @@
      "V"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "IBD-aanvulling (leverancier, cloud, overig)"
+    "herkomst": "IBD-aanvulling (leverancier, cloud, overig)",
+    "beheerst_door": [
+     "ISO27002:5.14",
+     "ISO27002:5.20",
+     "ISO27002:5.23"
+    ],
+    "koppeling": {
+     "status": "beoordeeld",
+     "herkomst": "voorstel Claude, akkoord Kees Hintzbergen, 21-12-2026 (5.23 toegevoegd)"
+    }
    },
    {
     "code": "TO03",
@@ -34269,7 +35140,16 @@
      "B"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "ISO/IEC 27005:2022 tabel A.10"
+    "herkomst": "ISO/IEC 27005:2022 tabel A.10",
+    "beheerst_door": [
+     "ISO27002:5.21",
+     "ISO27002:5.20",
+     "ISO27002:5.23"
+    ],
+    "koppeling": {
+     "status": "beoordeeld",
+     "herkomst": "Kees Hintzbergen, 21-12-2026"
+    }
    },
    {
     "code": "TO04",
@@ -34340,7 +35220,14 @@
      "V"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "IBD privacy (AVG)"
+    "herkomst": "IBD privacy (AVG)",
+    "beheerst_door": [
+     "IBD-BP-AVG:5.1"
+    ],
+    "koppeling": {
+     "status": "concept",
+     "herkomst": "voorstel Claude, 21-12-2026"
+    }
    },
    {
     "code": "AVG02",
@@ -34351,7 +35238,15 @@
      "V"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "IBD privacy (AVG)"
+    "herkomst": "IBD privacy (AVG)",
+    "beheerst_door": [
+     "IBD-BP-AVG:2.2",
+     "IBD-BP-AVG:2.4"
+    ],
+    "koppeling": {
+     "status": "concept",
+     "herkomst": "voorstel Claude, 21-12-2026"
+    }
    },
    {
     "code": "AVG03",
@@ -34362,7 +35257,14 @@
      "V"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "IBD privacy (AVG)"
+    "herkomst": "IBD privacy (AVG)",
+    "beheerst_door": [
+     "IBD-BP-AVG:4.3"
+    ],
+    "koppeling": {
+     "status": "concept",
+     "herkomst": "voorstel Claude, 21-12-2026"
+    }
    },
    {
     "code": "AVG04",
@@ -34375,7 +35277,15 @@
      "V"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "IBD privacy (AVG)"
+    "herkomst": "IBD privacy (AVG)",
+    "beheerst_door": [
+     "IBD-BP-AVG:1.2",
+     "IBD-BP-AVG:1.3"
+    ],
+    "koppeling": {
+     "status": "concept",
+     "herkomst": "voorstel Claude, 21-12-2026"
+    }
    },
    {
     "code": "AVG05",
@@ -34388,7 +35298,14 @@
      "V"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "IBD privacy (AVG)"
+    "herkomst": "IBD privacy (AVG)",
+    "beheerst_door": [
+     "IBD-BP-AVG:7.1"
+    ],
+    "koppeling": {
+     "status": "concept",
+     "herkomst": "voorstel Claude, 21-12-2026"
+    }
    },
    {
     "code": "AVG06",
@@ -34399,7 +35316,14 @@
      "V"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "IBD privacy (AVG)"
+    "herkomst": "IBD privacy (AVG)",
+    "beheerst_door": [
+     "IBD-BP-AVG:2.2"
+    ],
+    "koppeling": {
+     "status": "concept",
+     "herkomst": "voorstel Claude, 21-12-2026"
+    }
    },
    {
     "code": "AVG07",
@@ -34410,7 +35334,15 @@
      "V"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "IBD privacy (AVG)"
+    "herkomst": "IBD privacy (AVG)",
+    "beheerst_door": [
+     "IBD-BP-AVG:2.2",
+     "IBD-BP-AVG:2.4"
+    ],
+    "koppeling": {
+     "status": "concept",
+     "herkomst": "voorstel Claude, 21-12-2026"
+    }
    },
    {
     "code": "AVG08",
@@ -34421,7 +35353,15 @@
      "V"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "IBD privacy (AVG)"
+    "herkomst": "IBD privacy (AVG)",
+    "beheerst_door": [
+     "IBD-BP-AVG:2.4",
+     "IBD-BP-AVG:6.2"
+    ],
+    "koppeling": {
+     "status": "concept",
+     "herkomst": "voorstel Claude, 21-12-2026"
+    }
    },
    {
     "code": "AVG09",
@@ -34432,7 +35372,15 @@
      "V"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "IBD privacy (AVG)"
+    "herkomst": "IBD privacy (AVG)",
+    "beheerst_door": [
+     "IBD-BP-AVG:4.1",
+     "IBD-BP-AVG:4.5"
+    ],
+    "koppeling": {
+     "status": "concept",
+     "herkomst": "voorstel Claude, 21-12-2026"
+    }
    },
    {
     "code": "AVG10",
@@ -34443,7 +35391,14 @@
      "V"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "IBD privacy (AVG)"
+    "herkomst": "IBD privacy (AVG)",
+    "beheerst_door": [
+     "IBD-BP-AVG:4.2"
+    ],
+    "koppeling": {
+     "status": "concept",
+     "herkomst": "voorstel Claude, 21-12-2026"
+    }
    },
    {
     "code": "AVG11",
@@ -34454,7 +35409,15 @@
      "V"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "IBD privacy (AVG)"
+    "herkomst": "IBD privacy (AVG)",
+    "beheerst_door": [
+     "IBD-BP-AVG:5.1",
+     "IBD-BP-AVG:5.2"
+    ],
+    "koppeling": {
+     "status": "concept",
+     "herkomst": "voorstel Claude, 21-12-2026"
+    }
    },
    {
     "code": "AVG12",
@@ -34466,7 +35429,15 @@
      "V"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "IBD privacy (AVG)"
+    "herkomst": "IBD privacy (AVG)",
+    "beheerst_door": [
+     "IBD-BP-AVG:5.1",
+     "IBD-BP-AVG:5.2"
+    ],
+    "koppeling": {
+     "status": "concept",
+     "herkomst": "voorstel Claude, 21-12-2026"
+    }
    },
    {
     "code": "AVG13",
@@ -34478,7 +35449,14 @@
      "V"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "IBD privacy (AVG)"
+    "herkomst": "IBD privacy (AVG)",
+    "beheerst_door": [
+     "IBD-BP-AVG:5.1"
+    ],
+    "koppeling": {
+     "status": "concept",
+     "herkomst": "voorstel Claude, 21-12-2026"
+    }
    },
    {
     "code": "AVG14",
@@ -34490,7 +35468,15 @@
      "V"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "IBD privacy (AVG)"
+    "herkomst": "IBD privacy (AVG)",
+    "beheerst_door": [
+     "IBD-BP-AVG:5.1",
+     "IBD-BP-AVG:2.2"
+    ],
+    "koppeling": {
+     "status": "concept",
+     "herkomst": "voorstel Claude, 21-12-2026"
+    }
    },
    {
     "code": "AVG15",
@@ -34502,7 +35488,14 @@
      "V"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "IBD privacy (AVG)"
+    "herkomst": "IBD privacy (AVG)",
+    "beheerst_door": [
+     "IBD-BP-AVG:4.4"
+    ],
+    "koppeling": {
+     "status": "concept",
+     "herkomst": "voorstel Claude, 21-12-2026"
+    }
    },
    {
     "code": "AVG16",
@@ -34514,7 +35507,15 @@
      "V"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "IBD privacy (AVG)"
+    "herkomst": "IBD privacy (AVG)",
+    "beheerst_door": [
+     "IBD-BP-AVG:4.4",
+     "IBD-BP-AVG:2.4"
+    ],
+    "koppeling": {
+     "status": "concept",
+     "herkomst": "voorstel Claude, 21-12-2026"
+    }
    },
    {
     "code": "AVG17",
@@ -34526,7 +35527,15 @@
      "V"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "IBD privacy (AVG)"
+    "herkomst": "IBD privacy (AVG)",
+    "beheerst_door": [
+     "IBD-BP-AVG:4.4",
+     "IBD-BP-AVG:3.4"
+    ],
+    "koppeling": {
+     "status": "concept",
+     "herkomst": "voorstel Claude, 21-12-2026"
+    }
    },
    {
     "code": "AVG18",
@@ -34538,7 +35547,15 @@
      "V"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "IBD privacy (AVG)"
+    "herkomst": "IBD privacy (AVG)",
+    "beheerst_door": [
+     "IBD-BP-AVG:4.4",
+     "IBD-BP-AVG:4.1"
+    ],
+    "koppeling": {
+     "status": "concept",
+     "herkomst": "voorstel Claude, 21-12-2026"
+    }
    },
    {
     "code": "AVG19",
@@ -34549,7 +35566,14 @@
      "I"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "IBD privacy (AVG)"
+    "herkomst": "IBD privacy (AVG)",
+    "beheerst_door": [
+     "IBD-BP-AVG:4.6"
+    ],
+    "koppeling": {
+     "status": "concept",
+     "herkomst": "voorstel Claude, 21-12-2026"
+    }
    },
    {
     "code": "AVG20",
@@ -34560,7 +35584,15 @@
      "I"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "IBD privacy (AVG)"
+    "herkomst": "IBD privacy (AVG)",
+    "beheerst_door": [
+     "IBD-BP-AVG:4.6",
+     "IBD-BP-AVG:6.4"
+    ],
+    "koppeling": {
+     "status": "concept",
+     "herkomst": "voorstel Claude, 21-12-2026"
+    }
    },
    {
     "code": "AVG21",
@@ -34571,7 +35603,15 @@
      "V"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "IBD privacy (AVG)"
+    "herkomst": "IBD privacy (AVG)",
+    "beheerst_door": [
+     "IBD-BP-AVG:6.2",
+     "IBD-BP-AVG:6.3"
+    ],
+    "koppeling": {
+     "status": "concept",
+     "herkomst": "voorstel Claude, 21-12-2026"
+    }
    },
    {
     "code": "AVG22",
@@ -34583,7 +35623,14 @@
     ],
     "afhankelijk_van_risicobron": false,
     "herkomst": "IBD privacy (AVG)",
-    "opmerking": "De bronlijst vermeldt '(gelijk aan 3)'; betekenis nagaan."
+    "opmerking": "De bronlijst vermeldt '(gelijk aan 3)'; betekenis nagaan.",
+    "beheerst_door": [
+     "IBD-BP-AVG:2.5"
+    ],
+    "koppeling": {
+     "status": "concept",
+     "herkomst": "voorstel Claude, 21-12-2026"
+    }
    },
    {
     "code": "AVG23",
@@ -34594,7 +35641,15 @@
      "V"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "IBD privacy (AVG)"
+    "herkomst": "IBD privacy (AVG)",
+    "beheerst_door": [
+     "IBD-BP-AVG:6.4",
+     "IBD-BP-AVG:6.3"
+    ],
+    "koppeling": {
+     "status": "concept",
+     "herkomst": "voorstel Claude, 21-12-2026"
+    }
    },
    {
     "code": "AVG24",
@@ -34605,7 +35660,14 @@
      "V"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "IBD privacy (AVG)"
+    "herkomst": "IBD privacy (AVG)",
+    "beheerst_door": [
+     "IBD-BP-AVG:6.2"
+    ],
+    "koppeling": {
+     "status": "concept",
+     "herkomst": "voorstel Claude, 21-12-2026"
+    }
    },
    {
     "code": "AVG25",
@@ -34616,7 +35678,14 @@
      "V"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "IBD privacy (AVG)"
+    "herkomst": "IBD privacy (AVG)",
+    "beheerst_door": [
+     "IBD-BP-AVG:5.2"
+    ],
+    "koppeling": {
+     "status": "concept",
+     "herkomst": "voorstel Claude, 21-12-2026"
+    }
    },
    {
     "code": "AVG26",
@@ -34627,7 +35696,14 @@
      "V"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "IBD privacy (AVG)"
+    "herkomst": "IBD privacy (AVG)",
+    "beheerst_door": [
+     "IBD-BP-AVG:6.4"
+    ],
+    "koppeling": {
+     "status": "concept",
+     "herkomst": "voorstel Claude, 21-12-2026"
+    }
    },
    {
     "code": "AVG27",
@@ -34639,7 +35715,15 @@
      "V"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "IBD privacy (AVG)"
+    "herkomst": "IBD privacy (AVG)",
+    "beheerst_door": [
+     "IBD-BP-AVG:6.4",
+     "IBD-BP-AVG:6.2"
+    ],
+    "koppeling": {
+     "status": "concept",
+     "herkomst": "voorstel Claude, 21-12-2026"
+    }
    },
    {
     "code": "AVG28",
@@ -34650,7 +35734,14 @@
      "V"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "IBD privacy (AVG)"
+    "herkomst": "IBD privacy (AVG)",
+    "beheerst_door": [
+     "IBD-BP-AVG:6.4"
+    ],
+    "koppeling": {
+     "status": "concept",
+     "herkomst": "voorstel Claude, 21-12-2026"
+    }
    },
    {
     "code": "AVG29",
@@ -34661,7 +35752,15 @@
      "V"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "IBD privacy (AVG)"
+    "herkomst": "IBD privacy (AVG)",
+    "beheerst_door": [
+     "IBD-BP-AVG:2.4",
+     "IBD-BP-AVG:6.3"
+    ],
+    "koppeling": {
+     "status": "concept",
+     "herkomst": "voorstel Claude, 21-12-2026"
+    }
    },
    {
     "code": "AVG30",
@@ -34672,7 +35771,15 @@
      "V"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "IBD privacy (AVG)"
+    "herkomst": "IBD privacy (AVG)",
+    "beheerst_door": [
+     "IBD-BP-AVG:6.3",
+     "IBD-BP-AVG:2.4"
+    ],
+    "koppeling": {
+     "status": "concept",
+     "herkomst": "voorstel Claude, 21-12-2026"
+    }
    },
    {
     "code": "AVG31",
@@ -34683,7 +35790,14 @@
      "V"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "IBD privacy (AVG)"
+    "herkomst": "IBD privacy (AVG)",
+    "beheerst_door": [
+     "IBD-BP-AVG:2.4"
+    ],
+    "koppeling": {
+     "status": "concept",
+     "herkomst": "voorstel Claude, 21-12-2026"
+    }
    },
    {
     "code": "AVG32",
@@ -34694,7 +35808,14 @@
      "V"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "IBD privacy (AVG)"
+    "herkomst": "IBD privacy (AVG)",
+    "beheerst_door": [
+     "IBD-BP-AVG:4.5"
+    ],
+    "koppeling": {
+     "status": "concept",
+     "herkomst": "voorstel Claude, 21-12-2026"
+    }
    },
    {
     "code": "AVG33",
@@ -34705,7 +35826,14 @@
      "V"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "IBD privacy (AVG)"
+    "herkomst": "IBD privacy (AVG)",
+    "beheerst_door": [
+     "IBD-BP-AVG:4.1"
+    ],
+    "koppeling": {
+     "status": "concept",
+     "herkomst": "voorstel Claude, 21-12-2026"
+    }
    },
    {
     "code": "AVG34",
@@ -34716,7 +35844,14 @@
      "V"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "IBD privacy (AVG)"
+    "herkomst": "IBD privacy (AVG)",
+    "beheerst_door": [
+     "IBD-BP-AVG:4.5"
+    ],
+    "koppeling": {
+     "status": "concept",
+     "herkomst": "voorstel Claude, 21-12-2026"
+    }
    },
    {
     "code": "TP05",
@@ -34727,7 +35862,14 @@
      "B"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "ISO/IEC 27005:2022 tabel A.10"
+    "herkomst": "ISO/IEC 27005:2022 tabel A.10",
+    "beheerst_door": [
+     "ISO27002:7.5"
+    ],
+    "koppeling": {
+     "status": "beoordeeld",
+     "herkomst": "voorstel Claude, akkoord Kees Hintzbergen, 21-12-2026"
+    }
    },
    {
     "code": "TN06",
@@ -34738,7 +35880,15 @@
      "B"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "ISO/IEC 27005:2022 tabel A.10"
+    "herkomst": "ISO/IEC 27005:2022 tabel A.10",
+    "beheerst_door": [
+     "ISO27002:5.29",
+     "ISO27002:5.30"
+    ],
+    "koppeling": {
+     "status": "beoordeeld",
+     "herkomst": "voorstel Claude, akkoord Kees Hintzbergen, 21-12-2026"
+    }
    },
    {
     "code": "TI07",
@@ -34749,7 +35899,15 @@
      "B"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "ISO/IEC 27005:2022 tabel A.10"
+    "herkomst": "ISO/IEC 27005:2022 tabel A.10",
+    "beheerst_door": [
+     "ISO27002:7.5",
+     "ISO27002:7.8"
+    ],
+    "koppeling": {
+     "status": "beoordeeld",
+     "herkomst": "voorstel Claude, akkoord Kees Hintzbergen, 21-12-2026"
+    }
    },
    {
     "code": "TI08",
@@ -34760,7 +35918,15 @@
      "B"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "ISO/IEC 27005:2022 tabel A.10"
+    "herkomst": "ISO/IEC 27005:2022 tabel A.10",
+    "beheerst_door": [
+     "ISO27002:7.5",
+     "ISO27002:7.8"
+    ],
+    "koppeling": {
+     "status": "beoordeeld",
+     "herkomst": "voorstel Claude, akkoord Kees Hintzbergen, 21-12-2026"
+    }
    },
    {
     "code": "TH01",
@@ -34771,7 +35937,16 @@
      "B"
     ],
     "afhankelijk_van_risicobron": true,
-    "herkomst": "ISO/IEC 27005:2022 tabel A.10"
+    "herkomst": "ISO/IEC 27005:2022 tabel A.10",
+    "beheerst_door": [
+     "ISO27002:7.1",
+     "ISO27002:7.4",
+     "ISO27002:5.29"
+    ],
+    "koppeling": {
+     "status": "beoordeeld",
+     "herkomst": "voorstel Claude, akkoord Kees Hintzbergen, 21-12-2026"
+    }
    },
    {
     "code": "TH08",
@@ -34807,7 +35982,15 @@
      "V"
     ],
     "afhankelijk_van_risicobron": true,
-    "herkomst": "ISO/IEC 27005:2022 tabel A.10"
+    "herkomst": "ISO/IEC 27005:2022 tabel A.10",
+    "beheerst_door": [
+     "ISO27002:8.7",
+     "ISO27002:8.23"
+    ],
+    "koppeling": {
+     "status": "beoordeeld",
+     "herkomst": "voorstel Claude, akkoord Kees Hintzbergen, 21-12-2026"
+    }
    },
    {
     "code": "TH15",
@@ -34843,7 +36026,16 @@
      "I"
     ],
     "afhankelijk_van_risicobron": true,
-    "herkomst": "ISO/IEC 27005:2022 tabel A.10"
+    "herkomst": "ISO/IEC 27005:2022 tabel A.10",
+    "beheerst_door": [
+     "ISO27002:7.8",
+     "ISO27002:7.10",
+     "ISO27002:7.14"
+    ],
+    "koppeling": {
+     "status": "beoordeeld",
+     "herkomst": "voorstel Claude, akkoord Kees Hintzbergen, 21-12-2026"
+    }
    },
    {
     "code": "TH25",
@@ -34856,7 +36048,14 @@
      "V"
     ],
     "afhankelijk_van_risicobron": true,
-    "herkomst": "ISO/IEC 27005:2022 tabel A.10"
+    "herkomst": "ISO/IEC 27005:2022 tabel A.10",
+    "beheerst_door": [
+     "ISO27002:8.7"
+    ],
+    "koppeling": {
+     "status": "beoordeeld",
+     "herkomst": "voorstel Claude, akkoord Kees Hintzbergen, 21-12-2026"
+    }
    },
    {
     "code": "TC03",
@@ -34881,7 +36080,14 @@
      "V"
     ],
     "afhankelijk_van_risicobron": false,
-    "herkomst": "ISO/IEC 27005:2022 tabel A.10"
+    "herkomst": "ISO/IEC 27005:2022 tabel A.10",
+    "beheerst_door": [
+     "ISO27002:5.4"
+    ],
+    "koppeling": {
+     "status": "beoordeeld",
+     "herkomst": "voorstel Claude, akkoord Kees Hintzbergen, 21-12-2026"
+    }
    }
   ]
  },

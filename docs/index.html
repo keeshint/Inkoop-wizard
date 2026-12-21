@@ -509,7 +509,7 @@
 
   function bronLabel(id) {
     const b = D.bronnen[id]; const kd = D.kaders[b.kader];
-    const kort = { "ISO27002": "ISO 27002", "UV2024-2690": "UV 2024/2690", "AIAct": "AI Act", "ABRO2026": "ABRO 2026", "NEN7510-1": "NEN 7510-1", "NEN7510-2": "NEN 7510-2" }[b.kader] || b.kader;
+    const kort = { "ISO27002": "ISO 27002", "UV2024-2690": "UV 2024/2690", "AIAct": "AI Act", "ABRO2026": "ABRO 2026", "NEN7510-1": "NEN 7510-1", "NEN7510-2": "NEN 7510-2", "IBD-BP-AVG": "Borgingsproduct AVG" }[b.kader] || b.kader;
     return `${kort} ${b.vindplaats === "algemeen" ? "" : b.vindplaats}${b.kenmerk ? " " + b.kenmerk : ""}`.trim();
   }
 
@@ -539,12 +539,20 @@
     const tel = {}; for (const d of Object.values(D.duiding || {})) for (const c of d.dreigingen || []) tel[c] = (tel[c] || 0) + 1;
     return `<h3 id="k-dreigingen">Dreigingencatalogus <span class="mono">(${D.dreigingen.dreigingen.length})</span></h3>
       <p class="uitleg">De IBD-dreigingenlijst, met de codes van ISO/IEC 27005:2022 tabel A.10 als index (TP, TN, TI, TH, TT, TC, TO), aangevuld met eigen dreigingen (TX) en privacydreigingen (AVG). Een dreiging is een neutrale beschrijving van wat er mis kan gaan. Per normregel staat welke dreigingen de maatregel afdekt en wat er gebeurt als de maatregel ontbreekt. Het risico (kans en impact) is contextafhankelijk en hoort bij de concrete inkoop.</p>
-      <details><summary>Catalogus tonen</summary><table><tr><th style="width:8%">Code</th><th>Dreiging</th><th style="width:11%">Raakt</th><th style="width:11%">Normregels</th></tr>
-      ${D.dreigingen.categorieen.map(cat => `<tr><td colspan="4"><strong>${esc(cat)}</strong></td></tr>` + D.dreigingen.dreigingen.filter(d => d.categorie === cat).map(d => `<tr><td class="mono">${esc(d.code)}</td><td>${esc(d.naam)}<br><span class="mono">${esc(d.uitleg)}${d.afhankelijk_van_risicobron ? " · afhankelijk van risicobron" : ""}</span>${d.opmerking ? `<p class="controleren">${esc(d.opmerking)}</p>` : ""}</td><td>${bivHtml(d.raakt)}</td><td class="mono">${tel[d.code] || ""}</td></tr>`).join("")).join("")}</table></details>`;
+      <details><summary>Catalogus tonen</summary><table><tr><th style="width:8%">Code</th><th>Dreiging</th><th style="width:11%">Raakt</th><th style="width:11%">Normregels</th><th style="width:24%">Beheerst door</th></tr>
+      ${D.dreigingen.categorieen.map(cat => `<tr><td colspan="5"><strong>${esc(cat)}</strong></td></tr>` + D.dreigingen.dreigingen.filter(d => d.categorie === cat).map(d => `<tr><td class="mono">${esc(d.code)}</td><td>${esc(d.naam)}<br><span class="mono">${esc(d.uitleg)}${d.afhankelijk_van_risicobron ? " · afhankelijk van risicobron" : ""}</span>${d.opmerking ? `<p class="controleren">${esc(d.opmerking)}</p>` : ""}</td><td>${bivHtml(d.raakt)}</td><td class="mono">${tel[d.code] || ""}</td><td>${beheerstHtml(d)}</td></tr>`).join("")).join("")}</table></details>`;
+  }
+  // ISO 27002-beheersmaatregelen of Borgingsproduct-paragrafen die een dreiging beheersen, met de status van de koppeling
+  function beheerstHtml(d) {
+    const ids = d.beheerst_door || []; if (!ids.length) return "";
+    const st = (d.koppeling || {}).status;
+    return ids.map(b => `<span class="mono" title="${esc((D.bronnen[b] || {}).titel || "")}">${esc(bronLabel(b))}</span>`).join("<br>")
+      + (st === "concept" ? ` <span class="tag aanbevolen" title="${esc((d.koppeling || {}).herkomst || "")}">concept</span>` : "");
   }
   function volledigheid(code) {
     const kd = D.kaders[code]; const items = Object.values(D.bronnen).filter(b => b.kader === code);
     const n = items.filter(b => b.ouder || !items.some(x => x.ouder)).length;
+    if (kd.volledig && !items.some(b => b.tekst)) return `volledig, alleen nummers en titels (${n})`;
     return kd.volledig ? `volledig, met tekst (${n} normregels)` : (n === 1 ? "alleen 1 verwijzing" : `alleen de ${n} verwijzingen`) + " uit de eisen, zonder tekst";
   }
 
