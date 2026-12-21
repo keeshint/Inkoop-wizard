@@ -59,17 +59,26 @@ def main():
         if not st:
             continue
         st["_bestand"] = pad.name
-        if st.get("impacttabel"):
-            # één vraag per categorie uit de impacttabel (bijlage 2 Cbr); de teksten blijven letterlijk
+        if st.get("baselinetoets"):
+            # één vraag per aspect van de baselinetoets; bij elk niveau de omschrijving uit bijlage 2 Cbr als grondslag
+            bt = yaml.safe_load((ROOT / st["baselinetoets"]).read_text(encoding="utf-8"))
             tab = yaml.safe_load((ROOT / st["impacttabel"]).read_text(encoding="utf-8"))
             labels = {"zeer_laag": "Zeer laag", "laag": "Laag", "middel": "Middel", "hoog": "Hoog", "zeer_hoog": "Zeer hoog"}
-            impact = [{"sleutel": f"imp_{i:02d}", "code": f"B{i}", "vraag": c["categorie"], "toelichting": c["omschrijving"],
-                       "lijst": True, "impact": True,
-                       "opties": [{"waarde": k, "label": v, "toelichting": c["niveaus"].get(k, "")} for k, v in labels.items()]}
-                      for i, c in enumerate(tab["categorieen"], 1)]
-            st["vragen"] = st["vragen"][:1] + impact + st["vragen"][1:]
-            st["impactbron"] = tab["bron"]
-            del st["impacttabel"]
+            impact = []
+            for a in bt["aspecten"]:
+                cat = tab["categorieen"][a["bijlage2"] - 1]
+                impact.append({
+                    "sleutel": f"imp_{a['nr']:02d}", "code": f"B{a['nr']}",
+                    "vraag": a["aspect"] + ("" if a["telt_mee"] else " (informatief, telt niet mee)"),
+                    "toelichting": a["vraag"], "lijst": True, "impact": True, "telt_mee": a["telt_mee"], "biv": a["biv"],
+                    "bijlage2": cat["categorie"],
+                    "tonen_als": {"vraag": "belang_bron", "in": ["baselinetoets"]},
+                    "opties": [{"waarde": k, "label": v, "toelichting": a["niveaus"][k],
+                                "grondslag": cat["niveaus"].get(k, "")} for k, v in labels.items()]})
+            pos = next(i for i, q in enumerate(st["vragen"]) if q["sleutel"] == "locatie_risico")
+            st["vragen"] = st["vragen"][:pos] + impact + st["vragen"][pos:]
+            st["impactbron"] = f"{bt['bron']}; {tab['bron']}"
+            del st["baselinetoets"], st["impacttabel"]
         stappen.append(st)
         for q in st["vragen"]:
             if q["sleutel"] in sleutels:

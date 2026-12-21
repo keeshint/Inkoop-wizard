@@ -1,0 +1,331 @@
+# Overgenomen uit de Generieke Baselinetoets BIO2 3.2 met scripts/import_baselinetoets.py. Niet met de hand wijzigen.
+bron: Generieke Baselinetoets BIO2, versie 3.2 (definitief, 14 oktober 2026), tabblad 1. IMPACT
+werkwijze: 'Basis: de hoogste impactscore over de meetellende aspecten bepaalt het belang; de kans staat vast op
+  3 (Midden). Kans x impact geeft het risiconiveau; vanaf 10 (Hoog) is een aanvullende risicoanalyse vereist.'
+aspecten:
+- nr: 1
+  aspect: Beschikbaarheid — RPO (dataverlies)
+  vraag: Hoeveel dataverlies is acceptabel? (Recovery Point Objective)
+  niveaus:
+    zeer_laag: Dataverlies ≤36 uur acceptabel
+    laag: Dataverlies ≤24 uur
+    middel: Dataverlies ≤12 uur
+    hoog: Dataverlies ≤4 uur
+    zeer_hoog: Dataverlies ≤1 uur
+  telt_mee: true
+  biv:
+  - B
+  - I
+  bijlage2: 1
+- nr: 2
+  aspect: Beschikbaarheid — RTO (hersteltijd)
+  vraag: Maximaal aanvaardbare uitvalduur? (Recovery Time Objective)
+  niveaus:
+    zeer_laag: Uitval ≤1 week (5×8 uur)
+    laag: Uitval ≤2 dagen (2×8 uur)
+    middel: Uitval ≤1 dag (1×8 uur)
+    hoog: Uitval ≤4 uur
+    zeer_hoog: Uitval ≤1 uur
+  telt_mee: true
+  biv:
+  - B
+  bijlage2: 2
+- nr: 3
+  aspect: Impact op belang essentiële entiteit
+  vraag: Hoe groot is de invloed op de kernactiviteiten en strategische doelstellingen?
+  niveaus:
+    zeer_laag: Minimale invloed op kernactiviteiten
+    laag: Beperkte invloed; enige invloed strategie
+    middel: Duidelijke invloed; strategie aanpassen
+    hoog: Aanzienlijke invloed; strategische doelen in gevaar
+    zeer_hoog: Kritieke invloed; voortbestaan in gevaar
+  telt_mee: true
+  biv:
+  - I
+  - V
+  bijlage2: 3
+- nr: 4
+  aspect: Vervangbaarheid informatie
+  vraag: Hoe moeilijk is het om verloren of aangetaste informatie te vervangen?
+  niveaus:
+    zeer_laag: Gemakkelijk vervangbaar zonder noemenswaardige kosten
+    laag: Vervangbaar met enige inspanning/kosten
+    middel: Vervanging mogelijk maar aanzienlijke tijd/middelen
+    hoog: Moeilijk vervangbaar; hoge kosten of inspanning
+    zeer_hoog: Onvervangbaar; onherstelbare impact
+  telt_mee: true
+  biv:
+  - B
+  - I
+  bijlage2: 4
+- nr: 5
+  aspect: Te beschermen belangen (ABDO/ABRO/TBB)
+  vraag: Welk TBB-niveau is van toepassing? Score wordt automatisch overgenomen uit tab '1b. IMPACT Rijksoverheid
+    (TBB)'.
+  niveaus:
+    zeer_laag: Niet van toepassing (geen TBB-classificatie)
+    laag: TBB 4 (laagste TBB-niveau)
+    middel: TBB 4 (laagste TBB-niveau)
+    hoog: TBB 3
+    zeer_hoog: TBB 2 / TBB 1 (hoogste niveaus)
+  telt_mee: true
+  biv:
+  - V
+  bijlage2: 5
+- nr: 6
+  aspect: Classificatie vertrouwelijke informatie
+  vraag: Wat is de hoogste rubricering van informatie die verwerkt wordt?
+  niveaus:
+    zeer_laag: Ongerubriceerd (geen markering)
+    laag: Dep.V niveau 1 (standaard)
+    middel: Dep.V niveau 2 (weerstand spionage)
+    hoog: Stg. Confidentieel
+    zeer_hoog: Stg. Geheim / Stg. Zeer Geheim
+  telt_mee: true
+  biv:
+  - V
+  bijlage2: 6
+- nr: 7
+  aspect: Schade bij openbaarmaking
+  vraag: Wat zijn de gevolgen als niet-geautoriseerden kennisname krijgen?
+  niveaus:
+    zeer_laag: Geen schade bij onbevoegde kennisname
+    laag: Nadeel voor belangen van één of meer afdelingen
+    middel: Schade aan belangen gemeente/provincie/GR
+    hoog: Aanzienlijke schade aan vitale belangen van de entiteit
+    zeer_hoog: Ernstige of zeer ernstige schade aan vitale belangen
+  telt_mee: true
+  biv:
+  - V
+  bijlage2: 7
+- nr: 8
+  aspect: Kennisnemen informatie door onbevoegden
+  vraag: In welke mate is kennisname door niet-geautoriseerden ongewenst?
+  niveaus:
+    zeer_laag: Niet van toepassing (openbare informatie)
+    laag: Is ongewenst
+    middel: Moet zoveel mogelijk worden voorkomen
+    hoog: Moet worden voorkomen
+    zeer_hoog: Is onacceptabel
+  telt_mee: true
+  biv:
+  - V
+  bijlage2: 8
+- nr: 9
+  aspect: Persoonsgegevens
+  vraag: Welke categorie persoonsgegevens worden verwerkt? (AVG signaalvraag)
+  niveaus:
+    zeer_laag: Geen persoonsgegevens
+    laag: Bevat persoonsgegevens (regulier, AVG art. 4)
+    middel: Bevat bijzondere PG (art. 9) of meerdere PG-collecties
+    hoog: Meerdere collecties bijzondere persoonsgegevens
+    zeer_hoog: Grootschalige verwerking bijzondere PG; hoog risico
+  telt_mee: true
+  biv:
+  - B
+  - I
+  - V
+  bijlage2: 9
+- nr: 10
+  aspect: Politieke schade
+  vraag: Wat zijn de bestuurlijke en politieke gevolgen?
+  niveaus:
+    zeer_laag: Geen politieke gevolgen; nauwelijks merkbaar
+    laag: Beperkte politieke gevolgen; klein effect op beleid
+    middel: Duidelijke politieke gevolgen; invloed op beleid/relaties
+    hoog: Aanzienlijke politieke gevolgen; mogelijk grote beleidswijzigingen
+    zeer_hoog: Catastrofale politieke gevolgen; ontslag of grote beleidscrises
+  telt_mee: true
+  biv:
+  - I
+  - V
+  bijlage2: 10
+- nr: 11
+  aspect: Diplomatieke schade
+  vraag: Is er impact op internationale relaties of grensoverschrijdende dienstverlening?
+  niveaus:
+    zeer_laag: Geen diplomatieke schade; relaties stabiel
+    laag: Klein verlies diplomatieke goodwill; lichte spanningen
+    middel: Merkbare diplomatieke schade; samenwerking moeilijker
+    hoog: Aanzienlijke diplomatieke schade; verlies strategische samenwerking
+    zeer_hoog: Ernstige diplomatieke schade; relaties verbroken, sancties
+  telt_mee: true
+  biv:
+  - I
+  - V
+  bijlage2: 11
+- nr: 12
+  aspect: Financiële impact
+  vraag: Hoeveel budget is gemoeid? Wat is de directe financiële schade?
+  niveaus:
+    zeer_laag: Binnen afdelingsbudget opvangbaar
+    laag: Niet meer opvangbaar binnen afdelingsbudget
+    middel: Niet meer opvangbaar binnen directiebudget
+    hoog: Niet meer opvangbaar binnen begr. gemeente/prov./GR
+    zeer_hoog: Catastrofale financiële schade; leidt tot provinciaal toezicht
+  telt_mee: true
+  biv:
+  - B
+  - I
+  - V
+  bijlage2: 12
+- nr: 13
+  aspect: Directe imagoschade
+  vraag: Hoe groot is de reputatieschade voor de organisatie?
+  niveaus:
+    zeer_laag: Geen imagoschade; reputatie ongeschonden
+    laag: Lichte imagoschade; beperkt, snel herstelbaar
+    middel: Merkbare imagoschade; vertrouwen aangetast
+    hoog: Aanzienlijke imagoschade; langdurig, grote inspanning
+    zeer_hoog: Ernstige imagoschade; mogelijk onherstelbaar
+  telt_mee: true
+  biv:
+  - B
+  - I
+  - V
+  bijlage2: 13
+- nr: 14
+  aspect: Verlies van publiek respect of vertrouwen
+  vraag: Wat is het effect op het vertrouwen van burgers, bedrijven of maatschappelijke organisaties in het bestuur
+    of de gemeentelijke organisatie?
+  niveaus:
+    zeer_laag: 'Nauwelijks merkbaar verlies van vertrouwen; beperkt tot individuen of kleine groepen.
+
+
+      Voorbeelden: Klacht over wachttijd bij loket, incidentele negatieve reacties op sociale media.'
+    laag: 'Lokaal verlies van vertrouwen binnen een wijk of doelgroep; beperkt media-aandacht.
+
+
+      Voorbeelden: Onvrede over wijkontwikkeling, beperkte protesten of petities.'
+    middel: 'Breder verlies van vertrouwen; meerdere doelgroepen; lokale media-aandacht.
+
+
+      Voorbeelden: Foutieve belastingaanslagen, langdurige ICT-storing, onduidelijke communicatie.'
+    hoog: 'Aanzienlijk verlies van vertrouwen; landelijke media-aandacht.
+
+
+      Voorbeelden: Onrechtmatige uitkeringen, datalek, bestuurlijke onrust.'
+    zeer_hoog: 'Structureel verlies van vertrouwen; langdurige reputatieschade; mogelijk landelijke of juridische
+      gevolgen.
+
+
+      Voorbeelden: Fraude, corruptie, ernstige schending van burgerrechten, bestuurlijke crisis.'
+  telt_mee: true
+  biv:
+  - B
+  - I
+  - V
+  bijlage2: 14
+- nr: 15
+  aspect: Organisatiebrede negatieve publiciteit
+  vraag: Wat is het effect van organisatiebrede negatieve publiciteit op het imago, het vertrouwen van inwoners
+    en partners, en op de bestuurlijke stabiliteit?
+  niveaus:
+    zeer_laag: 'Interne of zeer beperkte externe aandacht; geen blijvende schade.
+
+
+      Voorbeeld: Kritiek in een bewonersbrief of kleine online discussie.'
+    laag: 'Lokale media-aandacht of social media-ophef; beperkt tot één onderwerp of wijk.
+
+
+      Voorbeeld: Artikel in lokale krant over fout in vergunningverlening of afvalinzameling.'
+    middel: 'Entiteit-brede aandacht; meerdere afdelingen betrokken; reputatieschade binnen de grenzen van de essentiële
+      entiteit.
+
+
+      Voorbeeld: Nieuwsitem over falende dienstverlening, datalek, of onduidelijke communicatie.'
+    hoog: 'Landelijke media-aandacht; langdurige negatieve beeldvorming; bestuurlijke verantwoording vereist.
+
+
+      Voorbeeld: Nieuwsuur-item over mismanagement, integriteitskwestie of fraude.'
+    zeer_hoog: 'Structurele reputatieschade; landelijke of internationale aandacht; mogelijk juridische of politieke
+      gevolgen.
+
+
+      Voorbeeld: Onderzoek door toezichthouder, parlementaire vragen, of internationale media-aandacht.'
+  telt_mee: true
+  biv:
+  - B
+  - I
+  - V
+  bijlage2: 15
+- nr: 16
+  aspect: Verlies van motivatie medewerkers
+  vraag: Wat is het effect op de motivatie en prestaties van medewerkers?
+  niveaus:
+    zeer_laag: Geen effect; dienstverlening op niveau
+    laag: Lichte afname motivatie; kleine vertragingen
+    middel: Merkbare daling productiviteit; meer fouten
+    hoog: Aanzienlijk verlies; frequente fouten, meer klachten
+    zeer_hoog: Extreme demotivatie; hoog verloop, diensten in gevaar
+  telt_mee: true
+  biv: []
+  bijlage2: 16
+- nr: 17
+  aspect: Verlies van management control
+  vraag: In welke mate verliest de organisatie de grip op haar processen?
+  niveaus:
+    zeer_laag: Geen verlies; processen verlopen gepland
+    laag: Klein verlies; lichte inefficiënties, snel opgelost
+    middel: Merkbaar verlies; trager besluitvormingsproces
+    hoog: Aanzienlijk verlies; protocollen niet gevolgd
+    zeer_hoog: Extreem verlies; chaotisch; processen stilgevallen
+  telt_mee: true
+  biv:
+  - B
+  - I
+  bijlage2: 17
+- nr: 18
+  aspect: Schade vitale processen
+  vraag: Leidt een incident tot verstoring van vitale maatschappelijke processen?
+  niveaus:
+    zeer_laag: Geen verstoring vitale processen
+    laag: Beperkte verstoring; snel te herstellen
+    middel: Tijdelijke hinder; vitale processen tijdelijk gehinderd
+    hoog: Aanzienlijke verstoring; vitale processen ernstig gehinderd
+    zeer_hoog: Catastrofale verstoring; vitale processen volledig stilgelegd
+  telt_mee: true
+  biv:
+  - B
+  bijlage2: 18
+- nr: 19
+  aspect: Maatschappelijke impact
+  vraag: Hoe groot is het effect op het dagelijks leven van burgers en de samenleving?
+  niveaus:
+    zeer_laag: Geen of nauwelijks merkbaar; beperkt tot kleine groep
+    laag: Enige impact op beperkte groep; alternatieven beschikbaar
+    middel: Duidelijke impact meerdere gemeenschappen; meerdere dagen
+    hoog: Aanzienlijke impact; brede bevolking geraakt
+    zeer_hoog: Ernstige maatschappelijke verstoring; sociale onrust
+  telt_mee: true
+  biv:
+  - B
+  bijlage2: 19
+- nr: 20
+  aspect: Letsel
+  vraag: Kan een incident leiden tot fysiek of psychisch letsel bij personen?
+  niveaus:
+    zeer_laag: Geen of minimale schade; geen letsel
+    laag: Lichte verwondingen; geen blijvende gevolgen
+    middel: Ernstige verwondingen; tijdelijke gevolgen
+    hoog: Zeer ernstige verwondingen; blijvende schade
+    zeer_hoog: Dodelijk letsel of onherstelbare schade
+  telt_mee: true
+  biv:
+  - B
+  - I
+  bijlage2: 20
+- nr: 21
+  aspect: Inbreuk persoonlijke levenssfeer
+  vraag: 'Hoe ernstig is de privacyinbreuk voor betrokkenen bij een incident? INFORMATIEF: deze vraag heeft geen
+    invloed op het risiconiveau van de baselinetoets. Persoonsgegevensverwerking met hoog privacyrisico vereist
+    een afzonderlijke DPIA (AVG art. 35) — dat is een apart wettelijk traject naast de BIO2-toets.'
+  niveaus:
+    zeer_laag: Geen of minimale inbreuk; geen risico betrokkenen
+    laag: Lichte inbreuk; geen blijvende gevolgen
+    middel: Merkbare inbreuk; aantasting levenssfeer
+    hoog: Ernstige inbreuk; mogelijk juridische gevolgen
+    zeer_hoog: Catastrofale privacyinbreuk; ernstige, blijvende gevolgen
+  telt_mee: false
+  biv: []
+  bijlage2: 21

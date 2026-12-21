@@ -870,8 +870,8 @@
   },
   {
    "stap": 4,
-   "titel": "Baselinetoets (impact volgens bijlage 2 Cbr)",
-   "toelichting": "Bepaal per categorie de impact als de beschikbaarheid, integriteit of vertrouwelijkheid van het systeem of de dienst wordt aangetast. Categorieën en omschrijvingen komen letterlijk uit bijlage 2 van de Cyberbeveiligingsregeling sector overheid (Stcrt. 2026, 27679). De categorie met de hoogste impact bepaalt het impactniveau; bij 'hoog' of 'zeer hoog' is het een cruciaal netwerk- en informatiesysteem (art. 4, derde lid). Het impactniveau bepaalt het borgingsniveau van de eisen: zeer laag of laag geeft N1, middel N2, hoog of zeer hoog N3. Deze toets is de onderbouwing van de eisen; neem hem op in het inkoopdossier. Centrale overheden gebruiken bijlage 1 (te beschermen belangen); die classificatie staat in de stap TBB.",
+   "titel": "Belang voor de organisatie (BIA of baselinetoets)",
+   "toelichting": "Bepaal hoe belangrijk het proces of de applicatie is voor de organisatie. Dat kan met de uitkomst van een eigen BIA, of met de baselinetoets als alternatieve BIA. De baselinetoets volgt de Generieke Baselinetoets BIO2 (versie 3.2) en de impactniveaus uit bijlage 2 van de Cyberbeveiligingsregeling sector overheid (Stcrt. 2026, 27679); bij elk niveau staat de omschrijving uit de regeling als grondslag. Het hoogste aspect bepaalt het belang. Bij hoog of zeer hoog is het een cruciaal netwerk- en informatiesysteem (art. 4, derde lid, Cbr). Het belang bepaalt het borgingsniveau van de eisen: zeer laag of laag geeft N1, middel N2, hoog of zeer hoog N3. Centrale overheden classificeren daarnaast volgens bijlage 1 (te beschermen belangen) in de stap TBB.",
    "berekening": {
     "soort": "impact_hoogste",
     "uitkomst": "borgingsniveau",
@@ -887,96 +887,185 @@
     {
      "waarde": "n1",
      "label": "N1: basisborging",
-     "toelichting": "Impactniveau zeer laag of laag."
+     "toelichting": "Belang zeer laag of laag."
     },
     {
      "waarde": "n2",
      "label": "N2: verhoogde borging",
-     "toelichting": "Impactniveau middel."
+     "toelichting": "Belang middel."
     },
     {
      "waarde": "n3",
      "label": "N3: maximale borging",
-     "toelichting": "Impactniveau hoog of zeer hoog; cruciaal netwerk- en informatiesysteem (art. 4, derde lid, Cbr)."
+     "toelichting": "Belang hoog of zeer hoog; cruciaal netwerk- en informatiesysteem (art. 4, derde lid, Cbr)."
     }
    ],
    "vragen": [
     {
-     "sleutel": "bia_verwijzing",
+     "sleutel": "belang_bron",
      "code": "B0",
-     "vraag": "Verwijzing naar een eigen BIA of risicoanalyse (optioneel)",
-     "toelichting": "Vul in als er naast deze toets een BIA of risicoanalyse is. De verwijzing komt bovenaan het programma van eisen en in de export.",
+     "vraag": "Hoe bepaal je het belang van het proces of de applicatie?",
+     "opties": [
+      {
+       "waarde": "eigen_bia",
+       "label": "Uit een eigen BIA",
+       "toelichting": "Vul de uitkomst van de BIA in en verwijs naar het document."
+      },
+      {
+       "waarde": "baselinetoets",
+       "label": "Met de baselinetoets als alternatieve BIA",
+       "toelichting": "Beoordeel per aspect de impact bij uitval, manipulatie of openbaarmaking."
+      }
+     ]
+    },
+    {
+     "sleutel": "belang_bia",
+     "code": "B0a",
+     "vraag": "Uitkomst van de BIA (hoogste impact)",
+     "toelichting": "Gebruik de schaal van bijlage 2 van de Cyberbeveiligingsregeling. Gebruikt de BIA een andere schaal, kies dan het niveau dat daar het best bij past.",
+     "tonen_als": {
+      "vraag": "belang_bron",
+      "in": [
+       "eigen_bia"
+      ]
+     },
+     "opties": [
+      {
+       "waarde": "zeer_laag",
+       "label": "Zeer laag"
+      },
+      {
+       "waarde": "laag",
+       "label": "Laag"
+      },
+      {
+       "waarde": "middel",
+       "label": "Middel"
+      },
+      {
+       "waarde": "hoog",
+       "label": "Hoog"
+      },
+      {
+       "waarde": "zeer_hoog",
+       "label": "Zeer hoog"
+      }
+     ]
+    },
+    {
+     "sleutel": "bia_verwijzing",
+     "code": "B0b",
+     "vraag": "Verwijzing naar de BIA",
+     "toelichting": "Titel, versie en datum. De verwijzing komt bovenaan het programma van eisen en in de export.",
      "invoer": "tekst",
-     "verplicht": false,
-     "placeholder": "Bijvoorbeeld: BIA zaaksysteem, versie 1.2, 3 november 2026"
+     "placeholder": "Bijvoorbeeld: BIA zaaksysteem, versie 1.2, 3 november 2026",
+     "tonen_als": {
+      "vraag": "belang_bron",
+      "in": [
+       "eigen_bia"
+      ]
+     }
     },
     {
      "sleutel": "imp_01",
      "code": "B1",
-     "vraag": "Impact op beschikbaarheid (dataverlies – RPO); hoeveel dataverlies is acceptabel",
-     "toelichting": "Hoeveel dataverlies is acceptabel?",
+     "vraag": "Beschikbaarheid — RPO (dataverlies)",
+     "toelichting": "Hoeveel dataverlies is acceptabel? (Recovery Point Objective)",
      "lijst": true,
      "impact": true,
+     "telt_mee": true,
+     "biv": [
+      "B",
+      "I"
+     ],
+     "bijlage2": "Impact op beschikbaarheid (dataverlies – RPO); hoeveel dataverlies is acceptabel",
+     "tonen_als": {
+      "vraag": "belang_bron",
+      "in": [
+       "baselinetoets"
+      ]
+     },
      "opties": [
       {
        "waarde": "zeer_laag",
        "label": "Zeer laag",
-       "toelichting": "dataverlies 36 uur"
+       "toelichting": "Dataverlies ≤36 uur acceptabel",
+       "grondslag": "dataverlies 36 uur"
       },
       {
        "waarde": "laag",
        "label": "Laag",
-       "toelichting": "dataverlies 24 uur"
+       "toelichting": "Dataverlies ≤24 uur",
+       "grondslag": "dataverlies 24 uur"
       },
       {
        "waarde": "middel",
        "label": "Middel",
-       "toelichting": "dataverlies 12 uur"
+       "toelichting": "Dataverlies ≤12 uur",
+       "grondslag": "dataverlies 12 uur"
       },
       {
        "waarde": "hoog",
        "label": "Hoog",
-       "toelichting": "dataverlies 4 uur"
+       "toelichting": "Dataverlies ≤4 uur",
+       "grondslag": "dataverlies 4 uur"
       },
       {
        "waarde": "zeer_hoog",
        "label": "Zeer hoog",
-       "toelichting": "dataverlies 1 uur"
+       "toelichting": "Dataverlies ≤1 uur",
+       "grondslag": "dataverlies 1 uur"
       }
      ]
     },
     {
      "sleutel": "imp_02",
      "code": "B2",
-     "vraag": "Hersteltijd (RTO); hoe lang mag het proces hinder ondervinden van uitval?",
-     "toelichting": "Hoe lang mag het proces hinder ondervinden van uitval?",
+     "vraag": "Beschikbaarheid — RTO (hersteltijd)",
+     "toelichting": "Maximaal aanvaardbare uitvalduur? (Recovery Time Objective)",
      "lijst": true,
      "impact": true,
+     "telt_mee": true,
+     "biv": [
+      "B"
+     ],
+     "bijlage2": "Hersteltijd (RTO); hoe lang mag het proces hinder ondervinden van uitval?",
+     "tonen_als": {
+      "vraag": "belang_bron",
+      "in": [
+       "baselinetoets"
+      ]
+     },
      "opties": [
       {
        "waarde": "zeer_laag",
        "label": "Zeer laag",
-       "toelichting": "Maximaal 1 week uitval (5 x 8 uur) en hersteltijd 16 uur in 2 werkdagen"
+       "toelichting": "Uitval ≤1 week (5×8 uur)",
+       "grondslag": "Maximaal 1 week uitval (5 x 8 uur) en hersteltijd 16 uur in 2 werkdagen"
       },
       {
        "waarde": "laag",
        "label": "Laag",
-       "toelichting": "Maximaal 2 dagen uitval (2 x 8 uur) en hersteltijd 8 uur in 1 werkdag"
+       "toelichting": "Uitval ≤2 dagen (2×8 uur)",
+       "grondslag": "Maximaal 2 dagen uitval (2 x 8 uur) en hersteltijd 8 uur in 1 werkdag"
       },
       {
        "waarde": "middel",
        "label": "Middel",
-       "toelichting": "Maximaal 1 dag uitval (1 x 8 uur) en herstel in uren"
+       "toelichting": "Uitval ≤1 dag (1×8 uur)",
+       "grondslag": "Maximaal 1 dag uitval (1 x 8 uur) en herstel in uren"
       },
       {
        "waarde": "hoog",
        "label": "Hoog",
-       "toelichting": "Maximaal 4 uur uitval en herstel in 1 uur"
+       "toelichting": "Uitval ≤4 uur",
+       "grondslag": "Maximaal 4 uur uitval en herstel in 1 uur"
       },
       {
        "waarde": "zeer_hoog",
        "label": "Zeer hoog",
-       "toelichting": "Max 1 uur uitval en minimale (geen) hersteltijd"
+       "toelichting": "Uitval ≤1 uur",
+       "grondslag": "Max 1 uur uitval en minimale (geen) hersteltijd"
       }
      ]
     },
@@ -984,34 +1073,51 @@
      "sleutel": "imp_03",
      "code": "B3",
      "vraag": "Impact op belang essentiële entiteit",
-     "toelichting": "Wat is de impact voor de essentiële entiteit?",
+     "toelichting": "Hoe groot is de invloed op de kernactiviteiten en strategische doelstellingen?",
      "lijst": true,
      "impact": true,
+     "telt_mee": true,
+     "biv": [
+      "I",
+      "V"
+     ],
+     "bijlage2": "Impact op belang essentiële entiteit",
+     "tonen_als": {
+      "vraag": "belang_bron",
+      "in": [
+       "baselinetoets"
+      ]
+     },
      "opties": [
       {
        "waarde": "zeer_laag",
        "label": "Zeer laag",
-       "toelichting": "Minimale invloed op kernactiviteiten; weinig invloed op strategische doelstellingen."
+       "toelichting": "Minimale invloed op kernactiviteiten",
+       "grondslag": "Minimale invloed op kernactiviteiten; weinig invloed op strategische doelstellingen."
       },
       {
        "waarde": "laag",
        "label": "Laag",
-       "toelichting": "Beperkte invloed op sommige kernactiviteiten; enige invloed op strategische doelstellingen."
+       "toelichting": "Beperkte invloed; enige invloed strategie",
+       "grondslag": "Beperkte invloed op sommige kernactiviteiten; enige invloed op strategische doelstellingen."
       },
       {
        "waarde": "middel",
        "label": "Middel",
-       "toelichting": "Duidelijke invloed op meerdere kernactiviteiten; strategie moet mogelijk aangepast worden."
+       "toelichting": "Duidelijke invloed; strategie aanpassen",
+       "grondslag": "Duidelijke invloed op meerdere kernactiviteiten; strategie moet mogelijk aangepast worden."
       },
       {
        "waarde": "hoog",
        "label": "Hoog",
-       "toelichting": "Aanzienlijke invloed op kernactiviteiten; strategische doelstellingen ernstig in gevaar."
+       "toelichting": "Aanzienlijke invloed; strategische doelen in gevaar",
+       "grondslag": "Aanzienlijke invloed op kernactiviteiten; strategische doelstellingen ernstig in gevaar."
       },
       {
        "waarde": "zeer_hoog",
        "label": "Zeer hoog",
-       "toelichting": "Kritieke invloed op de kernactiviteiten; het voortbestaan van de organisatie kan in gevaar komen."
+       "toelichting": "Kritieke invloed; voortbestaan in gevaar",
+       "grondslag": "Kritieke invloed op de kernactiviteiten; het voortbestaan van de organisatie kan in gevaar komen."
       }
      ]
     },
@@ -1019,104 +1125,153 @@
      "sleutel": "imp_04",
      "code": "B4",
      "vraag": "Vervangbaarheid informatie",
-     "toelichting": "Is de informatie vervangbaar?",
+     "toelichting": "Hoe moeilijk is het om verloren of aangetaste informatie te vervangen?",
      "lijst": true,
      "impact": true,
+     "telt_mee": true,
+     "biv": [
+      "B",
+      "I"
+     ],
+     "bijlage2": "Vervangbaarheid informatie",
+     "tonen_als": {
+      "vraag": "belang_bron",
+      "in": [
+       "baselinetoets"
+      ]
+     },
      "opties": [
       {
        "waarde": "zeer_laag",
        "label": "Zeer laag",
-       "toelichting": "Informatie is gemakkelijk te vervangen zonder noemenswaardige kosten of inspanning."
+       "toelichting": "Gemakkelijk vervangbaar zonder noemenswaardige kosten",
+       "grondslag": "Informatie is gemakkelijk te vervangen zonder noemenswaardige kosten of inspanning."
       },
       {
        "waarde": "laag",
        "label": "Laag",
-       "toelichting": "Informatie is vervangbaar met enige inspanning of kosten."
+       "toelichting": "Vervangbaar met enige inspanning/kosten",
+       "grondslag": "Informatie is vervangbaar met enige inspanning of kosten."
       },
       {
        "waarde": "middel",
        "label": "Middel",
-       "toelichting": "Vervanging van de informatie is mogelijk, maar vereist aanzienlijke tijd of middelen."
+       "toelichting": "Vervanging mogelijk maar aanzienlijke tijd/middelen",
+       "grondslag": "Vervanging van de informatie is mogelijk, maar vereist aanzienlijke tijd of middelen."
       },
       {
        "waarde": "hoog",
        "label": "Hoog",
-       "toelichting": "Informatie is moeilijk te vervangen, met hoge kosten of aanzienlijke inspanning."
+       "toelichting": "Moeilijk vervangbaar; hoge kosten of inspanning",
+       "grondslag": "Informatie is moeilijk te vervangen, met hoge kosten of aanzienlijke inspanning."
       },
       {
        "waarde": "zeer_hoog",
        "label": "Zeer hoog",
-       "toelichting": "Informatie is onvervangbaar, verlies zou een onherstelbare impact hebben."
+       "toelichting": "Onvervangbaar; onherstelbare impact",
+       "grondslag": "Informatie is onvervangbaar, verlies zou een onherstelbare impact hebben."
       }
      ]
     },
     {
      "sleutel": "imp_05",
      "code": "B5",
-     "vraag": "Te beschermen belangen uit de ABDO / ABRO of vergelijkbaar",
-     "toelichting": "Te beschermen belang (TBB)",
+     "vraag": "Te beschermen belangen (ABDO/ABRO/TBB)",
+     "toelichting": "Welk TBB-niveau is van toepassing? Score wordt automatisch overgenomen uit tab '1b. IMPACT Rijksoverheid (TBB)'.",
      "lijst": true,
      "impact": true,
+     "telt_mee": true,
+     "biv": [
+      "V"
+     ],
+     "bijlage2": "Te beschermen belangen uit de ABDO / ABRO of vergelijkbaar",
+     "tonen_als": {
+      "vraag": "belang_bron",
+      "in": [
+       "baselinetoets"
+      ]
+     },
      "opties": [
       {
        "waarde": "zeer_laag",
        "label": "Zeer laag",
-       "toelichting": ""
+       "toelichting": "Niet van toepassing (geen TBB-classificatie)",
+       "grondslag": ""
       },
       {
        "waarde": "laag",
        "label": "Laag",
-       "toelichting": "TBB 4"
+       "toelichting": "TBB 4 (laagste TBB-niveau)",
+       "grondslag": "TBB 4"
       },
       {
        "waarde": "middel",
        "label": "Middel",
-       "toelichting": "TBB 4"
+       "toelichting": "TBB 4 (laagste TBB-niveau)",
+       "grondslag": "TBB 4"
       },
       {
        "waarde": "hoog",
        "label": "Hoog",
-       "toelichting": "TBB 3"
+       "toelichting": "TBB 3",
+       "grondslag": "TBB 3"
       },
       {
        "waarde": "zeer_hoog",
        "label": "Zeer hoog",
-       "toelichting": "TBB 2 / TBB 1"
+       "toelichting": "TBB 2 / TBB 1 (hoogste niveaus)",
+       "grondslag": "TBB 2 / TBB 1"
       }
      ]
     },
     {
      "sleutel": "imp_06",
      "code": "B6",
-     "vraag": "Informatieclassificatie beleid",
-     "toelichting": "Is de informatie gerubriceerd?",
+     "vraag": "Classificatie vertrouwelijke informatie",
+     "toelichting": "Wat is de hoogste rubricering van informatie die verwerkt wordt?",
      "lijst": true,
      "impact": true,
+     "telt_mee": true,
+     "biv": [
+      "V"
+     ],
+     "bijlage2": "Informatieclassificatie beleid",
+     "tonen_als": {
+      "vraag": "belang_bron",
+      "in": [
+       "baselinetoets"
+      ]
+     },
      "opties": [
       {
        "waarde": "zeer_laag",
        "label": "Zeer laag",
-       "toelichting": "Ongerubriceerd"
+       "toelichting": "Ongerubriceerd (geen markering)",
+       "grondslag": "Ongerubriceerd"
       },
       {
        "waarde": "laag",
        "label": "Laag",
-       "toelichting": "Dep.V (niveau 1 – standaard) (oud BBN 2 uit de BIO1.04)"
+       "toelichting": "Dep.V niveau 1 (standaard)",
+       "grondslag": "Dep.V (niveau 1 – standaard) (oud BBN 2 uit de BIO1.04)"
       },
       {
        "waarde": "middel",
        "label": "Middel",
-       "toelichting": "Dep.V (niveau 2 – weerstand tegen spionage) (Oud BBN3 uit de BIO 1.04)"
+       "toelichting": "Dep.V niveau 2 (weerstand spionage)",
+       "grondslag": "Dep.V (niveau 2 – weerstand tegen spionage) (Oud BBN3 uit de BIO 1.04)"
       },
       {
        "waarde": "hoog",
        "label": "Hoog",
-       "toelichting": "Stg.C"
+       "toelichting": "Stg. Confidentieel",
+       "grondslag": "Stg.C"
       },
       {
        "waarde": "zeer_hoog",
        "label": "Zeer hoog",
-       "toelichting": "Stg.G / Stg.ZG"
+       "toelichting": "Stg. Geheim / Stg. Zeer Geheim",
+       "grondslag": "Stg.G / Stg.ZG"
       }
      ]
     },
@@ -1124,34 +1279,50 @@
      "sleutel": "imp_07",
      "code": "B7",
      "vraag": "Schade bij openbaarmaking",
-     "toelichting": "Wat is de schade bij openbaarmaking?",
+     "toelichting": "Wat zijn de gevolgen als niet-geautoriseerden kennisname krijgen?",
      "lijst": true,
      "impact": true,
+     "telt_mee": true,
+     "biv": [
+      "V"
+     ],
+     "bijlage2": "Schade bij openbaarmaking",
+     "tonen_als": {
+      "vraag": "belang_bron",
+      "in": [
+       "baselinetoets"
+      ]
+     },
      "opties": [
       {
        "waarde": "zeer_laag",
        "label": "Zeer laag",
-       "toelichting": ""
+       "toelichting": "Geen schade bij onbevoegde kennisname",
+       "grondslag": ""
       },
       {
        "waarde": "laag",
        "label": "Laag",
-       "toelichting": "Indien kennisname door niet-geautoriseerden nadeel kan toebrengen aan de belangen van één of meerdere afdelingen van de essentiële entiteit"
+       "toelichting": "Nadeel voor belangen van één of meer afdelingen",
+       "grondslag": "Indien kennisname door niet-geautoriseerden nadeel kan toebrengen aan de belangen van één of meerdere afdelingen van de essentiële entiteit"
       },
       {
        "waarde": "middel",
        "label": "Middel",
-       "toelichting": "Indien kennisname door niet-geautoriseerden schade kan toebrengen aan de belangen van de essentiële entiteit"
+       "toelichting": "Schade aan belangen gemeente/provincie/GR",
+       "grondslag": "Indien kennisname door niet-geautoriseerden schade kan toebrengen aan de belangen van de essentiële entiteit"
       },
       {
        "waarde": "hoog",
        "label": "Hoog",
-       "toelichting": "Indien kennisname door niet geautoriseerden aanzienlijke schade kan toebrengen aan een van de vitale belangen van de essentiële entiteit"
+       "toelichting": "Aanzienlijke schade aan vitale belangen van de entiteit",
+       "grondslag": "Indien kennisname door niet geautoriseerden aanzienlijke schade kan toebrengen aan een van de vitale belangen van de essentiële entiteit"
       },
       {
        "waarde": "zeer_hoog",
        "label": "Zeer hoog",
-       "toelichting": "Indien kennisname door niet geautoriseerden ernstige of zeer ernstige schade kan toebrengen aan een van de vitale belangen van de essentiële entiteit"
+       "toelichting": "Ernstige of zeer ernstige schade aan vitale belangen",
+       "grondslag": "Indien kennisname door niet geautoriseerden ernstige of zeer ernstige schade kan toebrengen aan een van de vitale belangen van de essentiële entiteit"
       }
      ]
     },
@@ -1159,34 +1330,50 @@
      "sleutel": "imp_08",
      "code": "B8",
      "vraag": "Kennisnemen informatie door onbevoegden",
-     "toelichting": "Kennisname is:?",
+     "toelichting": "In welke mate is kennisname door niet-geautoriseerden ongewenst?",
      "lijst": true,
      "impact": true,
+     "telt_mee": true,
+     "biv": [
+      "V"
+     ],
+     "bijlage2": "Kennisnemen informatie door onbevoegden",
+     "tonen_als": {
+      "vraag": "belang_bron",
+      "in": [
+       "baselinetoets"
+      ]
+     },
      "opties": [
       {
        "waarde": "zeer_laag",
        "label": "Zeer laag",
-       "toelichting": ""
+       "toelichting": "Niet van toepassing (openbare informatie)",
+       "grondslag": ""
       },
       {
        "waarde": "laag",
        "label": "Laag",
-       "toelichting": "Is ongewenst"
+       "toelichting": "Is ongewenst",
+       "grondslag": "Is ongewenst"
       },
       {
        "waarde": "middel",
        "label": "Middel",
-       "toelichting": "Moet zoveel mogelijk worden voorkomen"
+       "toelichting": "Moet zoveel mogelijk worden voorkomen",
+       "grondslag": "Moet zoveel mogelijk worden voorkomen"
       },
       {
        "waarde": "hoog",
        "label": "Hoog",
-       "toelichting": "Moet worden voorkomen"
+       "toelichting": "Moet worden voorkomen",
+       "grondslag": "Moet worden voorkomen"
       },
       {
        "waarde": "zeer_hoog",
        "label": "Zeer hoog",
-       "toelichting": "Is onacceptabel"
+       "toelichting": "Is onacceptabel",
+       "grondslag": "Is onacceptabel"
       }
      ]
     },
@@ -1194,34 +1381,52 @@
      "sleutel": "imp_09",
      "code": "B9",
      "vraag": "Persoonsgegevens",
-     "toelichting": "Bevat persoonsgegevens of bijzondere persoonsgegevens of een grote verzameling",
+     "toelichting": "Welke categorie persoonsgegevens worden verwerkt? (AVG signaalvraag)",
      "lijst": true,
      "impact": true,
+     "telt_mee": true,
+     "biv": [
+      "B",
+      "I",
+      "V"
+     ],
+     "bijlage2": "Persoonsgegevens",
+     "tonen_als": {
+      "vraag": "belang_bron",
+      "in": [
+       "baselinetoets"
+      ]
+     },
      "opties": [
       {
        "waarde": "zeer_laag",
        "label": "Zeer laag",
-       "toelichting": ""
+       "toelichting": "Geen persoonsgegevens",
+       "grondslag": ""
       },
       {
        "waarde": "laag",
        "label": "Laag",
-       "toelichting": "Bevat persoonsgegevens"
+       "toelichting": "Bevat persoonsgegevens (regulier, AVG art. 4)",
+       "grondslag": "Bevat persoonsgegevens"
       },
       {
        "waarde": "middel",
        "label": "Middel",
-       "toelichting": "Bevat bijzondere persoonsgegevens of meerdere collecties van persoonsgegevens."
+       "toelichting": "Bevat bijzondere PG (art. 9) of meerdere PG-collecties",
+       "grondslag": "Bevat bijzondere persoonsgegevens of meerdere collecties van persoonsgegevens."
       },
       {
        "waarde": "hoog",
        "label": "Hoog",
-       "toelichting": "Bevat meerdere collecties met bijzondere persoonsgegevens"
+       "toelichting": "Meerdere collecties bijzondere persoonsgegevens",
+       "grondslag": "Bevat meerdere collecties met bijzondere persoonsgegevens"
       },
       {
        "waarde": "zeer_hoog",
        "label": "Zeer hoog",
-       "toelichting": ""
+       "toelichting": "Grootschalige verwerking bijzondere PG; hoog risico",
+       "grondslag": ""
       }
      ]
     },
@@ -1229,34 +1434,51 @@
      "sleutel": "imp_10",
      "code": "B10",
      "vraag": "Politieke schade",
-     "toelichting": "Beleidsmatige gevolg classificatie",
+     "toelichting": "Wat zijn de bestuurlijke en politieke gevolgen?",
      "lijst": true,
      "impact": true,
+     "telt_mee": true,
+     "biv": [
+      "I",
+      "V"
+     ],
+     "bijlage2": "Politieke schade",
+     "tonen_als": {
+      "vraag": "belang_bron",
+      "in": [
+       "baselinetoets"
+      ]
+     },
      "opties": [
       {
        "waarde": "zeer_laag",
        "label": "Zeer laag",
-       "toelichting": "Geen politieke aandacht of risico. De situatie heeft geen invloed op bestuurders of vertegenwoordigend orgaan, en blijft binnen de organisatie."
+       "toelichting": "Geen politieke gevolgen; nauwelijks merkbaar",
+       "grondslag": "Geen politieke aandacht of risico. De situatie heeft geen invloed op bestuurders of vertegenwoordigend orgaan, en blijft binnen de organisatie."
       },
       {
        "waarde": "laag",
        "label": "Laag",
-       "toelichting": "Beperkte politieke gevoeligheid. Mogelijk bestuurlijke notitie of korte interne afstemming, maar geen publieke aandacht of aandacht van het vertegenwoordigend orgaan."
+       "toelichting": "Beperkte politieke gevolgen; klein effect op beleid",
+       "grondslag": "Beperkte politieke gevoeligheid. Mogelijk bestuurlijke notitie of korte interne afstemming, maar geen publieke aandacht of aandacht van het vertegenwoordigend orgaan."
       },
       {
        "waarde": "middel",
        "label": "Middel",
-       "toelichting": "Matige politieke impact. Er is kans op vragen uit het vertegenwoordigend orgaan of lokale media-aandacht. Bestuurders moeten intern of in het vertegenwoordigend orgaan toelichten wat er is gebeurd."
+       "toelichting": "Duidelijke politieke gevolgen; invloed op beleid/relaties",
+       "grondslag": "Matige politieke impact. Er is kans op vragen uit het vertegenwoordigend orgaan of lokale media-aandacht. Bestuurders moeten intern of in het vertegenwoordigend orgaan toelichten wat er is gebeurd."
       },
       {
        "waarde": "hoog",
        "label": "Hoog",
-       "toelichting": "Duidelijke politieke gevolgen. De kwestie leidt tot publieke discussie of mediabelangstelling, politieke druk of reputatieschade. Bestuurders worden ter verantwoording geroepen en moeten zich verantwoorden naar aanleiding van verantwoordingsvragen (vragen in het vertegenwoordigend lichaam gesteld). Er wordt een (lokaal) parlementair onderzoek ingesteld."
+       "toelichting": "Aanzienlijke politieke gevolgen; mogelijk grote beleidswijzigingen",
+       "grondslag": "Duidelijke politieke gevolgen. De kwestie leidt tot publieke discussie of mediabelangstelling, politieke druk of reputatieschade. Bestuurders worden ter verantwoording geroepen en moeten zich verantwoorden naar aanleiding van verantwoordingsvragen (vragen in het vertegenwoordigend lichaam gesteld). Er wordt een (lokaal) parlementair onderzoek ingesteld."
       },
       {
        "waarde": "zeer_hoog",
        "label": "Zeer hoog",
-       "toelichting": "Ernstige politieke impact. De kwestie veroorzaakt grote politieke en publieke ophef, mogelijk moties van wantrouwen of aftreden van bestuurders. Vertrouwen in bestuurders of vertegenwoordigers komt ernstig onder druk te staan. Er is sprake van een enquête."
+       "toelichting": "Catastrofale politieke gevolgen; ontslag of grote beleidscrises",
+       "grondslag": "Ernstige politieke impact. De kwestie veroorzaakt grote politieke en publieke ophef, mogelijk moties van wantrouwen of aftreden van bestuurders. Vertrouwen in bestuurders of vertegenwoordigers komt ernstig onder druk te staan. Er is sprake van een enquête."
       }
      ]
     },
@@ -1264,34 +1486,51 @@
      "sleutel": "imp_11",
      "code": "B11",
      "vraag": "Diplomatieke schade",
-     "toelichting": "Is er diplomatieke schade te verwachten?",
+     "toelichting": "Is er impact op internationale relaties of grensoverschrijdende dienstverlening?",
      "lijst": true,
      "impact": true,
+     "telt_mee": true,
+     "biv": [
+      "I",
+      "V"
+     ],
+     "bijlage2": "Diplomatieke schade",
+     "tonen_als": {
+      "vraag": "belang_bron",
+      "in": [
+       "baselinetoets"
+      ]
+     },
      "opties": [
       {
        "waarde": "zeer_laag",
        "label": "Zeer laag",
-       "toelichting": "• Geen diplomatieke schade. De relaties met andere landen zijn stabiel en goed onderhouden, zonder enige negatieve impact.\n• Effect op burgergerichte processen: Geen impact. Burgers merken geen verandering in de dienstverlening, internationale samenwerking of toegang tot buitenlandse diensten."
+       "toelichting": "Geen diplomatieke schade; relaties stabiel",
+       "grondslag": "• Geen diplomatieke schade. De relaties met andere landen zijn stabiel en goed onderhouden, zonder enige negatieve impact.\n• Effect op burgergerichte processen: Geen impact. Burgers merken geen verandering in de dienstverlening, internationale samenwerking of toegang tot buitenlandse diensten."
       },
       {
        "waarde": "laag",
        "label": "Laag",
-       "toelichting": "• Klein verlies aan diplomatieke goodwill. Er zijn lichte spanningen, maar deze worden snel en efficiënt opgelost zonder grote gevolgen.\n• Effect op burgergerichte processen: Minimale invloed op internationale samenwerking, bijvoorbeeld lichte vertragingen bij grensoverschrijdende diensten of minder vloeiende samenwerking met buitenlandse partners. Burgers merken nauwelijks iets van de situatie."
+       "toelichting": "Klein verlies diplomatieke goodwill; lichte spanningen",
+       "grondslag": "• Klein verlies aan diplomatieke goodwill. Er zijn lichte spanningen, maar deze worden snel en efficiënt opgelost zonder grote gevolgen.\n• Effect op burgergerichte processen: Minimale invloed op internationale samenwerking, bijvoorbeeld lichte vertragingen bij grensoverschrijdende diensten of minder vloeiende samenwerking met buitenlandse partners. Burgers merken nauwelijks iets van de situatie."
       },
       {
        "waarde": "middel",
        "label": "Middel",
-       "toelichting": "• Merkbare diplomatieke schade. Relaties met andere landen verslechteren tot een punt waarop samenwerking in bepaalde gebieden moeilijker wordt. Dit kan bijvoorbeeld leiden tot vertragingen in internationale handel, samenwerking of informatieuitwisseling.\n• Effect op burgergerichte processen: Burgers kunnen langere wachttijden ondervinden bij grensoverschrijdende diensten zoals visaaanvragen, internationale handel of hulp in het buitenland. Er kunnen ook meer bureaucratische hindernissen ontstaan bij internationale procedures."
+       "toelichting": "Merkbare diplomatieke schade; samenwerking moeilijker",
+       "grondslag": "• Merkbare diplomatieke schade. Relaties met andere landen verslechteren tot een punt waarop samenwerking in bepaalde gebieden moeilijker wordt. Dit kan bijvoorbeeld leiden tot vertragingen in internationale handel, samenwerking of informatieuitwisseling.\n• Effect op burgergerichte processen: Burgers kunnen langere wachttijden ondervinden bij grensoverschrijdende diensten zoals visaaanvragen, internationale handel of hulp in het buitenland. Er kunnen ook meer bureaucratische hindernissen ontstaan bij internationale procedures."
       },
       {
        "waarde": "hoog",
        "label": "Hoog",
-       "toelichting": "• Aanzienlijke diplomatieke schade. De relaties met belangrijke diplomatieke partners verslechteren aanzienlijk, wat leidt tot vertragingen of beperkingen in internationale samenwerking, en tot verlies van toegang tot strategische informatie of samenwerkingsovereenkomsten.\n• Effect op burgergerichte processen: Burgers ondervinden duidelijke problemen, zoals een aanzienlijke afname in toegang tot consulaire diensten in het buitenland, problemen bij internationale reisof handelsregelingen, en moeilijkheden in grensoverschrijdende communicatie en samenwerking. Er is sprake van toenemende ontevredenheid."
+       "toelichting": "Aanzienlijke diplomatieke schade; verlies strategische samenwerking",
+       "grondslag": "• Aanzienlijke diplomatieke schade. De relaties met belangrijke diplomatieke partners verslechteren aanzienlijk, wat leidt tot vertragingen of beperkingen in internationale samenwerking, en tot verlies van toegang tot strategische informatie of samenwerkingsovereenkomsten.\n• Effect op burgergerichte processen: Burgers ondervinden duidelijke problemen, zoals een aanzienlijke afname in toegang tot consulaire diensten in het buitenland, problemen bij internationale reisof handelsregelingen, en moeilijkheden in grensoverschrijdende communicatie en samenwerking. Er is sprake van toenemende ontevredenheid."
       },
       {
        "waarde": "zeer_hoog",
        "label": "Zeer hoog",
-       "toelichting": "• Ernstige diplomatieke schade. De diplomatieke relaties met andere landen zijn ernstig verstoord of verbroken, wat kan leiden tot sancties, reisbeperkingen, en ernstige verstoringen in internationale samenwerkingen en handelsrelaties.\n• Effect op burgergerichte processen: Burgers worden geconfronteerd met grote problemen, zoals reisverboden, verlies van consulaire steun in het buitenland, beperkte toegang tot internationale diensten en ernstige verstoringen in de handel. Dit kan leiden tot wijdverspreide ontevredenheid en ernstige gevolgen voor de economie en de toegang tot buitenlandse diensten."
+       "toelichting": "Ernstige diplomatieke schade; relaties verbroken, sancties",
+       "grondslag": "• Ernstige diplomatieke schade. De diplomatieke relaties met andere landen zijn ernstig verstoord of verbroken, wat kan leiden tot sancties, reisbeperkingen, en ernstige verstoringen in internationale samenwerkingen en handelsrelaties.\n• Effect op burgergerichte processen: Burgers worden geconfronteerd met grote problemen, zoals reisverboden, verlies van consulaire steun in het buitenland, beperkte toegang tot internationale diensten en ernstige verstoringen in de handel. Dit kan leiden tot wijdverspreide ontevredenheid en ernstige gevolgen voor de economie en de toegang tot buitenlandse diensten."
       }
      ]
     },
@@ -1299,34 +1538,52 @@
      "sleutel": "imp_12",
      "code": "B12",
      "vraag": "Financiële impact",
-     "toelichting": "Hoeveel budget is gemoeid met het risico?",
+     "toelichting": "Hoeveel budget is gemoeid? Wat is de directe financiële schade?",
      "lijst": true,
      "impact": true,
+     "telt_mee": true,
+     "biv": [
+      "B",
+      "I",
+      "V"
+     ],
+     "bijlage2": "Financiële impact",
+     "tonen_als": {
+      "vraag": "belang_bron",
+      "in": [
+       "baselinetoets"
+      ]
+     },
      "opties": [
       {
        "waarde": "zeer_laag",
        "label": "Zeer laag",
-       "toelichting": "Op te vangen binnen de begroting van de afdeling"
+       "toelichting": "Binnen afdelingsbudget opvangbaar",
+       "grondslag": "Op te vangen binnen de begroting van de afdeling"
       },
       {
        "waarde": "laag",
        "label": "Laag",
-       "toelichting": "Niet meer op te vangen binnen de begroting van de afdeling"
+       "toelichting": "Niet meer opvangbaar binnen afdelingsbudget",
+       "grondslag": "Niet meer op te vangen binnen de begroting van de afdeling"
       },
       {
        "waarde": "middel",
        "label": "Middel",
-       "toelichting": "Niet meer op te vangen binnen de begroting van de directie"
+       "toelichting": "Niet meer opvangbaar binnen directiebudget",
+       "grondslag": "Niet meer op te vangen binnen de begroting van de directie"
       },
       {
        "waarde": "hoog",
        "label": "Hoog",
-       "toelichting": "Niet meer op te vangen binnen de begroting van de essentiële entiteit"
+       "toelichting": "Niet meer opvangbaar binnen begr. gemeente/prov./GR",
+       "grondslag": "Niet meer op te vangen binnen de begroting van de essentiële entiteit"
       },
       {
        "waarde": "zeer_hoog",
        "label": "Zeer hoog",
-       "toelichting": "Niet meer op te vangen binnen de begroting van de essentiële entiteit; leidt tot financieel toezicht"
+       "toelichting": "Catastrofale financiële schade; leidt tot provinciaal toezicht",
+       "grondslag": "Niet meer op te vangen binnen de begroting van de essentiële entiteit; leidt tot financieel toezicht"
       }
      ]
     },
@@ -1334,34 +1591,52 @@
      "sleutel": "imp_13",
      "code": "B13",
      "vraag": "Directe imagoschade",
-     "toelichting": "Verlies van publiek respect of organisatiebrede negatieve publiciteit",
+     "toelichting": "Hoe groot is de reputatieschade voor de organisatie?",
      "lijst": true,
      "impact": true,
+     "telt_mee": true,
+     "biv": [
+      "B",
+      "I",
+      "V"
+     ],
+     "bijlage2": "Directe imagoschade",
+     "tonen_als": {
+      "vraag": "belang_bron",
+      "in": [
+       "baselinetoets"
+      ]
+     },
      "opties": [
       {
        "waarde": "zeer_laag",
        "label": "Zeer laag",
-       "toelichting": "• Geen imagoschade. De reputatie van de organisatie of overheid blijft ongeschonden. Er is geen negatieve publiciteit of perceptie van het publiek.\n• Effect: Geen invloed op de reputatie. De essentiële entiteit wordt nog steeds als betrouwbaar, efficiënt en positief gezien."
+       "toelichting": "Geen imagoschade; reputatie ongeschonden",
+       "grondslag": "• Geen imagoschade. De reputatie van de organisatie of overheid blijft ongeschonden. Er is geen negatieve publiciteit of perceptie van het publiek.\n• Effect: Geen invloed op de reputatie. De essentiële entiteit wordt nog steeds als betrouwbaar, efficiënt en positief gezien."
       },
       {
        "waarde": "laag",
        "label": "Laag",
-       "toelichting": "• Verlies van publiek respect - Lichte imagoschade. Er is sprake van een klein incident of negatieve publiciteit, maar dit blijft beperkt en is snel te herstellen.\n• Effect: Kortdurende negatieve perceptie bij een beperkt publiek, zonder langdurige gevolgen. Vertrouwen wordt snel hersteld door adequate communicatie en acties."
+       "toelichting": "Lichte imagoschade; beperkt, snel herstelbaar",
+       "grondslag": "• Verlies van publiek respect - Lichte imagoschade. Er is sprake van een klein incident of negatieve publiciteit, maar dit blijft beperkt en is snel te herstellen.\n• Effect: Kortdurende negatieve perceptie bij een beperkt publiek, zonder langdurige gevolgen. Vertrouwen wordt snel hersteld door adequate communicatie en acties."
       },
       {
        "waarde": "middel",
        "label": "Middel",
-       "toelichting": "• Publieke verontwaardiging - Merkbare imagoschade. Een incident of reeks incidenten leidt tot bredere negatieve aandacht in de media en onder het publiek. Het vertrouwen in de essentiële entiteit wordt aangetast, en er is kritiek op het beleid of handelen.\n• Effect: Zichtbare impact op de reputatie, met een afname van vertrouwen en geloofwaardigheid bij een groot deel van het publiek. Herstel vereist actieve maatregelen en verbeterde communicatie."
+       "toelichting": "Merkbare imagoschade; vertrouwen aangetast",
+       "grondslag": "• Publieke verontwaardiging - Merkbare imagoschade. Een incident of reeks incidenten leidt tot bredere negatieve aandacht in de media en onder het publiek. Het vertrouwen in de essentiële entiteit wordt aangetast, en er is kritiek op het beleid of handelen.\n• Effect: Zichtbare impact op de reputatie, met een afname van vertrouwen en geloofwaardigheid bij een groot deel van het publiek. Herstel vereist actieve maatregelen en verbeterde communicatie."
       },
       {
        "waarde": "hoog",
        "label": "Hoog",
-       "toelichting": "• Verlies aan vertrouwen - Aanzienlijke imagoschade. Een grote misser of reeks van schandalen leidt tot wijdverspreide negatieve berichtgeving en publieke verontwaardiging. Het herstel van het vertrouwen vergt aanzienlijke inspanningen en tijd.\n• Effect: Het vertrouwen in de essentiële entiteit wordt ernstig geschaad. Het publiek en de media blijven kritisch, en de negatieve impact houdt lange tijd aan. Grootschalige herziening van beleid of management is nodig om het imago te herstellen."
+       "toelichting": "Aanzienlijke imagoschade; langdurig, grote inspanning",
+       "grondslag": "• Verlies aan vertrouwen - Aanzienlijke imagoschade. Een grote misser of reeks van schandalen leidt tot wijdverspreide negatieve berichtgeving en publieke verontwaardiging. Het herstel van het vertrouwen vergt aanzienlijke inspanningen en tijd.\n• Effect: Het vertrouwen in de essentiële entiteit wordt ernstig geschaad. Het publiek en de media blijven kritisch, en de negatieve impact houdt lange tijd aan. Grootschalige herziening van beleid of management is nodig om het imago te herstellen."
       },
       {
        "waarde": "zeer_hoog",
        "label": "Zeer hoog",
-       "toelichting": "• Structureel verlies aan vertrouwen - Ernstige imagoschade. Een crisis of schandaal leidt tot langdurige en diepgaande reputatieschade, mogelijk op internationaal niveau. Het imago van de organisatie is ernstig en mogelijk onherstelbaar beschadigd.\n• Effect: Het vertrouwen in de essentiële entiteit is volledig verloren, met blijvende gevolgen voor de geloofwaardigheid en het functioneren. Mogelijk verlies van steun vanuit het publiek, partners of andere stakeholders. Drastische maatregelen zijn nodig, en volledig herstel kan jaren duren of nooit volledig worden bereikt."
+       "toelichting": "Ernstige imagoschade; mogelijk onherstelbaar",
+       "grondslag": "• Structureel verlies aan vertrouwen - Ernstige imagoschade. Een crisis of schandaal leidt tot langdurige en diepgaande reputatieschade, mogelijk op internationaal niveau. Het imago van de organisatie is ernstig en mogelijk onherstelbaar beschadigd.\n• Effect: Het vertrouwen in de essentiële entiteit is volledig verloren, met blijvende gevolgen voor de geloofwaardigheid en het functioneren. Mogelijk verlies van steun vanuit het publiek, partners of andere stakeholders. Drastische maatregelen zijn nodig, en volledig herstel kan jaren duren of nooit volledig worden bereikt."
       }
      ]
     },
@@ -1369,34 +1644,52 @@
      "sleutel": "imp_14",
      "code": "B14",
      "vraag": "Verlies van publiek respect of vertrouwen",
-     "toelichting": "Wat is het effect op het vertrouwen van burgers, bedrijven of maatschappelijke organisaties in het bestuur of de organisatie?",
+     "toelichting": "Wat is het effect op het vertrouwen van burgers, bedrijven of maatschappelijke organisaties in het bestuur of de gemeentelijke organisatie?",
      "lijst": true,
      "impact": true,
+     "telt_mee": true,
+     "biv": [
+      "B",
+      "I",
+      "V"
+     ],
+     "bijlage2": "Verlies van publiek respect of vertrouwen",
+     "tonen_als": {
+      "vraag": "belang_bron",
+      "in": [
+       "baselinetoets"
+      ]
+     },
      "opties": [
       {
        "waarde": "zeer_laag",
        "label": "Zeer laag",
-       "toelichting": "• Nauwelijks merkbaar verlies van vertrouwen; beperkt tot individuen of kleine groepen.\n• Voorbeelden: Klacht over wachttijd bij loket, incidentele negatieve reacties op sociale media."
+       "toelichting": "Nauwelijks merkbaar verlies van vertrouwen; beperkt tot individuen of kleine groepen.\n\nVoorbeelden: Klacht over wachttijd bij loket, incidentele negatieve reacties op sociale media.",
+       "grondslag": "• Nauwelijks merkbaar verlies van vertrouwen; beperkt tot individuen of kleine groepen.\n• Voorbeelden: Klacht over wachttijd bij loket, incidentele negatieve reacties op sociale media."
       },
       {
        "waarde": "laag",
        "label": "Laag",
-       "toelichting": "• Lokaal verlies van vertrouwen binnen een wijk of doelgroep; beperkt media-aandacht.\n• Voorbeelden: Onvrede over wijkontwikkeling, beperkte protesten of petities."
+       "toelichting": "Lokaal verlies van vertrouwen binnen een wijk of doelgroep; beperkt media-aandacht.\n\nVoorbeelden: Onvrede over wijkontwikkeling, beperkte protesten of petities.",
+       "grondslag": "• Lokaal verlies van vertrouwen binnen een wijk of doelgroep; beperkt media-aandacht.\n• Voorbeelden: Onvrede over wijkontwikkeling, beperkte protesten of petities."
       },
       {
        "waarde": "middel",
        "label": "Middel",
-       "toelichting": "• Breder verlies van vertrouwen; meerdere doelgroepen; lokale media-aandacht.\n• Voorbeelden: Foutieve belastingaanslagen, langdurige ICT-storing, onduidelijke communicatie."
+       "toelichting": "Breder verlies van vertrouwen; meerdere doelgroepen; lokale media-aandacht.\n\nVoorbeelden: Foutieve belastingaanslagen, langdurige ICT-storing, onduidelijke communicatie.",
+       "grondslag": "• Breder verlies van vertrouwen; meerdere doelgroepen; lokale media-aandacht.\n• Voorbeelden: Foutieve belastingaanslagen, langdurige ICT-storing, onduidelijke communicatie."
       },
       {
        "waarde": "hoog",
        "label": "Hoog",
-       "toelichting": "• Aanzienlijk verlies van vertrouwen; landelijke media-aandacht.\n• Voorbeelden: Onrechtmatige uitkeringen, datalek, bestuurlijke onrust."
+       "toelichting": "Aanzienlijk verlies van vertrouwen; landelijke media-aandacht.\n\nVoorbeelden: Onrechtmatige uitkeringen, datalek, bestuurlijke onrust.",
+       "grondslag": "• Aanzienlijk verlies van vertrouwen; landelijke media-aandacht.\n• Voorbeelden: Onrechtmatige uitkeringen, datalek, bestuurlijke onrust."
       },
       {
        "waarde": "zeer_hoog",
        "label": "Zeer hoog",
-       "toelichting": "• Structureel verlies van vertrouwen; langdurige reputatieschade; mogelijk landelijke of juridische gevolgen.\n• Voorbeelden: Fraude, corruptie, ernstige schending van burgerrechten, bestuurlijke crisis."
+       "toelichting": "Structureel verlies van vertrouwen; langdurige reputatieschade; mogelijk landelijke of juridische gevolgen.\n\nVoorbeelden: Fraude, corruptie, ernstige schending van burgerrechten, bestuurlijke crisis.",
+       "grondslag": "• Structureel verlies van vertrouwen; langdurige reputatieschade; mogelijk landelijke of juridische gevolgen.\n• Voorbeelden: Fraude, corruptie, ernstige schending van burgerrechten, bestuurlijke crisis."
       }
      ]
     },
@@ -1407,101 +1700,150 @@
      "toelichting": "Wat is het effect van organisatiebrede negatieve publiciteit op het imago, het vertrouwen van inwoners en partners, en op de bestuurlijke stabiliteit?",
      "lijst": true,
      "impact": true,
+     "telt_mee": true,
+     "biv": [
+      "B",
+      "I",
+      "V"
+     ],
+     "bijlage2": "Organisatiebrede negatieve publiciteit",
+     "tonen_als": {
+      "vraag": "belang_bron",
+      "in": [
+       "baselinetoets"
+      ]
+     },
      "opties": [
       {
        "waarde": "zeer_laag",
        "label": "Zeer laag",
-       "toelichting": "• Interne of zeer beperkte externe aandacht; geen blijvende schade.\n• Voorbeeld: Kritiek in een bewonersbrief of kleine online discussie."
+       "toelichting": "Interne of zeer beperkte externe aandacht; geen blijvende schade.\n\nVoorbeeld: Kritiek in een bewonersbrief of kleine online discussie.",
+       "grondslag": "• Interne of zeer beperkte externe aandacht; geen blijvende schade.\n• Voorbeeld: Kritiek in een bewonersbrief of kleine online discussie."
       },
       {
        "waarde": "laag",
        "label": "Laag",
-       "toelichting": "• Lokale media-aandacht of social media-ophef; beperkt tot één onderwerp of wijk.\n• Voorbeeld: Artikel in lokale krant over fout in vergunningverlening of afvalinzameling."
+       "toelichting": "Lokale media-aandacht of social media-ophef; beperkt tot één onderwerp of wijk.\n\nVoorbeeld: Artikel in lokale krant over fout in vergunningverlening of afvalinzameling.",
+       "grondslag": "• Lokale media-aandacht of social media-ophef; beperkt tot één onderwerp of wijk.\n• Voorbeeld: Artikel in lokale krant over fout in vergunningverlening of afvalinzameling."
       },
       {
        "waarde": "middel",
        "label": "Middel",
-       "toelichting": "• Entiteitbrede aandacht; meerdere afdelingen betrokken; reputatieschade binnen de grenzen van de essentiële entiteit.\n• Voorbeeld: Nieuwsitem over falende dienstverlening, datalek, of onduidelijke communicatie."
+       "toelichting": "Entiteit-brede aandacht; meerdere afdelingen betrokken; reputatieschade binnen de grenzen van de essentiële entiteit.\n\nVoorbeeld: Nieuwsitem over falende dienstverlening, datalek, of onduidelijke communicatie.",
+       "grondslag": "• Entiteitbrede aandacht; meerdere afdelingen betrokken; reputatieschade binnen de grenzen van de essentiële entiteit.\n• Voorbeeld: Nieuwsitem over falende dienstverlening, datalek, of onduidelijke communicatie."
       },
       {
        "waarde": "hoog",
        "label": "Hoog",
-       "toelichting": "• Landelijke media-aandacht; langdurige negatieve beeldvorming; bestuurlijke verantwoording vereist.\n• Voorbeeld: Nieuwsuur-item over mismanagement, integriteitskwestie of fraude."
+       "toelichting": "Landelijke media-aandacht; langdurige negatieve beeldvorming; bestuurlijke verantwoording vereist.\n\nVoorbeeld: Nieuwsuur-item over mismanagement, integriteitskwestie of fraude.",
+       "grondslag": "• Landelijke media-aandacht; langdurige negatieve beeldvorming; bestuurlijke verantwoording vereist.\n• Voorbeeld: Nieuwsuur-item over mismanagement, integriteitskwestie of fraude."
       },
       {
        "waarde": "zeer_hoog",
        "label": "Zeer hoog",
-       "toelichting": "• Structurele reputatieschade; landelijke of internationale aandacht; mogelijk juridische of politieke gevolgen.\n• Voorbeeld: Onderzoek door toezichthouder, parlementaire vragen, of internationale media-aandacht."
+       "toelichting": "Structurele reputatieschade; landelijke of internationale aandacht; mogelijk juridische of politieke gevolgen.\n\nVoorbeeld: Onderzoek door toezichthouder, parlementaire vragen, of internationale media-aandacht.",
+       "grondslag": "• Structurele reputatieschade; landelijke of internationale aandacht; mogelijk juridische of politieke gevolgen.\n• Voorbeeld: Onderzoek door toezichthouder, parlementaire vragen, of internationale media-aandacht."
       }
      ]
     },
     {
      "sleutel": "imp_16",
      "code": "B16",
-     "vraag": "Significant verlies van motivatie medewerkers",
-     "toelichting": "Wat is het effect op de motivatie van de medewerkers?",
+     "vraag": "Verlies van motivatie medewerkers",
+     "toelichting": "Wat is het effect op de motivatie en prestaties van medewerkers?",
      "lijst": true,
      "impact": true,
+     "telt_mee": true,
+     "biv": [],
+     "bijlage2": "Significant verlies van motivatie medewerkers",
+     "tonen_als": {
+      "vraag": "belang_bron",
+      "in": [
+       "baselinetoets"
+      ]
+     },
      "opties": [
       {
        "waarde": "zeer_laag",
        "label": "Zeer laag",
-       "toelichting": "• Geen waarneembaar effect op de burgergerichte processen. De dienstverlening blijft op het verwachte niveau zonder vertragingen of fouten.\n• Effect op burgergerichte processen: Geen merkbare invloed op de kwaliteit van de dienstverlening. Burgers ervaren dezelfde efficiëntie en betrouwbaarheid."
+       "toelichting": "Geen effect; dienstverlening op niveau",
+       "grondslag": "• Geen waarneembaar effect op de burgergerichte processen. De dienstverlening blijft op het verwachte niveau zonder vertragingen of fouten.\n• Effect op burgergerichte processen: Geen merkbare invloed op de kwaliteit van de dienstverlening. Burgers ervaren dezelfde efficiëntie en betrouwbaarheid."
       },
       {
        "waarde": "laag",
        "label": "Laag",
-       "toelichting": "• Een lichte afname in motivatie die minimale gevolgen heeft voor de prestaties. Mogelijk kleine vertragingen of minder efficiëntie, maar zonder significante verstoring van de processen.\n• Effect op burgergerichte processen: Kleine vertragingen of incidentele fouten in de dienstverlening, maar geen structurele problemen. Burgers merken mogelijk een lichte afname in de respons of efficiëntie."
+       "toelichting": "Lichte afname motivatie; kleine vertragingen",
+       "grondslag": "• Een lichte afname in motivatie die minimale gevolgen heeft voor de prestaties. Mogelijk kleine vertragingen of minder efficiëntie, maar zonder significante verstoring van de processen.\n• Effect op burgergerichte processen: Kleine vertragingen of incidentele fouten in de dienstverlening, maar geen structurele problemen. Burgers merken mogelijk een lichte afname in de respons of efficiëntie."
       },
       {
        "waarde": "middel",
        "label": "Middel",
-       "toelichting": "• Merkbare daling in motivatie wat leidt tot verminderde productiviteit. Dit kan leiden tot vertragingen in besluitvorming, langere doorlooptijden en mogelijk meer fouten.\n• Effect op burgergerichte processen: Verlengde wachttijden voor burgers, fouten in de afhandeling van aanvragen, en lagere kwaliteit van dienstverlening. Burgers kunnen ontevreden raken over de snelheid en kwaliteit van de overheidsdiensten."
+       "toelichting": "Merkbare daling productiviteit; meer fouten",
+       "grondslag": "• Merkbare daling in motivatie wat leidt tot verminderde productiviteit. Dit kan leiden tot vertragingen in besluitvorming, langere doorlooptijden en mogelijk meer fouten.\n• Effect op burgergerichte processen: Verlengde wachttijden voor burgers, fouten in de afhandeling van aanvragen, en lagere kwaliteit van dienstverlening. Burgers kunnen ontevreden raken over de snelheid en kwaliteit van de overheidsdiensten."
       },
       {
        "waarde": "hoog",
        "label": "Hoog",
-       "toelichting": "• Aanzienlijk verlies van motivatie, resulterend in frequente fouten, lange vertragingen en verminderd vermogen om op vragen of klachten van burgers te reageren.\n• Effect op burgergerichte processen: Veel voorkomende vertragingen en kwaliteitsproblemen, waardoor burgers regelmatig problemen ondervinden bij het verkrijgen van diensten. Dit kan leiden tot een afname van het vertrouwen in de overheid."
+       "toelichting": "Aanzienlijk verlies; frequente fouten, meer klachten",
+       "grondslag": "• Aanzienlijk verlies van motivatie, resulterend in frequente fouten, lange vertragingen en verminderd vermogen om op vragen of klachten van burgers te reageren.\n• Effect op burgergerichte processen: Veel voorkomende vertragingen en kwaliteitsproblemen, waardoor burgers regelmatig problemen ondervinden bij het verkrijgen van diensten. Dit kan leiden tot een afname van het vertrouwen in de overheid."
       },
       {
        "waarde": "zeer_hoog",
        "label": "Zeer hoog",
-       "toelichting": "• Extreme demotivatie die leidt tot ernstige verstoringen in de dienstverlening, inclusief aanzienlijke fouten, langdurige vertragingen en mogelijk ook hogere niveaus van verloop onder medewerkers.\n• Effect op burgergerichte processen: Ernstige verstoringen in de burgergerichte processen. Burgers ervaren langdurige wachttijden, fouten in administratieve processen, en een drastische afname in de kwaliteit van dienstverlening, wat resulteert in grote publieke ontevredenheid en mogelijk een vertrouwenscrisis in de overheid."
+       "toelichting": "Extreme demotivatie; hoog verloop, diensten in gevaar",
+       "grondslag": "• Extreme demotivatie die leidt tot ernstige verstoringen in de dienstverlening, inclusief aanzienlijke fouten, langdurige vertragingen en mogelijk ook hogere niveaus van verloop onder medewerkers.\n• Effect op burgergerichte processen: Ernstige verstoringen in de burgergerichte processen. Burgers ervaren langdurige wachttijden, fouten in administratieve processen, en een drastische afname in de kwaliteit van dienstverlening, wat resulteert in grote publieke ontevredenheid en mogelijk een vertrouwenscrisis in de overheid."
       }
      ]
     },
     {
      "sleutel": "imp_17",
      "code": "B17",
-     "vraag": "Belangrijk verlies van management control",
-     "toelichting": "Kan de organisatie haar processen nog effectief en efficiënt uitvoeren?",
+     "vraag": "Verlies van management control",
+     "toelichting": "In welke mate verliest de organisatie de grip op haar processen?",
      "lijst": true,
      "impact": true,
+     "telt_mee": true,
+     "biv": [
+      "B",
+      "I"
+     ],
+     "bijlage2": "Belangrijk verlies van management control",
+     "tonen_als": {
+      "vraag": "belang_bron",
+      "in": [
+       "baselinetoets"
+      ]
+     },
      "opties": [
       {
        "waarde": "zeer_laag",
        "label": "Zeer laag",
-       "toelichting": "• Geen verlies van management control. Processen verlopen zoals gepland, met duidelijke sturing en toezicht.\n• Effect op burgergerichte processen: Geen impact. De overheid blijft effectief in het leveren van consistente en betrouwbare diensten aan burgers."
+       "toelichting": "Geen verlies; processen verlopen gepland",
+       "grondslag": "• Geen verlies van management control. Processen verlopen zoals gepland, met duidelijke sturing en toezicht.\n• Effect op burgergerichte processen: Geen impact. De overheid blijft effectief in het leveren van consistente en betrouwbare diensten aan burgers."
       },
       {
        "waarde": "laag",
        "label": "Laag",
-       "toelichting": "• Klein verlies van management control. Er zijn lichte inefficiënties, maar deze worden snel opgemerkt en opgelost zonder grote verstoringen.\n• Effect op burgergerichte processen: Sporadische kleine inefficiënties in de dienstverlening, zoals lichte vertragingen of communicatiemisverstanden. Burgers ervaren incidenteel minder optimale processen, maar dit leidt niet tot serieuze klachten."
+       "toelichting": "Klein verlies; lichte inefficiënties, snel opgelost",
+       "grondslag": "• Klein verlies van management control. Er zijn lichte inefficiënties, maar deze worden snel opgemerkt en opgelost zonder grote verstoringen.\n• Effect op burgergerichte processen: Sporadische kleine inefficiënties in de dienstverlening, zoals lichte vertragingen of communicatiemisverstanden. Burgers ervaren incidenteel minder optimale processen, maar dit leidt niet tot serieuze klachten."
       },
       {
        "waarde": "middel",
        "label": "Middel",
-       "toelichting": "• Merkbaar verlies van management control. Er ontstaan significante inefficiënties en miscommunicatie tussen verschillende afdelingen, wat resulteert in trager besluitvormingsproces en problemen met het naleven van vastgestelde procedures.\n• Effect op burgergerichte processen: Burgers ondervinden langere wachttijden, inconsistenties in informatieverstrekking of behandeling van aanvragen. Er is een duidelijke afname in de kwaliteit en voorspelbaarheid van overheidsdiensten, wat tot verhoogde frustratie kan leiden."
+       "toelichting": "Merkbaar verlies; trager besluitvormingsproces",
+       "grondslag": "• Merkbaar verlies van management control. Er ontstaan significante inefficiënties en miscommunicatie tussen verschillende afdelingen, wat resulteert in trager besluitvormingsproces en problemen met het naleven van vastgestelde procedures.\n• Effect op burgergerichte processen: Burgers ondervinden langere wachttijden, inconsistenties in informatieverstrekking of behandeling van aanvragen. Er is een duidelijke afname in de kwaliteit en voorspelbaarheid van overheidsdiensten, wat tot verhoogde frustratie kan leiden."
       },
       {
        "waarde": "hoog",
        "label": "Hoog",
-       "toelichting": "• Aanzienlijk verlies van management control. Het gebrek aan sturing leidt tot fouten in kritieke processen, langdurige vertragingen, en het niet volgen van protocollen. Management reageert langzaam of inadequaat op problemen.\n• Effect op burgergerichte processen: Burgers ervaren systematische vertragingen, onvolledige of foutieve dienstverlening, en gebrek aan adequate opvolging van aanvragen of klachten. Het vertrouwen in de efficiëntie en betrouwbaarheid van de overheid neemt merkbaar af."
+       "toelichting": "Aanzienlijk verlies; protocollen niet gevolgd",
+       "grondslag": "• Aanzienlijk verlies van management control. Het gebrek aan sturing leidt tot fouten in kritieke processen, langdurige vertragingen, en het niet volgen van protocollen. Management reageert langzaam of inadequaat op problemen.\n• Effect op burgergerichte processen: Burgers ervaren systematische vertragingen, onvolledige of foutieve dienstverlening, en gebrek aan adequate opvolging van aanvragen of klachten. Het vertrouwen in de efficiëntie en betrouwbaarheid van de overheid neemt merkbaar af."
       },
       {
        "waarde": "zeer_hoog",
        "label": "Zeer hoog",
-       "toelichting": "• Extreem verlies van management control. Het management is vrijwel niet in staat om de operationele processen te beheersen. Er is sprake van een chaotische situatie met frequente fouten, gebrek aan samenhang en ernstige vertragingen.\n• Effect op burgergerichte processen: Ernstige verstoringen in de dienstverlening aan burgers. Diensten worden slecht uitgevoerd of komen zelfs geheel tot stilstand. Burgers ervaren langdurige vertragingen, administratieve chaos en aanzienlijke fouten in hun aanvragen of diensten, wat resulteert in een groot verlies van vertrouwen in de overheidsinstellingen."
+       "toelichting": "Extreem verlies; chaotisch; processen stilgevallen",
+       "grondslag": "• Extreem verlies van management control. Het management is vrijwel niet in staat om de operationele processen te beheersen. Er is sprake van een chaotische situatie met frequente fouten, gebrek aan samenhang en ernstige vertragingen.\n• Effect op burgergerichte processen: Ernstige verstoringen in de dienstverlening aan burgers. Diensten worden slecht uitgevoerd of komen zelfs geheel tot stilstand. Burgers ervaren langdurige vertragingen, administratieve chaos en aanzienlijke fouten in hun aanvragen of diensten, wat resulteert in een groot verlies van vertrouwen in de overheidsinstellingen."
       }
      ]
     },
@@ -1509,34 +1851,50 @@
      "sleutel": "imp_18",
      "code": "B18",
      "vraag": "Schade vitale processen",
-     "toelichting": "Is er impact op de vitale/kritieke processen van de organisatie?",
+     "toelichting": "Leidt een incident tot verstoring van vitale maatschappelijke processen?",
      "lijst": true,
      "impact": true,
+     "telt_mee": true,
+     "biv": [
+      "B"
+     ],
+     "bijlage2": "Schade vitale processen",
+     "tonen_als": {
+      "vraag": "belang_bron",
+      "in": [
+       "baselinetoets"
+      ]
+     },
      "opties": [
       {
        "waarde": "zeer_laag",
        "label": "Zeer laag",
-       "toelichting": "Geen verstoring van vitale processen."
+       "toelichting": "Geen verstoring vitale processen",
+       "grondslag": "Geen verstoring van vitale processen."
       },
       {
        "waarde": "laag",
        "label": "Laag",
-       "toelichting": "Beperkte verstoring van vitale processen; processen kunnen snel worden hervat."
+       "toelichting": "Beperkte verstoring; snel te herstellen",
+       "grondslag": "Beperkte verstoring van vitale processen; processen kunnen snel worden hervat."
       },
       {
        "waarde": "middel",
        "label": "Middel",
-       "toelichting": "Duidelijke verstoring; vitale processen worden tijdelijk gehinderd."
+       "toelichting": "Tijdelijke hinder; vitale processen tijdelijk gehinderd",
+       "grondslag": "Duidelijke verstoring; vitale processen worden tijdelijk gehinderd."
       },
       {
        "waarde": "hoog",
        "label": "Hoog",
-       "toelichting": "Aanzienlijke verstoring; vitale processen worden ernstig gehinderd."
+       "toelichting": "Aanzienlijke verstoring; vitale processen ernstig gehinderd",
+       "grondslag": "Aanzienlijke verstoring; vitale processen worden ernstig gehinderd."
       },
       {
        "waarde": "zeer_hoog",
        "label": "Zeer hoog",
-       "toelichting": "Catastrofale verstoring; vitale processen worden onwerkbaar of volledig stilgelegd."
+       "toelichting": "Catastrofale verstoring; vitale processen volledig stilgelegd",
+       "grondslag": "Catastrofale verstoring; vitale processen worden onwerkbaar of volledig stilgelegd."
       }
      ]
     },
@@ -1544,34 +1902,50 @@
      "sleutel": "imp_19",
      "code": "B19",
      "vraag": "Maatschappelijke impact",
-     "toelichting": "Incidenten die mogelijk negatieve publiciteit veroorzaken of het vertrouwen van burgers in publieke instellingen beïnvloeden.",
+     "toelichting": "Hoe groot is het effect op het dagelijks leven van burgers en de samenleving?",
      "lijst": true,
      "impact": true,
+     "telt_mee": true,
+     "biv": [
+      "B"
+     ],
+     "bijlage2": "Maatschappelijke impact",
+     "tonen_als": {
+      "vraag": "belang_bron",
+      "in": [
+       "baselinetoets"
+      ]
+     },
      "opties": [
       {
        "waarde": "zeer_laag",
        "label": "Zeer laag",
-       "toelichting": "Geen of nauwelijks merkbare impact voor de samenleving. De verstoring is beperkt tot een kleine groep mensen of heeft nauwelijks effect op het dagelijks leven van burgers."
+       "toelichting": "Geen of nauwelijks merkbaar; beperkt tot kleine groep",
+       "grondslag": "Geen of nauwelijks merkbare impact voor de samenleving. De verstoring is beperkt tot een kleine groep mensen of heeft nauwelijks effect op het dagelijks leven van burgers."
       },
       {
        "waarde": "laag",
        "label": "Laag",
-       "toelichting": "Enige impact op een beperkte groep mensen of specifieke gemeenschap. Het dagelijks leven van burgers wordt licht verstoord, maar er zijn alternatieven beschikbaar of de verstoring is kortdurend."
+       "toelichting": "Enige impact op beperkte groep; alternatieven beschikbaar",
+       "grondslag": "Enige impact op een beperkte groep mensen of specifieke gemeenschap. Het dagelijks leven van burgers wordt licht verstoord, maar er zijn alternatieven beschikbaar of de verstoring is kortdurend."
       },
       {
        "waarde": "middel",
        "label": "Middel",
-       "toelichting": "Duidelijke impact op meerdere gemeenschappen of een significante groep mensen. Het dagelijks leven van deze mensen wordt merkbaar beïnvloed, bijvoorbeeld door verstoring van een publieke dienst gedurende meerdere dagen."
+       "toelichting": "Duidelijke impact meerdere gemeenschappen; meerdere dagen",
+       "grondslag": "Duidelijke impact op meerdere gemeenschappen of een significante groep mensen. Het dagelijks leven van deze mensen wordt merkbaar beïnvloed, bijvoorbeeld door verstoring van een publieke dienst gedurende meerdere dagen."
       },
       {
        "waarde": "hoog",
        "label": "Hoog",
-       "toelichting": "Aanzienlijke impact op de samenleving als geheel of op een groot deel van de bevolking. Diensten of voorzieningen die essentieel zijn voor burgers worden onderbroken, wat leidt tot verstoringen op sociaal, economisch of fysiek gebied."
+       "toelichting": "Aanzienlijke impact; brede bevolking geraakt",
+       "grondslag": "Aanzienlijke impact op de samenleving als geheel of op een groot deel van de bevolking. Diensten of voorzieningen die essentieel zijn voor burgers worden onderbroken, wat leidt tot verstoringen op sociaal, economisch of fysiek gebied."
       },
       {
        "waarde": "zeer_hoog",
        "label": "Zeer hoog",
-       "toelichting": "Ernstige impact die de hele samenleving raakt. Essentiële diensten vallen langdurig uit of falen, wat mogelijk leidt tot onrust, massale verstoring van dagelijks leven, en maatschappelijke ontwrichting."
+       "toelichting": "Ernstige maatschappelijke verstoring; sociale onrust",
+       "grondslag": "Ernstige impact die de hele samenleving raakt. Essentiële diensten vallen langdurig uit of falen, wat mogelijk leidt tot onrust, massale verstoring van dagelijks leven, en maatschappelijke ontwrichting."
       }
      ]
     },
@@ -1579,77 +1953,115 @@
      "sleutel": "imp_20",
      "code": "B20",
      "vraag": "Letsel",
-     "toelichting": "",
+     "toelichting": "Kan een incident leiden tot fysiek of psychisch letsel bij personen?",
      "lijst": true,
      "impact": true,
+     "telt_mee": true,
+     "biv": [
+      "B",
+      "I"
+     ],
+     "bijlage2": "Letsel",
+     "tonen_als": {
+      "vraag": "belang_bron",
+      "in": [
+       "baselinetoets"
+      ]
+     },
      "opties": [
       {
        "waarde": "zeer_laag",
        "label": "Zeer laag",
-       "toelichting": "Geen of minimale fysieke of psychische schade."
+       "toelichting": "Geen of minimale schade; geen letsel",
+       "grondslag": "Geen of minimale fysieke of psychische schade."
       },
       {
        "waarde": "laag",
        "label": "Laag",
-       "toelichting": "Lichte verwondingen of stress die zonder blijvende gevolgen zijn."
+       "toelichting": "Lichte verwondingen; geen blijvende gevolgen",
+       "grondslag": "Lichte verwondingen of stress die zonder blijvende gevolgen zijn."
       },
       {
        "waarde": "middel",
        "label": "Middel",
-       "toelichting": "Ernstige verwondingen of stress met tijdelijke gevolgen."
+       "toelichting": "Ernstige verwondingen; tijdelijke gevolgen",
+       "grondslag": "Ernstige verwondingen of stress met tijdelijke gevolgen."
       },
       {
        "waarde": "hoog",
        "label": "Hoog",
-       "toelichting": "Zeer ernstige verwondingen of blijvende psychische schade."
+       "toelichting": "Zeer ernstige verwondingen; blijvende schade",
+       "grondslag": "Zeer ernstige verwondingen of blijvende psychische schade."
       },
       {
        "waarde": "zeer_hoog",
        "label": "Zeer hoog",
-       "toelichting": "Dodelijke verwondingen of onherstelbare psychische schade."
+       "toelichting": "Dodelijk letsel of onherstelbare schade",
+       "grondslag": "Dodelijke verwondingen of onherstelbare psychische schade."
       }
      ]
     },
     {
      "sleutel": "imp_21",
      "code": "B21",
-     "vraag": "Inbreuk op persoonlijke levenssfeer",
-     "toelichting": "",
+     "vraag": "Inbreuk persoonlijke levenssfeer (informatief, telt niet mee)",
+     "toelichting": "Hoe ernstig is de privacyinbreuk voor betrokkenen bij een incident? INFORMATIEF: deze vraag heeft geen invloed op het risiconiveau van de baselinetoets. Persoonsgegevensverwerking met hoog privacyrisico vereist een afzonderlijke DPIA (AVG art. 35) — dat is een apart wettelijk traject naast de BIO2-toets.",
      "lijst": true,
      "impact": true,
+     "telt_mee": false,
+     "biv": [],
+     "bijlage2": "Inbreuk op persoonlijke levenssfeer",
+     "tonen_als": {
+      "vraag": "belang_bron",
+      "in": [
+       "baselinetoets"
+      ]
+     },
      "opties": [
       {
        "waarde": "zeer_laag",
        "label": "Zeer laag",
-       "toelichting": "Geen of minimale inbreuk op privacy, geen impact op betrokkenen."
+       "toelichting": "Geen of minimale inbreuk; geen risico betrokkenen",
+       "grondslag": "Geen of minimale inbreuk op privacy, geen impact op betrokkenen."
       },
       {
        "waarde": "laag",
        "label": "Laag",
-       "toelichting": "Beperkte inbreuk op privacy; gering risico voor betrokkenen."
+       "toelichting": "Lichte inbreuk; geen blijvende gevolgen",
+       "grondslag": "Beperkte inbreuk op privacy; gering risico voor betrokkenen."
       },
       {
        "waarde": "middel",
        "label": "Middel",
-       "toelichting": "Duidelijke inbreuk op privacy; aanzienlijke impact op betrokkenen."
+       "toelichting": "Merkbare inbreuk; aantasting levenssfeer",
+       "grondslag": "Duidelijke inbreuk op privacy; aanzienlijke impact op betrokkenen."
       },
       {
        "waarde": "hoog",
        "label": "Hoog",
-       "toelichting": "Aanzienlijke inbreuk op privacy; ernstige impact en grote impact voor betrokkenen en verlies van vertrouwen."
+       "toelichting": "Ernstige inbreuk; mogelijk juridische gevolgen",
+       "grondslag": "Aanzienlijke inbreuk op privacy; ernstige impact en grote impact voor betrokkenen en verlies van vertrouwen."
       },
       {
        "waarde": "zeer_hoog",
        "label": "Zeer hoog",
-       "toelichting": "Catastrofale inbreuk op privacy; ernstige gevolgen voor betrokkenen, mogelijk juridische gevolgen."
+       "toelichting": "Catastrofale privacyinbreuk; ernstige, blijvende gevolgen",
+       "grondslag": "Catastrofale inbreuk op privacy; ernstige gevolgen voor betrokkenen, mogelijk juridische gevolgen."
       }
      ]
     },
     {
      "sleutel": "locatie_risico",
      "code": "B99",
-     "vraag": "Blijkt uit deze toets of uit de BIA of risicoanalyse een risico door de locatie van de gegevens of de jurisdictie van de leverancier?",
+     "vraag": "Blijkt uit de BIA of de baselinetoets een risico door de locatie van de gegevens of de jurisdictie van de leverancier?",
      "toelichting": "Alleen bij ja worden de soevereiniteitseisen opgenomen. Geen wet verplicht deze eisen; zonder onderbouwing zijn ze bij een aanbestedingsgeschil moeilijk te verdedigen.",
+     "tonen_als": {
+      "vraag": "belang_bron",
+      "in": [
+       "eigen_bia",
+       "baselinetoets"
+      ]
+     },
      "opties": [
       {
        "waarde": "ja",
@@ -1666,7 +2078,7 @@
      ]
     }
    ],
-   "impactbron": "Cyberbeveiligingsregeling sector overheid, bijlage 2 (Impactniveaus decentrale overheden), Stcrt. 2026, 27679 (regeling van 3 juli 2026)"
+   "impactbron": "Generieke Baselinetoets BIO2, versie 3.2 (definitief, 14 oktober 2026), tabblad 1. IMPACT; Cyberbeveiligingsregeling sector overheid, bijlage 2 (Impactniveaus decentrale overheden), Stcrt. 2026, 27679 (regeling van 3 juli 2026)"
   }
  ],
  "kaders": {
