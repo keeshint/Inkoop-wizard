@@ -15,7 +15,8 @@
     "toelichting": { "type": "string" },
     "tonen_als": { "$ref": "#/$defs/voorwaarde" },
     "berekening": { "type": "object", "required": ["soort", "uitkomst"],
-      "properties": { "soort": { "enum": ["tbb_hoogste", "biv_hoogste"] }, "uitkomst": { "type": "string" } } },
+      "properties": { "soort": { "enum": ["tbb_hoogste", "impact_hoogste"] }, "uitkomst": { "type": "string" } } },
+    "impacttabel": { "type": "string", "description": "Pad naar de impacttabel; build.py maakt daaruit per categorie een vraag" },
     "niveaus": { "type": "array", "items": { "$ref": "#/$defs/optie" } },
     "assen": { "type": "array", "items": { "type": "object", "additionalProperties": false, "required": ["titel", "vragen"],
       "properties": { "titel": { "type": "string" }, "toelichting": { "type": "string" }, "vragen": { "type": "array", "items": { "type": "string" } } } } },
@@ -30,6 +31,7 @@
         "meerkeuze": { "type": "boolean" },
         "invoer": { "enum": ["tekst"] },
         "placeholder": { "type": "string" },
+        "verplicht": { "type": "boolean" },
         "tonen_als": { "$ref": "#/$defs/voorwaarde" },
         "opties": { "type": "array", "minItems": 2, "items": { "$ref": "#/$defs/optie" } }
       } } }

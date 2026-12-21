@@ -1,18 +1,69 @@
 # Bronnen uit ISO/IEC 27002:2022. Id = KADER:vindplaats; eisen verwijzen hiernaar.
 # Alleen nummer en titel (NEN-EN-ISO/IEC 27002:2022 NL); de normtekst zelf wordt niet gepubliceerd.
 # 18-12-2026: de 30 verwijzingen naar 5.14 uit v05 vervangen; 5.14 (Overdragen van informatie) paste alleen bij encryptie in transit.
+# 21-12-2026: aangevuld tot alle 93 beheersmaatregelen; titels uit de inhoudsopgave van NEN-EN-ISO/IEC 27002:2022 NL (pdf in map ISO).
 kader:
   code: ISO27002
   naam: ISO/IEC 27002:2022
   soort: norm
-  publicatie: ISO/IEC; alleen nummers en titels, de normtekst zelf wordt niet gepubliceerd
+  publicatie: NEN-EN-ISO/IEC 27002:2022 NL; alle 93 beheersmaatregelen met nummer en titel volgens de inhoudsopgave,
+    de normtekst zelf wordt niet gepubliceerd
+  volledig: true
 items:
+- id: ISO27002:5.1
+  vindplaats: §5.1
+  titel: Beleidsregels voor informatiebeveiliging
+- id: ISO27002:5.2
+  vindplaats: §5.2
+  titel: Rollen en verantwoordelijkheden bij informatiebeveiliging
+- id: ISO27002:5.3
+  vindplaats: §5.3
+  titel: Functiescheiding
+- id: ISO27002:5.4
+  vindplaats: §5.4
+  titel: Managementverantwoordelijkheden
+- id: ISO27002:5.5
+  vindplaats: §5.5
+  titel: Contact met overheidsinstanties
+- id: ISO27002:5.6
+  vindplaats: §5.6
+  titel: Contact met speciale belangengroepen
+- id: ISO27002:5.7
+  vindplaats: §5.7
+  titel: Informatie en analyses over dreigingen
+- id: ISO27002:5.8
+  vindplaats: §5.8
+  titel: Informatiebeveiliging in projectmanagement
+- id: ISO27002:5.9
+  vindplaats: §5.9
+  titel: Inventarisatie van informatie en andere gerelateerde bedrijfsmiddelen
+- id: ISO27002:5.10
+  vindplaats: §5.10
+  titel: Aanvaardbaar gebruik van informatie en andere gerelateerde bedrijfsmiddelen
+- id: ISO27002:5.11
+  vindplaats: §5.11
+  titel: Retourneren van bedrijfsmiddelen
+- id: ISO27002:5.12
+  vindplaats: §5.12
+  titel: Classificeren van informatie
+- id: ISO27002:5.13
+  vindplaats: §5.13
+  titel: Labelen van informatie
 - id: ISO27002:5.14
   vindplaats: §5.14
   titel: Overdragen van informatie
 - id: ISO27002:5.15
   vindplaats: §5.15
   titel: Toegangsbeveiliging
+- id: ISO27002:5.16
+  vindplaats: §5.16
+  titel: Identiteitsbeheer
+- id: ISO27002:5.17
+  vindplaats: §5.17
+  titel: Authenticatie-informatie
+- id: ISO27002:5.18
+  vindplaats: §5.18
+  titel: Toegangsrechten
 - id: ISO27002:5.19
   vindplaats: §5.19
   titel: Informatiebeveiliging in leveranciersrelaties
@@ -31,30 +82,150 @@ items:
 - id: ISO27002:5.24
   vindplaats: §5.24
   titel: Plannen en voorbereiden van het beheer van informatiebeveiligingsincidenten
+- id: ISO27002:5.25
+  vindplaats: §5.25
+  titel: Beoordelen van en besluiten over informatiebeveiligingsgebeurtenissen
 - id: ISO27002:5.26
   vindplaats: §5.26
   titel: Reageren op informatiebeveiligingsincidenten
+- id: ISO27002:5.27
+  vindplaats: §5.27
+  titel: Leren van informatiebeveiligingsincidenten
+- id: ISO27002:5.28
+  vindplaats: §5.28
+  titel: Verzamelen van bewijsmateriaal
+- id: ISO27002:5.29
+  vindplaats: §5.29
+  titel: Informatiebeveiliging tijdens een verstoring
 - id: ISO27002:5.30
   vindplaats: §5.30
   titel: ICT-gereedheid voor bedrijfscontinuïteit
+- id: ISO27002:5.31
+  vindplaats: §5.31
+  titel: Wettelijke, statutaire, regelgevende en contractuele eisen
+- id: ISO27002:5.32
+  vindplaats: §5.32
+  titel: Intellectuele-eigendomsrechten
+- id: ISO27002:5.33
+  vindplaats: §5.33
+  titel: Beschermen van registraties
 - id: ISO27002:5.34
   vindplaats: §5.34
   titel: Privacy en bescherming van persoonsgegevens
+- id: ISO27002:5.35
+  vindplaats: §5.35
+  titel: Onafhankelijke beoordeling van informatiebeveiliging
+- id: ISO27002:5.36
+  vindplaats: §5.36
+  titel: Naleving van beleid, regels en normen voor informatiebeveiliging
+- id: ISO27002:5.37
+  vindplaats: §5.37
+  titel: Gedocumenteerde bedieningsprocedures
+- id: ISO27002:6.1
+  vindplaats: §6.1
+  titel: Screening
+- id: ISO27002:6.2
+  vindplaats: §6.2
+  titel: Arbeidsovereenkomst
+- id: ISO27002:6.3
+  vindplaats: §6.3
+  titel: Bewustwording van, opleiding en training in informatiebeveiliging
+- id: ISO27002:6.4
+  vindplaats: §6.4
+  titel: Disciplinaire procedure
+- id: ISO27002:6.5
+  vindplaats: §6.5
+  titel: Verantwoordelijkheden na beëindiging of wijziging van het dienstverband
+- id: ISO27002:6.6
+  vindplaats: §6.6
+  titel: Vertrouwelijkheids- of geheimhoudingsovereenkomsten
+- id: ISO27002:6.7
+  vindplaats: §6.7
+  titel: Werken op afstand
+- id: ISO27002:6.8
+  vindplaats: §6.8
+  titel: Melden van informatiebeveiligingsgebeurtenissen
+- id: ISO27002:7.1
+  vindplaats: §7.1
+  titel: Fysieke beveiligingszones
+- id: ISO27002:7.2
+  vindplaats: §7.2
+  titel: Fysieke toegangsbeveiliging
+- id: ISO27002:7.3
+  vindplaats: §7.3
+  titel: Beveiligen van kantoren, ruimten en faciliteiten
+- id: ISO27002:7.4
+  vindplaats: §7.4
+  titel: Monitoren van de fysieke beveiliging
+- id: ISO27002:7.5
+  vindplaats: §7.5
+  titel: Beschermen tegen fysieke en omgevingsdreigingen
+- id: ISO27002:7.6
+  vindplaats: §7.6
+  titel: Werken in beveiligde zones
+- id: ISO27002:7.7
+  vindplaats: §7.7
+  titel: '''Clear desk'' en ''clear screen'''
+- id: ISO27002:7.8
+  vindplaats: §7.8
+  titel: Plaatsen en beschermen van apparatuur
+- id: ISO27002:7.9
+  vindplaats: §7.9
+  titel: Beveiligen van bedrijfsmiddelen buiten het terrein
+- id: ISO27002:7.10
+  vindplaats: §7.10
+  titel: Opslagmedia
+- id: ISO27002:7.11
+  vindplaats: §7.11
+  titel: Nutsvoorzieningen
+- id: ISO27002:7.12
+  vindplaats: §7.12
+  titel: Beveiligen van bekabeling
+- id: ISO27002:7.13
+  vindplaats: §7.13
+  titel: Onderhoud van apparatuur
+- id: ISO27002:7.14
+  vindplaats: §7.14
+  titel: Veilig verwijderen of hergebruiken van apparatuur
+- id: ISO27002:8.1
+  vindplaats: §8.1
+  titel: '''User endpoint devices'''
 - id: ISO27002:8.2
   vindplaats: §8.2
   titel: Speciale toegangsrechten
 - id: ISO27002:8.3
   vindplaats: §8.3
   titel: Beperking toegang tot informatie
+- id: ISO27002:8.4
+  vindplaats: §8.4
+  titel: Toegangsbeveiliging op broncode
 - id: ISO27002:8.5
   vindplaats: §8.5
   titel: Beveiligde authenticatie
+- id: ISO27002:8.6
+  vindplaats: §8.6
+  titel: Capaciteitsbeheer
+- id: ISO27002:8.7
+  vindplaats: §8.7
+  titel: Bescherming tegen malware
 - id: ISO27002:8.8
   vindplaats: §8.8
   titel: Beheer van technische kwetsbaarheden
 - id: ISO27002:8.9
   vindplaats: §8.9
   titel: Configuratiebeheer
+- id: ISO27002:8.10
+  vindplaats: §8.10
+  titel: Wissen van informatie
+- id: ISO27002:8.11
+  vindplaats: §8.11
+  titel: Maskeren van gegevens
+- id: ISO27002:8.12
+  vindplaats: §8.12
+  titel: Voorkomen van gegevenslekken (data leakage prevention)
+- id: ISO27002:8.13
+  vindplaats: §8.13
+  titel: Back-up van informatie
 - id: ISO27002:8.14
   vindplaats: §8.14
   titel: Redundantie van informatieverwerkende faciliteiten
@@ -64,15 +235,36 @@ items:
 - id: ISO27002:8.16
   vindplaats: §8.16
   titel: Monitoren van activiteiten
+- id: ISO27002:8.17
+  vindplaats: §8.17
+  titel: Kloksynchronisatie
+- id: ISO27002:8.18
+  vindplaats: §8.18
+  titel: Gebruik van speciale systeemhulpmiddelen
+- id: ISO27002:8.19
+  vindplaats: §8.19
+  titel: Installeren van software op operationele systemen
+- id: ISO27002:8.20
+  vindplaats: §8.20
+  titel: Beveiliging netwerkcomponenten
+- id: ISO27002:8.21
+  vindplaats: §8.21
+  titel: Beveiliging van netwerkdiensten
 - id: ISO27002:8.22
   vindplaats: §8.22
   titel: Netwerksegmentatie
+- id: ISO27002:8.23
+  vindplaats: §8.23
+  titel: Toepassen van webfilters
 - id: ISO27002:8.24
   vindplaats: §8.24
   titel: Gebruik van cryptografie
 - id: ISO27002:8.25
   vindplaats: §8.25
   titel: Beveiligen tijdens de ontwikkelcyclus
+- id: ISO27002:8.26
+  vindplaats: §8.26
+  titel: Toepassingsbeveiligingseisen
 - id: ISO27002:8.27
   vindplaats: §8.27
   titel: Veilige systeemarchitectuur en technische uitgangspunten
@@ -82,9 +274,18 @@ items:
 - id: ISO27002:8.29
   vindplaats: §8.29
   titel: Testen van de beveiliging tijdens ontwikkeling en acceptatie
+- id: ISO27002:8.30
+  vindplaats: §8.30
+  titel: Uitbestede systeemontwikkeling
 - id: ISO27002:8.31
   vindplaats: §8.31
   titel: Scheiding van ontwikkel-, test- en productieomgevingen
 - id: ISO27002:8.32
   vindplaats: §8.32
   titel: Wijzigingsbeheer
+- id: ISO27002:8.33
+  vindplaats: §8.33
+  titel: Testgegevens
+- id: ISO27002:8.34
+  vindplaats: §8.34
+  titel: Bescherming van informatiesystemen tijdens audits

@@ -1,0 +1,53 @@
+stap: 4
+titel: Baselinetoets (impact volgens bijlage 2 Cbr)
+toelichting: >-
+  Bepaal per categorie de impact als de beschikbaarheid, integriteit of vertrouwelijkheid van het systeem of de
+  dienst wordt aangetast. Categorieën en omschrijvingen komen letterlijk uit bijlage 2 van de
+  Cyberbeveiligingsregeling sector overheid (Stcrt. 2026, 27679). De categorie met de hoogste impact bepaalt het
+  impactniveau; bij 'hoog' of 'zeer hoog' is het een cruciaal netwerk- en informatiesysteem (art. 4, derde lid).
+  Het impactniveau bepaalt het borgingsniveau van de eisen: zeer laag of laag geeft N1, middel N2, hoog of zeer
+  hoog N3. Deze toets is de onderbouwing van de eisen; neem hem op in het inkoopdossier. Centrale overheden
+  gebruiken bijlage 1 (te beschermen belangen); die classificatie staat in de stap TBB.
+berekening:
+  soort: impact_hoogste
+  uitkomst: borgingsniveau
+  niveau_per_waarde:
+    zeer_laag: n1
+    laag: n1
+    middel: n2
+    hoog: n3
+    zeer_hoog: n3
+impacttabel: model/impacttabel.yaml
+niveaus:
+- waarde: n1
+  label: 'N1: basisborging'
+  toelichting: Impactniveau zeer laag of laag.
+- waarde: n2
+  label: 'N2: verhoogde borging'
+  toelichting: Impactniveau middel.
+- waarde: n3
+  label: 'N3: maximale borging'
+  toelichting: Impactniveau hoog of zeer hoog; cruciaal netwerk- en informatiesysteem (art. 4, derde lid, Cbr).
+vragen:
+- sleutel: bia_verwijzing
+  code: B0
+  vraag: Verwijzing naar een eigen BIA of risicoanalyse (optioneel)
+  toelichting: Vul in als er naast deze toets een BIA of risicoanalyse is. De verwijzing komt bovenaan het programma van eisen en in de export.
+  invoer: tekst
+  verplicht: false
+  placeholder: 'Bijvoorbeeld: BIA zaaksysteem, versie 1.2, 3 november 2026'
+- sleutel: locatie_risico
+  code: B99
+  vraag: >-
+    Blijkt uit deze toets of uit de BIA of risicoanalyse een risico door de locatie van de gegevens of de
+    jurisdictie van de leverancier?
+  toelichting: >-
+    Alleen bij ja worden de soevereiniteitseisen opgenomen. Geen wet verplicht deze eisen; zonder onderbouwing zijn
+    ze bij een aanbestedingsgeschil moeilijk te verdedigen.
+  opties:
+  - waarde: ja
+    label: Ja
+  - waarde: nee
+    label: Nee
+  - waarde: niet_onderzocht
+    label: Niet onderzocht

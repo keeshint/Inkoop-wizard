@@ -24,6 +24,9 @@
 #   AVG26: naam 'Teveel toegang tot gegevens' -> 'Te veel toegang tot gegevens'
 #   TC03: categorie 'Compromitering van functies' -> 'Compromittering van functies'
 #   TO02: categorie 'Compromitering van functies' -> 'Compromittering van functies'
+# beheerst_door: ISO 27002-beheersmaatregelen (bronnen/ISO27002.yaml) of paragrafen van het IBD Borgingsproduct AVG 3.1
+#   (bronnen/IBD-BP-AVG.yaml) die de dreiging beheersen. koppeling.status: beoordeeld (door Kees) of concept.
+#   21-12-2026: ISO 27002 voor 26 dreigingen door Kees (koppeltabel ISO 27002-27005); AVG-dreigingen: voorstel Claude, concept.
 categorieen:
 - Fysieke schade
 - Natuurlijke gebeurtenissen
@@ -62,6 +65,11 @@ dreigingen:
   - B
   afhankelijk_van_risicobron: false
   herkomst: ISO/IEC 27005:2022 tabel A.10
+  beheerst_door:
+  - ISO27002:7.5
+  koppeling:
+    status: beoordeeld
+    herkomst: 'Kees Hintzbergen, 21-12-2026'
 - code: TP03
   categorie: Fysieke schade
   naam: Verontreiniging
@@ -70,6 +78,11 @@ dreigingen:
   - B
   afhankelijk_van_risicobron: false
   herkomst: ISO/IEC 27005:2022 tabel A.10
+  beheerst_door:
+  - ISO27002:7.5
+  koppeling:
+    status: beoordeeld
+    herkomst: 'Kees Hintzbergen, 21-12-2026'
 - code: TP04
   categorie: Fysieke schade
   naam: Groot ongeluk
@@ -78,6 +91,11 @@ dreigingen:
   - B
   afhankelijk_van_risicobron: false
   herkomst: ISO/IEC 27005:2022 tabel A.10
+  beheerst_door:
+  - ISO27002:7.5
+  koppeling:
+    status: beoordeeld
+    herkomst: 'Kees Hintzbergen, 21-12-2026'
 - code: TP06
   categorie: Fysieke schade
   naam: Stof, corrosie
@@ -86,6 +104,11 @@ dreigingen:
   - B
   afhankelijk_van_risicobron: false
   herkomst: ISO/IEC 27005:2022 tabel A.10
+  beheerst_door:
+  - ISO27002:7.5
+  koppeling:
+    status: beoordeeld
+    herkomst: 'Kees Hintzbergen, 21-12-2026'
 - code: TN02
   categorie: Natuurlijke gebeurtenissen
   naam: Seismisch fenomeen
@@ -94,6 +117,11 @@ dreigingen:
   - B
   afhankelijk_van_risicobron: false
   herkomst: ISO/IEC 27005:2022 tabel A.10
+  beheerst_door:
+  - ISO27002:7.5
+  koppeling:
+    status: beoordeeld
+    herkomst: 'Kees Hintzbergen, 21-12-2026'
 - code: TN03
   categorie: Natuurlijke gebeurtenissen
   naam: Vulkanisch fenomeen
@@ -102,6 +130,11 @@ dreigingen:
   - B
   afhankelijk_van_risicobron: false
   herkomst: ISO/IEC 27005:2022 tabel A.10
+  beheerst_door:
+  - ISO27002:7.5
+  koppeling:
+    status: beoordeeld
+    herkomst: 'Kees Hintzbergen, 21-12-2026'
 - code: TN04
   categorie: Natuurlijke gebeurtenissen
   naam: Meteorologisch fenomeen
@@ -110,6 +143,11 @@ dreigingen:
   - B
   afhankelijk_van_risicobron: false
   herkomst: ISO/IEC 27005:2022 tabel A.10
+  beheerst_door:
+  - ISO27002:7.5
+  koppeling:
+    status: beoordeeld
+    herkomst: 'Kees Hintzbergen, 21-12-2026'
 - code: TN05
   categorie: Natuurlijke gebeurtenissen
   naam: Overstroming
@@ -126,6 +164,11 @@ dreigingen:
   - B
   afhankelijk_van_risicobron: false
   herkomst: ISO/IEC 27005:2022 tabel A.10
+  beheerst_door:
+  - ISO27002:7.11
+  koppeling:
+    status: beoordeeld
+    herkomst: 'voorstel Claude, akkoord Kees Hintzbergen, 21-12-2026 (was 7.5)'
 - code: TI03
   categorie: Verlies van essentiële diensten
   naam: Uitval van de openbare elektriciteitsvoorziening
@@ -142,6 +185,11 @@ dreigingen:
   - B
   afhankelijk_van_risicobron: false
   herkomst: ISO/IEC 27005:2022 tabel A.10
+  beheerst_door:
+  - ISO27002:7.11
+  koppeling:
+    status: beoordeeld
+    herkomst: 'Kees Hintzbergen, 21-12-2026'
 - code: TI06
   categorie: Verstoring door straling
   naam: Straling
@@ -151,6 +199,11 @@ dreigingen:
   - I
   afhankelijk_van_risicobron: false
   herkomst: ISO/IEC 27005:2022 tabel A.10
+  beheerst_door:
+  - ISO27002:7.12
+  koppeling:
+    status: beoordeeld
+    herkomst: 'Kees Hintzbergen, 21-12-2026'
 - code: TH03
   categorie: Compromittering van informatie
   naam: Interferentie
@@ -160,6 +213,11 @@ dreigingen:
   - I
   afhankelijk_van_risicobron: true
   herkomst: ISO/IEC 27005:2022 tabel A.10
+  beheerst_door:
+  - ISO27002:7.12
+  koppeling:
+    status: beoordeeld
+    herkomst: 'Kees Hintzbergen, 21-12-2026'
 - code: TH05
   categorie: Compromittering van informatie
   naam: Afluisteren
@@ -280,6 +338,12 @@ dreigingen:
   - V
   afhankelijk_van_risicobron: false
   herkomst: ISO/IEC 27005:2022 tabel A.10
+  beheerst_door:
+  - ISO27002:8.8
+  - ISO27002:8.32
+  koppeling:
+    status: beoordeeld
+    herkomst: 'Kees Hintzbergen, 21-12-2026'
 - code: TH18
   categorie: Ongeautoriseerde acties
   naam: Ongeoorloofd gebruik van apparatuur
@@ -316,6 +380,12 @@ dreigingen:
   - V
   afhankelijk_van_risicobron: true
   herkomst: ISO/IEC 27005:2022 tabel A.10
+  beheerst_door:
+  - ISO27002:5.13
+  - ISO27002:5.34
+  koppeling:
+    status: beoordeeld
+    herkomst: 'Kees Hintzbergen, 21-12-2026 (5.13 preventief, 5.34)'
 - code: TC01
   categorie: Compromittering van functies
   naam: Fout in gebruik
@@ -361,6 +431,11 @@ dreigingen:
   - B
   afhankelijk_van_risicobron: true
   herkomst: ISO/IEC 27005:2022 tabel A.10
+  beheerst_door:
+  - ISO27002:5.30
+  koppeling:
+    status: beoordeeld
+    herkomst: 'Kees Hintzbergen, 21-12-2026'
 - code: TX03
   categorie: Leverancier of cloud
   naam: Verlies van controle over gegevens
@@ -380,6 +455,14 @@ dreigingen:
   - V
   afhankelijk_van_risicobron: true
   herkomst: IBD-aanvulling (leverancier, cloud, overig)
+  beheerst_door:
+  - ISO27002:8.22
+  - ISO27002:8.21
+  - ISO27002:8.25
+  - ISO27002:5.23
+  koppeling:
+    status: beoordeeld
+    herkomst: 'voorstel Claude, akkoord Kees Hintzbergen, 21-12-2026 (5.3 vervangen door 5.23)'
 - code: TX05
   categorie: Leverancier of cloud
   naam: Beveiligingsfout in de cloudservices
@@ -390,6 +473,13 @@ dreigingen:
   - V
   afhankelijk_van_risicobron: false
   herkomst: IBD-aanvulling (leverancier, cloud, overig)
+  beheerst_door:
+  - ISO27002:5.14
+  - ISO27002:5.20
+  - ISO27002:5.23
+  koppeling:
+    status: beoordeeld
+    herkomst: 'voorstel Claude, akkoord Kees Hintzbergen, 21-12-2026 (5.23 toegevoegd)'
 - code: TO03
   categorie: Leverancier of cloud
   naam: Servicefout in de cloudservices
@@ -398,6 +488,13 @@ dreigingen:
   - B
   afhankelijk_van_risicobron: false
   herkomst: ISO/IEC 27005:2022 tabel A.10
+  beheerst_door:
+  - ISO27002:5.21
+  - ISO27002:5.20
+  - ISO27002:5.23
+  koppeling:
+    status: beoordeeld
+    herkomst: 'Kees Hintzbergen, 21-12-2026'
 - code: TO04
   categorie: Leverancier of cloud
   naam: Compliance onduidelijk
@@ -454,6 +551,11 @@ dreigingen:
   - V
   afhankelijk_van_risicobron: false
   herkomst: IBD privacy (AVG)
+  beheerst_door:
+  - IBD-BP-AVG:5.1
+  koppeling:
+    status: concept
+    herkomst: 'voorstel Claude, 21-12-2026'
 - code: AVG02
   categorie: Function creep
   naam: Function creep
@@ -462,6 +564,12 @@ dreigingen:
   - V
   afhankelijk_van_risicobron: false
   herkomst: IBD privacy (AVG)
+  beheerst_door:
+  - IBD-BP-AVG:2.2
+  - IBD-BP-AVG:2.4
+  koppeling:
+    status: concept
+    herkomst: 'voorstel Claude, 21-12-2026'
 - code: AVG03
   categorie: Grondslag
   naam: Geen toestemming betrokkene
@@ -470,6 +578,11 @@ dreigingen:
   - V
   afhankelijk_van_risicobron: false
   herkomst: IBD privacy (AVG)
+  beheerst_door:
+  - IBD-BP-AVG:4.3
+  koppeling:
+    status: concept
+    herkomst: 'voorstel Claude, 21-12-2026'
 - code: AVG04
   categorie: Sturing
   naam: Gebrek aan sturing en verantwoordelijkheden
@@ -480,6 +593,12 @@ dreigingen:
   - V
   afhankelijk_van_risicobron: false
   herkomst: IBD privacy (AVG)
+  beheerst_door:
+  - IBD-BP-AVG:1.2
+  - IBD-BP-AVG:1.3
+  koppeling:
+    status: concept
+    herkomst: 'voorstel Claude, 21-12-2026'
 - code: AVG05
   categorie: Wetgeving
   naam: Niet voldoen aan wetgeving
@@ -490,6 +609,11 @@ dreigingen:
   - V
   afhankelijk_van_risicobron: false
   herkomst: IBD privacy (AVG)
+  beheerst_door:
+  - IBD-BP-AVG:7.1
+  koppeling:
+    status: concept
+    herkomst: 'voorstel Claude, 21-12-2026'
 - code: AVG06
   categorie: Grondslag
   naam: Verwerking zonder grondslag
@@ -498,6 +622,11 @@ dreigingen:
   - V
   afhankelijk_van_risicobron: false
   herkomst: IBD privacy (AVG)
+  beheerst_door:
+  - IBD-BP-AVG:2.2
+  koppeling:
+    status: concept
+    herkomst: 'voorstel Claude, 21-12-2026'
 - code: AVG07
   categorie: Grondslag
   naam: Verwerking bijzondere persoonsgegevens zonder grondslag
@@ -507,6 +636,12 @@ dreigingen:
   - V
   afhankelijk_van_risicobron: false
   herkomst: IBD privacy (AVG)
+  beheerst_door:
+  - IBD-BP-AVG:2.2
+  - IBD-BP-AVG:2.4
+  koppeling:
+    status: concept
+    herkomst: 'voorstel Claude, 21-12-2026'
 - code: AVG08
   categorie: Proportionaliteit
   naam: Doel kan ook op een minder ingrijpende manier worden bereikt
@@ -515,6 +650,12 @@ dreigingen:
   - V
   afhankelijk_van_risicobron: false
   herkomst: IBD privacy (AVG)
+  beheerst_door:
+  - IBD-BP-AVG:2.4
+  - IBD-BP-AVG:6.2
+  koppeling:
+    status: concept
+    herkomst: 'voorstel Claude, 21-12-2026'
 - code: AVG09
   categorie: Rechten van betrokkene
   naam: Betrokkene niet goed geïnformeerd over verwerking
@@ -523,6 +664,12 @@ dreigingen:
   - V
   afhankelijk_van_risicobron: false
   herkomst: IBD privacy (AVG)
+  beheerst_door:
+  - IBD-BP-AVG:4.1
+  - IBD-BP-AVG:4.5
+  koppeling:
+    status: concept
+    herkomst: 'voorstel Claude, 21-12-2026'
 - code: AVG10
   categorie: Rechten van betrokkene
   naam: Onduidelijkheid voor betrokkene over uitoefenen rechten
@@ -532,6 +679,11 @@ dreigingen:
   - V
   afhankelijk_van_risicobron: false
   herkomst: IBD privacy (AVG)
+  beheerst_door:
+  - IBD-BP-AVG:4.2
+  koppeling:
+    status: concept
+    herkomst: 'voorstel Claude, 21-12-2026'
 - code: AVG11
   categorie: Afspraken
   naam: Verwerking in derde landen zonder afdoende aanvullende afspraken
@@ -541,6 +693,12 @@ dreigingen:
   - V
   afhankelijk_van_risicobron: false
   herkomst: IBD privacy (AVG)
+  beheerst_door:
+  - IBD-BP-AVG:5.1
+  - IBD-BP-AVG:5.2
+  koppeling:
+    status: concept
+    herkomst: 'voorstel Claude, 21-12-2026'
 - code: AVG12
   categorie: Afspraken
   naam: Onvoldoende afspraken over gegevensuitwisseling
@@ -551,6 +709,12 @@ dreigingen:
   - V
   afhankelijk_van_risicobron: false
   herkomst: IBD privacy (AVG)
+  beheerst_door:
+  - IBD-BP-AVG:5.1
+  - IBD-BP-AVG:5.2
+  koppeling:
+    status: concept
+    herkomst: 'voorstel Claude, 21-12-2026'
 - code: AVG13
   categorie: Afspraken
   naam: Onvoldoende inzicht in (sub-)verwerkers
@@ -561,6 +725,11 @@ dreigingen:
   - V
   afhankelijk_van_risicobron: false
   herkomst: IBD privacy (AVG)
+  beheerst_door:
+  - IBD-BP-AVG:5.1
+  koppeling:
+    status: concept
+    herkomst: 'voorstel Claude, 21-12-2026'
 - code: AVG14
   categorie: Afspraken
   naam: Onvoldoende inzicht in verwerking door derden
@@ -570,6 +739,12 @@ dreigingen:
   - V
   afhankelijk_van_risicobron: false
   herkomst: IBD privacy (AVG)
+  beheerst_door:
+  - IBD-BP-AVG:5.1
+  - IBD-BP-AVG:2.2
+  koppeling:
+    status: concept
+    herkomst: 'voorstel Claude, 21-12-2026'
 - code: AVG15
   categorie: Algoritme
   naam: Geen menselijke tussenkomst
@@ -579,6 +754,11 @@ dreigingen:
   - V
   afhankelijk_van_risicobron: false
   herkomst: IBD privacy (AVG)
+  beheerst_door:
+  - IBD-BP-AVG:4.4
+  koppeling:
+    status: concept
+    herkomst: 'voorstel Claude, 21-12-2026'
 - code: AVG16
   categorie: Algoritme
   naam: Gebruikte input niet neutraal
@@ -588,6 +768,12 @@ dreigingen:
   - V
   afhankelijk_van_risicobron: false
   herkomst: IBD privacy (AVG)
+  beheerst_door:
+  - IBD-BP-AVG:4.4
+  - IBD-BP-AVG:2.4
+  koppeling:
+    status: concept
+    herkomst: 'voorstel Claude, 21-12-2026'
 - code: AVG17
   categorie: Algoritme
   naam: Te veel vertrouwen in systeem
@@ -598,6 +784,12 @@ dreigingen:
   - V
   afhankelijk_van_risicobron: false
   herkomst: IBD privacy (AVG)
+  beheerst_door:
+  - IBD-BP-AVG:4.4
+  - IBD-BP-AVG:3.4
+  koppeling:
+    status: concept
+    herkomst: 'voorstel Claude, 21-12-2026'
 - code: AVG18
   categorie: Algoritme
   naam: Onbekendheid met werking algoritme
@@ -608,6 +800,12 @@ dreigingen:
   - V
   afhankelijk_van_risicobron: false
   herkomst: IBD privacy (AVG)
+  beheerst_door:
+  - IBD-BP-AVG:4.4
+  - IBD-BP-AVG:4.1
+  koppeling:
+    status: concept
+    herkomst: 'voorstel Claude, 21-12-2026'
 - code: AVG19
   categorie: Dataintegriteit
   naam: Data moeilijk corrigeerbaar
@@ -616,6 +814,11 @@ dreigingen:
   - I
   afhankelijk_van_risicobron: false
   herkomst: IBD privacy (AVG)
+  beheerst_door:
+  - IBD-BP-AVG:4.6
+  koppeling:
+    status: concept
+    herkomst: 'voorstel Claude, 21-12-2026'
 - code: AVG20
   categorie: Dataintegriteit
   naam: Onvolledige dossiers
@@ -624,6 +827,12 @@ dreigingen:
   - I
   afhankelijk_van_risicobron: false
   herkomst: IBD privacy (AVG)
+  beheerst_door:
+  - IBD-BP-AVG:4.6
+  - IBD-BP-AVG:6.4
+  koppeling:
+    status: concept
+    herkomst: 'voorstel Claude, 21-12-2026'
 - code: AVG21
   categorie: Dataminimalisatie
   naam: Te veel gegevens verwerkt
@@ -632,6 +841,12 @@ dreigingen:
   - V
   afhankelijk_van_risicobron: false
   herkomst: IBD privacy (AVG)
+  beheerst_door:
+  - IBD-BP-AVG:6.2
+  - IBD-BP-AVG:6.3
+  koppeling:
+    status: concept
+    herkomst: 'voorstel Claude, 21-12-2026'
 - code: AVG22
   categorie: Dataminimalisatie
   naam: Te lang bewaren gegevens
@@ -642,6 +857,11 @@ dreigingen:
   afhankelijk_van_risicobron: false
   herkomst: IBD privacy (AVG)
   opmerking: De bronlijst vermeldt '(gelijk aan 3)'; betekenis nagaan.
+  beheerst_door:
+  - IBD-BP-AVG:2.5
+  koppeling:
+    status: concept
+    herkomst: 'voorstel Claude, 21-12-2026'
 - code: AVG23
   categorie: Function creep
   naam: Exporteren datasets is te gemakkelijk
@@ -651,6 +871,12 @@ dreigingen:
   - V
   afhankelijk_van_risicobron: false
   herkomst: IBD privacy (AVG)
+  beheerst_door:
+  - IBD-BP-AVG:6.4
+  - IBD-BP-AVG:6.3
+  koppeling:
+    status: concept
+    herkomst: 'voorstel Claude, 21-12-2026'
 - code: AVG24
   categorie: Function creep
   naam: Herleidbaarheid mogelijk in management informatie
@@ -660,6 +886,11 @@ dreigingen:
   - V
   afhankelijk_van_risicobron: false
   herkomst: IBD privacy (AVG)
+  beheerst_door:
+  - IBD-BP-AVG:6.2
+  koppeling:
+    status: concept
+    herkomst: 'voorstel Claude, 21-12-2026'
 - code: AVG25
   categorie: Grondslag
   naam: Onduidelijkheid over grondslag gegevensdeling
@@ -669,6 +900,11 @@ dreigingen:
   - V
   afhankelijk_van_risicobron: false
   herkomst: IBD privacy (AVG)
+  beheerst_door:
+  - IBD-BP-AVG:5.2
+  koppeling:
+    status: concept
+    herkomst: 'voorstel Claude, 21-12-2026'
 - code: AVG26
   categorie: Grondslag
   naam: Te veel toegang tot gegevens
@@ -678,6 +914,11 @@ dreigingen:
   - V
   afhankelijk_van_risicobron: false
   herkomst: IBD privacy (AVG)
+  beheerst_door:
+  - IBD-BP-AVG:6.4
+  koppeling:
+    status: concept
+    herkomst: 'voorstel Claude, 21-12-2026'
 - code: AVG27
   categorie: Grondslag
   naam: Testen met persoonsgegevens
@@ -687,6 +928,12 @@ dreigingen:
   - V
   afhankelijk_van_risicobron: false
   herkomst: IBD privacy (AVG)
+  beheerst_door:
+  - IBD-BP-AVG:6.4
+  - IBD-BP-AVG:6.2
+  koppeling:
+    status: concept
+    herkomst: 'voorstel Claude, 21-12-2026'
 - code: AVG28
   categorie: Informatieveiligheid
   naam: Gebruik onveilige mail voor uitwisseling persoonsgegevens
@@ -696,6 +943,11 @@ dreigingen:
   - V
   afhankelijk_van_risicobron: false
   herkomst: IBD privacy (AVG)
+  beheerst_door:
+  - IBD-BP-AVG:6.4
+  koppeling:
+    status: concept
+    herkomst: 'voorstel Claude, 21-12-2026'
 - code: AVG29
   categorie: Proportionaliteit
   naam: Onnodig volgen betrokkenen
@@ -704,6 +956,12 @@ dreigingen:
   - V
   afhankelijk_van_risicobron: false
   herkomst: IBD privacy (AVG)
+  beheerst_door:
+  - IBD-BP-AVG:2.4
+  - IBD-BP-AVG:6.3
+  koppeling:
+    status: concept
+    herkomst: 'voorstel Claude, 21-12-2026'
 - code: AVG30
   categorie: Proportionaliteit
   naam: Onnodige vastlegging locatie
@@ -713,6 +971,12 @@ dreigingen:
   - V
   afhankelijk_van_risicobron: false
   herkomst: IBD privacy (AVG)
+  beheerst_door:
+  - IBD-BP-AVG:6.3
+  - IBD-BP-AVG:2.4
+  koppeling:
+    status: concept
+    herkomst: 'voorstel Claude, 21-12-2026'
 - code: AVG31
   categorie: Proportionaliteit
   naam: Ongeoorloofde gezichts- of kentekenherkenning
@@ -721,6 +985,11 @@ dreigingen:
   - V
   afhankelijk_van_risicobron: false
   herkomst: IBD privacy (AVG)
+  beheerst_door:
+  - IBD-BP-AVG:2.4
+  koppeling:
+    status: concept
+    herkomst: 'voorstel Claude, 21-12-2026'
 - code: AVG32
   categorie: Rechten van betrokkene
   naam: Ongeoorloofd gebruik cookies
@@ -730,6 +999,11 @@ dreigingen:
   - V
   afhankelijk_van_risicobron: false
   herkomst: IBD privacy (AVG)
+  beheerst_door:
+  - IBD-BP-AVG:4.5
+  koppeling:
+    status: concept
+    herkomst: 'voorstel Claude, 21-12-2026'
 - code: AVG33
   categorie: Rechten van betrokkene
   naam: Heimelijke verwerking persoonsgegevens
@@ -738,6 +1012,11 @@ dreigingen:
   - V
   afhankelijk_van_risicobron: false
   herkomst: IBD privacy (AVG)
+  beheerst_door:
+  - IBD-BP-AVG:4.1
+  koppeling:
+    status: concept
+    herkomst: 'voorstel Claude, 21-12-2026'
 - code: AVG34
   categorie: Rechten van betrokkene
   naam: Verwerking buiten zicht gebruiker
@@ -747,6 +1026,11 @@ dreigingen:
   - V
   afhankelijk_van_risicobron: false
   herkomst: IBD privacy (AVG)
+  beheerst_door:
+  - IBD-BP-AVG:4.5
+  koppeling:
+    status: concept
+    herkomst: 'voorstel Claude, 21-12-2026'
 - code: TP05
   categorie: Fysieke schade
   naam: Explosie
@@ -755,6 +1039,11 @@ dreigingen:
   - B
   afhankelijk_van_risicobron: false
   herkomst: ISO/IEC 27005:2022 tabel A.10
+  beheerst_door:
+  - ISO27002:7.5
+  koppeling:
+    status: beoordeeld
+    herkomst: 'voorstel Claude, akkoord Kees Hintzbergen, 21-12-2026'
 - code: TN06
   categorie: Natuurlijke gebeurtenissen
   naam: Pandemisch of epidemisch verschijnsel
@@ -764,6 +1053,12 @@ dreigingen:
   - B
   afhankelijk_van_risicobron: false
   herkomst: ISO/IEC 27005:2022 tabel A.10
+  beheerst_door:
+  - ISO27002:5.29
+  - ISO27002:5.30
+  koppeling:
+    status: beoordeeld
+    herkomst: 'voorstel Claude, akkoord Kees Hintzbergen, 21-12-2026'
 - code: TI07
   categorie: Verstoring door straling
   naam: Thermische straling
@@ -772,6 +1067,12 @@ dreigingen:
   - B
   afhankelijk_van_risicobron: false
   herkomst: ISO/IEC 27005:2022 tabel A.10
+  beheerst_door:
+  - ISO27002:7.5
+  - ISO27002:7.8
+  koppeling:
+    status: beoordeeld
+    herkomst: 'voorstel Claude, akkoord Kees Hintzbergen, 21-12-2026'
 - code: TI08
   categorie: Verstoring door straling
   naam: Elektromagnetische pulsen
@@ -780,6 +1081,12 @@ dreigingen:
   - B
   afhankelijk_van_risicobron: false
   herkomst: ISO/IEC 27005:2022 tabel A.10
+  beheerst_door:
+  - ISO27002:7.5
+  - ISO27002:7.8
+  koppeling:
+    status: beoordeeld
+    herkomst: 'voorstel Claude, akkoord Kees Hintzbergen, 21-12-2026'
 - code: TH01
   categorie: Fysieke schade
   naam: Terroristische aanslag, sabotage
@@ -789,6 +1096,13 @@ dreigingen:
   - B
   afhankelijk_van_risicobron: true
   herkomst: ISO/IEC 27005:2022 tabel A.10
+  beheerst_door:
+  - ISO27002:7.1
+  - ISO27002:7.4
+  - ISO27002:5.29
+  koppeling:
+    status: beoordeeld
+    herkomst: 'voorstel Claude, akkoord Kees Hintzbergen, 21-12-2026'
 - code: TH08
   categorie: Compromittering van informatie
   naam: Diefstal van digitale identiteit of inloggegevens
@@ -818,6 +1132,12 @@ dreigingen:
   - V
   afhankelijk_van_risicobron: true
   herkomst: ISO/IEC 27005:2022 tabel A.10
+  beheerst_door:
+  - ISO27002:8.7
+  - ISO27002:8.23
+  koppeling:
+    status: beoordeeld
+    herkomst: 'voorstel Claude, akkoord Kees Hintzbergen, 21-12-2026'
 - code: TH15
   categorie: Compromittering van informatie
   naam: Replay-aanval, man-in-the-middle-aanval
@@ -845,6 +1165,13 @@ dreigingen:
   - I
   afhankelijk_van_risicobron: true
   herkomst: ISO/IEC 27005:2022 tabel A.10
+  beheerst_door:
+  - ISO27002:7.8
+  - ISO27002:7.10
+  - ISO27002:7.14
+  koppeling:
+    status: beoordeeld
+    herkomst: 'voorstel Claude, akkoord Kees Hintzbergen, 21-12-2026'
 - code: TH25
   categorie: Compromittering van informatie
   naam: Verzenden of verspreiden van malware
@@ -855,6 +1182,11 @@ dreigingen:
   - V
   afhankelijk_van_risicobron: true
   herkomst: ISO/IEC 27005:2022 tabel A.10
+  beheerst_door:
+  - ISO27002:8.7
+  koppeling:
+    status: beoordeeld
+    herkomst: 'voorstel Claude, akkoord Kees Hintzbergen, 21-12-2026'
 - code: TC03
   categorie: Compromittering van functies
   naam: Vervalsen van rechten of bevoegdheden
@@ -874,3 +1206,8 @@ dreigingen:
   - V
   afhankelijk_van_risicobron: false
   herkomst: ISO/IEC 27005:2022 tabel A.10
+  beheerst_door:
+  - ISO27002:5.4
+  koppeling:
+    status: beoordeeld
+    herkomst: 'voorstel Claude, akkoord Kees Hintzbergen, 21-12-2026'

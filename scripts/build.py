@@ -5,6 +5,7 @@ Uitvoer:  docs/data/model.json en docs/data/data.js
 Controleert per bestand het schema en daarna de verwijzingen tussen de tabellen:
   eis -> categorie, eis -> activatieregel, eis -> bronnen, ABRO-reikwijdte -> vragen en bronnen,
   duiding -> normregels en dreigingen (gevolg bij ontbreken, geen generiek risico),
+  dreiging -> beheersmaatregelen (ISO 27002 of Borgingsproduct AVG) met status van de koppeling,
   regel/tonen_als -> vraag en geldige antwoordwaarden, bron -> gekoppelde bronnen.
 Stopt met foutcode 1 bij een fout. Waarschuwingen (bijv. ongebruikte bronnen) stoppen de build niet.
 """
@@ -58,6 +59,17 @@ def main():
         if not st:
             continue
         st["_bestand"] = pad.name
+        if st.get("impacttabel"):
+            # één vraag per categorie uit de impacttabel (bijlage 2 Cbr); de teksten blijven letterlijk
+            tab = yaml.safe_load((ROOT / st["impacttabel"]).read_text(encoding="utf-8"))
+            labels = {"zeer_laag": "Zeer laag", "laag": "Laag", "middel": "Middel", "hoog": "Hoog", "zeer_hoog": "Zeer hoog"}
+            impact = [{"sleutel": f"imp_{i:02d}", "code": f"B{i}", "vraag": c["categorie"], "toelichting": c["omschrijving"],
+                       "lijst": True, "impact": True,
+                       "opties": [{"waarde": k, "label": v, "toelichting": c["niveaus"].get(k, "")} for k, v in labels.items()]}
+                      for i, c in enumerate(tab["categorieen"], 1)]
+            st["vragen"] = st["vragen"][:1] + impact + st["vragen"][1:]
+            st["impactbron"] = tab["bron"]
+            del st["impacttabel"]
         stappen.append(st)
         for q in st["vragen"]:
             if q["sleutel"] in sleutels:
@@ -178,6 +190,13 @@ def main():
             fouten.append(f"model/dreigingen.yaml: {d['code']} hoort bij een onbekende categorie")
         if not re.fullmatch(r"[A-Z]{2,3}[0-9]{2}[a-z]?", d["code"]):
             fouten.append(f"model/dreigingen.yaml: code {d['code']} heeft een ongeldige vorm")
+        for b in d.get("beheerst_door", []):
+            if b not in bronnen:
+                fouten.append(f"model/dreigingen.yaml: {d['code']} verwijst naar onbekende beheersmaatregel {b}")
+            elif bronnen[b]["kader"] not in ("ISO27002", "IBD-BP-AVG"):
+                fouten.append(f"model/dreigingen.yaml: {d['code']}: {b} is geen ISO 27002-beheersmaatregel of Borgingsproduct-paragraaf")
+        if d.get("beheerst_door") and (d.get("koppeling") or {}).get("status") not in ("beoordeeld", "concept"):
+            fouten.append(f"model/dreigingen.yaml: {d['code']} heeft beheerst_door zonder koppeling.status beoordeeld of concept")
         codes[d["code"]] = d
     duiding = {}
     dv = schema("duiding.schema.json")
@@ -206,11 +225,13 @@ def main():
             duiding[b] = {k: v for k, v in it.items() if k != "bron"}
 
     gebruikt = {b for e in eisen for b in e.get("bronnen", [])}
+    gebruikt |= {b for d in dr["dreigingen"] for b in d.get("beheerst_door", [])}
+    gebruikt |= {b["ouder"] for b in bronnen.values() if b.get("ouder") and b["id"] in gebruikt}
     for bid in bronnen:
         if kaders[bronnen[bid]["kader"]].get("volledig"):
             continue
         if bid not in gebruikt and not any(bid in bronnen[x].get("koppelingen", []) for x in bronnen):
-            waarschuwingen.append(f"bron {bid} wordt door geen enkele eis gebruikt")
+            waarschuwingen.append(f"bron {bid} wordt door geen enkele eis of dreiging gebruikt")
 
     for w in waarschuwingen:
         print("  let op:", w)
@@ -228,7 +249,7 @@ def main():
 
     for st in stappen:
         st.pop("_bestand", None)
-    volgorde = ["BIO2", "ISO27002", "Cbw", "Cbb", "Cbr", "UV2024-2690", "AVG", "CRA", "AIAct", "NEN7510-1", "NEN7510-2", "NCS7510",
+    volgorde = ["BIO2", "ISO27002", "Cbw", "Cbb", "Cbr", "UV2024-2690", "AVG", "IBD-BP-AVG", "CRA", "AIAct", "NEN7510-1", "NEN7510-2", "NCS7510",
                 "Wkkgz", "Begz", "ABRO2026", "Wvo", "CADA", "Awb", "Grondwet", "Algoritmeregister", "Besluit"]
     kaders = dict(sorted(kaders.items(), key=lambda kv: volgorde.index(kv[0]) if kv[0] in volgorde else 99))
     model = {

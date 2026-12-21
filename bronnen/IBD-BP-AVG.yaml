@@ -1,0 +1,234 @@
+# IBD Borgingsproduct AVG versie 3.1, toetsingskader (202511-Borgingsproduct-3.1-Toetsingskader.xlsx, map ICO2).
+# Alleen hoofdstukken en paragrafen met titel; de subnormen (zoals 1.2.4) en de toelichting staan niet in de wizard.
+# koppelingen: de AVG-artikelen die het Borgingsproduct per paragraaf noemt (kolom AVG-artikel), naar bronnen/AVG.yaml.
+# Paragrafen zonder AVG-artikel in het Borgingsproduct (3.1, 3.3, 3.4, 5.2, 7.1, 7.2) hebben geen koppeling.
+# Gebruikt in model/dreigingen.yaml: per AVG-dreiging de paragrafen die haar beheersen.
+kader:
+  code: IBD-BP-AVG
+  naam: IBD Borgingsproduct AVG 3.1
+  soort: overig
+  volledig: true
+  publicatie: Informatiebeveiligingsdienst (IBD, VNG), Borgingsproduct AVG versie 3.1, toetsingskader, november
+    2025; hoofdstukken en paragrafen
+items:
+- id: IBD-BP-AVG:1
+  vindplaats: hoofdstuk 1
+  titel: Beleid
+- id: IBD-BP-AVG:1.1
+  vindplaats: §1.1
+  titel: Beleid vaststellen
+  ouder: IBD-BP-AVG:1
+  hoofdstuk: 1. Beleid
+  koppelingen:
+  - AVG:24-lid-2
+- id: IBD-BP-AVG:1.2
+  vindplaats: §1.2
+  titel: Privacybeleid
+  ouder: IBD-BP-AVG:1
+  hoofdstuk: 1. Beleid
+  koppelingen:
+  - AVG:24-lid-2
+- id: IBD-BP-AVG:1.3
+  vindplaats: §1.3
+  titel: Verantwoordelijkheden
+  ouder: IBD-BP-AVG:1
+  hoofdstuk: 1. Beleid
+  koppelingen:
+  - AVG:38
+- id: IBD-BP-AVG:2
+  vindplaats: hoofdstuk 2
+  titel: Processen
+- id: IBD-BP-AVG:2.1
+  vindplaats: §2.1
+  titel: Werkprocessen
+  ouder: IBD-BP-AVG:2
+  hoofdstuk: 2. Processen
+  koppelingen:
+  - AVG:24-lid-1
+- id: IBD-BP-AVG:2.2
+  vindplaats: §2.2
+  titel: Verwerkingsregister
+  ouder: IBD-BP-AVG:2
+  hoofdstuk: 2. Processen
+  koppelingen:
+  - AVG:30
+- id: IBD-BP-AVG:2.3
+  vindplaats: §2.3
+  titel: Pre-DPIA's
+  ouder: IBD-BP-AVG:2
+  hoofdstuk: 2. Processen
+  koppelingen:
+  - AVG:35
+- id: IBD-BP-AVG:2.4
+  vindplaats: §2.4
+  titel: DPIA's
+  ouder: IBD-BP-AVG:2
+  hoofdstuk: 2. Processen
+  koppelingen:
+  - AVG:35
+- id: IBD-BP-AVG:2.5
+  vindplaats: §2.5
+  titel: Bewaar- en vernietigingsbeleid
+  ouder: IBD-BP-AVG:2
+  hoofdstuk: 2. Processen
+  koppelingen:
+  - AVG:5-lid-1-sub-c
+- id: IBD-BP-AVG:3
+  vindplaats: hoofdstuk 3
+  titel: Organisatorische inbedding
+- id: IBD-BP-AVG:3.1
+  vindplaats: §3.1
+  titel: Privacyteam
+  ouder: IBD-BP-AVG:3
+  hoofdstuk: 3. Organisatorische inbedding
+- id: IBD-BP-AVG:3.2
+  vindplaats: §3.2
+  titel: Aanstelling, positie en taken FG
+  ouder: IBD-BP-AVG:3
+  hoofdstuk: 3. Organisatorische inbedding
+  koppelingen:
+  - AVG:37
+  - AVG:38
+  - AVG:39
+- id: IBD-BP-AVG:3.3
+  vindplaats: §3.3
+  titel: Informeren OR
+  ouder: IBD-BP-AVG:3
+  hoofdstuk: 3. Organisatorische inbedding
+- id: IBD-BP-AVG:3.4
+  vindplaats: §3.4
+  titel: Bewustwording
+  ouder: IBD-BP-AVG:3
+  hoofdstuk: 3. Organisatorische inbedding
+- id: IBD-BP-AVG:4
+  vindplaats: hoofdstuk 4
+  titel: Rechten van de betrokkene
+- id: IBD-BP-AVG:4.1
+  vindplaats: §4.1
+  titel: Recht op informatie
+  ouder: IBD-BP-AVG:4
+  hoofdstuk: 4. Rechten van de betrokkene
+  koppelingen:
+  - AVG:13
+  - AVG:14
+- id: IBD-BP-AVG:4.2
+  vindplaats: §4.2
+  titel: Processen rechten van betrokkenen
+  ouder: IBD-BP-AVG:4
+  hoofdstuk: 4. Rechten van de betrokkene
+  koppelingen:
+  - AVG:16
+  - AVG:17
+  - AVG:18
+  - AVG:19
+  - AVG:21
+- id: IBD-BP-AVG:4.3
+  vindplaats: §4.3
+  titel: Toestemming
+  ouder: IBD-BP-AVG:4
+  hoofdstuk: 4. Rechten van de betrokkene
+  koppelingen:
+  - AVG:6-lid-1-sub-a
+  - AVG:7
+  - AVG:9-lid-2-sub-a
+- id: IBD-BP-AVG:4.4
+  vindplaats: §4.4
+  titel: Geautomatiseerde individuele besluitvorming
+  ouder: IBD-BP-AVG:4
+  hoofdstuk: 4. Rechten van de betrokkene
+  koppelingen:
+  - AVG:22
+- id: IBD-BP-AVG:4.5
+  vindplaats: §4.5
+  titel: Websites en applicaties
+  ouder: IBD-BP-AVG:4
+  hoofdstuk: 4. Rechten van de betrokkene
+  koppelingen:
+  - AVG:13
+  - AVG:14
+- id: IBD-BP-AVG:4.6
+  vindplaats: §4.6
+  titel: Technische ondersteuning
+  ouder: IBD-BP-AVG:4
+  hoofdstuk: 4. Rechten van de betrokkene
+  koppelingen:
+  - AVG:16
+  - AVG:17
+  - AVG:18
+  - AVG:19
+  - AVG:21
+- id: IBD-BP-AVG:5
+  vindplaats: hoofdstuk 5
+  titel: Samenwerking
+- id: IBD-BP-AVG:5.1
+  vindplaats: §5.1
+  titel: AVG rollen
+  ouder: IBD-BP-AVG:5
+  hoofdstuk: 5. Samenwerking
+  koppelingen:
+  - AVG:26
+  - AVG:28
+- id: IBD-BP-AVG:5.2
+  vindplaats: §5.2
+  titel: Gegevensverstrekking
+  ouder: IBD-BP-AVG:5
+  hoofdstuk: 5. Samenwerking
+- id: IBD-BP-AVG:6
+  vindplaats: hoofdstuk 6
+  titel: Gegevensbescherming
+- id: IBD-BP-AVG:6.1
+  vindplaats: §6.1
+  titel: Risico's
+  ouder: IBD-BP-AVG:6
+  hoofdstuk: 6. Gegevensbescherming
+  koppelingen:
+  - AVG:32
+- id: IBD-BP-AVG:6.2
+  vindplaats: §6.2
+  titel: Gegevensbescherming door ontwerp
+  ouder: IBD-BP-AVG:6
+  hoofdstuk: 6. Gegevensbescherming
+  koppelingen:
+  - AVG:25-lid-1
+- id: IBD-BP-AVG:6.3
+  vindplaats: §6.3
+  titel: Gegevensbescherming door standaardinstellingen
+  ouder: IBD-BP-AVG:6
+  hoofdstuk: 6. Gegevensbescherming
+  koppelingen:
+  - AVG:25-lid-2
+- id: IBD-BP-AVG:6.4
+  vindplaats: §6.4
+  titel: Informatiebeveiliging
+  ouder: IBD-BP-AVG:6
+  hoofdstuk: 6. Gegevensbescherming
+  koppelingen:
+  - AVG:32
+- id: IBD-BP-AVG:6.5
+  vindplaats: §6.5
+  titel: Privacyincidenten en datalekken
+  ouder: IBD-BP-AVG:6
+  hoofdstuk: 6. Gegevensbescherming
+  koppelingen:
+  - AVG:33
+  - AVG:34
+- id: IBD-BP-AVG:7
+  vindplaats: hoofdstuk 7
+  titel: Verantwoording
+- id: IBD-BP-AVG:7.1
+  vindplaats: §7.1
+  titel: Evaluatie naleving AVG
+  ouder: IBD-BP-AVG:7
+  hoofdstuk: 7. Verantwoording
+- id: IBD-BP-AVG:7.2
+  vindplaats: §7.2
+  titel: Evaluatie informatiebeveiliging
+  ouder: IBD-BP-AVG:7
+  hoofdstuk: 7. Verantwoording
+- id: IBD-BP-AVG:7.3
+  vindplaats: §7.3
+  titel: Rapportage
+  ouder: IBD-BP-AVG:7
+  hoofdstuk: 7. Verantwoording
+  koppelingen:
+  - AVG:39

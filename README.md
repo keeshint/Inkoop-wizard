@@ -13,7 +13,7 @@ De wizard ondersteunt stap 1 (initiatief en behoefte) en stap 2 (voorbereiden en
 1. **Organisatiecontext**: BIO2, Cbw, persoonsgegevens, zorg, ABRO, soort product of dienst, inkoopvoorwaarden, AI.
 2. **TBB-classificatie**: alleen als de ABRO van toepassing is.
 3. **Reikwijdte ABRO**: alleen als de ABRO van toepassing is.
-4. **Onderbouwing (BIA en risicoanalyse)**: is er een BIA of risicoanalyse, de verwijzing ernaar, de BIV-classificatie en of locatie of jurisdictie een risico is. Het hoogste BIV-aspect bepaalt het borgingsniveau (laag N1, midden N2, hoog N3). Zonder BIA geldt N1, het wettelijk minimum, met een melding bovenaan de eisenset. De soevereiniteitseisen gelden alleen als de BIA een risico door locatie of jurisdictie aantoont.
+4. **Baselinetoets**: per categorie uit bijlage 2 van de Cyberbeveiligingsregeling sector overheid (21 categorieën, vijf impactniveaus, letterlijke teksten) de impact bepalen. De hoogste categorie geeft het impactniveau; hoog of zeer hoog betekent een cruciaal systeem (art. 4, derde lid). Zeer laag of laag geeft borgingsniveau N1, middel N2, hoog of zeer hoog N3. RPO en RTO uit de toets komen als hersteldoelen in het PvE. De soevereiniteitseisen gelden alleen als de toets of een BIA een risico door locatie of jurisdictie toont.
 5. **Eisen en export**: de eisen die van toepassing zijn, per domein, met MoSCoW, toepassingsafweging, verificatie per borgingsniveau en bronnen. Export als CSV of PDF; antwoorden opslaan en later weer laden.
 
 | Domein | Betekenis | Waar de eis terechtkomt |
@@ -46,6 +46,7 @@ scripts/import_bio2.py         leest deel 2 van de BIO2 opnieuw in uit de Staats
 scripts/import_wet.py          leest Cbw (Stb. 2026, 187), Cbb (Stb. 2026, 189) en Cbr (Stcrt. 2026, 27679) volledig in uit de officiële pdf
 scripts/import_avg.py          leest de AVG (PB L 119, 4.5.2016) in en past de rectificaties van 2018 en 2021 toe
 scripts/import_eu.py           leest een EU-verordening uit het Publicatieblad (L-serie) in: UV 2024/2690 en CRA (Verordening (EU) 2024/2847, met rectificaties)
+scripts/import_cbr_bijlage2.py leest bijlage 2 (impactniveaus decentrale overheden) van de Cbr letterlijk in naar model/impacttabel.yaml
 docs/index.html                de wizard (GitHub Pages)
 ```
 

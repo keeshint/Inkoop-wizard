@@ -178,29 +178,37 @@
     const nrs = st.vragen.map(q => T.a[q.sleutel]).filter(w => w && w !== "geen").map(w => parseInt(w.replace("tbb", ""), 10));
     return nrs.length ? "tbb" + Math.min(...nrs) : "geen";
   }
-  // borgingsniveau: zonder BIA of risicoanalyse N1 (wettelijk minimum), anders het hoogste BIV-aspect uit de BIA
+  // baselinetoets (bijlage 2 Cbr): de categorie met de hoogste impact bepaalt het impactniveau en daarmee het borgingsniveau
   const ORD = { n1: 1, n2: 2, n3: 3 };
+  const IMPACT_ORDE = ["zeer_laag", "laag", "middel", "hoog", "zeer_hoog"];
+  const IMPACT_LABEL = { zeer_laag: "zeer laag", laag: "laag", middel: "middel", hoog: "hoog", zeer_hoog: "zeer hoog" };
   function borging() {
-    const st = D.stappen.find(s => s.berekening && s.berekening.soort === "biv_hoogste");
-    if (!st) return { niveau: null, onderbouwd: false };
-    const b = st.berekening;
-    if (!T.a.bia) return { niveau: null, onderbouwd: false };
-    if (T.a.bia !== "ja") return { niveau: "n1", onderbouwd: false };
-    const nv = b.aspecten.map(k => b.niveau_per_waarde[T.a[k]]);
-    if (nv.some(x => !x)) return { niveau: null, onderbouwd: true };
-    return { niveau: nv.reduce((a, x) => ORD[x] > ORD[a] ? x : a, "n1"), onderbouwd: true };
+    const st = D.stappen.find(s => s.berekening && s.berekening.soort === "impact_hoogste");
+    if (!st) return { niveau: null };
+    const qs = st.vragen.filter(q => q.impact);
+    const w = qs.map(q => T.a[q.sleutel]);
+    const ingevuld = w.filter(Boolean).length;
+    if (ingevuld < qs.length) return { niveau: null, ingevuld, totaal: qs.length };
+    const hoogste = w.reduce((m, x) => IMPACT_ORDE.indexOf(x) > IMPACT_ORDE.indexOf(m) ? x : m, "zeer_laag");
+    const cel = (q) => (q.opties.find(o => o.waarde === T.a[q.sleutel]) || {}).toelichting || "";
+    return { niveau: st.berekening.niveau_per_waarde[hoogste], impact: hoogste, cruciaal: ["hoog", "zeer_hoog"].includes(hoogste),
+      bepalend: qs.filter(q => T.a[q.sleutel] === hoogste).map(q => q.vraag), ingevuld, totaal: qs.length,
+      rpo: cel(qs[0]), rto: cel(qs[1]) };
   }
-  const MELDING_ZONDER_BIA = "Zonder BIA of risicoanalyse bevat deze eisenset alleen het wettelijk minimum. Zwaardere eisen kunnen pas worden opgenomen als de opdrachtgever ze onderbouwt.";
+  function impactTekst(b) {
+    if (!b.impact) return "";
+    const bep = b.bepalend.length > 3 ? b.bepalend.slice(0, 3).join("; ") + ` en ${b.bepalend.length - 3} andere categorieën` : b.bepalend.join("; ");
+    return `Impactniveau ${IMPACT_LABEL[b.impact]}${b.cruciaal ? " (cruciaal netwerk- en informatiesysteem, art. 4, derde lid, Cbr)" : ""}. Bepalend: ${bep}.`;
+  }
   function meldingOnderbouwing() {
-    if (T.a.bia === "nee") return MELDING_ZONDER_BIA;
-    if (T.a.bia === "voorbereiding") return MELDING_ZONDER_BIA + " Doorloop de wizard opnieuw als de BIA of risicoanalyse klaar is.";
-    return "";
+    const b = borging();
+    return b.impact ? "" : "De baselinetoets is niet volledig ingevuld. Het borgingsniveau is daardoor niet bepaald en alle eisen worden getoond.";
   }
   function onderbouwingTekst() {
-    const w = waarden(); const niv = (w.borgingsniveau || "n1").toUpperCase();
-    if (T.a.bia !== "ja") return `Geen BIA of risicoanalyse${T.a.bia === "voorbereiding" ? " (in voorbereiding)" : ""}; borgingsniveau ${niv} (wettelijk minimum)`;
-    const biv = [["B", "biv_b"], ["I", "biv_i"], ["V", "biv_v"]].map(([l, k]) => `${l} ${T.a[k] || "?"}`).join(", ");
-    return `${String(T.a.bia_verwijzing || "").trim() || "verwijzing ontbreekt"}; BIV: ${biv}; borgingsniveau ${niv}`;
+    const b = borging(); const niv = (waarden().borgingsniveau || "-").toUpperCase();
+    if (!b.impact) return `Baselinetoets onvolledig (${b.ingevuld || 0} van ${b.totaal || 0} categorieën)`;
+    const ref = String(T.a.bia_verwijzing || "").trim();
+    return `Baselinetoets volgens bijlage 2 Cbr. ${impactTekst(b)} Borgingsniveau ${niv}. Hersteldoelen: RPO ${b.rpo}; RTO ${b.rto}.${ref ? " Zie ook: " + ref + "." : ""}`;
   }
   function waarden() {
     const w = Object.assign({}, T.a);
@@ -267,7 +275,7 @@
     if (st.resultaat) return true;
     if (st.project) return projectKlaar();
     if (st.berekening && st.berekening.soort === "tbb_hoogste") return true;
-    return zichtbareVragen(st).every(q => q.meerkeuze ? (T.a[q.sleutel] || []).length : String(T.a[q.sleutel] || "").trim());
+    return zichtbareVragen(st).filter(q => q.verplicht !== false).every(q => q.meerkeuze ? (T.a[q.sleutel] || []).length : String(T.a[q.sleutel] || "").trim());
   }
 
   function vraagHtml(q) {
@@ -275,6 +283,8 @@
       ${q.toelichting ? `<p class="uitleg">${esc(q.toelichting)}</p>` : ""}
       ${q.invoer === "tekst"
         ? `<input type="text" data-tekst="${esc(q.sleutel)}" value="${esc(T.a[q.sleutel] || "")}" placeholder="${esc(q.placeholder || "")}">`
+        : q.lijst
+        ? `<div class="opties" style="flex-direction:column">${q.opties.map(o => `<label><input type="radio" name="${esc(q.sleutel)}" value="${esc(o.waarde)}" ${T.a[q.sleutel] === o.waarde ? "checked" : ""}><strong>${esc(o.label)}</strong><span style="display:block;margin-left:22px;white-space:pre-line;font-size:.85rem">${o.toelichting ? esc(o.toelichting) : "<em>De regeling vult dit niveau voor deze categorie niet in.</em>"}</span></label>`).join("")}</div>`
         : q.meerkeuze
         ? `<div class="opties" style="flex-direction:column">${q.opties.map(o => `<label><input type="checkbox" data-meer="${esc(q.sleutel)}" value="${esc(o.waarde)}" ${(T.a[q.sleutel] || []).includes(o.waarde) ? "checked" : ""}>${esc(o.label)}${o.toelichting ? `<span class="mono" style="display:block;margin-left:22px">${esc(o.toelichting)}</span>` : ""}</label>`).join("")}</div>`
         : `<div class="opties">${q.opties.map(o => `<label title="${esc(o.toelichting || "")}"><input type="radio" name="${esc(q.sleutel)}" value="${esc(o.waarde)}" ${T.a[q.sleutel] === o.waarde ? "checked" : ""}>${esc(o.label)}</label>`).join("")}</div>`}
@@ -298,10 +308,12 @@
       h += `<h2>${esc(st.titel)}</h2>${st.toelichting ? `<p class="uitleg">${esc(st.toelichting)}</p>` : ""}`;
       {
         h += zichtbareVragen(st).map(vraagHtml).join("");
-        if (st.berekening && st.berekening.soort === "biv_hoogste") {
-          const b = borging(); const n = st.niveaus.find(x => x.waarde === b.niveau); const m = meldingOnderbouwing();
-          h += `<div class="uitkomst"><strong>Borgingsniveau:</strong> ${n ? esc(n.label) + " · " + esc(n.toelichting || "") : "nog niet te bepalen"}</div>`;
-          if (m) h += `<p class="let-op">${esc(m)}</p>`;
+        if (st.berekening && st.berekening.soort === "impact_hoogste") {
+          const b = borging(); const n = st.niveaus.find(x => x.waarde === b.niveau);
+          h += `<div class="uitkomst"><strong>Uitkomst baselinetoets:</strong> ${b.impact ? esc(impactTekst(b)) : `nog ${b.totaal - b.ingevuld} van ${b.totaal} categorieën in te vullen`}
+            ${n ? `<div class="rij"><strong>Borgingsniveau:</strong> ${esc(n.label)} · ${esc(n.toelichting || "")}</div>` : ""}
+            ${b.impact ? `<div class="rij"><strong>Hersteldoelen:</strong> RPO: ${esc(b.rpo)}; RTO: ${esc(b.rto)}</div>` : ""}
+            <p class="uitleg" style="margin:8px 0 0">Bron: ${esc(st.impactbron)}.</p></div>`;
         }
         if (st.berekening && st.berekening.soort === "tbb_hoogste") {
           const n = st.niveaus.find(x => x.waarde === tbbNiveau());
@@ -363,8 +375,12 @@
       for (const q of zichtbareVragen(st)) if (antwoordLabel(q)) rijen.push([st.titel, q.code, q.vraag, antwoordLabel(q)]);
       if (st.berekening && st.berekening.soort === "tbb_hoogste")
         rijen.push([st.titel, "", "Uitkomst TBB-niveau", niveauLabel("tbb_hoogste", w.tbb) + (T.handmatigTbb && T.handmatigTbb !== tbbBerekend() ? ` (handmatig vastgesteld; berekend: ${niveauLabel("tbb_hoogste", tbbBerekend())})` : "")]);
-      if (st.berekening && st.berekening.soort === "biv_hoogste")
-        rijen.push([st.titel, "", "Uitkomst borgingsniveau", niveauLabel("biv_hoogste", w.borgingsniveau || "n1") + (T.a.bia === "ja" ? "" : " (geen BIA of risicoanalyse: wettelijk minimum)")]);
+      if (st.berekening && st.berekening.soort === "impact_hoogste") {
+        const b = borging();
+        rijen.push([st.titel, "", "Uitkomst baselinetoets", impactTekst(b) || "onvolledig"]);
+        rijen.push([st.titel, "", "Uitkomst borgingsniveau", niveauLabel("impact_hoogste", w.borgingsniveau) || "niet bepaald"]);
+        if (b.impact) rijen.push([st.titel, "", "Hersteldoelen", `RPO: ${b.rpo}; RTO: ${b.rto}`]);
+      }
     }
     return rijen;
   }
@@ -509,7 +525,7 @@
 
   function bronLabel(id) {
     const b = D.bronnen[id]; const kd = D.kaders[b.kader];
-    const kort = { "ISO27002": "ISO 27002", "UV2024-2690": "UV 2024/2690", "AIAct": "AI Act", "ABRO2026": "ABRO 2026", "NEN7510-1": "NEN 7510-1", "NEN7510-2": "NEN 7510-2" }[b.kader] || b.kader;
+    const kort = { "ISO27002": "ISO 27002", "UV2024-2690": "UV 2024/2690", "AIAct": "AI Act", "ABRO2026": "ABRO 2026", "NEN7510-1": "NEN 7510-1", "NEN7510-2": "NEN 7510-2", "IBD-BP-AVG": "Borgingsproduct AVG" }[b.kader] || b.kader;
     return `${kort} ${b.vindplaats === "algemeen" ? "" : b.vindplaats}${b.kenmerk ? " " + b.kenmerk : ""}`.trim();
   }
 
@@ -539,12 +555,20 @@
     const tel = {}; for (const d of Object.values(D.duiding || {})) for (const c of d.dreigingen || []) tel[c] = (tel[c] || 0) + 1;
     return `<h3 id="k-dreigingen">Dreigingencatalogus <span class="mono">(${D.dreigingen.dreigingen.length})</span></h3>
       <p class="uitleg">De IBD-dreigingenlijst, met de codes van ISO/IEC 27005:2022 tabel A.10 als index (TP, TN, TI, TH, TT, TC, TO), aangevuld met eigen dreigingen (TX) en privacydreigingen (AVG). Een dreiging is een neutrale beschrijving van wat er mis kan gaan. Per normregel staat welke dreigingen de maatregel afdekt en wat er gebeurt als de maatregel ontbreekt. Het risico (kans en impact) is contextafhankelijk en hoort bij de concrete inkoop.</p>
-      <details><summary>Catalogus tonen</summary><table><tr><th style="width:8%">Code</th><th>Dreiging</th><th style="width:11%">Raakt</th><th style="width:11%">Normregels</th></tr>
-      ${D.dreigingen.categorieen.map(cat => `<tr><td colspan="4"><strong>${esc(cat)}</strong></td></tr>` + D.dreigingen.dreigingen.filter(d => d.categorie === cat).map(d => `<tr><td class="mono">${esc(d.code)}</td><td>${esc(d.naam)}<br><span class="mono">${esc(d.uitleg)}${d.afhankelijk_van_risicobron ? " · afhankelijk van risicobron" : ""}</span>${d.opmerking ? `<p class="controleren">${esc(d.opmerking)}</p>` : ""}</td><td>${bivHtml(d.raakt)}</td><td class="mono">${tel[d.code] || ""}</td></tr>`).join("")).join("")}</table></details>`;
+      <details><summary>Catalogus tonen</summary><table><tr><th style="width:8%">Code</th><th>Dreiging</th><th style="width:11%">Raakt</th><th style="width:11%">Normregels</th><th style="width:24%">Beheerst door</th></tr>
+      ${D.dreigingen.categorieen.map(cat => `<tr><td colspan="5"><strong>${esc(cat)}</strong></td></tr>` + D.dreigingen.dreigingen.filter(d => d.categorie === cat).map(d => `<tr><td class="mono">${esc(d.code)}</td><td>${esc(d.naam)}<br><span class="mono">${esc(d.uitleg)}${d.afhankelijk_van_risicobron ? " · afhankelijk van risicobron" : ""}</span>${d.opmerking ? `<p class="controleren">${esc(d.opmerking)}</p>` : ""}</td><td>${bivHtml(d.raakt)}</td><td class="mono">${tel[d.code] || ""}</td><td>${beheerstHtml(d)}</td></tr>`).join("")).join("")}</table></details>`;
+  }
+  // ISO 27002-beheersmaatregelen of Borgingsproduct-paragrafen die een dreiging beheersen, met de status van de koppeling
+  function beheerstHtml(d) {
+    const ids = d.beheerst_door || []; if (!ids.length) return "";
+    const st = (d.koppeling || {}).status;
+    return ids.map(b => `<span class="mono" title="${esc((D.bronnen[b] || {}).titel || "")}">${esc(bronLabel(b))}</span>`).join("<br>")
+      + (st === "concept" ? ` <span class="tag aanbevolen" title="${esc((d.koppeling || {}).herkomst || "")}">concept</span>` : "");
   }
   function volledigheid(code) {
     const kd = D.kaders[code]; const items = Object.values(D.bronnen).filter(b => b.kader === code);
     const n = items.filter(b => b.ouder || !items.some(x => x.ouder)).length;
+    if (kd.volledig && !items.some(b => b.tekst)) return `volledig, alleen nummers en titels (${n})`;
     return kd.volledig ? `volledig, met tekst (${n} normregels)` : (n === 1 ? "alleen 1 verwijzing" : `alleen de ${n} verwijzingen`) + " uit de eisen, zonder tekst";
   }
 
@@ -634,7 +658,7 @@
       <ul>
         <li><strong>Verplicht, normatief, aanbevolen.</strong> Verplichte eisen volgen uit wet- of regelgeving en gelden altijd. Normatieve eisen kunt u met motivering buiten toepassing laten. Aanbevolen eisen zijn goede praktijk.</li>
         <li><strong>MoSCoW.</strong> Per eis kunt u must, should, could of won't kiezen voor het programma van eisen.</li>
-        <li><strong>Borgingsniveau N1 tot en met N3.</strong> Volgt uit de BIA of risicoanalyse van de opdrachtgever (stap Onderbouwing): het hoogste BIV-aspect laag, midden of hoog geeft N1, N2 of N3. Zonder BIA geldt N1, het wettelijk minimum. Het niveau bepaalt hoe zwaar de verificatie bij de leverancier is.</li>
+        <li><strong>Borgingsniveau N1 tot en met N3.</strong> Volgt uit de baselinetoets (stap 4): het impactniveau volgens bijlage 2 van de Cyberbeveiligingsregeling sector overheid. Zeer laag of laag geeft N1, middel N2, hoog of zeer hoog N3. Het bepaalt welke zwaardere eisen gelden en hoe zwaar de verificatie bij de leverancier is.</li>
         <li><strong>TBB-niveau (ABRO 2026).</strong> TBB4 Departementaal VERTROUWELIJK, TBB3 Stg. CONFIDENTIEEL, TBB2 Stg. GEHEIM, TBB1 Stg. ZEER GEHEIM. Het niveau en de aard van de opdracht bepalen welke ABRO-eisen gelden. Eisen met een open bolletje uit bijlage 11 waarvan de voorwaarde nog onbekend is, staan op should.</li>
         <li><strong>Domeinen.</strong> D1 eigen organisatie, D2 de leverancier als organisatie, D3 het product of de dienst.</li>
       </ul>
