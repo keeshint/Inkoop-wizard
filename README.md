@@ -48,6 +48,7 @@ bronnen/<kader>.yaml           artikelen en maatregelen per kader (BIO2, Cbw, AV
 vragen/<n>-<stap>.yaml         de vragen per stap, met berekeningen voor TBB en borgingsniveau
 regels/activatie.yaml          wanneer een eis geldt
 model/categorieen.yaml         indeling van de eisen
+model/beheersmaatregelen.yaml  doel van de 93 beheersmaatregelen uit ISO 27002, in eigen woorden (geen normtekst)
 model/dreigingen.yaml          dreigingencatalogus: IBD-dreigingenlijst met ISO/IEC 27005-codes als index, plus TX- en AVG-dreigingen
 duiding/<kader>.yaml           duiding per normregel: BIV, dreigingen, gevolg bij ontbreken en (voor de opdrachtnemer) een PvE-tekst
 model/abro-reikwijdte.yaml     welke ABRO-hoofdstukken gelden per aard van de opdracht (ABRO p. 3 en bijlage 11)
@@ -137,6 +138,10 @@ Staatsblad, Publicatieblad van de EU). Ze worden **nooit met de hand aangepast**
 Volledige kaders (BIO2, ABRO 2026) worden alleen gevuld door de importscripts in `scripts/`. Wie een fout of
 verbetering in een norm ziet, dient een wijzigingsverzoek in bij de beheerder van die norm; een nieuwe versie wordt
 na publicatie opnieuw geïmporteerd. Onze eigen lezing van de norm staat apart, in `duiding/`.
+
+## Beheersmaatregelen zonder overheidsmaatregel
+
+De BIO2 heeft bij 39 van de 93 beheersmaatregelen uit ISO 27002 geen overheidsmaatregel. Ze gelden wel: volgens de inleiding van deel 2 gebruikt de entiteit dan de implementatierichtlijn uit ISO 27002, en onderbouwt zij een afwijking met een risicoanalyse in de Verklaring van Toepasselijkheid. De wizard toont daarom alle 93 beheersmaatregelen, met een verwijzing naar de norm en een doel in eigen woorden. De tekst van ISO 27002 zelf nemen we niet over.
 
 ## Duiding per normregel
 

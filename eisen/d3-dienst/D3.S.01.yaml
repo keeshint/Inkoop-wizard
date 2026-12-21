@@ -4,10 +4,12 @@ domein: D3
 categorie: d3-dienst
 eis: >-
   De SLA bevat een meetbare beschikbaarheid per kalendermaand, exclusief gepland onderhoud dat minimaal 5 werkdagen
-  vooraf is gemeld, met financiële gevolgen als die niet wordt gehaald.
+  vooraf is gemeld, met financiële gevolgen als die niet wordt gehaald. De leverancier bewaakt de capaciteit
+  en breidt die op tijd uit.
 pve_tekst: >-
   De SLA bevat een meetbare beschikbaarheid per kalendermaand, exclusief gepland onderhoud dat minimaal 5 werkdagen
-  vooraf is gemeld. Bij niet nakomen gelden financiële gevolgen.
+  vooraf is gemeld. Bij niet nakomen gelden financiële gevolgen. Opdrachtnemer bewaakt de capaciteit en breidt
+  die op tijd uit.
 per_niveau:
   n2: De beschikbaarheid is minimaal 99,5%.
   n3: De beschikbaarheid is minimaal 99,9%.
@@ -30,5 +32,6 @@ bronnen:
 - ISO27002:5.30
 - ISO27002:8.14
 - Cbw:21-lid-3-sub-c
+- ISO27002:8.6
 grondslag_oorspronkelijk: Cbb art. 11 lid 1 | UV 2024/2690 Bijlage 5.1.4 | ISO 27002:2022 §5.14
 status: concept

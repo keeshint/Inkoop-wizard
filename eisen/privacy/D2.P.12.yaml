@@ -5,11 +5,15 @@ categorie: privacy
 eis: >-
   Verwerkt de leverancier persoonsgegevens voor de opdrachtgever, dan sluiten partijen vóór de start een verwerkersovereenkomst
   die voldoet aan artikel 28, derde lid, van de AVG. De leverancier verwerkt de gegevens alleen op schriftelijke
-  instructie van de opdrachtgever en levert de informatie die nodig is voor een DPIA.
+  instructie van de opdrachtgever en levert de informatie die nodig is voor een DPIA. Persoonsgegevens worden
+  niet gebruikt om te testen, tenzij de opdrachtgever daar vooraf schriftelijk mee instemt en de gegevens in
+  de testomgeving even goed zijn beschermd.
 pve_tekst: >-
   Verwerkt opdrachtnemer persoonsgegevens voor opdrachtgever, dan sluiten partijen vóór de start een verwerkersovereenkomst
   die voldoet aan artikel 28, derde lid, van de AVG. Opdrachtnemer verwerkt de gegevens alleen op schriftelijke
-  instructie van opdrachtgever en levert de informatie die nodig is voor een DPIA.
+  instructie van opdrachtgever en levert de informatie die nodig is voor een DPIA. Persoonsgegevens worden
+  niet gebruikt om te testen, tenzij opdrachtgever daar vooraf schriftelijk mee instemt en de gegevens in de
+  testomgeving even goed zijn beschermd.
 aanvullingen:
 - als: nen7510
   tekst: De verwerkersovereenkomst regelt ook de eisen aan patiëntgegevens uit de Wkkgz en de Begz.
@@ -28,6 +32,7 @@ bronnen:
 - BIO2:5.20.01
 - Wkkgz:11
 - NEN7510-2:5.19
+- ISO27002:8.33
 opmerkingen:
 - >-
   Een leverancier die geen persoonsgegevens voor de opdrachtgever verwerkt (bijvoorbeeld bij software in eigen

@@ -5,11 +5,13 @@ categorie: d2-leverancier
 eis: >-
   De leverancier ontwikkelt volgens een vastgelegd veilig ontwikkelproces: risico's worden vooraf geanalyseerd,
   code wordt door een tweede persoon beoordeeld, bekende veelvoorkomende fouten (zoals de OWASP Top 10) worden
-  voorkomen, en code en afhankelijkheden worden automatisch op kwetsbaarheden getest.
+  voorkomen, en code en afhankelijkheden worden automatisch op kwetsbaarheden getest. Alleen bevoegde personen
+  hebben toegang tot de broncode en wijzigingen daarin zijn te herleiden.
 pve_tekst: >-
   Opdrachtnemer ontwikkelt volgens een vastgelegd veilig ontwikkelproces: risico's worden vooraf geanalyseerd,
   code wordt door een tweede persoon beoordeeld, bekende veelvoorkomende fouten (zoals de OWASP Top 10) worden
-  voorkomen, en code en afhankelijkheden worden automatisch op kwetsbaarheden getest.
+  voorkomen, en code en afhankelijkheden worden automatisch op kwetsbaarheden getest. Alleen bevoegde personen
+  hebben toegang tot de broncode en wijzigingen daarin zijn te herleiden.
 per_niveau:
   n1: Het proces is beschreven.
   n2: Het proces is beschreven en testresultaten zijn bij elke oplevering beschikbaar.
@@ -34,5 +36,7 @@ bronnen:
 - ISO27002:8.25
 - ISO27002:8.28
 - Cbw:21-lid-3-sub-e
+- ISO27002:8.4
+- ISO27002:8.26
 grondslag_oorspronkelijk: Cbb art. 10 lid 2 | Cbb art. 11 lid 1 | ISO 27002:2022 §5.20
 status: concept
