@@ -236,7 +236,8 @@
     const ai = T.a.ai === "onbekend" ? "Het is niet bekend of de levering AI bevat. De leverancier moet dit bij inschrijving opgeven (D2.AI.03); vul de wizard daarna opnieuw in."
       : T.a.ai === "ja" && !T.a.ai_risico ? "Vraag I1 (hoog risico bij AI) is niet ingevuld. De eisen voor AI met een hoog risico ontbreken daardoor mogelijk."
       : T.a.ai === "ja" && T.a.ai_risico === "onbekend" ? "Het risico van het AI-systeem is nog niet vastgesteld. De wizard gaat uit van een hoog risico; stel het risico vast vóór de aankoop." : "";
-    return [meldingOnderbouwing(), meldingGebruiksduur(), open, ai].filter(Boolean);
+    const net = !T.a.internet ? "Vraag F2 (bereikbaar via internet) is niet ingevuld. De eis voor een penetratietest op elk niveau ontbreekt daardoor mogelijk." : "";
+    return [meldingOnderbouwing(), meldingGebruiksduur(), open, net, ai].filter(Boolean);
   }
   function tabelTekst() {
     const l = laag();
@@ -277,6 +278,7 @@
     if (vw.altijd) return true;
     if (vw.alle) return vw.alle.every(x => voldoet(x, w));
     if (vw.een_van) return vw.een_van.some(x => voldoet(x, w));
+    if (vw.vraag === "borgingsniveau" && !w.borgingsniveau) return true;   // niveau nog niet bepaald: alles tonen
     if (vw.vraag) { const a = w[vw.vraag]; return Array.isArray(a) ? a.some(x => vw.in.includes(x)) : vw.in.includes(a); }
     return false;
   }
@@ -616,7 +618,7 @@
         ${metOpdrachtnemer() && abroGefilterd(w) ? `<div><b>${abroGefilterd(w).length}</b>ABRO-eisen</div>` : ""}
         ${metOpdrachtgever() && bio2Gefilterd(w) ? `<div><b>${bio2Gefilterd(w).length}</b>BIO2-overheidsmaatregelen, bij ${bio2Beheers(bio2Gefilterd(w)).length} beheersmaatregelen</div>` : ""}
       </div>
-      <p class="uitleg">Verplichte eisen volgen uit een wet of kader dat voor uw organisatie geldt. Normatieve eisen kun je met motivering buiten toepassing laten. De verificatie hoort bij borgingsniveau ${niv.toUpperCase()}.</p>`;
+      <p class="uitleg">Verplichte eisen volgen uit een wet of kader dat voor uw organisatie geldt. Normatieve eisen kun je met motivering buiten toepassing laten. ${w.borgingsniveau ? `De verificatie hoort bij borgingsniveau ${niv.toUpperCase()}.` : "Het borgingsniveau is nog niet bepaald; de verificatie toont alle niveaus."}</p>`;
     if (metOpdrachtnemer()) h += zorgplichtHtml();
     if (voor() === "beide") h += `<h3 style="border-top:2px solid var(--navy);padding-top:10px">Deel 1: opdrachtgever</h3>`;
     for (const d of doms) {
@@ -631,7 +633,13 @@
     return h;
   }
 
-  const EXTRA = { ai: "AI", ai_overheid: "AI in de overheid", ai_personen: "besluiten over personen", ai_bijlage3: "AI met een hoog risico", privacy: "persoonsgegevens", privacy_bijzonder: "bijzondere persoonsgegevens", nen7510: "zorggegevens" };
+  const EXTRA = { internet: "een systeem op internet", internet_overheid: "een systeem op internet bij de overheid", ai: "AI", ai_overheid: "AI in de overheid", ai_personen: "besluiten over personen", ai_bijlage3: "AI met een hoog risico", privacy: "persoonsgegevens", privacy_bijzonder: "bijzondere persoonsgegevens", nen7510: "zorggegevens" };
+  // verificatie voor het gekozen niveau; is het niveau nog niet bepaald, dan alle niveaus waarop de eis geldt
+  function verificatieTekst(e) {
+    const niv = waarden().borgingsniveau;
+    if (niv) return e.verificatie[niv];
+    return Object.entries(e.verificatie).filter(([, x]) => !/^n\.v\.t/i.test(x)).map(([n, x]) => `${n.toUpperCase()}: ${x}`).join(" ");
+  }
   function kaart(e, niv) {
     const k = keuze(e); const aan = toegepast(e); const nv = effNiveau(e);
     const issue = `${REPO}/issues/new?template=eis-wijzigen.yml&title=${encodeURIComponent("Wijziging " + e.id)}&eis-id=${encodeURIComponent(e.id)}`;
@@ -639,7 +647,7 @@
       <div class="eis-kop"><h4>${esc(e.titel)}<span class="tag ${nv}">${nv}</span></h4><span class="mono">${esc(e.id)} · ${esc(catLabel[e.categorie] || e.categorie)}</span></div>
       <p>${esc(tekstVan(e, "eis", false))}</p>${aanvullingen(e).map(a => `<p><span class="label">Extra bij ${esc(EXTRA[a.als] || a.als)}:</span> ${esc(a.tekst)}</p>`).join("")}
       ${e.pve_tekst ? `<details><summary>Tekst voor het programma van eisen</summary><p>${esc(tekstVan(e, "pve_tekst"))}</p></details>` : ""}
-      <p><span class="label">Verificatie (${niv.toUpperCase()}):</span> ${esc(e.verificatie[niv])}</p>
+      <p><span class="label">Verificatie${waarden().borgingsniveau ? ` (${niv.toUpperCase()})` : ""}:</span> ${esc(verificatieTekst(e))}</p>
       <div>${heeftGrondslag(e) ? "" : `<span class="label">Grondslag: eigen risicoanalyse.</span> `}${bronnenVan(e).map(b => `<button class="bron" data-bron="${esc(b)}" title="${esc(((D.kaders[D.bronnen[b].kader] || {}).naam || "") + (D.bronnen[b].tekst ? ": " + D.bronnen[b].tekst : ""))}">${esc(bronLabel(b))}</button>`).join("")}</div>
       <div class="rij noprint">
         MoSCoW <select data-moscow="${esc(e.id)}">${["must", "should", "could", "wont"].map(m => `<option ${effMoscow(e) === m ? "selected" : ""}>${m}</option>`).join("")}</select>
@@ -722,21 +730,24 @@
 
   // ---------- export ----------
   function csv() {
-    const w = waarden(); const niv = w.borgingsniveau || "n1";
+    const w = waarden();
     const kol = ["id", "domein", "categorie", "titel", "eis", "pve_tekst", "niveau", "moscow", "toepassen", "motivering", "verificatie", "bronnen"];
-    const cel = (x) => `"${String(x ?? "").replace(/"/g, '""')}"`;
+    // Excel begint bij het inlezen met een scheidingsteken een nieuwe rij bij elke regelovergang, ook tussen aanhalingstekens.
+    // Daarom staat elke cel op één regel; opsommingen blijven herkenbaar aan het opsommingsteken.
+    // Tekst die met = + - of @ begint, krijgt een apostrof zodat Excel er geen formule van maakt.
+    const cel = (x) => `"${String(x ?? "").replace(/\s*[\r\n\u2028\u2029]+\s*/g, " ").replace(/^(?=[=+\-@])/, "'").replace(/"/g, '""')}"`;
     const doms = VOOR[voor()].domeinen;
     const regelsCsv = ["Projectgegevens", ["Eisenset voor", VOOR[voor()].label].map(cel).join(";")].concat(filterActief() ? [["Filter", filterTekst()].map(cel).join(";")] : [],PROJECTVELDEN.map(v => [v.label, T.p[v.k]].map(cel).join(";")), [["Onderbouwing", onderbouwingTekst()].map(cel).join(";"), ["Grondslag", grondslagTekst()].map(cel).join(";")], meldingen().map(m => ["Let op", m].map(cel).join(";")),
       ["", "Gemaakte keuzes", ["stap", "code", "vraag", "antwoord"].join(";")], keuzeRijen().map(r => r.map(cel).join(";")),
       ["", "Eisenset", kol.join(";")]).concat(selectie().filter(e => doms.includes(e.domein)).filter(filterOk).map(e => {
       const k = keuze(e);
       return [e.id, e.domein, catLabel[e.categorie], e.titel, tekstVan(e, "eis"), tekstVan(e, "pve_tekst"), effNiveau(e), effMoscow(e),
-        toegepast(e) ? "ja" : "nee", k.motivering, e.verificatie[niv], (heeftGrondslag(e) ? [] : ["eigen risicoanalyse"]).concat(bronnenVan(e).map(bronLabel)).join(" | ")].map(cel).join(";");
+        toegepast(e) ? "ja" : "nee", k.motivering, verificatieTekst(e), (heeftGrondslag(e) ? [] : ["eigen risicoanalyse"]).concat(bronnenVan(e).map(bronLabel)).join(" | ")].map(cel).join(";");
     }));
-    if (metOpdrachtgever() && bio2Gefilterd(w)) for (const x of bio2Beheers(bio2Gefilterd(w)))
+    if (metOpdrachtgever() && bio2Gefilterd(w)) for (const x of bio2Beheers(bio2Gefilterd(w))) {
       regelsCsv.push(["ISO 27002 " + x.nr, "D1", "Beheersmaatregel ISO 27002" + (x.buitenCbw ? " (buiten reikwijdte Cbw)" : ""), x.titel, "Doel: " + x.doel + (x.om.length ? " Verplichte minimale invulling: " + x.om.map(b => "BIO2 " + b.vindplaats).join(", ") + "." : " " + D.beheersmaatregelen.verwijzing), "", "normatief", "must", "ja", "", "", "ISO 27002 " + x.nr].map(cel).join(";"));
-    if (metOpdrachtgever()) for (const b of bio2Gefilterd(w) || []) {
-      regelsCsv.push(["BIO2 " + b.vindplaats, "D1", "BIO2 overheidsmaatregel" + (b.cbw === false ? " (buiten reikwijdte Cbw)" : ""), "Beheersmaatregel " + D.bronnen[b.ouder].vindplaats + " (ISO 27002)", b.tekst, "", "verplicht", "must", "ja", "", "", "BIO2 " + b.vindplaats].map(cel).join(";"));
+      for (const b of x.om)
+        regelsCsv.push(["BIO2 " + b.vindplaats, "D1", "BIO2 overheidsmaatregel" + (b.cbw === false ? " (buiten reikwijdte Cbw)" : ""), "Beheersmaatregel " + D.bronnen[b.ouder].vindplaats + " (ISO 27002)", b.tekst, "", "verplicht", "must", "ja", "", "", "BIO2 " + b.vindplaats].map(cel).join(";"));
     }
     if (metOpdrachtnemer()) for (const b of abroGefilterd(w) || []) {
       regelsCsv.push(["ABRO " + b.vindplaats, "D2", "ABRO 2026 (volledig, " + (TBB_KORT[w.tbb] || w.tbb) + ")", D.bronnen[b.ouder].titel, b.tekst, "", "verplicht", b.moscow, b.moscow === "must" ? "ja" : "nog vaststellen", b.moscow === "should" ? "Voorwaarde uit ABRO 2026 bijlage 11 nog onbekend" : "", "", "ABRO 2026 " + b.vindplaats].map(cel).join(";"));

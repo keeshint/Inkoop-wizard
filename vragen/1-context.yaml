@@ -109,6 +109,17 @@ vragen:
     - cots
     - maatwerk
     - ot
+- sleutel: internet
+  code: F2
+  vraag: Is het systeem via internet bereikbaar?
+  toelichting: >-
+    Bijvoorbeeld een website, een klantportaal, een koppelvlak (API) of een inlogpagina die zonder besloten verbinding
+    te openen is. Bij SaaS is het antwoord bijna altijd ja. Bij ja geldt de penetratietest op elk niveau (BIO2 8.08.05).
+  opties:
+  - waarde: ja
+    label: Ja
+  - waarde: nee
+    label: Nee
 - sleutel: ot_object
   code: G
   vraag: OT-objecttype (alleen bij GIBIT 2025 / gemeente)?

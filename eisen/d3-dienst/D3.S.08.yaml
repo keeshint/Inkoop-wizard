@@ -8,6 +8,11 @@ eis: >-
 pve_tekst: >-
   Alle communicatie met de dienst via Forced TLS 1.2+. Forward secrecy ingeschakeld. Verouderde protocollen
   uitgeschakeld. TLS-configuratie aantoonbaar.
+aanvullingen:
+- als: internet_overheid
+  tekst: >-
+    De dienst voldoet aan de verplichte beveiligingsstandaarden van Forum Standaardisatie voor internet en
+    e-mail, aan te tonen met een meting van internet.nl.
 niveau: verplicht
 moscow: must
 activatie: always
@@ -28,5 +33,6 @@ bronnen:
 - Cbw:21-lid-3-sub-h
 - BIO2:8.21.04
 - AVG:32-lid-1-sub-a
+- BIO2:5.14.01
 grondslag_oorspronkelijk: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
 status: concept
