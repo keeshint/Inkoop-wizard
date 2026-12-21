@@ -242,6 +242,17 @@ def main():
                 fouten.append(f"{rel}: {b} staat op beoordeeld maar mist BIV, dreigingen of gevolg bij ontbreken")
             duiding[b] = {k: v for k, v in it.items() if k != "bron"}
 
+    # --- doel per beheersmaatregel (ISO 27002), in eigen woorden
+    bm = yaml.safe_load((ROOT / "model/beheersmaatregelen.yaml").read_text(encoding="utf-8"))
+    nrs = [x["nr"] for x in bm["beheersmaatregelen"]]
+    for code in ("ISO27002", "BIO2"):
+        verwacht = {b["id"].split(":")[1] for b in bronnen.values() if b["kader"] == code and not b.get("ouder")}
+        if set(nrs) != verwacht or len(nrs) != len(set(nrs)):
+            fouten.append(f"model/beheersmaatregelen.yaml: nummers wijken af van bronnen/{code}.yaml: {sorted(set(nrs) ^ verwacht)}")
+    for x in bm["beheersmaatregelen"]:
+        if not x.get("doel") or x.get("status") not in ("concept", "beoordeeld"):
+            fouten.append(f"model/beheersmaatregelen.yaml: {x['nr']} mist een doel of heeft een ongeldige status")
+
     gebruikt = {b for e in eisen for b in e.get("bronnen", [])}
     gebruikt |= {b for d in dr["dreigingen"] for b in d.get("beheerst_door", [])}
     gebruikt |= {b["ouder"] for b in bronnen.values() if b.get("ouder") and b["id"] in gebruikt}
@@ -292,6 +303,8 @@ def main():
         "abro_reikwijdte": rw,
         "dreigingen": dr,
         "duiding": duiding,
+        "beheersmaatregelen": {"verwijzing": bm["verwijzing"], "bron": bm["bron"],
+                               "per_nummer": {x["nr"]: {"doel": x["doel"], "status": x["status"]} for x in bm["beheersmaatregelen"]}},
     }
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "model.json").write_text(json.dumps(model, ensure_ascii=False, indent=1), encoding="utf-8")

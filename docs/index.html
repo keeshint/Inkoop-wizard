@@ -490,7 +490,7 @@
 
   // ---------- eisenset per doelgroep ----------
   const VOOR = {
-    opdrachtgever: { label: "Opdrachtgever", domeinen: ["D1"], uitleg: "Wat de eigen organisatie regelt: de D1-eisen en, bij een BIO2-organisatie, alle actieve overheidsmaatregelen uit de BIO2." },
+    opdrachtgever: { label: "Opdrachtgever", domeinen: ["D1"], uitleg: "Wat de eigen organisatie regelt: de D1-eisen en, bij een BIO2-organisatie, alle beheersmaatregelen uit ISO 27002 met de overheidsmaatregelen uit de BIO2." },
     opdrachtnemer: { label: "Opdrachtnemer", domeinen: ["D2", "D3"], uitleg: "Wat in de aanbesteding en het contract komt: eisen aan de leverancier (D2), aan het product of de dienst (D3) en, indien van toepassing, de ABRO 2026." },
     beide: { label: "Opdrachtgever en opdrachtnemer", domeinen: ["D1", "D2", "D3"], uitleg: "Beide eisensets, na elkaar." }
   };
@@ -502,20 +502,32 @@
     if (w.bio2 !== "ja") return null;
     return Object.values(D.bronnen).filter(b => b.kader === "BIO2" && b.ouder && b.status === "actief");
   }
+  // alle beheersmaatregelen uit ISO 27002, met de actieve overheidsmaatregelen eronder; ook die zonder overheidsmaatregel (BIO2 deel 2, inleiding)
+  function bio2Beheers(set) {
+    return Object.values(D.bronnen).filter(b => b.kader === "BIO2" && !b.ouder).map(b => {
+      const nr = b.id.split(":")[1]; const alle = Object.values(D.bronnen).filter(x => x.ouder === b.id);
+      return { b, nr, titel: (D.bronnen["ISO27002:" + nr] || {}).titel || "", doel: D.beheersmaatregelen.per_nummer[nr].doel,
+        om: set.filter(x => x.ouder === b.id), buitenCbw: alle.length > 0 && alle.every(x => x.cbw === false) };
+    });
+  }
   function bio2Gefilterd(w) { const s = bio2Set(w); return s && kaderOk(["BIO2"]) && moscowOk("must") ? s : null; }
   function abroGefilterd(w) { const s = abroSet(w); return s && kaderOk(["ABRO2026"]) ? s.filter(b => moscowOk(b.moscow)) : null; }
   function bio2Html(w) {
     if (bio2Set(w) && !bio2Gefilterd(w)) return "";
     const set = bio2Set(w);
     if (!set) return `<h3>BIO2: overheidsmaatregelen</h3><p class="leeg">Niet opgenomen: de organisatie valt volgens vraag A niet onder de BIO2.</p>`;
+    const lijst = bio2Beheers(set); const zonder = lijst.filter(x => !x.om.length).length;
     const perHfd = {};
-    for (const b of set) { const par = D.bronnen[b.ouder]; (perHfd[par.hoofdstuk] ||= {})[b.ouder] ||= []; perHfd[par.hoofdstuk][b.ouder].push(b); }
-    let h = `<h3>BIO2: alle actieve overheidsmaatregelen (${set.length})</h3>
-      <p class="uitleg">De BIO2 is het kader van de opdrachtgever zelf; deze maatregelen gaan niet als eis naar de leverancier. Ze vormen de verplichte minimale invulling van de beheersmaatregelen uit NEN-EN-ISO/IEC 27002. Maatregelen die in de BIO2 grijs zijn gemarkeerd, vallen niet onder de Cbw maar gelden als verplichtende zelfregulering. Bron: ${esc(D.kaders.BIO2.publicatie)} Een vinkje betekent dat een eis hierboven de maatregel uitwerkt.</p>`;
-    for (const [hfd, pars] of Object.entries(perHfd)) {
-      const n = Object.values(pars).reduce((a, l) => a + l.length, 0);
-      h += `<details><summary><strong>${esc(hfd)}</strong> (${n})</summary>
-        <table>${Object.values(pars).flat().map(b => { const e = D.eisen_per_bron[b.id] || []; return `<tr><td style="width:70px" class="mono">${esc(b.vindplaats)}</td><td style="white-space:pre-line">${esc(b.tekst)}${b.cbw === false ? ' <span class="tag normatief">buiten reikwijdte Cbw</span>' : ""}</td><td style="width:110px" class="mono">${e.length ? "✓ " + e.map(esc).join(", ") : ""}</td></tr>`; }).join("")}</table></details>`;
+    for (const x of lijst) (perHfd[x.b.hoofdstuk] ||= []).push(x);
+    let h = `<h3>BIO2: alle ${lijst.length} beheersmaatregelen, met ${set.length} actieve overheidsmaatregelen</h3>
+      <p class="uitleg">De BIO2 is het kader van de opdrachtgever zelf; deze maatregelen gaan niet als eis naar de leverancier. De basis zijn de ${lijst.length} beheersmaatregelen uit NEN-EN-ISO/IEC 27002:2022. Een overheidsmaatregel is de verplichte minimale invulling daarvan; een risicoanalyse bepaalt of dat genoeg is. Bij ${zonder} beheersmaatregelen heeft de BIO2 geen overheidsmaatregel. ${esc(D.beheersmaatregelen.verwijzing.replace("Geen overheidsmaatregel. ", ""))} Het doel is in eigen woorden beschreven en is geen normtekst. Maatregelen buiten de reikwijdte van de Cbw gelden als verplichtende zelfregulering. Bron: ${esc(D.kaders.BIO2.publicatie)} Een vinkje betekent dat een eis hierboven de maatregel uitwerkt.</p>`;
+    const vink = (id) => { const e = D.eisen_per_bron[id] || []; return e.length ? "✓ " + e.map(esc).join(", ") : ""; };
+    const buiten = ' <span class="tag normatief">buiten reikwijdte Cbw</span>';
+    for (const [hfd, xs] of Object.entries(perHfd)) {
+      h += `<details><summary><strong>${esc(hfd)}</strong> (${xs.length} beheersmaatregelen, ${xs.reduce((n, x) => n + x.om.length, 0)} overheidsmaatregelen)</summary>
+        <table>${xs.map(x => `<tr style="background:#F4F6FB"><td style="width:70px" class="mono"><strong>${esc(x.nr)}</strong></td><td><strong>${esc(x.titel)}</strong>${x.buitenCbw ? buiten : ""}<br><span class="label">Doel:</span> ${esc(x.doel)}</td><td style="width:110px" class="mono">${vink("ISO27002:" + x.nr)}</td></tr>`
+          + (x.om.length ? x.om.map(b => `<tr><td class="mono">${esc(b.vindplaats)}</td><td style="white-space:pre-line">${esc(b.tekst)}${b.cbw === false && !x.buitenCbw ? buiten : ""}</td><td class="mono">${vink(b.id)}</td></tr>`).join("")
+            : `<tr><td></td><td>${esc(D.beheersmaatregelen.verwijzing.replace("uit NEN-EN-ISO/IEC 27002", "bij " + x.nr + " uit NEN-EN-ISO/IEC 27002"))}</td><td></td></tr>`)).join("")}</table></details>`;
     }
     return h;
   }
@@ -602,7 +614,7 @@
         <div><b>${(w.borgingsniveau || "-").toUpperCase()}</b>borgingsniveau</div>
         <div><b>${w.tbb ? w.tbb.toUpperCase() : "-"}</b>TBB${w.tbb && TBB_KORT[w.tbb] ? " (" + TBB_KORT[w.tbb] + ")" : ""}</div>
         ${metOpdrachtnemer() && abroGefilterd(w) ? `<div><b>${abroGefilterd(w).length}</b>ABRO-eisen</div>` : ""}
-        ${metOpdrachtgever() && bio2Gefilterd(w) ? `<div><b>${bio2Gefilterd(w).length}</b>BIO2-overheidsmaatregelen</div>` : ""}
+        ${metOpdrachtgever() && bio2Gefilterd(w) ? `<div><b>${bio2Gefilterd(w).length}</b>BIO2-overheidsmaatregelen, bij ${bio2Beheers(bio2Gefilterd(w)).length} beheersmaatregelen</div>` : ""}
       </div>
       <p class="uitleg">Verplichte eisen volgen uit een wet of kader dat voor uw organisatie geldt. Normatieve eisen kun je met motivering buiten toepassing laten. De verificatie hoort bij borgingsniveau ${niv.toUpperCase()}.</p>`;
     if (metOpdrachtnemer()) h += zorgplichtHtml();
@@ -695,7 +707,7 @@
       const open = !kd.volledig || (focus && D.bronnen[focus] && D.bronnen[focus].kader === code);
       h += `<h3 id="k-${esc(code)}">${esc(kd.naam)} <span class="mono">(${items.length})</span></h3><p class="uitleg">${esc(kd.publicatie || "")}<br><strong>In de wizard:</strong> ${esc(volledigheid(code))}.</p>
         <details ${open ? "open" : ""}><summary>${kd.volledig ? "Volledig kader tonen" : "Tonen"}</summary>
-        <table><tr><th style="width:${items.some(b => b.tekst) ? 62 : metNiv ? 34 : 30}%">Vindplaats</th>${metNiv ? '<th style="width:16%">Niveaus</th>' : ""}<th>Eisen</th></tr>${items.map(b => `<tr id="b-${esc(b.id)}" ${b.id === focus ? 'style="background:#FFF6E0"' : ""}><td>${b.ouder ? "" : "<strong>"}${esc(bronLabel(b.id))}${b.titel ? " " + esc(b.titel) : ""}${b.ouder ? "" : "</strong>"}${b.status && b.status !== "actief" ? ` <span class="tag aanbevolen">${esc({ geen: "geen overheidsmaatregel", verplaatst: "verplaatst", vervallen: "vervallen" }[b.status])}</span>` : ""}${b.cbw === false ? ' <span class="tag normatief">buiten reikwijdte Cbw</span>' : ""}${b.rectificatie ? ` <span class="tag aanbevolen" title="${esc(b.rectificatie.join("; "))}">gerectificeerd</span>` : ""}${b.tekst ? `<br><span style="font-size:.82rem;white-space:pre-line">${esc(b.tekst)}</span>` : ""}${b.toelichting ? `<br><span class="mono">${esc(b.toelichting)}</span>` : ""}${duidingHtml(b.id)}</td>
+        <table><tr><th style="width:${items.some(b => b.tekst) ? 62 : metNiv ? 34 : 30}%">Vindplaats</th>${metNiv ? '<th style="width:16%">Niveaus</th>' : ""}<th>Eisen</th></tr>${items.map(b => `<tr id="b-${esc(b.id)}" ${b.id === focus ? 'style="background:#FFF6E0"' : ""}><td>${b.ouder ? "" : "<strong>"}${esc(bronLabel(b.id))}${b.titel ? " " + esc(b.titel) : ""}${b.ouder ? "" : "</strong>"}${b.status && b.status !== "actief" ? ` <span class="tag aanbevolen">${esc({ geen: "geen overheidsmaatregel", verplaatst: "verplaatst", vervallen: "vervallen" }[b.status])}</span>` : ""}${b.cbw === false ? ' <span class="tag normatief">buiten reikwijdte Cbw</span>' : ""}${b.rectificatie ? ` <span class="tag aanbevolen" title="${esc(b.rectificatie.join("; "))}">gerectificeerd</span>` : ""}${b.kader === "ISO27002" ? `<br><span style="font-size:.82rem">Doel (eigen woorden): ${esc(D.beheersmaatregelen.per_nummer[b.id.split(":")[1]].doel)}</span>` : ""}${b.tekst ? `<br><span style="font-size:.82rem;white-space:pre-line">${esc(b.tekst)}</span>` : ""}${b.toelichting ? `<br><span class="mono">${esc(b.toelichting)}</span>` : ""}${duidingHtml(b.id)}</td>
           ${metNiv ? `<td class="mono">${(b.niveaus || []).map(n => TBB_KORT[n] || n).join(", ")}</td>` : ""}
           <td>${(D.eisen_per_bron[b.id] || []).map(id => { const e = D.eisen.find(x => x.id === id); return `<span class="mono">${esc(id)}</span> ${esc(e.titel)}`; }).join("<br>")}</td></tr>`).join("")}</table></details>`;
     }
@@ -721,6 +733,8 @@
       return [e.id, e.domein, catLabel[e.categorie], e.titel, tekstVan(e, "eis"), tekstVan(e, "pve_tekst"), effNiveau(e), effMoscow(e),
         toegepast(e) ? "ja" : "nee", k.motivering, e.verificatie[niv], (heeftGrondslag(e) ? [] : ["eigen risicoanalyse"]).concat(bronnenVan(e).map(bronLabel)).join(" | ")].map(cel).join(";");
     }));
+    if (metOpdrachtgever() && bio2Gefilterd(w)) for (const x of bio2Beheers(bio2Gefilterd(w)))
+      regelsCsv.push(["ISO 27002 " + x.nr, "D1", "Beheersmaatregel ISO 27002" + (x.buitenCbw ? " (buiten reikwijdte Cbw)" : ""), x.titel, "Doel: " + x.doel + (x.om.length ? " Verplichte minimale invulling: " + x.om.map(b => "BIO2 " + b.vindplaats).join(", ") + "." : " " + D.beheersmaatregelen.verwijzing), "", "normatief", "must", "ja", "", "", "ISO 27002 " + x.nr].map(cel).join(";"));
     if (metOpdrachtgever()) for (const b of bio2Gefilterd(w) || []) {
       regelsCsv.push(["BIO2 " + b.vindplaats, "D1", "BIO2 overheidsmaatregel" + (b.cbw === false ? " (buiten reikwijdte Cbw)" : ""), "Beheersmaatregel " + D.bronnen[b.ouder].vindplaats + " (ISO 27002)", b.tekst, "", "verplicht", "must", "ja", "", "", "BIO2 " + b.vindplaats].map(cel).join(";"));
     }

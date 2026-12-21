@@ -41717,8 +41717,8 @@
    "titel": "Veilig ontwikkelproces (maatwerk)",
    "domein": "D2",
    "categorie": "d2-leverancier",
-   "eis": "De leverancier ontwikkelt volgens een vastgelegd veilig ontwikkelproces: risico's worden vooraf geanalyseerd, code wordt door een tweede persoon beoordeeld, bekende veelvoorkomende fouten (zoals de OWASP Top 10) worden voorkomen, en code en afhankelijkheden worden automatisch op kwetsbaarheden getest.",
-   "pve_tekst": "Opdrachtnemer ontwikkelt volgens een vastgelegd veilig ontwikkelproces: risico's worden vooraf geanalyseerd, code wordt door een tweede persoon beoordeeld, bekende veelvoorkomende fouten (zoals de OWASP Top 10) worden voorkomen, en code en afhankelijkheden worden automatisch op kwetsbaarheden getest.",
+   "eis": "De leverancier ontwikkelt volgens een vastgelegd veilig ontwikkelproces: risico's worden vooraf geanalyseerd, code wordt door een tweede persoon beoordeeld, bekende veelvoorkomende fouten (zoals de OWASP Top 10) worden voorkomen, en code en afhankelijkheden worden automatisch op kwetsbaarheden getest. Alleen bevoegde personen hebben toegang tot de broncode en wijzigingen daarin zijn te herleiden.",
+   "pve_tekst": "Opdrachtnemer ontwikkelt volgens een vastgelegd veilig ontwikkelproces: risico's worden vooraf geanalyseerd, code wordt door een tweede persoon beoordeeld, bekende veelvoorkomende fouten (zoals de OWASP Top 10) worden voorkomen, en code en afhankelijkheden worden automatisch op kwetsbaarheden getest. Alleen bevoegde personen hebben toegang tot de broncode en wijzigingen daarin zijn te herleiden.",
    "per_niveau": {
     "n1": "Het proces is beschreven.",
     "n2": "Het proces is beschreven en testresultaten zijn bij elke oplevering beschikbaar.",
@@ -41744,7 +41744,9 @@
     "ISO27002:5.20",
     "ISO27002:8.25",
     "ISO27002:8.28",
-    "Cbw:21-lid-3-sub-e"
+    "Cbw:21-lid-3-sub-e",
+    "ISO27002:8.4",
+    "ISO27002:8.26"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 10 lid 2 | Cbb art. 11 lid 1 | ISO 27002:2022 §5.20",
    "status": "concept"
@@ -41783,8 +41785,8 @@
    "titel": "Beschikbaarheid in de SLA met financiële gevolgen",
    "domein": "D3",
    "categorie": "d3-dienst",
-   "eis": "De SLA bevat een meetbare beschikbaarheid per kalendermaand, exclusief gepland onderhoud dat minimaal 5 werkdagen vooraf is gemeld, met financiële gevolgen als die niet wordt gehaald.",
-   "pve_tekst": "De SLA bevat een meetbare beschikbaarheid per kalendermaand, exclusief gepland onderhoud dat minimaal 5 werkdagen vooraf is gemeld. Bij niet nakomen gelden financiële gevolgen.",
+   "eis": "De SLA bevat een meetbare beschikbaarheid per kalendermaand, exclusief gepland onderhoud dat minimaal 5 werkdagen vooraf is gemeld, met financiële gevolgen als die niet wordt gehaald. De leverancier bewaakt de capaciteit en breidt die op tijd uit.",
+   "pve_tekst": "De SLA bevat een meetbare beschikbaarheid per kalendermaand, exclusief gepland onderhoud dat minimaal 5 werkdagen vooraf is gemeld. Bij niet nakomen gelden financiële gevolgen. Opdrachtnemer bewaakt de capaciteit en breidt die op tijd uit.",
    "per_niveau": {
     "n2": "De beschikbaarheid is minimaal 99,5%.",
     "n3": "De beschikbaarheid is minimaal 99,9%."
@@ -41810,7 +41812,8 @@
     "UV2024-2690:Bijlage-5.1.4",
     "ISO27002:5.30",
     "ISO27002:8.14",
-    "Cbw:21-lid-3-sub-c"
+    "Cbw:21-lid-3-sub-c",
+    "ISO27002:8.6"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | UV 2024/2690 Bijlage 5.1.4 | ISO 27002:2022 §5.14",
    "status": "concept"
@@ -41820,8 +41823,8 @@
    "titel": "Logging en monitoring van de dienst",
    "domein": "D3",
    "categorie": "d3-dienst",
-   "eis": "De dienst logt beveiligingsrelevante gebeurtenissen, waaronder inloggen, wijzigingen in rechten en beheerhandelingen. Een logregel vermeldt actie, object, resultaat, oorsprong, actor en tijdstip. Logbestanden zijn beschermd tegen ongeautoriseerde wijziging, blijven minimaal 12 maanden beschikbaar en worden binnen 24 uur na een verzoek geleverd in een gestandaardiseerd formaat.",
-   "pve_tekst": "De dienst logt beveiligingsrelevante gebeurtenissen, waaronder inloggen, wijzigingen in rechten en beheerhandelingen, met per regel actie, object, resultaat, oorsprong, actor en tijdstip. Logbestanden zijn beschermd tegen ongeautoriseerde wijziging, blijven minimaal 12 maanden beschikbaar en worden binnen 24 uur na een verzoek geleverd in een gestandaardiseerd formaat.",
+   "eis": "De dienst logt beveiligingsrelevante gebeurtenissen, waaronder inloggen, wijzigingen in rechten en beheerhandelingen. Een logregel vermeldt actie, object, resultaat, oorsprong, actor en tijdstip. Logbestanden zijn beschermd tegen ongeautoriseerde wijziging, blijven minimaal 12 maanden beschikbaar en worden binnen 24 uur na een verzoek geleverd in een gestandaardiseerd formaat. Tijdstippen zijn gebaseerd op een betrouwbare, gesynchroniseerde tijdbron.",
+   "pve_tekst": "De dienst logt beveiligingsrelevante gebeurtenissen, waaronder inloggen, wijzigingen in rechten en beheerhandelingen, met per regel actie, object, resultaat, oorsprong, actor en tijdstip. Logbestanden zijn beschermd tegen ongeautoriseerde wijziging, blijven minimaal 12 maanden beschikbaar en worden binnen 24 uur na een verzoek geleverd in een gestandaardiseerd formaat. Tijdstippen zijn gebaseerd op een betrouwbare, gesynchroniseerde tijdbron.",
    "per_niveau": {
     "n1": "De opdrachtgever kan de logbestanden zelf exporteren.",
     "n2": "De dienst is te koppelen aan de beveiligingsmonitoring (SIEM) van de opdrachtgever.",
@@ -41864,7 +41867,8 @@
     "Begz:3",
     "NEN7510-2:8.15",
     "Cbb:8-lid-3",
-    "ISO27002:8.16"
+    "ISO27002:8.16",
+    "ISO27002:8.17"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
    "status": "concept"
@@ -42250,8 +42254,8 @@
    "titel": "Logging van beveiligingsgebeurtenissen",
    "domein": "D3",
    "categorie": "d3-product",
-   "eis": "Het product logt beveiligingsrelevante gebeurtenissen, waaronder inloggen, wijzigingen in rechten en beheerhandelingen. Een logregel vermeldt actie, object, resultaat, oorsprong, actor en tijdstip. Logbestanden zijn beschermd tegen ongeautoriseerde wijziging en te exporteren in een gestandaardiseerd formaat.",
-   "pve_tekst": "Het product logt beveiligingsrelevante gebeurtenissen, waaronder inloggen, wijzigingen in rechten en beheerhandelingen, met per regel actie, object, resultaat, oorsprong, actor en tijdstip. Logbestanden zijn beschermd tegen ongeautoriseerde wijziging en te exporteren in een gestandaardiseerd formaat.",
+   "eis": "Het product logt beveiligingsrelevante gebeurtenissen, waaronder inloggen, wijzigingen in rechten en beheerhandelingen. Een logregel vermeldt actie, object, resultaat, oorsprong, actor en tijdstip. Logbestanden zijn beschermd tegen ongeautoriseerde wijziging en te exporteren in een gestandaardiseerd formaat. Tijdstippen zijn gebaseerd op een betrouwbare, gesynchroniseerde tijdbron.",
+   "pve_tekst": "Het product logt beveiligingsrelevante gebeurtenissen, waaronder inloggen, wijzigingen in rechten en beheerhandelingen, met per regel actie, object, resultaat, oorsprong, actor en tijdstip. Logbestanden zijn beschermd tegen ongeautoriseerde wijziging en te exporteren in een gestandaardiseerd formaat. Tijdstippen zijn gebaseerd op een betrouwbare, gesynchroniseerde tijdbron.",
    "per_niveau": {
     "n1": "De bewaartermijn is door de opdrachtgever in te stellen.",
     "n2": "De bewaartermijn is door de opdrachtgever in te stellen, tot minimaal 12 maanden. Het product is te koppelen aan de beveiligingsmonitoring (SIEM) van de opdrachtgever.",
@@ -42292,7 +42296,8 @@
     "AVG:28-lid-3-sub-h",
     "Wkkgz:7",
     "Begz:3",
-    "NEN7510-2:8.15"
+    "NEN7510-2:8.15",
+    "ISO27002:8.17"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
    "status": "concept"
@@ -42831,7 +42836,8 @@
     "BIO2:5.20.06",
     "UV2024-2690:Bijlage-5.1.4-sub-h",
     "AVG:28-lid-3-sub-g",
-    "ISO27002:5.23"
+    "ISO27002:5.23",
+    "ISO27002:8.10"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 10 lid 2 | BIO2 5.20.06 | UV 2024/2690 Bijlage 5.1.4 sub h",
    "status": "concept"
@@ -43242,8 +43248,8 @@
    "titel": "Verwerkersovereenkomst en verwerking op instructie",
    "domein": "D2",
    "categorie": "privacy",
-   "eis": "Verwerkt de leverancier persoonsgegevens voor de opdrachtgever, dan sluiten partijen vóór de start een verwerkersovereenkomst die voldoet aan artikel 28, derde lid, van de AVG. De leverancier verwerkt de gegevens alleen op schriftelijke instructie van de opdrachtgever en levert de informatie die nodig is voor een DPIA.",
-   "pve_tekst": "Verwerkt opdrachtnemer persoonsgegevens voor opdrachtgever, dan sluiten partijen vóór de start een verwerkersovereenkomst die voldoet aan artikel 28, derde lid, van de AVG. Opdrachtnemer verwerkt de gegevens alleen op schriftelijke instructie van opdrachtgever en levert de informatie die nodig is voor een DPIA.",
+   "eis": "Verwerkt de leverancier persoonsgegevens voor de opdrachtgever, dan sluiten partijen vóór de start een verwerkersovereenkomst die voldoet aan artikel 28, derde lid, van de AVG. De leverancier verwerkt de gegevens alleen op schriftelijke instructie van de opdrachtgever en levert de informatie die nodig is voor een DPIA. Persoonsgegevens worden niet gebruikt om te testen, tenzij de opdrachtgever daar vooraf schriftelijk mee instemt en de gegevens in de testomgeving even goed zijn beschermd.",
+   "pve_tekst": "Verwerkt opdrachtnemer persoonsgegevens voor opdrachtgever, dan sluiten partijen vóór de start een verwerkersovereenkomst die voldoet aan artikel 28, derde lid, van de AVG. Opdrachtnemer verwerkt de gegevens alleen op schriftelijke instructie van opdrachtgever en levert de informatie die nodig is voor een DPIA. Persoonsgegevens worden niet gebruikt om te testen, tenzij opdrachtgever daar vooraf schriftelijk mee instemt en de gegevens in de testomgeving even goed zijn beschermd.",
    "aanvullingen": [
     {
      "als": "nen7510",
@@ -43265,7 +43271,8 @@
     "AVG:35",
     "BIO2:5.20.01",
     "Wkkgz:11",
-    "NEN7510-2:5.19"
+    "NEN7510-2:5.19",
+    "ISO27002:8.33"
    ],
    "opmerkingen": [
     "Een leverancier die geen persoonsgegevens voor de opdrachtgever verwerkt (bijvoorbeeld bij software in eigen beheer zonder toegang), is geen verwerker."
@@ -43597,6 +43604,12 @@
    "D3.MIN.02",
    "D3.NEN.03"
   ],
+  "ISO27002:8.4": [
+   "D2.12"
+  ],
+  "ISO27002:8.26": [
+   "D2.12"
+  ],
   "Cbw:21-lid-3-sub-g": [
    "D2.13"
   ],
@@ -43640,6 +43653,9 @@
    "D3.S.01"
   ],
   "ISO27002:8.14": [
+   "D3.S.01"
+  ],
+  "ISO27002:8.6": [
    "D3.S.01"
   ],
   "Cbb:8-lid-6": [
@@ -43697,6 +43713,10 @@
   ],
   "ISO27002:8.16": [
    "D3.S.02"
+  ],
+  "ISO27002:8.17": [
+   "D3.S.02",
+   "D3.P.02"
   ],
   "Cbb:15-lid-1": [
    "D3.S.06",
@@ -43882,6 +43902,9 @@
   "AVG:28-lid-3-sub-g": [
    "D2.MIN.06"
   ],
+  "ISO27002:8.10": [
+   "D2.MIN.06"
+  ],
   "Cbw:21a": [
    "D2.MIN.08"
   ],
@@ -43976,6 +43999,9 @@
    "D2.P.12"
   ],
   "NEN7510-2:5.19": [
+   "D2.P.12"
+  ],
+  "ISO27002:8.33": [
    "D2.P.12"
   ]
  },
@@ -48154,6 +48180,384 @@
    },
    "status": "concept",
    "herkomst": "gevolg, werking en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen"
+  }
+ },
+ "beheersmaatregelen": {
+  "verwijzing": "Geen overheidsmaatregel. Is deze beheersmaatregel van toepassing, gebruik dan de implementatierichtlijn uit NEN-EN-ISO/IEC 27002. Afwijken of niet toepassen: onderbouwen met een risicoanalyse en opnemen in de Verklaring van Toepasselijkheid.",
+  "bron": "BIO2 v1.3, deel 2, inleiding (Stcrt. 2026, 7416)",
+  "per_nummer": {
+   "5.1": {
+    "doel": "Iedereen weet welke koers en regels het bestuur voor informatiebeveiliging heeft vastgesteld.",
+    "status": "concept"
+   },
+   "5.2": {
+    "doel": "Voor elke beveiligingstaak is duidelijk wie hem uitvoert en wie erop aanspreekbaar is.",
+    "status": "concept"
+   },
+   "5.3": {
+    "doel": "Niemand kan in zijn eentje fraude plegen of een fout verbergen.",
+    "status": "concept"
+   },
+   "5.4": {
+    "doel": "Leidinggevenden zorgen dat hun mensen de beveiligingsregels kennen en ernaar werken.",
+    "status": "concept"
+   },
+   "5.5": {
+    "doel": "Bij een incident weet de organisatie meteen welke toezichthouder of overheidsdienst zij moet benaderen.",
+    "status": "concept"
+   },
+   "5.6": {
+    "doel": "De organisatie leert van vakgenoten en hoort op tijd over nieuwe risico's.",
+    "status": "concept"
+   },
+   "5.7": {
+    "doel": "De organisatie kent de dreigingen die voor haar tellen en past haar maatregelen daarop aan.",
+    "status": "concept"
+   },
+   "5.8": {
+    "doel": "Beveiligingsrisico's komen in een project vanaf het begin op tafel, niet pas bij oplevering.",
+    "status": "concept"
+   },
+   "5.9": {
+    "doel": "De organisatie weet welke informatie en middelen zij heeft en wie de eigenaar is.",
+    "status": "concept"
+   },
+   "5.10": {
+    "doel": "Medewerkers weten wat zij wel en niet mogen doen met informatie en apparatuur.",
+    "status": "concept"
+   },
+   "5.11": {
+    "doel": "Bij vertrek of het einde van een contract blijft er niets van de organisatie achter bij de ander.",
+    "status": "concept"
+   },
+   "5.12": {
+    "doel": "Per soort informatie is duidelijk hoeveel bescherming nodig is.",
+    "status": "concept"
+   },
+   "5.13": {
+    "doel": "Aan een document of bestand is te zien hoe ermee moet worden omgegaan.",
+    "status": "concept"
+   },
+   "5.14": {
+    "doel": "Informatie komt veilig aan, ook als die de organisatie verlaat.",
+    "status": "concept"
+   },
+   "5.15": {
+    "doel": "Alleen wie het nodig heeft, komt bij informatie, systemen en ruimten.",
+    "status": "concept"
+   },
+   "5.16": {
+    "doel": "Elke handeling is terug te voeren op één persoon of systeem.",
+    "status": "concept"
+   },
+   "5.17": {
+    "doel": "Wachtwoorden en andere inlogmiddelen komen niet in verkeerde handen.",
+    "status": "concept"
+   },
+   "5.18": {
+    "doel": "Rechten kloppen met de functie en verdwijnen als ze niet meer nodig zijn.",
+    "status": "concept"
+   },
+   "5.19": {
+    "doel": "Uitbesteden of inkopen levert geen onbeheerste beveiligingsrisico's op.",
+    "status": "concept"
+   },
+   "5.20": {
+    "doel": "Beveiligingsafspraken met de leverancier staan in het contract en zijn afdwingbaar.",
+    "status": "concept"
+   },
+   "5.21": {
+    "doel": "Zwakke plekken verderop in de ICT-keten zijn bekend en worden beheerst.",
+    "status": "concept"
+   },
+   "5.22": {
+    "doel": "De leverancier blijft tijdens het contract leveren wat over beveiliging is afgesproken, ook na wijzigingen.",
+    "status": "concept"
+   },
+   "5.23": {
+    "doel": "Clouddiensten worden bewust gekozen, veilig gebruikt en zijn weer te verlaten.",
+    "status": "concept"
+   },
+   "5.24": {
+    "doel": "Als er een incident is, weet iedereen direct wat hij moet doen.",
+    "status": "concept"
+   },
+   "5.25": {
+    "doel": "Echte incidenten worden snel herkend en krijgen de juiste prioriteit.",
+    "status": "concept"
+   },
+   "5.26": {
+    "doel": "Schade door een incident blijft beperkt en de dienst komt snel weer op gang.",
+    "status": "concept"
+   },
+   "5.27": {
+    "doel": "Hetzelfde incident komt niet nog een keer voor.",
+    "status": "concept"
+   },
+   "5.28": {
+    "doel": "Bewijs is bruikbaar als het tot een onderzoek, sanctie of rechtszaak komt.",
+    "status": "concept"
+   },
+   "5.29": {
+    "doel": "Ook tijdens een crisis of uitval blijft informatie beschermd.",
+    "status": "concept"
+   },
+   "5.30": {
+    "doel": "ICT die nodig is voor belangrijke processen is op tijd weer beschikbaar.",
+    "status": "concept"
+   },
+   "5.31": {
+    "doel": "De organisatie kent haar wettelijke en contractuele plichten en voldoet eraan.",
+    "status": "concept"
+   },
+   "5.32": {
+    "doel": "Software en materiaal van anderen worden alleen gebruikt zoals de licentie of het auteursrecht toestaat.",
+    "status": "concept"
+   },
+   "5.33": {
+    "doel": "Gegevens die bewaard moeten blijven, raken niet kwijt en worden niet vervalst.",
+    "status": "concept"
+   },
+   "5.34": {
+    "doel": "Persoonsgegevens worden verwerkt zoals de privacywetgeving vraagt.",
+    "status": "concept"
+   },
+   "5.35": {
+    "doel": "Een kritische buitenstaander beoordeelt of de beveiliging nog goed is ingericht.",
+    "status": "concept"
+   },
+   "5.36": {
+    "doel": "De eigen regels worden in de praktijk ook echt gevolgd.",
+    "status": "concept"
+   },
+   "5.37": {
+    "doel": "Beheerhandelingen gaan goed, ook als de vaste beheerder er niet is.",
+    "status": "concept"
+   },
+   "6.1": {
+    "doel": "Mensen op vertrouwelijke functies zijn vooraf op betrouwbaarheid beoordeeld.",
+    "status": "concept"
+   },
+   "6.2": {
+    "doel": "Medewerkers hebben hun plichten rond informatiebeveiliging bij de start aanvaard.",
+    "status": "concept"
+   },
+   "6.3": {
+    "doel": "Medewerkers herkennen risico's en weten hoe zij veilig werken.",
+    "status": "concept"
+   },
+   "6.4": {
+    "doel": "Wie de regels bewust overtreedt, merkt daar de gevolgen van.",
+    "status": "concept"
+   },
+   "6.5": {
+    "doel": "Na vertrek of een nieuwe functie blijven afspraken over geheimhouding en zorgvuldigheid gelden.",
+    "status": "concept"
+   },
+   "6.6": {
+    "doel": "Wie vertrouwelijke informatie ziet, is er juridisch aan gebonden die niet te delen.",
+    "status": "concept"
+   },
+   "6.7": {
+    "doel": "Thuis en onderweg is informatie net zo goed beschermd als op kantoor.",
+    "status": "concept"
+   },
+   "6.8": {
+    "doel": "Medewerkers melden verdachte zaken snel en weten waar dat moet.",
+    "status": "concept"
+   },
+   "7.1": {
+    "doel": "Ruimten met gevoelige informatie of apparatuur zijn afgeschermd van de rest.",
+    "status": "concept"
+   },
+   "7.2": {
+    "doel": "Alleen bevoegde mensen komen een beveiligde ruimte binnen.",
+    "status": "concept"
+   },
+   "7.3": {
+    "doel": "Kantoren en ruimten nodigen niet uit tot inbraak of meekijken.",
+    "status": "concept"
+   },
+   "7.4": {
+    "doel": "Ongewenst bezoek wordt snel opgemerkt.",
+    "status": "concept"
+   },
+   "7.5": {
+    "doel": "Brand, water, storm of sabotage legt de dienstverlening niet langdurig stil.",
+    "status": "concept"
+   },
+   "7.6": {
+    "doel": "In een beveiligde ruimte ontstaat geen schade door de mensen die er werken.",
+    "status": "concept"
+   },
+   "7.7": {
+    "doel": "Onbeheerde bureaus en schermen verraden geen informatie.",
+    "status": "concept"
+   },
+   "7.8": {
+    "doel": "Apparatuur staat zo dat schade, diefstal en meekijken onwaarschijnlijk zijn.",
+    "status": "concept"
+   },
+   "7.9": {
+    "doel": "Laptops, telefoons en andere middelen zijn ook buiten de deur beschermd.",
+    "status": "concept"
+   },
+   "7.10": {
+    "doel": "Informatie op losse media lekt niet uit, van aanschaf tot vernietiging.",
+    "status": "concept"
+   },
+   "7.11": {
+    "doel": "Uitval van stroom, koeling of verbindingen legt systemen niet plat.",
+    "status": "concept"
+   },
+   "7.12": {
+    "doel": "Kabels worden niet afgetapt, gestoord of beschadigd.",
+    "status": "concept"
+   },
+   "7.13": {
+    "doel": "Apparatuur blijft betrouwbaar werken en onderhoud veroorzaakt geen lek.",
+    "status": "concept"
+   },
+   "7.14": {
+    "doel": "Op afgedankte of doorgegeven apparatuur staat geen informatie meer.",
+    "status": "concept"
+   },
+   "8.1": {
+    "doel": "Informatie op laptops, telefoons en werkplekken is beschermd, ook bij verlies.",
+    "status": "concept"
+   },
+   "8.2": {
+    "doel": "Beheerdersrechten zijn schaars, tijdelijk waar dat kan en onder controle.",
+    "status": "concept"
+   },
+   "8.3": {
+    "doel": "Gebruikers zien in een systeem alleen wat zij voor hun werk nodig hebben.",
+    "status": "concept"
+   },
+   "8.4": {
+    "doel": "Niemand kan ongemerkt broncode inzien of veranderen zonder daartoe bevoegd te zijn.",
+    "status": "concept"
+   },
+   "8.5": {
+    "doel": "Alleen de echte gebruiker kan inloggen, ook als een wachtwoord is uitgelekt.",
+    "status": "concept"
+   },
+   "8.6": {
+    "doel": "Systemen lopen niet vast door een tekort aan capaciteit.",
+    "status": "concept"
+   },
+   "8.7": {
+    "doel": "Kwaadaardige software krijgt geen kans of wordt snel onschadelijk gemaakt.",
+    "status": "concept"
+   },
+   "8.8": {
+    "doel": "Bekende zwakke plekken zijn verholpen voordat iemand er misbruik van maakt.",
+    "status": "concept"
+   },
+   "8.9": {
+    "doel": "Systemen zijn en blijven ingesteld zoals veilig is bepaald.",
+    "status": "concept"
+   },
+   "8.10": {
+    "doel": "Gegevens die niet meer nodig zijn, kunnen niet alsnog uitlekken.",
+    "status": "concept"
+   },
+   "8.11": {
+    "doel": "Wie met gegevens werkt, ziet geen gevoelige details die hij niet nodig heeft.",
+    "status": "concept"
+   },
+   "8.12": {
+    "doel": "Gevoelige gegevens verlaten de organisatie niet ongemerkt.",
+    "status": "concept"
+   },
+   "8.13": {
+    "doel": "Verloren of versleutelde gegevens zijn terug te halen.",
+    "status": "concept"
+   },
+   "8.14": {
+    "doel": "Valt een onderdeel uit, dan neemt een ander het over.",
+    "status": "concept"
+   },
+   "8.15": {
+    "doel": "Achteraf is vast te stellen wat er is gebeurd en door wie.",
+    "status": "concept"
+   },
+   "8.16": {
+    "doel": "Afwijkend gedrag in systemen en netwerken valt op tijd op.",
+    "status": "concept"
+   },
+   "8.17": {
+    "doel": "Gebeurtenissen uit verschillende systemen zijn in de juiste volgorde te leggen.",
+    "status": "concept"
+   },
+   "8.18": {
+    "doel": "Hulpprogramma's die beveiliging kunnen omzeilen, worden niet misbruikt.",
+    "status": "concept"
+   },
+   "8.19": {
+    "doel": "Op productiesystemen komt alleen goedgekeurde software.",
+    "status": "concept"
+   },
+   "8.20": {
+    "doel": "Het netwerk en de apparatuur daarin zijn beschermd tegen misbruik.",
+    "status": "concept"
+   },
+   "8.21": {
+    "doel": "Van elke netwerkdienst is duidelijk hoe veilig die moet zijn, en dat wordt nageleefd.",
+    "status": "concept"
+   },
+   "8.22": {
+    "doel": "Een aanvaller kan zich vanuit één deel van het netwerk niet vrij verder bewegen.",
+    "status": "concept"
+   },
+   "8.23": {
+    "doel": "Medewerkers komen niet ongemerkt op schadelijke websites terecht.",
+    "status": "concept"
+   },
+   "8.24": {
+    "doel": "Versleuteling beschermt informatie zoals bedoeld en sleutels raken niet kwijt.",
+    "status": "concept"
+   },
+   "8.25": {
+    "doel": "Beveiliging zit in de software zelf en wordt er niet achteraf aan toegevoegd.",
+    "status": "concept"
+   },
+   "8.26": {
+    "doel": "Voordat een applicatie wordt gebouwd of gekocht, staat vast hoe veilig die moet zijn.",
+    "status": "concept"
+   },
+   "8.27": {
+    "doel": "Systemen zijn zo ontworpen dat één fout niet meteen alles openzet.",
+    "status": "concept"
+   },
+   "8.28": {
+    "doel": "Software bevat zo min mogelijk programmeerfouten die misbruikt kunnen worden.",
+    "status": "concept"
+   },
+   "8.29": {
+    "doel": "Een systeem gaat pas in gebruik als is getoetst dat de beveiliging werkt.",
+    "status": "concept"
+   },
+   "8.30": {
+    "doel": "Software die een ander bouwt, is net zo veilig als software die je zelf bouwt.",
+    "status": "concept"
+   },
+   "8.31": {
+    "doel": "Fouten en experimenten tijdens het ontwikkelen raken de productie niet.",
+    "status": "concept"
+   },
+   "8.32": {
+    "doel": "Een wijziging veroorzaakt geen storing of nieuw beveiligingslek.",
+    "status": "concept"
+   },
+   "8.33": {
+    "doel": "Testen lukt zonder dat gevoelige gegevens op straat komen te liggen.",
+    "status": "concept"
+   },
+   "8.34": {
+    "doel": "Een audit of test verstoort de dienstverlening niet.",
+    "status": "concept"
+   }
   }
  }
 }

@@ -6,12 +6,13 @@ eis: >-
   De dienst logt beveiligingsrelevante gebeurtenissen, waaronder inloggen, wijzigingen in rechten en beheerhandelingen.
   Een logregel vermeldt actie, object, resultaat, oorsprong, actor en tijdstip. Logbestanden zijn beschermd
   tegen ongeautoriseerde wijziging, blijven minimaal 12 maanden beschikbaar en worden binnen 24 uur na een
-  verzoek geleverd in een gestandaardiseerd formaat.
+  verzoek geleverd in een gestandaardiseerd formaat. Tijdstippen zijn gebaseerd op een betrouwbare, gesynchroniseerde
+  tijdbron.
 pve_tekst: >-
   De dienst logt beveiligingsrelevante gebeurtenissen, waaronder inloggen, wijzigingen in rechten en beheerhandelingen,
   met per regel actie, object, resultaat, oorsprong, actor en tijdstip. Logbestanden zijn beschermd tegen ongeautoriseerde
   wijziging, blijven minimaal 12 maanden beschikbaar en worden binnen 24 uur na een verzoek geleverd in een
-  gestandaardiseerd formaat.
+  gestandaardiseerd formaat. Tijdstippen zijn gebaseerd op een betrouwbare, gesynchroniseerde tijdbron.
 per_niveau:
   n1: De opdrachtgever kan de logbestanden zelf exporteren.
   n2: De dienst is te koppelen aan de beveiligingsmonitoring (SIEM) van de opdrachtgever.
@@ -49,5 +50,6 @@ bronnen:
 - NEN7510-2:8.15
 - Cbb:8-lid-3
 - ISO27002:8.16
+- ISO27002:8.17
 grondslag_oorspronkelijk: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
 status: concept

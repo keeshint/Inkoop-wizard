@@ -5,11 +5,13 @@ categorie: d3-product
 eis: >-
   Het product logt beveiligingsrelevante gebeurtenissen, waaronder inloggen, wijzigingen in rechten en beheerhandelingen.
   Een logregel vermeldt actie, object, resultaat, oorsprong, actor en tijdstip. Logbestanden zijn beschermd
-  tegen ongeautoriseerde wijziging en te exporteren in een gestandaardiseerd formaat.
+  tegen ongeautoriseerde wijziging en te exporteren in een gestandaardiseerd formaat. Tijdstippen zijn gebaseerd
+  op een betrouwbare, gesynchroniseerde tijdbron.
 pve_tekst: >-
   Het product logt beveiligingsrelevante gebeurtenissen, waaronder inloggen, wijzigingen in rechten en beheerhandelingen,
   met per regel actie, object, resultaat, oorsprong, actor en tijdstip. Logbestanden zijn beschermd tegen ongeautoriseerde
-  wijziging en te exporteren in een gestandaardiseerd formaat.
+  wijziging en te exporteren in een gestandaardiseerd formaat. Tijdstippen zijn gebaseerd op een betrouwbare,
+  gesynchroniseerde tijdbron.
 per_niveau:
   n1: De bewaartermijn is door de opdrachtgever in te stellen.
   n2: >-
@@ -48,5 +50,6 @@ bronnen:
 - Wkkgz:7
 - Begz:3
 - NEN7510-2:8.15
+- ISO27002:8.17
 grondslag_oorspronkelijk: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
 status: concept
