@@ -59,7 +59,7 @@ for t, n in product(TYPEN, ORDE):
     eis(met & BEWIJS == {"D2.MIN.04"}, f"{t} {n}: BIO2-organisatie zonder onafhankelijk bewijs")
     eis(zonder & BEWIJS == ({"D2.MIN.09"} if n == "n1" else {"D2.MIN.04"}), f"{t} {n}: verkeerde bewijseis buiten de BIO2")
     # 4. opslag binnen de EU alleen eisen bij een aangetoond locatierisico, ook bij zorggegevens
-    locatie = {"D2.CADA.01", "D2.CADA.02", "D3.CADA.01", "D3.SN.02"}
+    locatie = {"D2.CADA.02", "D3.CADA.01"}
     zorg = {**BASIS, "nen7510": "ja"}
     eis(not selectie(**zorg, type=t, borgingsniveau=n) & locatie, f"{t} {n}: locatie-eis zonder aangetoond risico")
     eis("D3.CADA.01" in selectie(**{**zorg, "locatie_risico": "ja"}, type=t, borgingsniveau=n), f"{t} {n}: locatie-eis ontbreekt bij aangetoond risico")
@@ -68,6 +68,16 @@ for t, n in product(TYPEN, ORDE):
         pn = EISEN[i].get("per_niveau")
         eis(not pn or n in pn, f"{i}: per_niveau mist {n}")
         eis(not EISEN[i]["verificatie"][n].lower().startswith("n.v.t"), f"{i}: getoond op {n}, maar verificatie is n.v.t.")
+# 5b. samenvoegen, niet stapelen: bij gebruik van alle normen komt geen onderwerp dubbel voor
+ONDERWERPEN = {"mfa": "8.5", "autorisaties": "8.3", "logging": "8.15", "back-up": "8.13", "configuratie": "8.9", "kwetsbaarheden": "8.8"}
+MAG_SAMEN = {"kwetsbaarheden": {"D3.MIN.02", "D3.MIN.04"}, "autorisaties": {"D3.S.07", "D3.S.11"}, "logging": {"D3.S.02", "D3.S.12"}}
+for t, n in product(TYPEN, ORDE):
+    alles = selectie(bio2="ja", cbw="ess", privacy="bijzonder", nen7510="ja", abro="nee-nee", ai="nee", locatie_risico="ja", type=t, borgingsniveau=n)
+    for naam, nr in ONDERWERPEN.items():
+        ids = {i for i in alles if not i.startswith("D1") and f"ISO27002:{nr}" in EISEN[i]["bronnen"]}
+        eis(len(ids) == 1 or ids <= MAG_SAMEN.get(naam, set()) and ids, f"{t} {n}: onderwerp {naam} heeft geen of dubbele eisen: {sorted(ids)}")
+    # een verwerking van persoonsgegevens heeft altijd een eis voor een verwerkersovereenkomst
+    eis("D2.P.12" in alles, f"{t} {n}: verwerkersovereenkomst ontbreekt")
 # 6. alle 21 aspecten van de baselinetoets tellen mee (bijlage 2 Cbr kent geen uitzondering)
 aspecten = [q for s in M["stappen"] for q in s["vragen"] if q.get("impact")]
 eis(len(aspecten) == 21 and all(q["telt_mee"] for q in aspecten), "niet alle 21 aspecten van de baselinetoets tellen mee")

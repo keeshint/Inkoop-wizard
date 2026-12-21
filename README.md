@@ -26,6 +26,10 @@ De wizard ondersteunt stap 1 (initiatief en behoefte) en stap 2 (voorbereiden en
 
 De eisen op N1 zijn gelijk voor elke organisatie. Alleen de grondslag verschilt: de Cbw (art. 21) en het Cbb, de BIO2, de AVG of de eigen risicoanalyse. De tien zorgplichtmaatregelen zijn een plicht van de opdrachtgever; de leverancierseisen helpen om eraan te voldoen. N1 bepaalt dat een maatregel er is, N2 en N3 bepalen hoe zwaar die is en hoe die wordt bewezen (`per_niveau` in de eis). Eén uitzondering: BIO2-organisaties vragen ook op N1 bewijs van een onafhankelijke derde (5.20.03), andere organisaties een eigen verklaring.
 
+### Normen worden samengevoegd, niet gestapeld
+
+Elk onderwerp heeft één eis, met alle normen die hetzelfde vragen als bron. Zo werkt een ISMS ook: één maatregel dekt meer normen af. Vraagt een norm echt meer, dan staat dat als `aanvullingen` bij dezelfde eis en verschijnt het alleen als die norm geldt (bijvoorbeeld bij persoonsgegevens of zorggegevens). Bij verschillende termijnen geldt de strengste termijn die uit een norm volgt. De ABRO 2026 blijft als letterlijke set apart, omdat die tekst niet wordt herschreven.
+
 `scripts/test_ondergrens.py` controleert dat op N1 alle tien maatregelen een leverancierseis hebben, bij elk soort product of dienst.
 
 De wizard vervangt de eigen risicoanalyse niet.
@@ -93,7 +97,7 @@ status: concept
 
 ## Bronteksten
 
-Teksten uit de BIO2, wetten en EU-verordeningen zijn openbaar gepubliceerd (Staatscourant, Staatsblad, EUR-Lex) en mogen in `bronnen/` worden opgenomen. Van ISO- en NEN-normen staan alleen de nummers in de repository, behalve voor zover de tekst via de BIO2 in de Staatscourant is gepubliceerd.
+Teksten uit de BIO2, wetten en EU-verordeningen zijn openbaar gepubliceerd (Staatscourant, Staatsblad, EUR-Lex) en mogen in `bronnen/` worden opgenomen. Van ISO 27002 staan de nummers en titels in de repository, van NEN 7510 alleen de nummers, behalve voor zover de tekst via de BIO2 in de Staatscourant is gepubliceerd.
 
 ## Bijdragen
 
@@ -120,6 +124,8 @@ Voorstel voor beheer na de pilot: BZK als eigenaar stelt periodiek een versie va
 - **Inhoud** (eisen, bronnen, vragen en regels): [CC BY 4.0](LICENSE-inhoud)
 
 Bij hergebruik van de inhoud: vermeld de bron en geef aan of je iets hebt gewijzigd.
+
+De licentie geldt niet voor materiaal van derden, zoals de titels van ISO- en NEN-normen. Daarvoor blijven de voorwaarden van de rechthebbende gelden.
 
 ## Normteksten worden niet gewijzigd
 

@@ -1,0 +1,35 @@
+id: D2.P.12
+titel: Verwerkersovereenkomst en verwerking op instructie
+domein: D2
+categorie: privacy
+eis: >-
+  Verwerkt de leverancier persoonsgegevens voor de opdrachtgever, dan sluiten partijen vóór de start een verwerkersovereenkomst
+  die voldoet aan artikel 28, derde lid, van de AVG. De leverancier verwerkt de gegevens alleen op schriftelijke
+  instructie van de opdrachtgever en levert de informatie die nodig is voor een DPIA.
+pve_tekst: >-
+  Verwerkt opdrachtnemer persoonsgegevens voor opdrachtgever, dan sluiten partijen vóór de start een verwerkersovereenkomst
+  die voldoet aan artikel 28, derde lid, van de AVG. Opdrachtnemer verwerkt de gegevens alleen op schriftelijke
+  instructie van opdrachtgever en levert de informatie die nodig is voor een DPIA.
+aanvullingen:
+- als: nen7510
+  tekst: De verwerkersovereenkomst regelt ook de eisen aan patiëntgegevens uit de Wkkgz en de Begz.
+niveau: verplicht
+moscow: must
+activatie: privacy
+verificatie:
+  n1: Verwerkersovereenkomst getekend vóór de start.
+  n2: Verwerkersovereenkomst beoordeeld door de functionaris gegevensbescherming.
+  n3: Naleving van de verwerkersovereenkomst jaarlijks beoordeeld.
+bronnen:
+- AVG:28-lid-3
+- AVG:28-lid-3-sub-a
+- AVG:28-lid-3-sub-f
+- AVG:35
+- BIO2:5.20.01
+- Wkkgz:11
+- NEN7510-2:5.19
+opmerkingen:
+- >-
+  Een leverancier die geen persoonsgegevens voor de opdrachtgever verwerkt (bijvoorbeeld bij software in eigen
+  beheer zonder toegang), is geen verwerker.
+status: concept

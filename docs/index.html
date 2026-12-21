@@ -507,7 +507,8 @@
     if (["Cbw", "Cbb", "UV2024-2690"].includes(k)) return metCbw();
     if (k === "Cbr") return T.a.cbw === "ess" && ["rijk", "decentraal"].includes(laag());
     if (k === "BIO2") return T.a.bio2 === "ja";
-    if (k === "AVG" || k === "IBD-BP-AVG") return T.a.privacy !== "nee";
+    if (k === "AVG" || k === "IBD-BP-AVG") return T.a.privacy !== "nee" || T.a.nen7510 === "ja";
+    if (["NEN7510-1", "NEN7510-2", "NCS7510", "Wkkgz", "Begz"].includes(k)) return T.a.nen7510 === "ja";
     return true;
   }
   const bronnenVan = (e) => e.bronnen.filter(bronGeldt);
@@ -520,7 +521,8 @@
     if (metCbw()) d.push("Cyberbeveiligingswet (zorgplicht art. 21) en Cyberbeveiligingsbesluit" + (T.a.cbw === "onbekend" ? " (nog vast te stellen of de Cbw geldt)" : ""));
     if (T.a.bio2 === "ja") d.push("BIO2");
     if (!d.length) d.push("eigen risicoanalyse");
-    if (T.a.privacy && T.a.privacy !== "nee") d.push("AVG art. 32");
+    if (voldoet(regels.privacy.voorwaarde)) d.push("AVG (art. 28 en 32)");
+    if (T.a.nen7510 === "ja") d.push("NEN 7510");
     return d.join("; ");
   }
   // eis of PvE-tekst voor het gekozen borgingsniveau, met de hersteldoelen uit de baselinetoets
@@ -528,10 +530,13 @@
     const b = borging(); const m = (s) => (String(s || "").match(/≤\s*\d+\s*[a-z]+/i) || [""])[0];
     return m(b.rpo) && m(b.rto) ? `maximaal dataverlies (RPO) ${m(b.rpo)}, maximale hersteltijd (RTO) ${m(b.rto)}` : "[RPO en RTO uit de BIA invullen]";
   }
-  function tekstVan(e, veld) {
+  // wat een norm in deze situatie extra vraagt, bovenop de samengevoegde eis
+  const aanvullingen = (e) => (e.aanvullingen || []).filter(a => voldoet(regels[a.als].voorwaarde));
+  function tekstVan(e, veld, metAanvulling = true) {
     const niv = waarden().borgingsniveau; const pn = e.per_niveau || {};
     const extra = niv ? pn[niv] || "" : Object.entries(pn).map(([n, x]) => `${n.toUpperCase()}: ${x}`).join(" ");
-    return `${e[veld] || ""} ${extra}`.trim().replaceAll("{hersteldoelen}", hersteldoelen());
+    const meer = metAanvulling ? aanvullingen(e).map(a => a.tekst).join(" ") : "";
+    return `${e[veld] || ""} ${extra} ${meer}`.replace(/ {2,}/g, " ").trim().replaceAll("{hersteldoelen}", hersteldoelen());
   }
   // dekking van de tien zorgplichtmaatregelen (art. 21, derde lid, Cbw) door de leverancierseisen
   const ZORGPLICHT = Object.values(D.bronnen).filter(b => /^Cbw:21-lid-3-sub-[a-j]$/.test(b.id));
@@ -594,12 +599,13 @@
     return h;
   }
 
+  const EXTRA = { privacy: "persoonsgegevens", privacy_bijzonder: "bijzondere persoonsgegevens", nen7510: "zorggegevens" };
   function kaart(e, niv) {
     const k = keuze(e); const aan = toegepast(e); const nv = effNiveau(e);
     const issue = `${REPO}/issues/new?template=eis-wijzigen.yml&title=${encodeURIComponent("Wijziging " + e.id)}&eis-id=${encodeURIComponent(e.id)}`;
     return `<article class="eis ${nv} ${aan ? "" : "uit"}">
       <div class="eis-kop"><h4>${esc(e.titel)}<span class="tag ${nv}">${nv}</span></h4><span class="mono">${esc(e.id)} · ${esc(catLabel[e.categorie] || e.categorie)}</span></div>
-      <p>${esc(tekstVan(e, "eis"))}</p>
+      <p>${esc(tekstVan(e, "eis", false))}</p>${aanvullingen(e).map(a => `<p><span class="label">Extra bij ${esc(EXTRA[a.als] || a.als)}:</span> ${esc(a.tekst)}</p>`).join("")}
       ${e.pve_tekst ? `<details><summary>Tekst voor het programma van eisen</summary><p>${esc(tekstVan(e, "pve_tekst"))}</p></details>` : ""}
       <p><span class="label">Verificatie (${niv.toUpperCase()}):</span> ${esc(e.verificatie[niv])}</p>
       <div>${heeftGrondslag(e) ? "" : `<span class="label">Grondslag: eigen risicoanalyse.</span> `}${bronnenVan(e).map(b => `<button class="bron" data-bron="${esc(b)}" title="${esc(((D.kaders[D.bronnen[b].kader] || {}).naam || "") + (D.bronnen[b].tekst ? ": " + D.bronnen[b].tekst : ""))}">${esc(bronLabel(b))}</button>`).join("")}</div>

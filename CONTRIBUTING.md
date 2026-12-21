@@ -46,6 +46,7 @@ Een nieuwe vraag die een eis activeert, krijgt een regel in `regels/activatie.ya
 - **Juiste domein.** Een maatregel van de eigen organisatie (D1) gaat niet naar de leverancier. Eis niet dat een leverancier "voldoet aan de BIO2": de BIO2 is het kader van de overheidsorganisatie zelf.
 - **Bron verplicht.** Elke eis verwijst naar minimaal één bron. Bij BIO2-verwijzingen alleen de officiële versie gebruiken: de Staatscourant (Stcrt. 2026, 7416).
 - **Proportioneel.** Gebruik `activatie` en `van_toepassing` (soort dienst, minimaal borgingsniveau) om aan te geven wanneer een eis geldt.
+- **Samenvoegen, niet stapelen.** Bestaat er al een eis over het onderwerp, voeg dan de norm als bron toe. Vraagt de norm meer, gebruik dan `aanvullingen`. Maak alleen een nieuwe eis voor een nieuw onderwerp.
 - **Verschil per niveau.** Verschilt de eis per borgingsniveau, zet dat dan in `per_niveau`; de wizard toont alleen de tekst van het gekozen niveau.
 - **Verificatie per niveau.** Geef voor N1, N2 en N3 aan hoe de eis wordt aangetoond.
 

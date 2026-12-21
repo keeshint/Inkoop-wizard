@@ -9,6 +9,9 @@ eis: >-
 pve_tekst: >-
   Opdrachtgever behoudt het recht opdrachtnemer te (laten) auditeren op naleving, maximaal eenmaal per jaar
   na aankondiging van 30 dagen. Opdrachtnemer verleent medewerking en toegang tot relevante documentatie.
+aanvullingen:
+- als: nen7510
+  tekst: De leverancier werkt mee aan toezicht door de IGJ, ook bij onaangekondigd bezoek.
 niveau: verplicht
 moscow: must
 activatie: always
@@ -21,5 +24,8 @@ bronnen:
 - BIO2:5.20.04
 - ISO27002:5.22
 - Cbw:21-lid-3-sub-f
+- AVG:28-lid-3-sub-h
+- Wkkgz:24
+- NEN7510-2:5.35
 grondslag_oorspronkelijk: Cbb art. 10 lid 2 | BIO2 5.20.04 | ISO 27002:2022 §5.22
 status: concept

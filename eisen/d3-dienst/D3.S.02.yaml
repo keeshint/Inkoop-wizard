@@ -1,13 +1,29 @@
 id: D3.S.02
-titel: Auditlog en toegangslog beschikbaar (12 maanden)
+titel: Logging en monitoring van de dienst
 domein: D3
 categorie: d3-dienst
 eis: >-
-  De dienst stelt audit- en toegangslogs beschikbaar aan de opdrachtgever in een gestandaardiseerd formaat.
-  Logretentie is minimaal 12 maanden. Logs zijn beschikbaar binnen 24 uur na verzoek.
+  De dienst logt beveiligingsrelevante gebeurtenissen, waaronder inloggen, wijzigingen in rechten en beheerhandelingen.
+  Een logregel vermeldt actie, object, resultaat, oorsprong, actor en tijdstip. Logbestanden zijn beschermd
+  tegen ongeautoriseerde wijziging, blijven minimaal 12 maanden beschikbaar en worden binnen 24 uur na een
+  verzoek geleverd in een gestandaardiseerd formaat.
 pve_tekst: >-
-  Opdrachtnemer stelt audit- en toegangslogs beschikbaar in gestandaardiseerd formaat. Logretentie minimaal
-  12 maanden. Logs beschikbaar binnen 24 uur na verzoek.
+  De dienst logt beveiligingsrelevante gebeurtenissen, waaronder inloggen, wijzigingen in rechten en beheerhandelingen,
+  met per regel actie, object, resultaat, oorsprong, actor en tijdstip. Logbestanden zijn beschermd tegen ongeautoriseerde
+  wijziging, blijven minimaal 12 maanden beschikbaar en worden binnen 24 uur na een verzoek geleverd in een
+  gestandaardiseerd formaat.
+per_niveau:
+  n1: De opdrachtgever kan de logbestanden zelf exporteren.
+  n2: De dienst is te koppelen aan de beveiligingsmonitoring (SIEM) van de opdrachtgever.
+  n3: >-
+    De dienst is gekoppeld aan de beveiligingsmonitoring (SIEM) van de opdrachtgever, met automatische meldingen.
+aanvullingen:
+- als: privacy
+  tekst: >-
+    Het raadplegen, wijzigen en verwijderen van persoonsgegevens wordt gelogd, met de betrokkene om wie het
+    gaat.
+- als: nen7510
+  tekst: Loggegevens over patiëntgegevens blijven minimaal 5 jaar beschikbaar.
 niveau: normatief
 moscow: must
 activatie: always
@@ -27,5 +43,11 @@ bronnen:
 - Cbw:21-lid-3-sub-b
 - BIO2:8.15.01
 - AVG:32-lid-1-sub-d
+- AVG:28-lid-3-sub-h
+- Wkkgz:7
+- Begz:3
+- NEN7510-2:8.15
+- Cbb:8-lid-3
+- ISO27002:8.16
 grondslag_oorspronkelijk: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
 status: concept

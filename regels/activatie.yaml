@@ -30,12 +30,26 @@ regels:
     - ess
     - bel
 - id: privacy
-  omschrijving: Verwerking van persoonsgegevens
+  omschrijving: Verwerking van persoonsgegevens (zorggegevens zijn altijd persoonsgegevens)
   voorwaarde:
-    vraag: privacy
-    in:
-    - basis
-    - bijzonder
+    een_van:
+    - vraag: privacy
+      in:
+      - basis
+      - bijzonder
+    - vraag: nen7510
+      in:
+      - ja
+- id: privacy_bijzonder
+  omschrijving: Verwerking van bijzondere persoonsgegevens (waaronder zorggegevens)
+  voorwaarde:
+    een_van:
+    - vraag: privacy
+      in:
+      - bijzonder
+    - vraag: nen7510
+      in:
+      - ja
 - id: nen7510
   omschrijving: Zorggegevens (NEN 7510)
   voorwaarde:
@@ -105,9 +119,12 @@ regels:
     in:
     - n3
 - id: onafhankelijk_bewijs
-  omschrijving: BIO2-organisatie (5.20.03, elk niveau) of borgingsniveau N2 of hoger
+  omschrijving: BIO2-organisatie (5.20.03, elk niveau), zorggegevens of borgingsniveau N2 of hoger
   voorwaarde:
     een_van:
+    - vraag: nen7510
+      in:
+      - ja
     - vraag: bio2
       in:
       - ja
@@ -116,22 +133,15 @@ regels:
       - n2
       - n3
 - id: eigen_verklaring
-  omschrijving: Geen BIO2-organisatie en borgingsniveau N1
+  omschrijving: Geen BIO2-organisatie, geen zorggegevens en borgingsniveau N1
   voorwaarde:
     alle:
+    - vraag: nen7510
+      in:
+      - nee
     - vraag: bio2
       in:
       - nee
     - vraag: borgingsniveau
       in:
       - n1
-- id: zorg_soevereiniteit
-  omschrijving: Zorggegevens met een aangetoond risico door locatie of jurisdictie
-  voorwaarde:
-    alle:
-    - vraag: nen7510
-      in:
-      - ja
-    - vraag: locatie_risico
-      in:
-      - ja

@@ -20,6 +20,11 @@ per_niveau:
   n3: >-
     Bewijs is een rapport over de werking van de maatregelen voor deze levering over een periode van minimaal
     6 maanden (SOC 2 Type II, ISAE 3000 type II of gelijkwaardig). Een certificaat alleen is niet genoeg.
+aanvullingen:
+- als: nen7510
+  tekst: >-
+    Voor zorggegevens is het bewijs een NCS 7510-certificaat of een gelijkwaardig bewijsmiddel, met een scope
+    die de zorginformatiedienst dekt.
 niveau: verplicht
 moscow: must
 activatie: onafhankelijk_bewijs
@@ -33,5 +38,12 @@ bronnen:
 - BIO2:5.20.03
 - ISO27002:5.22
 - Cbw:21-lid-3-sub-f
+- AVG:28-lid-3-sub-h
+- AVG:32-lid-1-sub-d
+- BIO2:5.35.02
+- NEN7510-1:9.3
+- NCS7510:algemeen
+- Wkkgz:4
+- Begz:3
 grondslag_oorspronkelijk: Cbb art. 10 lid 2 | BIO2 5.20.03 | ISO 27002:2022 §5.22
 status: concept

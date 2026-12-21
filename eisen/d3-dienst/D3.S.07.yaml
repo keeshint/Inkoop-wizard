@@ -17,6 +17,19 @@ per_niveau:
     Rollen en rechten zijn in te stellen volgens het principe van minimale rechten; wijzigingen in rechten
     worden gelogd. Overzichten voor de controle van rechten per kwartaal zijn beschikbaar en ongebruikte rechten
     worden gesignaleerd.
+aanvullingen:
+- als: privacy
+  tekst: >-
+    De leverancier heeft alleen toegang tot persoonsgegevens na voorafgaande toestemming van de opdrachtgever;
+    elke toegang wordt gelogd.
+- als: privacy_bijzonder
+  tekst: >-
+    Voor bijzondere persoonsgegevens vraagt het wijzigen van rechten en het exporteren van grote hoeveelheden
+    gegevens goedkeuring door een tweede persoon.
+- als: nen7510
+  tekst: >-
+    Elke handeling op patiëntgegevens is te herleiden tot één persoon; toegangsrechten worden minimaal jaarlijks
+    beoordeeld.
 niveau: normatief
 moscow: must
 activatie: always
@@ -38,5 +51,11 @@ bronnen:
 - Cbw:21-lid-3-sub-i
 - BIO2:8.02.01
 - AVG:32-lid-1-sub-b
+- BIO2:5.18.01
+- AVG:28-lid-3-sub-a
+- AVG:32-lid-4
+- Wkkgz:7
+- NEN7510-2:5.15
+- NEN7510-2:5.18
 grondslag_oorspronkelijk: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
 status: concept

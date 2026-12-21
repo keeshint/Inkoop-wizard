@@ -1,0 +1,35 @@
+id: D3.MIN.04
+titel: Onafhankelijke beveiligingstest (pentest)
+domein: D3
+categorie: minimum
+eis: >-
+  De leverancier laat het product of de dienst minimaal jaarlijks testen op kwetsbaarheden door een onafhankelijke,
+  aantoonbaar gekwalificeerde tester (bijvoorbeeld OSCP, CREST of gelijkwaardig). De opdrachtgever krijgt de
+  bevindingen en de status van het herstel. Kritieke bevindingen zijn binnen 30 dagen opgelost en opnieuw getest.
+pve_tekst: >-
+  Opdrachtnemer laat het product of de dienst minimaal jaarlijks testen op kwetsbaarheden door een onafhankelijke,
+  aantoonbaar gekwalificeerde tester (bijvoorbeeld OSCP, CREST of gelijkwaardig). Opdrachtgever krijgt de bevindingen
+  en de status van het herstel. Kritieke bevindingen zijn binnen 30 dagen opgelost en opnieuw getest.
+per_niveau:
+  n2: De test omvat de applicatie en de onderliggende infrastructuur.
+  n3: >-
+    De test omvat de applicatie en de onderliggende infrastructuur. De opdrachtgever mag zelf een testpartij
+    aanwijzen; scope en kosten worden vooraf afgesproken.
+niveau: normatief
+moscow: must
+activatie: always
+van_toepassing:
+  borging_min: n2
+verificatie:
+  n1: N.v.t.
+  n2: Laatste testrapport en herstelstatus beoordeeld; kwalificatie van de tester gecontroleerd.
+  n3: >-
+    Testrapport beoordeeld; herstel van kritieke en hoge bevindingen met een hertest bevestigd.
+bronnen:
+- Cbw:21-lid-3-sub-f
+- Cbb:11-lid-1
+- BIO2:8.08.04
+- AVG:32-lid-1-sub-d
+- ISO27002:8.8
+- ISO27002:8.29
+status: concept

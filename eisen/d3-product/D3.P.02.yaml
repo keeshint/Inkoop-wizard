@@ -18,6 +18,13 @@ per_niveau:
   n3: >-
     De bewaartermijn is door de opdrachtgever in te stellen, tot minimaal 12 maanden. Het product is gekoppeld
     aan de beveiligingsmonitoring (SIEM) van de opdrachtgever, met automatische meldingen.
+aanvullingen:
+- als: privacy
+  tekst: >-
+    Het raadplegen, wijzigen en verwijderen van persoonsgegevens wordt gelogd, met de betrokkene om wie het
+    gaat.
+- als: nen7510
+  tekst: Loggegevens over patiëntgegevens blijven minimaal 5 jaar beschikbaar.
 niveau: normatief
 moscow: must
 activatie: always
@@ -37,5 +44,9 @@ bronnen:
 - Cbw:21-lid-3-sub-b
 - BIO2:8.15.01
 - AVG:32-lid-1-sub-d
+- AVG:28-lid-3-sub-h
+- Wkkgz:7
+- Begz:3
+- NEN7510-2:8.15
 grondslag_oorspronkelijk: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
 status: concept

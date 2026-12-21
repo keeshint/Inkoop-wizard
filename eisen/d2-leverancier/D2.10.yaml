@@ -28,4 +28,6 @@ bronnen:
 - BIO2:5.20.01
 - ISO27002:5.20
 grondslag_oorspronkelijk: AVG art. 28 | Cbb art. 10 lid 2 | BIO2 5.20.01 | ISO 27002:2022 §5.20
-status: concept
+opmerkingen:
+- 'Vervallen op 21 december 2026: samengevoegd met D2.08.'
+status: vervallen
