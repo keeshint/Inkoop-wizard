@@ -20,18 +20,20 @@
     "afwijkingen": { "type": "object", "description": "Bewuste afwijkingen van de baselinetoets per aspectnummer, met reden", "additionalProperties": {
       "type": "object", "additionalProperties": false, "required": ["reden"], "properties": { "telt_mee": { "type": "boolean" }, "vraag": { "type": "string" },
         "biv": { "type": "array", "items": { "enum": ["B", "I", "V"] } }, "reden": { "type": "string" } } } },
+    "tbbtabel": { "type": "string", "description": "Pad naar bijlage 1 van de Cbr (te beschermen belangen)" },
     "impacttabel": { "type": "string", "description": "Pad naar de impacttabel; build.py maakt daaruit per categorie een vraag" },
     "niveaus": { "type": "array", "items": { "$ref": "#/$defs/optie" } },
     "assen": { "type": "array", "items": { "type": "object", "additionalProperties": false, "required": ["titel", "vragen"],
       "properties": { "titel": { "type": "string" }, "toelichting": { "type": "string" }, "vragen": { "type": "array", "items": { "type": "string" } } } } },
     "vragen": { "type": "array", "minItems": 1, "items": {
-      "type": "object", "additionalProperties": false, "required": ["sleutel", "code", "vraag"],
-      "if": { "not": { "required": ["invoer"] } }, "then": { "required": ["opties"] },
+      "type": "object", "additionalProperties": false, "required": ["sleutel", "code"],
+      "if": { "not": { "required": ["bijlage1"] } }, "then": { "required": ["vraag"], "if": { "not": { "required": ["invoer"] } }, "then": { "required": ["opties"] } },
       "properties": {
         "sleutel": { "type": "string", "pattern": "^[a-z][a-z0-9_]*$" },
         "code": { "type": "string" },
         "vraag": { "type": "string" },
         "toelichting": { "type": "string" },
+        "bijlage1": { "type": "integer", "minimum": 1, "description": "Rijnummer in de TBB-tabel; build.py vult daaruit de vraag en de opties" },
         "meerkeuze": { "type": "boolean" },
         "lijst": { "type": "boolean", "description": "Opties onder elkaar, met de toelichting zichtbaar" },
         "invoer": { "enum": ["tekst", "getal"] },

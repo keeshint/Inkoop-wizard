@@ -1,0 +1,74 @@
+# Letterlijk overgenomen uit de officiële pdf met scripts/import_cbr_bijlage1.py. Niet met de hand wijzigen.
+bron: Cyberbeveiligingsregeling sector overheid, bijlage 1 (Te beschermen belangen centrale overheden), Stcrt. 2026,
+  27679 (regeling van 3 juli 2026)
+toepassing: 'Art. 4, tweede lid: een netwerk- en informatiesysteem van een essentiële entiteit in de subsector centrale
+  overheden is cruciaal bij een te beschermen belang op niveau 1, 2 of 3. Volgens de toelichting geldt de categorie
+  met de hoogste impact.'
+categorieen:
+- categorie: Politieke schade
+  niveaus:
+    geen: Geen
+    tbb4: Politieke schade voor bewindspersoon.
+    tbb3: Aftreden bewindspersoon
+    tbb2: Aftreden kabinet
+    tbb1: Parlementaire crisis
+- categorie: Imagoschade
+  niveaus:
+    geen: Geen.
+    tbb4: Verlies aan publiek respect
+    tbb3: Publieke verontwaardiging
+    tbb2: Verlies aan vertrouwen
+    tbb1: Structureel verlies aan vertrouwen
+- categorie: Diplomatieke schade
+  niveaus:
+    geen: Geen
+    tbb4: Te herstellen door ambtelijke opschaling
+    tbb3: Te herstellen door politieke opschaling
+    tbb2: Externe bemiddeling noodzakelijk
+    tbb1: Lange termijn schade ten opzichte van bondgenoten; oorlog
+- categorie: Schade vitale processen in de samenleving
+  niveaus:
+    geen: Geen invloed
+    tbb4: Verlies van zekerheid van continuïteit
+    tbb3: Tijdelijk verlies van continuïteit
+    tbb2: Langdurig verlies van continuïteit
+    tbb1: Blijvende uitval van processen
+- categorie: Letselschade
+  niveaus:
+    geen: Geen
+    tbb4: Individuele gewonde
+    tbb3: Individuele dode, zeer ernstig gewonde
+    tbb2: Meerdere doden, ernstig gewonden
+    tbb1: Groepen doden
+- categorie: Betrouwbaarheidseisen IT-systemen (quickscan BIR)
+  niveaus:
+    geen: ZL, ZL, ZL
+    tbb4: t/m H, H, H
+    tbb3: Eén van de aspecten ZH
+    tbb2: Alle aspecten ZH
+- categorie: Rubriceringsniveau, als bedoeld in artikel 4 lid 2 VIR-BI
+  niveaus:
+    tbb4: Ongerubriceerd met merking; Dep. V
+    tbb3: Stg. CONFIDENTIEEL
+    tbb2: Stg. GEHEIM
+    tbb1: Stg. ZEER GEHEIM
+- categorie: NAVO- of EU-rubriceringsniveau
+  niveaus:
+    tbb4: NATO-RESTRICTED Of EU-RESTRICTED
+    tbb3: NATO-CONFIDENTIAL of EU-CONFIDENTIAL
+    tbb2: NATO SECRET of EU-SECRET
+    tbb1: COSMIC TOP SECRET of EU-TOP SECRET
+- categorie: Financiële schade aan de economie of de staat in euro’s.
+  niveaus:
+    geen: Minder dan 50 mln.
+    tbb4: '>50 mln.'
+    tbb3: '>500 mln.'
+    tbb2: '>5 mld.'
+    tbb1: '>50 mld.'
+- categorie: Financiële schade door misbruik van bedrijfsinformatie in euro’s.
+  niveaus:
+    geen: Minder dan 1 mln.
+    tbb4: '>1 mln.'
+    tbb3: '>5 mln.'
+    tbb2: '> 500 mln.'
+    tbb1: '>5 mld.'

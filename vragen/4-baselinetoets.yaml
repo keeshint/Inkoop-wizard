@@ -4,7 +4,7 @@ toelichting: >-
   Bepaal hoe belangrijk het proces of de applicatie is voor de organisatie. Dat kan met de uitkomst van een eigen
   BIA, of met de baselinetoets als alternatieve BIA. De baselinetoets volgt de Generieke Baselinetoets BIO2
   (versie 3.2) en de impactniveaus uit bijlage 2 van de Cyberbeveiligingsregeling sector overheid (Stcrt. 2026,
-  27679); bij elk niveau staat de omschrijving uit de regeling. Het hoogste aspect bepaalt het belang, en het belang
+  27679); de letterlijke tekst van de regeling is per cel te tonen. Het hoogste aspect bepaalt het belang, en het belang
   bepaalt het borgingsniveau: zeer laag of laag geeft N1, middel N2, hoog of zeer hoog N3.
 berekening:
   soort: impact_hoogste
@@ -17,6 +17,9 @@ berekening:
     zeer_hoog: n3
 baselinetoets: model/baselinetoets.yaml
 afwijkingen:
+  '5':
+    vraag: Welk TBB-niveau is van toepassing? Vul de uitkomst van de stap TBB in; is die stap er niet, kies dan zeer laag.
+    reden: In de Generieke Baselinetoets komt deze score uit tabblad 1b.
   '21':
     telt_mee: true
     biv:

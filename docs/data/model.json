@@ -879,7 +879,7 @@
   {
    "stap": 2,
    "titel": "TBB-classificatie",
-   "toelichting": "Voor het Rijk (bijlage 1 van de Cyberbeveiligingsregeling sector overheid) en bij toepassing van de ABRO. Het TBB-niveau is het hoogste niveau (laagste nummer) over alle criteria. Bij een essentiële entiteit van het Rijk is een systeem met TBB3, TBB2 of TBB1 cruciaal (art. 4, tweede lid, Cbr).",
+   "toelichting": "Voor het Rijk (bijlage 1 van de Cyberbeveiligingsregeling sector overheid) en bij toepassing van de ABRO. Het TBB-niveau is het hoogste niveau (laagste nummer) over alle criteria. Bij een essentiële entiteit van het Rijk is een systeem met TBB3, TBB2 of TBB1 cruciaal (art. 4, tweede lid, Cbr). Kies per regel de cel die past bij het ergste geval.",
    "tonen_als": {
     "een_van": [
      {
@@ -937,274 +937,340 @@
     {
      "sleutel": "tbb_01",
      "code": "1",
+     "toelichting": "Wat zijn de politieke gevolgen voor de Rijksoverheid?",
      "vraag": "Politieke schade",
+     "tabel": true,
      "opties": [
       {
        "waarde": "geen",
-       "label": "Geen / niet van toepassing"
+       "label": "Geen",
+       "toelichting": "Geen"
       },
       {
        "waarde": "tbb4",
-       "label": "TBB4: Schade voor een bewindspersoon"
+       "label": "TBB4",
+       "toelichting": "Politieke schade voor bewindspersoon."
       },
       {
        "waarde": "tbb3",
-       "label": "TBB3: Aftreden bewindspersoon"
+       "label": "TBB3",
+       "toelichting": "Aftreden bewindspersoon"
       },
       {
        "waarde": "tbb2",
-       "label": "TBB2: Aftreden kabinet"
+       "label": "TBB2",
+       "toelichting": "Aftreden kabinet"
       },
       {
        "waarde": "tbb1",
-       "label": "TBB1: Parlementaire crisis / aantasting staatsfunctie"
+       "label": "TBB1",
+       "toelichting": "Parlementaire crisis"
       }
      ]
     },
     {
      "sleutel": "tbb_02",
      "code": "2",
+     "toelichting": "Wat is de reputatieschade voor de Rijksoverheid?",
      "vraag": "Imagoschade",
+     "tabel": true,
      "opties": [
       {
        "waarde": "geen",
-       "label": "Geen / niet van toepassing"
+       "label": "Geen",
+       "toelichting": "Geen."
       },
       {
        "waarde": "tbb4",
-       "label": "TBB4: Verlies publiek respect"
+       "label": "TBB4",
+       "toelichting": "Verlies aan publiek respect"
       },
       {
        "waarde": "tbb3",
-       "label": "TBB3: Publieke verontwaardiging"
+       "label": "TBB3",
+       "toelichting": "Publieke verontwaardiging"
       },
       {
        "waarde": "tbb2",
-       "label": "TBB2: Verlies aan vertrouwen"
+       "label": "TBB2",
+       "toelichting": "Verlies aan vertrouwen"
       },
       {
        "waarde": "tbb1",
-       "label": "TBB1: Structureel verlies vertrouwen in overheid"
+       "label": "TBB1",
+       "toelichting": "Structureel verlies aan vertrouwen"
       }
      ]
     },
     {
      "sleutel": "tbb_03",
      "code": "3",
+     "toelichting": "Wat zijn de gevolgen voor internationale relaties?",
      "vraag": "Diplomatieke schade",
+     "tabel": true,
      "opties": [
       {
        "waarde": "geen",
-       "label": "Geen / niet van toepassing"
+       "label": "Geen",
+       "toelichting": "Geen"
       },
       {
        "waarde": "tbb4",
-       "label": "TBB4: Herstel mogelijk via ambtelijke opschaling"
+       "label": "TBB4",
+       "toelichting": "Te herstellen door ambtelijke opschaling"
       },
       {
        "waarde": "tbb3",
-       "label": "TBB3: Politieke opschaling vereist"
+       "label": "TBB3",
+       "toelichting": "Te herstellen door politieke opschaling"
       },
       {
        "waarde": "tbb2",
-       "label": "TBB2: Externe bemiddeling nodig"
+       "label": "TBB2",
+       "toelichting": "Externe bemiddeling noodzakelijk"
       },
       {
        "waarde": "tbb1",
-       "label": "TBB1: Langdurige schade bondgenootschappelijke relaties; risico gewapend conflict"
+       "label": "TBB1",
+       "toelichting": "Lange termijn schade ten opzichte van bondgenoten; oorlog"
       }
      ]
     },
     {
      "sleutel": "tbb_04",
      "code": "4",
-     "vraag": "Schade vitale processen",
+     "toelichting": "Hoe groot is de schade aan vitale maatschappelijke processen?",
+     "vraag": "Schade vitale processen in de samenleving",
+     "tabel": true,
      "opties": [
       {
        "waarde": "geen",
-       "label": "Geen invloed"
+       "label": "Geen",
+       "toelichting": "Geen invloed"
       },
       {
        "waarde": "tbb4",
-       "label": "TBB4: Verlies zekerheid continuïteit"
+       "label": "TBB4",
+       "toelichting": "Verlies van zekerheid van continuïteit"
       },
       {
        "waarde": "tbb3",
-       "label": "TBB3: Tijdelijk verlies continuïteit vitaal proces"
+       "label": "TBB3",
+       "toelichting": "Tijdelijk verlies van continuïteit"
       },
       {
        "waarde": "tbb2",
-       "label": "TBB2: Langdurig verlies continuïteit"
+       "label": "TBB2",
+       "toelichting": "Langdurig verlies van continuïteit"
       },
       {
        "waarde": "tbb1",
-       "label": "TBB1: Blijvende uitval vitaal proces"
+       "label": "TBB1",
+       "toelichting": "Blijvende uitval van processen"
       }
      ]
     },
     {
      "sleutel": "tbb_05",
      "code": "5",
+     "toelichting": "Leidt het incident tot letsel of dodelijke slachtoffers?",
      "vraag": "Letselschade",
+     "tabel": true,
      "opties": [
       {
        "waarde": "geen",
-       "label": "Geen"
+       "label": "Geen",
+       "toelichting": "Geen"
       },
       {
        "waarde": "tbb4",
-       "label": "TBB4: Individuele gewonde"
+       "label": "TBB4",
+       "toelichting": "Individuele gewonde"
       },
       {
        "waarde": "tbb3",
-       "label": "TBB3: Individueel dodelijk slachtoffer of zeer ernstig gewonde"
+       "label": "TBB3",
+       "toelichting": "Individuele dode, zeer ernstig gewonde"
       },
       {
        "waarde": "tbb2",
-       "label": "TBB2: Meerdere doden of ernstig gewonden"
+       "label": "TBB2",
+       "toelichting": "Meerdere doden, ernstig gewonden"
       },
       {
        "waarde": "tbb1",
-       "label": "TBB1: Groepen doden"
-      }
-     ]
-    },
-    {
-     "sleutel": "tbb_06",
-     "code": "6",
-     "vraag": "Rubriceringsniveau (VIR-BI)",
-     "opties": [
-      {
-       "waarde": "geen",
-       "label": "Ongerubriceerd — geen marking"
-      },
-      {
-       "waarde": "tbb4",
-       "label": "TBB4: Departementaal Vertrouwelijk (Dep.V) of merking"
-      },
-      {
-       "waarde": "tbb3",
-       "label": "TBB3: Stg. CONFIDENTIEEL"
-      },
-      {
-       "waarde": "tbb2",
-       "label": "TBB2: Stg. GEHEIM"
-      },
-      {
-       "waarde": "tbb1",
-       "label": "TBB1: Stg. ZEER GEHEIM"
-      }
-     ]
-    },
-    {
-     "sleutel": "tbb_07",
-     "code": "7",
-     "vraag": "NAVO/EU-rubricering",
-     "opties": [
-      {
-       "waarde": "geen",
-       "label": "Niet van toepassing"
-      },
-      {
-       "waarde": "tbb4",
-       "label": "TBB4: NATO/EU RESTRICTED"
-      },
-      {
-       "waarde": "tbb3",
-       "label": "TBB3: NATO/EU CONFIDENTIAL"
-      },
-      {
-       "waarde": "tbb2",
-       "label": "TBB2: NATO/EU SECRET"
-      },
-      {
-       "waarde": "tbb1",
-       "label": "TBB1: COSMIC TOP SECRET / EU TOP SECRET"
-      }
-     ]
-    },
-    {
-     "sleutel": "tbb_08",
-     "code": "8",
-     "vraag": "Financiële schade — economie/staat",
-     "opties": [
-      {
-       "waarde": "geen",
-       "label": "< €50 miljoen"
-      },
-      {
-       "waarde": "tbb4",
-       "label": "TBB4: > €50 miljoen"
-      },
-      {
-       "waarde": "tbb3",
-       "label": "TBB3: > €500 miljoen"
-      },
-      {
-       "waarde": "tbb2",
-       "label": "TBB2: > €5 miljard"
-      },
-      {
-       "waarde": "tbb1",
-       "label": "TBB1: > €50 miljard"
-      }
-     ]
-    },
-    {
-     "sleutel": "tbb_09",
-     "code": "9",
-     "vraag": "Financiële schade — misbruik bedrijfsinformatie",
-     "opties": [
-      {
-       "waarde": "geen",
-       "label": "< €1 miljoen"
-      },
-      {
-       "waarde": "tbb4",
-       "label": "TBB4: > €1 miljoen"
-      },
-      {
-       "waarde": "tbb3",
-       "label": "TBB3: > €5 miljoen"
-      },
-      {
-       "waarde": "tbb2",
-       "label": "TBB2: > €500 miljoen"
-      },
-      {
-       "waarde": "tbb1",
-       "label": "TBB1: > €5 miljard"
+       "label": "TBB1",
+       "toelichting": "Groepen doden"
       }
      ]
     },
     {
      "sleutel": "tbb_10",
-     "code": "10",
-     "vraag": "Betrouwbaarheidseisen IT-systemen (BIV)",
+     "code": "6",
+     "toelichting": "Wat zijn de betrouwbaarheidseisen (B, I en V) van dit systeem? ZL is zeer laag, H is hoog, ZH is zeer hoog. Zijn twee van de drie aspecten zeer hoog, kies dan TBB3; bij alle drie geldt TBB2.",
+     "vraag": "Betrouwbaarheidseisen IT-systemen (quickscan BIR)",
+     "tabel": true,
      "opties": [
       {
        "waarde": "geen",
-       "label": "Alle aspecten Zeer Laag (ZL)"
+       "label": "Geen",
+       "toelichting": "ZL, ZL, ZL"
       },
       {
        "waarde": "tbb4",
-       "label": "TBB4: Één of meer aspecten tot en met Hoog"
+       "label": "TBB4",
+       "toelichting": "t/m H, H, H"
       },
       {
        "waarde": "tbb3",
-       "label": "TBB3: Één aspect Zeer Hoog"
+       "label": "TBB3",
+       "toelichting": "Eén van de aspecten ZH"
       },
       {
        "waarde": "tbb2",
-       "label": "TBB2: Meerdere aspecten Zeer Hoog"
+       "label": "TBB2",
+       "toelichting": "Alle aspecten ZH"
+      }
+     ]
+    },
+    {
+     "sleutel": "tbb_06",
+     "code": "7",
+     "toelichting": "Wat is de hoogste rubricering van de informatie (VIR-BI)?",
+     "vraag": "Rubriceringsniveau, als bedoeld in artikel 4 lid 2 VIR-BI",
+     "tabel": true,
+     "opties": [
+      {
+       "waarde": "geen",
+       "label": "Geen",
+       "toelichting": ""
+      },
+      {
+       "waarde": "tbb4",
+       "label": "TBB4",
+       "toelichting": "Ongerubriceerd met merking; Dep. V"
+      },
+      {
+       "waarde": "tbb3",
+       "label": "TBB3",
+       "toelichting": "Stg. CONFIDENTIEEL"
+      },
+      {
+       "waarde": "tbb2",
+       "label": "TBB2",
+       "toelichting": "Stg. GEHEIM"
       },
       {
        "waarde": "tbb1",
-       "label": "TBB1: Alle aspecten Zeer Hoog"
+       "label": "TBB1",
+       "toelichting": "Stg. ZEER GEHEIM"
+      }
+     ]
+    },
+    {
+     "sleutel": "tbb_07",
+     "code": "8",
+     "toelichting": "Wat is de hoogste NAVO- of EU-rubricering van de informatie?",
+     "vraag": "NAVO- of EU-rubriceringsniveau",
+     "tabel": true,
+     "opties": [
+      {
+       "waarde": "geen",
+       "label": "Geen",
+       "toelichting": ""
+      },
+      {
+       "waarde": "tbb4",
+       "label": "TBB4",
+       "toelichting": "NATO-RESTRICTED Of EU-RESTRICTED"
+      },
+      {
+       "waarde": "tbb3",
+       "label": "TBB3",
+       "toelichting": "NATO-CONFIDENTIAL of EU-CONFIDENTIAL"
+      },
+      {
+       "waarde": "tbb2",
+       "label": "TBB2",
+       "toelichting": "NATO SECRET of EU-SECRET"
+      },
+      {
+       "waarde": "tbb1",
+       "label": "TBB1",
+       "toelichting": "COSMIC TOP SECRET of EU-TOP SECRET"
+      }
+     ]
+    },
+    {
+     "sleutel": "tbb_08",
+     "code": "9",
+     "toelichting": "Wat is de financiële schade voor de economie of de staat?",
+     "vraag": "Financiële schade aan de economie of de staat in euro’s",
+     "tabel": true,
+     "opties": [
+      {
+       "waarde": "geen",
+       "label": "Geen",
+       "toelichting": "Minder dan 50 mln."
+      },
+      {
+       "waarde": "tbb4",
+       "label": "TBB4",
+       "toelichting": ">50 mln."
+      },
+      {
+       "waarde": "tbb3",
+       "label": "TBB3",
+       "toelichting": ">500 mln."
+      },
+      {
+       "waarde": "tbb2",
+       "label": "TBB2",
+       "toelichting": ">5 mld."
+      },
+      {
+       "waarde": "tbb1",
+       "label": "TBB1",
+       "toelichting": ">50 mld."
+      }
+     ]
+    },
+    {
+     "sleutel": "tbb_09",
+     "code": "10",
+     "toelichting": "Wat is de financiële schade door misbruik van bedrijfsinformatie?",
+     "vraag": "Financiële schade door misbruik van bedrijfsinformatie in euro’s",
+     "tabel": true,
+     "opties": [
+      {
+       "waarde": "geen",
+       "label": "Geen",
+       "toelichting": "Minder dan 1 mln."
+      },
+      {
+       "waarde": "tbb4",
+       "label": "TBB4",
+       "toelichting": ">1 mln."
+      },
+      {
+       "waarde": "tbb3",
+       "label": "TBB3",
+       "toelichting": ">5 mln."
+      },
+      {
+       "waarde": "tbb2",
+       "label": "TBB2",
+       "toelichting": "> 500 mln."
+      },
+      {
+       "waarde": "tbb1",
+       "label": "TBB1",
+       "toelichting": ">5 mld."
       }
      ]
     }
-   ]
+   ],
+   "tabelbron": "Cyberbeveiligingsregeling sector overheid, bijlage 1 (Te beschermen belangen centrale overheden), Stcrt. 2026, 27679 (regeling van 3 juli 2026)"
   },
   {
    "stap": 3,
@@ -1309,7 +1375,7 @@
   {
    "stap": 4,
    "titel": "Belang voor de organisatie (BIA of baselinetoets)",
-   "toelichting": "Bepaal hoe belangrijk het proces of de applicatie is voor de organisatie. Dat kan met de uitkomst van een eigen BIA, of met de baselinetoets als alternatieve BIA. De baselinetoets volgt de Generieke Baselinetoets BIO2 (versie 3.2) en de impactniveaus uit bijlage 2 van de Cyberbeveiligingsregeling sector overheid (Stcrt. 2026, 27679); bij elk niveau staat de omschrijving uit de regeling. Het hoogste aspect bepaalt het belang, en het belang bepaalt het borgingsniveau: zeer laag of laag geeft N1, middel N2, hoog of zeer hoog N3.",
+   "toelichting": "Bepaal hoe belangrijk het proces of de applicatie is voor de organisatie. Dat kan met de uitkomst van een eigen BIA, of met de baselinetoets als alternatieve BIA. De baselinetoets volgt de Generieke Baselinetoets BIO2 (versie 3.2) en de impactniveaus uit bijlage 2 van de Cyberbeveiligingsregeling sector overheid (Stcrt. 2026, 27679); de letterlijke tekst van de regeling is per cel te tonen. Het hoogste aspect bepaalt het belang, en het belang bepaalt het borgingsniveau: zeer laag of laag geeft N1, middel N2, hoog of zeer hoog N3.",
    "berekening": {
     "soort": "impact_hoogste",
     "uitkomst": "borgingsniveau",
@@ -1407,9 +1473,9 @@
     {
      "sleutel": "imp_01",
      "code": "B1",
-     "vraag": "Beschikbaarheid — RPO (dataverlies)",
+     "vraag": "Beschikbaarheid: RPO (dataverlies)",
      "toelichting": "Hoeveel dataverlies is acceptabel? (Recovery Point Objective)",
-     "lijst": true,
+     "tabel": true,
      "impact": true,
      "telt_mee": true,
      "biv": [
@@ -1459,9 +1525,9 @@
     {
      "sleutel": "imp_02",
      "code": "B2",
-     "vraag": "Beschikbaarheid — RTO (hersteltijd)",
+     "vraag": "Beschikbaarheid: RTO (hersteltijd)",
      "toelichting": "Maximaal aanvaardbare uitvalduur? (Recovery Time Objective)",
-     "lijst": true,
+     "tabel": true,
      "impact": true,
      "telt_mee": true,
      "biv": [
@@ -1512,7 +1578,7 @@
      "code": "B3",
      "vraag": "Impact op belang essentiële entiteit",
      "toelichting": "Hoe groot is de invloed op de kernactiviteiten en strategische doelstellingen?",
-     "lijst": true,
+     "tabel": true,
      "impact": true,
      "telt_mee": true,
      "biv": [
@@ -1564,7 +1630,7 @@
      "code": "B4",
      "vraag": "Vervangbaarheid informatie",
      "toelichting": "Hoe moeilijk is het om verloren of aangetaste informatie te vervangen?",
-     "lijst": true,
+     "tabel": true,
      "impact": true,
      "telt_mee": true,
      "biv": [
@@ -1615,8 +1681,9 @@
      "sleutel": "imp_05",
      "code": "B5",
      "vraag": "Te beschermen belangen (ABDO/ABRO/TBB)",
-     "toelichting": "Welk TBB-niveau is van toepassing? Score wordt automatisch overgenomen uit tab '1b. IMPACT Rijksoverheid (TBB)'.",
-     "lijst": true,
+     "toelichting": "Welk TBB-niveau is van toepassing? Vul de uitkomst van de stap TBB in; is die stap er niet, kies dan zeer laag.",
+     "afwijking": "In de Generieke Baselinetoets komt deze score uit tabblad 1b.",
+     "tabel": true,
      "impact": true,
      "telt_mee": true,
      "biv": [
@@ -1667,7 +1734,7 @@
      "code": "B6",
      "vraag": "Classificatie vertrouwelijke informatie",
      "toelichting": "Wat is de hoogste rubricering van informatie die verwerkt wordt?",
-     "lijst": true,
+     "tabel": true,
      "impact": true,
      "telt_mee": true,
      "biv": [
@@ -1718,7 +1785,7 @@
      "code": "B7",
      "vraag": "Schade bij openbaarmaking",
      "toelichting": "Wat zijn de gevolgen als niet-geautoriseerden kennisname krijgen?",
-     "lijst": true,
+     "tabel": true,
      "impact": true,
      "telt_mee": true,
      "biv": [
@@ -1769,7 +1836,7 @@
      "code": "B8",
      "vraag": "Kennisnemen informatie door onbevoegden",
      "toelichting": "In welke mate is kennisname door niet-geautoriseerden ongewenst?",
-     "lijst": true,
+     "tabel": true,
      "impact": true,
      "telt_mee": true,
      "biv": [
@@ -1820,7 +1887,7 @@
      "code": "B9",
      "vraag": "Persoonsgegevens",
      "toelichting": "Welke categorie persoonsgegevens worden verwerkt? (AVG signaalvraag)",
-     "lijst": true,
+     "tabel": true,
      "impact": true,
      "telt_mee": true,
      "biv": [
@@ -1873,7 +1940,7 @@
      "code": "B10",
      "vraag": "Politieke schade",
      "toelichting": "Wat zijn de bestuurlijke en politieke gevolgen?",
-     "lijst": true,
+     "tabel": true,
      "impact": true,
      "telt_mee": true,
      "biv": [
@@ -1925,7 +1992,7 @@
      "code": "B11",
      "vraag": "Diplomatieke schade",
      "toelichting": "Is er impact op internationale relaties of grensoverschrijdende dienstverlening?",
-     "lijst": true,
+     "tabel": true,
      "impact": true,
      "telt_mee": true,
      "biv": [
@@ -1977,7 +2044,7 @@
      "code": "B12",
      "vraag": "Financiële impact",
      "toelichting": "Hoeveel budget is gemoeid? Wat is de directe financiële schade?",
-     "lijst": true,
+     "tabel": true,
      "impact": true,
      "telt_mee": true,
      "biv": [
@@ -2030,7 +2097,7 @@
      "code": "B13",
      "vraag": "Directe imagoschade",
      "toelichting": "Hoe groot is de reputatieschade voor de organisatie?",
-     "lijst": true,
+     "tabel": true,
      "impact": true,
      "telt_mee": true,
      "biv": [
@@ -2083,7 +2150,7 @@
      "code": "B14",
      "vraag": "Verlies van publiek respect of vertrouwen",
      "toelichting": "Wat is het effect op het vertrouwen van burgers, bedrijven of maatschappelijke organisaties in het bestuur of de gemeentelijke organisatie?",
-     "lijst": true,
+     "tabel": true,
      "impact": true,
      "telt_mee": true,
      "biv": [
@@ -2136,7 +2203,7 @@
      "code": "B15",
      "vraag": "Organisatiebrede negatieve publiciteit",
      "toelichting": "Wat is het effect van organisatiebrede negatieve publiciteit op het imago, het vertrouwen van inwoners en partners, en op de bestuurlijke stabiliteit?",
-     "lijst": true,
+     "tabel": true,
      "impact": true,
      "telt_mee": true,
      "biv": [
@@ -2189,7 +2256,7 @@
      "code": "B16",
      "vraag": "Verlies van motivatie medewerkers",
      "toelichting": "Wat is het effect op de motivatie en prestaties van medewerkers?",
-     "lijst": true,
+     "tabel": true,
      "impact": true,
      "telt_mee": true,
      "biv": [],
@@ -2238,7 +2305,7 @@
      "code": "B17",
      "vraag": "Verlies van management control",
      "toelichting": "In welke mate verliest de organisatie de grip op haar processen?",
-     "lijst": true,
+     "tabel": true,
      "impact": true,
      "telt_mee": true,
      "biv": [
@@ -2290,7 +2357,7 @@
      "code": "B18",
      "vraag": "Schade vitale processen",
      "toelichting": "Leidt een incident tot verstoring van vitale maatschappelijke processen?",
-     "lijst": true,
+     "tabel": true,
      "impact": true,
      "telt_mee": true,
      "biv": [
@@ -2341,7 +2408,7 @@
      "code": "B19",
      "vraag": "Maatschappelijke impact",
      "toelichting": "Hoe groot is het effect op het dagelijks leven van burgers en de samenleving?",
-     "lijst": true,
+     "tabel": true,
      "impact": true,
      "telt_mee": true,
      "biv": [
@@ -2392,7 +2459,7 @@
      "code": "B20",
      "vraag": "Letsel",
      "toelichting": "Kan een incident leiden tot fysiek of psychisch letsel bij personen?",
-     "lijst": true,
+     "tabel": true,
      "impact": true,
      "telt_mee": true,
      "biv": [
@@ -2445,7 +2512,7 @@
      "vraag": "Inbreuk persoonlijke levenssfeer",
      "toelichting": "Hoe ernstig is de privacyinbreuk voor betrokkenen bij een incident? Een hoog privacyrisico vraagt daarnaast een DPIA (AVG art. 35).",
      "afwijking": "In de Generieke Baselinetoets 3.2 is dit aspect informatief. Bijlage 2 van de Cbr kent die uitzondering niet: de categorie met de hoogste impact bepaalt de uitkomst. In de wizard telt het aspect daarom mee.",
-     "lijst": true,
+     "tabel": true,
      "impact": true,
      "telt_mee": true,
      "biv": [
