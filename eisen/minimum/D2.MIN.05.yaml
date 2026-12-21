@@ -3,12 +3,12 @@ titel: Auditrecht opdrachtgever
 domein: D2
 categorie: minimum
 eis: >-
-  De opdrachtgever heeft het recht zelfstandig aanvullend beveiligingsonderzoek te (laten) uitvoeren bij
-  de leverancier, ook buiten het periodieke nalevingsproces. De leverancier verleent medewerking binnen
-  redelijke termijnen.
+  De opdrachtgever heeft het recht zelfstandig aanvullend beveiligingsonderzoek te (laten) uitvoeren bij de
+  leverancier, ook buiten het periodieke nalevingsproces. De leverancier verleent medewerking binnen redelijke
+  termijnen.
 pve_tekst: >-
-  Opdrachtgever behoudt het recht opdrachtnemer te (laten) auditeren op naleving, maximaal eenmaal per
-  jaar na aankondiging van 30 dagen. Opdrachtnemer verleent medewerking en toegang tot relevante documentatie.
+  Opdrachtgever behoudt het recht opdrachtnemer te (laten) auditeren op naleving, maximaal eenmaal per jaar
+  na aankondiging van 30 dagen. Opdrachtnemer verleent medewerking en toegang tot relevante documentatie.
 niveau: verplicht
 moscow: must
 activatie: always
@@ -20,5 +20,6 @@ bronnen:
 - Cbb:10-lid-2
 - BIO2:5.20.04
 - ISO27002:5.22
+- Cbw:21-lid-3-sub-f
 grondslag_oorspronkelijk: Cbb art. 10 lid 2 | BIO2 5.20.04 | ISO 27002:2022 §5.22
 status: concept

@@ -1,28 +1,39 @@
 id: D3.P.03
-titel: MFA voor beheerders en eindgebruikers
+titel: Multifactorauthenticatie (MFA), centraal afdwingbaar
 domein: D3
 categorie: d3-product
 eis: >-
-  Het product ondersteunt multi-factorauthenticatie (MFA) voor alle beheerders- en eindgebruikersaccounts.
-  MFA is afdwingbaar via centraal beleid. Ondersteunde methoden: TOTP (RFC 6238), FIDO2 of SAML/OIDC-federatie.
+  Het product dwingt multifactorauthenticatie (MFA) af, met een eigen voorziening of via koppeling met de identiteitsvoorziening
+  van de opdrachtgever. De opdrachtgever kan MFA centraal verplichten.
 pve_tekst: >-
-  Opdrachtnemer biedt MFA voor alle beheerders- en eindgebruikersaccounts. MFA is afdwingbaar via centraal
-  beleid. Ondersteunde methoden: TOTP (RFC 6238), FIDO2 of SAML/OIDC-federatie.
+  Opdrachtnemer levert een product dat multifactorauthenticatie (MFA) afdwingt, met een eigen voorziening of
+  via koppeling met de identiteitsvoorziening van opdrachtgever. Opdrachtgever kan MFA centraal verplichten.
+per_niveau:
+  n1: >-
+    Dit geldt ten minste voor beheerders, voor personeel van de leverancier met toegang en voor alle accounts
+    die via internet bereikbaar zijn.
+  n2: Dit geldt voor alle gebruikers en beheerders.
+  n3: >-
+    Dit geldt voor alle gebruikers en beheerders. Beheerders gebruiken een vorm die bestand is tegen phishing,
+    zoals een hardwaretoken of passkey.
 niveau: normatief
-moscow: should
+moscow: must
 activatie: always
 van_toepassing:
   type:
   - cots
   - maatwerk
   - ot
-  borging_min: n2
+  borging_min: n1
 verificatie:
-  n1: N.v.t.
+  n1: MFA voor beheer en toegang via internet gedemonstreerd.
   n2: MFA-functionaliteit gedemonstreerd; productdocumentatie aanwezig.
   n3: MFA verplicht voor alle accounts; naleving gemonitord.
 bronnen:
 - Cbb:15-lid-1
 - ISO27002:8.5
+- Cbw:21-lid-3-sub-j
+- BIO2:5.17.01
+- AVG:32-lid-1-sub-b
 grondslag_oorspronkelijk: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
 status: concept

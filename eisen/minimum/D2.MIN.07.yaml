@@ -4,12 +4,12 @@ domein: D2
 categorie: minimum
 eis: >-
   De informatiebeveiligingseisen in de overeenkomst zijn aantoonbaar van toepassing op de gehele toeleveringsketen
-  van de leverancier. De leverancier bevestigt jaarlijks dat sub-leveranciers aantoonbaar voldoen aan
-  equivalente eisen.
+  van de leverancier. De leverancier bevestigt jaarlijks dat sub-leveranciers aantoonbaar voldoen aan equivalente
+  eisen.
 pve_tekst: >-
   Opdrachtnemer garandeert dat de beveiligingseisen in dit contract ook van toepassing zijn op sub-leveranciers
-  die een materiële rol spelen in de dienstverlening. Jaarlijkse bevestiging via certificaten, contracten
-  of auditmateriaal.
+  die een materiële rol spelen in de dienstverlening. Jaarlijkse bevestiging via certificaten, contracten of
+  auditmateriaal.
 niveau: verplicht
 moscow: must
 activatie: always
@@ -24,6 +24,7 @@ bronnen:
 - BIO2:5.21.03
 - BIO2:5.21.04
 - UV2024-2690:Bijlage-5.1.4-sub-g
-grondslag_oorspronkelijk: Cbw art. 21(4) | Cbb art. 10 lid 2 | BIO2 5.21.02–5.21.04 | UV 2024/2690 Bijlage 5.1.4
-  sub g
+- Cbw:21-lid-3-sub-d
+grondslag_oorspronkelijk: Cbw art. 21(4) | Cbb art. 10 lid 2 | BIO2 5.21.02–5.21.04 | UV 2024/2690 Bijlage
+  5.1.4 sub g
 status: concept

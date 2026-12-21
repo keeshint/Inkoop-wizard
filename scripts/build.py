@@ -65,12 +65,18 @@ def main():
             tab = yaml.safe_load((ROOT / st["impacttabel"]).read_text(encoding="utf-8"))
             labels = {"zeer_laag": "Zeer laag", "laag": "Laag", "middel": "Middel", "hoog": "Hoog", "zeer_hoog": "Zeer hoog"}
             impact = []
+            afw = st.pop("afwijkingen", {})
+            for nr in afw:
+                if nr not in [str(a["nr"]) for a in bt["aspecten"]]:
+                    fouten.append(f"vragen/{pad.name}: afwijking voor onbekend aspect {nr}")
             for a in bt["aspecten"]:
+                x = afw.get(str(a["nr"]), {})
+                a = {**a, **{k: v for k, v in x.items() if k != "reden"}}
                 cat = tab["categorieen"][a["bijlage2"] - 1]
                 impact.append({
                     "sleutel": f"imp_{a['nr']:02d}", "code": f"B{a['nr']}",
                     "vraag": a["aspect"] + ("" if a["telt_mee"] else " (informatief, telt niet mee)"),
-                    "toelichting": a["vraag"], "lijst": True, "impact": True, "telt_mee": a["telt_mee"], "biv": a["biv"],
+                    "toelichting": a["vraag"], **({"afwijking": x["reden"]} if x else {}), "lijst": True, "impact": True, "telt_mee": a["telt_mee"], "biv": a["biv"],
                     "bijlage2": cat["categorie"],
                     "tonen_als": {"vraag": "belang_bron", "in": ["baselinetoets"]},
                     "opties": [{"waarde": k, "label": v, "toelichting": a["niveaus"][k],
@@ -242,6 +248,16 @@ def main():
         if bid not in gebruikt and not any(bid in bronnen[x].get("koppelingen", []) for x in bronnen):
             waarschuwingen.append(f"bron {bid} wordt door geen enkele eis of dreiging gebruikt")
 
+    # vervallen eisen blijven in eisen/ staan voor de herleidbaarheid, maar gaan niet mee naar de wizard
+    vervallen = [e["id"] for e in eisen if e.get("status") == "vervallen"]
+    eisen = [e for e in eisen if e.get("status") != "vervallen"]
+    in_gebruik = {bronnen[b]["kader"] for e in eisen for b in e["bronnen"] if b in bronnen}
+    in_gebruik |= {bronnen[b]["kader"] for d in dr["dreigingen"] for b in d.get("beheerst_door", []) if b in bronnen}
+    for code in [c for c, k in kaders.items() if not k.get("volledig") and c not in in_gebruik]:
+        waarschuwingen.append(f"kader {code} wordt alleen nog door vervallen eisen gebruikt en gaat niet mee naar de wizard")
+        del kaders[code]
+        bronnen = {i: b for i, b in bronnen.items() if b["kader"] != code}
+
     for w in waarschuwingen:
         print("  let op:", w)
     if fouten:
@@ -262,7 +278,7 @@ def main():
                 "Wkkgz", "Begz", "ABRO2026", "Wvo", "CADA", "Awb", "Grondwet", "Algoritmeregister", "Besluit"]
     kaders = dict(sorted(kaders.items(), key=lambda kv: volgorde.index(kv[0]) if kv[0] in volgorde else 99))
     model = {
-        "meta": {"gebouwd": date.today().isoformat(), "aantal_eisen": len(eisen), "aantal_bronnen": len(bronnen)},
+        "meta": {"gebouwd": date.today().isoformat(), "aantal_eisen": len(eisen), "vervallen_eisen": vervallen, "aantal_bronnen": len(bronnen)},
         "categorieen": cats,
         "regels": regels,
         "stappen": stappen,
@@ -279,7 +295,7 @@ def main():
     (OUT / "data.js").write_text("window.WIZARD_DATA = " + json.dumps(model, ensure_ascii=False) + ";\n", encoding="utf-8")
     print(f"Duiding: {len(duiding)} normregels, waarvan {sum(1 for d in duiding.values() if d.get('biv'))} met BIV, "
           f"{sum(1 for d in duiding.values() if d.get('pve'))} met PvE-tekst en {sum(1 for d in duiding.values() if d['status'] == 'beoordeeld')} beoordeeld.")
-    print(f"OK: {len(eisen)} eisen, {len(bronnen)} bronnen in {len(kaders)} kaders, "
+    print(f"OK: {len(eisen)} eisen (en {len(vervallen)} vervallen), {len(bronnen)} bronnen in {len(kaders)} kaders, "
           f"{len(regels['regels'])} regels en {sum(len(s['vragen']) for s in stappen)} vragen in {len(stappen)} stappen.")
 
 

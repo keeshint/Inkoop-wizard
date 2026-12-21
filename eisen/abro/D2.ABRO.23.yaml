@@ -23,4 +23,6 @@ bronnen:
 - ABRO2026:4.5.29
 - ABRO2026:4.5.33
 grondslag_oorspronkelijk: ABRO 2026 §4.5.16 | §4.5.20 | §4.5.29 | §4.5.33
-status: concept
+opmerkingen:
+- 'Vervallen op 21 december 2026: de wizard toont de letterlijke ABRO 2026-eisen; deze samenvatting week daarvan af of was dubbel.'
+status: vervallen

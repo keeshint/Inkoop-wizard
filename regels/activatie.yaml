@@ -104,3 +104,34 @@ regels:
     vraag: borgingsniveau
     in:
     - n3
+- id: onafhankelijk_bewijs
+  omschrijving: BIO2-organisatie (5.20.03, elk niveau) of borgingsniveau N2 of hoger
+  voorwaarde:
+    een_van:
+    - vraag: bio2
+      in:
+      - ja
+    - vraag: borgingsniveau
+      in:
+      - n2
+      - n3
+- id: eigen_verklaring
+  omschrijving: Geen BIO2-organisatie en borgingsniveau N1
+  voorwaarde:
+    alle:
+    - vraag: bio2
+      in:
+      - nee
+    - vraag: borgingsniveau
+      in:
+      - n1
+- id: zorg_soevereiniteit
+  omschrijving: Zorggegevens met een aangetoond risico door locatie of jurisdictie
+  voorwaarde:
+    alle:
+    - vraag: nen7510
+      in:
+      - ja
+    - vraag: locatie_risico
+      in:
+      - ja

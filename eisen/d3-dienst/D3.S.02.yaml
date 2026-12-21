@@ -9,7 +9,7 @@ pve_tekst: >-
   Opdrachtnemer stelt audit- en toegangslogs beschikbaar in gestandaardiseerd formaat. Logretentie minimaal
   12 maanden. Logs beschikbaar binnen 24 uur na verzoek.
 niveau: normatief
-moscow: should
+moscow: must
 activatie: always
 van_toepassing:
   type:
@@ -24,5 +24,8 @@ verificatie:
 bronnen:
 - Cbb:8-lid-6
 - ISO27002:8.15
+- Cbw:21-lid-3-sub-b
+- BIO2:8.15.01
+- AVG:32-lid-1-sub-d
 grondslag_oorspronkelijk: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
 status: concept

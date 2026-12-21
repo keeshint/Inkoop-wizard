@@ -1,0 +1,38 @@
+id: D3.P.16
+titel: Product ondersteunt back-up en herstel
+domein: D3
+categorie: d3-product
+eis: >-
+  Van het product zijn gegevens en configuratie volledig te back-uppen en te herstellen binnen de hersteldoelen
+  van de opdrachtgever: {hersteldoelen}. De leverancier levert een beschreven herstelprocedure.
+pve_tekst: >-
+  Van gegevens en configuratie van het product is een volledige back-up te maken en terug te zetten binnen
+  deze hersteldoelen: {hersteldoelen}. Opdrachtnemer levert een beschreven herstelprocedure.
+per_niveau:
+  n1: De herstelprocedure is bij oplevering beschikbaar.
+  n2: De herstelprocedure is vóór ingebruikname met succes getest.
+  n3: >-
+    De herstelprocedure is vóór ingebruikname met succes getest; de leverancier ondersteunt daarna minimaal
+    jaarlijks een hersteltest.
+niveau: normatief
+moscow: must
+activatie: always
+van_toepassing:
+  type:
+  - cots
+  - maatwerk
+  - ot
+  borging_min: n1
+verificatie:
+  n1: Herstelprocedure ontvangen.
+  n2: Hersteltest bij acceptatie geslaagd.
+  n3: Jaarlijkse hersteltest geslaagd; hersteldoelen aantoonbaar gehaald.
+bronnen:
+- Cbw:21-lid-3-sub-c
+- Cbb:9-lid-2
+- BIO2:8.13.01
+- BIO2:8.13.02
+- BIO2:8.13.04
+- AVG:32-lid-1-sub-c
+- ISO27002:8.13
+status: concept

@@ -49,6 +49,17 @@
       "type": "string",
       "description": "Tekst voor het programma van eisen."
     },
+    "per_niveau": {
+      "type": "object",
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "n1": { "type": "string" },
+        "n2": { "type": "string" },
+        "n3": { "type": "string" }
+      },
+      "description": "Aanvulling op eis en pve_tekst voor het gekozen borgingsniveau. {hersteldoelen} wordt vervangen door RPO en RTO uit de baselinetoets."
+    },
     "niveau": {
       "enum": [
         "verplicht",

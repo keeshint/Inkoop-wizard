@@ -4,10 +4,8 @@ toelichting: >-
   Bepaal hoe belangrijk het proces of de applicatie is voor de organisatie. Dat kan met de uitkomst van een eigen
   BIA, of met de baselinetoets als alternatieve BIA. De baselinetoets volgt de Generieke Baselinetoets BIO2
   (versie 3.2) en de impactniveaus uit bijlage 2 van de Cyberbeveiligingsregeling sector overheid (Stcrt. 2026,
-  27679); bij elk niveau staat de omschrijving uit de regeling als grondslag. Het hoogste aspect bepaalt het belang.
-  Bij hoog of zeer hoog is het een cruciaal netwerk- en informatiesysteem (art. 4, derde lid, Cbr). Het belang
-  bepaalt het borgingsniveau van de eisen: zeer laag of laag geeft N1, middel N2, hoog of zeer hoog N3.
-  Centrale overheden classificeren daarnaast volgens bijlage 1 (te beschermen belangen) in de stap TBB.
+  27679); bij elk niveau staat de omschrijving uit de regeling. Het hoogste aspect bepaalt het belang, en het belang
+  bepaalt het borgingsniveau: zeer laag of laag geeft N1, middel N2, hoog of zeer hoog N3.
 berekening:
   soort: impact_hoogste
   uitkomst: borgingsniveau
@@ -18,6 +16,15 @@ berekening:
     hoog: n3
     zeer_hoog: n3
 baselinetoets: model/baselinetoets.yaml
+afwijkingen:
+  '21':
+    telt_mee: true
+    biv:
+    - V
+    vraag: Hoe ernstig is de privacyinbreuk voor betrokkenen bij een incident? Een hoog privacyrisico vraagt daarnaast een DPIA (AVG art. 35).
+    reden: >-
+      In de Generieke Baselinetoets 3.2 is dit aspect informatief. Bijlage 2 van de Cbr kent die uitzondering niet: de
+      categorie met de hoogste impact bepaalt de uitkomst. In de wizard telt het aspect daarom mee.
 impacttabel: model/impacttabel.yaml
 niveaus:
 - waarde: n1
@@ -28,7 +35,7 @@ niveaus:
   toelichting: Belang middel.
 - waarde: n3
   label: 'N3: maximale borging'
-  toelichting: Belang hoog of zeer hoog; cruciaal netwerk- en informatiesysteem (art. 4, derde lid, Cbr).
+  toelichting: Belang hoog of zeer hoog, of een cruciaal systeem.
 vragen:
 - sleutel: belang_bron
   code: B0

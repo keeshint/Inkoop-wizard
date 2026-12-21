@@ -1,14 +1,20 @@
 id: D3.S.09
-titel: Encryptie data at rest (AES-256)
+titel: Versleuteling van opgeslagen gegevens
 domein: D3
 categorie: d3-dienst
 eis: >-
-  Gegevens worden versleuteld opgeslagen (AES-256 of gelijkwaardig). Sleutelbeheer is gescheiden van de
-  versleutelde data. Op verzoek biedt de leverancier klant-beheerde sleutels aan (BYOK). Sleutelrotatie
-  is mogelijk zonder dataverlies.
+  De dienst slaat gegevens van de opdrachtgever versleuteld op, inclusief back-ups, met algemeen erkende en
+  actuele cryptografie (AES-256 of gelijkwaardig). Sleutels zijn te vervangen zonder verlies van gegevens.
 pve_tekst: >-
-  Data at rest versleuteld met AES-256. Sleutelbeheer gescheiden van data. Sleutelrotatie zonder dataverlies
-  mogelijk. BYOK beschikbaar op verzoek.
+  De dienst slaat alle gegevens van opdrachtgever versleuteld op, inclusief back-ups, met AES-256 of gelijkwaardig.
+  Sleutels zijn te vervangen zonder verlies van gegevens.
+per_niveau:
+  n1: Het sleutelbeheer is gescheiden van de versleutelde gegevens.
+  n2: >-
+    Het sleutelbeheer is gescheiden van de versleutelde gegevens; het vervangen van sleutels is gedocumenteerd.
+  n3: >-
+    Het sleutelbeheer is gescheiden van de versleutelde gegevens; het vervangen van sleutels wordt jaarlijks
+    getest en de opdrachtgever kan zelf de sleutels beheren.
 niveau: normatief
 moscow: must
 activatie: always
@@ -17,13 +23,16 @@ van_toepassing:
   - saas
   - iaas
   - managed
-  borging_min: n2
+  borging_min: n1
 verificatie:
-  n1: N.v.t.
+  n1: Documentatie van de versleuteling ontvangen.
   n2: Encryptie-documentatie aanwezig; sleutelbeheerbeleid aanwezig.
   n3: BYOK geïmplementeerd; sleutelrotatie gedocumenteerd en getest.
 bronnen:
 - Cbb:13-lid-1
 - ISO27002:8.24
+- Cbw:21-lid-3-sub-h
+- BIO2:8.24.01
+- AVG:32-lid-1-sub-a
 grondslag_oorspronkelijk: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
 status: concept

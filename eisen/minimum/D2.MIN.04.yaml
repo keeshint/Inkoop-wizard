@@ -1,25 +1,37 @@
 id: D2.MIN.04
-titel: Jaarlijkse nalevingsaantoning onafhankelijke derde
+titel: Jaarlijks bewijs van naleving door een onafhankelijke derde
 domein: D2
 categorie: minimum
 eis: >-
-  De leverancier toont jaarlijks via een onafhankelijke derde aan dat hij voldoet aan de overeengekomen
-  informatiebeveiligingseisen, via een actueel certificaat (ISO 27001, NCS 7510) of een assurance-rapport
-  (SOC 2 Type II, ISAE 3000). De scope dekt de gecontracteerde dienst volledig.
+  De leverancier toont jaarlijks aan dat hij aan de overeengekomen beveiligingseisen voldoet in opzet, bestaan
+  en werking, op basis van onderzoek door een onafhankelijke derde. De scope dekt de gecontracteerde dienst
+  of het product. Gelijkwaardige bewijsmiddelen worden geaccepteerd.
 pve_tekst: >-
-  Opdrachtnemer overlegt jaarlijks een actueel ISO 27001-certificaat of gelijkwaardig assurance-rapport
-  (SOC 2 Type II, ISAE 3000). Scope dekt de gecontracteerde dienst volledig. Verlies of scope-wijziging
-  wordt binnen 5 werkdagen gemeld.
+  Opdrachtnemer toont jaarlijks met onderzoek door een onafhankelijke derde aan dat hij aan de overeengekomen
+  beveiligingseisen voldoet in opzet, bestaan en werking. De scope dekt de levering. Verlies of beperking van
+  een certificaat of verklaring wordt binnen 5 werkdagen gemeld. Gelijkwaardige bewijsmiddelen worden geaccepteerd;
+  opdrachtnemer onderbouwt de gelijkwaardigheid.
+per_niveau:
+  n1: >-
+    Bewijs is bijvoorbeeld een geldig ISO 27001-certificaat of een ander onafhankelijk onderzoeksrapport.
+  n2: >-
+    Bewijs is een geldig geaccrediteerd ISO 27001-certificaat met verklaring van toepasselijkheid, een SOC
+    2 Type II-rapport, een ISAE 3000-rapport of een gelijkwaardig bewijsmiddel.
+  n3: >-
+    Bewijs is een rapport over de werking van de maatregelen voor deze levering over een periode van minimaal
+    6 maanden (SOC 2 Type II, ISAE 3000 type II of gelijkwaardig). Een certificaat alleen is niet genoeg.
 niveau: verplicht
 moscow: must
-activatie: always
+activatie: onafhankelijk_bewijs
 verificatie:
-  n1: Certificaat aanwezig; scope gecontroleerd.
-  n2: Scope aantoonbaar dekkend voor geleverde dienst; rapport beoordeeld door CISO.
-  n3: Jaarlijkse review; aanvullend auditrecht bedongen.
+  n1: Bewijs ontvangen; scope gecontroleerd.
+  n2: >-
+    Scope dekt de levering; verklaring van toepasselijkheid of rapport beoordeeld door de CISO.
+  n3: Rapport over de werking jaarlijks beoordeeld; afwijkingen gevolgd tot herstel.
 bronnen:
 - Cbb:10-lid-2
 - BIO2:5.20.03
 - ISO27002:5.22
+- Cbw:21-lid-3-sub-f
 grondslag_oorspronkelijk: Cbb art. 10 lid 2 | BIO2 5.20.03 | ISO 27002:2022 §5.22
 status: concept

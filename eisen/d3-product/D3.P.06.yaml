@@ -1,13 +1,20 @@
 id: D3.P.06
-titel: Encryptie data at rest (AES-256)
+titel: Versleuteling van opgeslagen gegevens
 domein: D3
 categorie: d3-product
 eis: >-
-  Alle persistente gegevensopslag is versleuteld met minimaal AES-256. Sleutelbeheer is technisch gescheiden
-  van de versleutelde data. Sleutelrotatie is mogelijk zonder dataverlies.
+  Het product slaat gegevens van de opdrachtgever versleuteld op, inclusief back-ups, met algemeen erkende
+  en actuele cryptografie (AES-256 of gelijkwaardig). Sleutels zijn te vervangen zonder verlies van gegevens.
 pve_tekst: >-
-  Alle data in rust versleuteld met minimaal AES-256. Sleutelbeheer gescheiden van versleutelde data.
-  Sleutelrotatie mogelijk zonder dataverlies. Technische documentatie beschikbaar.
+  Het product slaat alle gegevens van opdrachtgever versleuteld op, inclusief back-ups, met AES-256 of gelijkwaardig.
+  Sleutels zijn te vervangen zonder verlies van gegevens.
+per_niveau:
+  n1: Het sleutelbeheer is gescheiden van de versleutelde gegevens.
+  n2: >-
+    Het sleutelbeheer is gescheiden van de versleutelde gegevens; het vervangen van sleutels is gedocumenteerd.
+  n3: >-
+    Het sleutelbeheer is gescheiden van de versleutelde gegevens; het vervangen van sleutels wordt jaarlijks
+    getest en de opdrachtgever kan zelf de sleutels beheren.
 niveau: normatief
 moscow: must
 activatie: always
@@ -16,13 +23,16 @@ van_toepassing:
   - cots
   - maatwerk
   - ot
-  borging_min: n2
+  borging_min: n1
 verificatie:
-  n1: N.v.t.
+  n1: Documentatie van de versleuteling ontvangen.
   n2: Encryptie-documentatie aanwezig; sleutelbeheerbeleid aanwezig.
   n3: Encryptie-audit via onafhankelijke derde; ISAE/SOC 2 Type II bevestigt encryptie-controls.
 bronnen:
 - Cbb:13-lid-1
 - ISO27002:8.24
+- Cbw:21-lid-3-sub-h
+- BIO2:8.24.01
+- AVG:32-lid-1-sub-a
 grondslag_oorspronkelijk: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
 status: concept

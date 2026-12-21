@@ -1,15 +1,16 @@
 id: D3.S.04
-titel: Data-locatie aantoonbaar binnen EU/EER
+titel: Inzicht in de locatie van gegevens
 domein: D3
 categorie: d3-dienst
 eis: >-
-  Data wordt uitsluitend verwerkt en opgeslagen binnen de EU/EER, ook door sub-verwerkers. De leverancier
-  toont dit jaarlijks aan. Wijziging van opslaglocatie vereist voorafgaande schriftelijke instemming van
-  de opdrachtgever.
+  De leverancier geeft op in welke landen gegevens worden opgeslagen en verwerkt en vanuit welke landen toegang
+  mogelijk is, ook door onderaannemers. Een wijziging wordt minimaal 30 dagen vooraf gemeld. Persoonsgegevens
+  gaan alleen naar landen buiten de EER als aan hoofdstuk V van de AVG is voldaan.
 pve_tekst: >-
-  Opdrachtnemer verwerkt en slaat alle data uitsluitend op in de EU/EER, ook via sub-verwerkers. Jaarlijkse
-  verklaring van EU-locatie. Wijziging opslaglocatie vereist voorafgaande schriftelijke instemming.
-niveau: verplicht
+  Opdrachtnemer geeft bij inschrijving op in welke landen gegevens worden opgeslagen en verwerkt en vanuit
+  welke landen toegang mogelijk is, ook door onderaannemers. Wijzigingen worden minimaal 30 dagen vooraf gemeld.
+  Persoonsgegevens worden alleen buiten de EER verwerkt of ingezien als aan hoofdstuk V van de AVG is voldaan.
+niveau: normatief
 moscow: must
 activatie: always
 van_toepassing:
@@ -17,11 +18,11 @@ van_toepassing:
   - saas
   - iaas
   - managed
-  borging_min: n2
+  borging_min: n1
 verificatie:
-  n1: N.v.t.
-  n2: Locatieverklaring aanwezig; datacenters bij naam opgegeven.
-  n3: Locatie aantoonbaar via certifcering of onafhankelijke audit.
+  n1: Opgave van landen ontvangen.
+  n2: Opgave beoordeeld; datacenters bij naam bekend.
+  n3: Opgave onafhankelijk bevestigd.
 bronnen:
 - AVG:44
 - AVG:45
@@ -31,5 +32,9 @@ bronnen:
 - AVG:49
 - Cbb:11-lid-1
 - ISO27002:5.23
+opmerkingen:
+- >-
+  Tot 21 december 2026 eiste deze eis opslag binnen de EU/EER, ook zonder onderbouwing. Die eis geldt nu alleen
+  nog via D2.CADA.01 en D3.CADA.01, als de BIA of de baselinetoets een locatierisico toont.
 grondslag_oorspronkelijk: AVG art. 44 e.v. | Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
 status: concept

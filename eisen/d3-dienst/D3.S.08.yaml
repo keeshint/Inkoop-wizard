@@ -16,14 +16,17 @@ van_toepassing:
   - saas
   - iaas
   - managed
-  borging_min: n2
+  borging_min: n1
 verificatie:
-  n1: N.v.t.
+  n1: Configuratie gecontroleerd bij oplevering.
   n2: TLS-configuratie gedocumenteerd; jaarlijkse verificatie.
   n3: Geautomatiseerde TLS-monitoring; downgrade-bescherming actief.
 bronnen:
 - Cbb:13-lid-1
 - ISO27002:8.24
 - ISO27002:5.14
+- Cbw:21-lid-3-sub-h
+- BIO2:8.21.04
+- AVG:32-lid-1-sub-a
 grondslag_oorspronkelijk: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
 status: concept

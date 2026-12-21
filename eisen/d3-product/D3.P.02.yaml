@@ -1,29 +1,41 @@
 id: D3.P.02
-titel: Logging en audittrail (SIEM-integreerbaar)
+titel: Logging van beveiligingsgebeurtenissen
 domein: D3
 categorie: d3-product
 eis: >-
-  Het product beschikt over beveiligingsevenementenlogging, exporteerbaar in een gestandaardiseerd formaat
-  (Syslog, CEF of JSON) en integreerbaar met een externe SIEM. Logretentie is minimaal 12 maanden. Logs
-  zijn beschikbaar binnen 24 uur na verzoek.
+  Het product logt beveiligingsrelevante gebeurtenissen, waaronder inloggen, wijzigingen in rechten en beheerhandelingen.
+  Een logregel vermeldt actie, object, resultaat, oorsprong, actor en tijdstip. Logbestanden zijn beschermd
+  tegen ongeautoriseerde wijziging en te exporteren in een gestandaardiseerd formaat.
 pve_tekst: >-
-  Opdrachtnemer levert beveiligingslogging in gestandaardiseerd formaat (Syslog, CEF of JSON). Logretentie
-  minimaal 12 maanden. SIEM-integratie mogelijk via API of protocol.
+  Het product logt beveiligingsrelevante gebeurtenissen, waaronder inloggen, wijzigingen in rechten en beheerhandelingen,
+  met per regel actie, object, resultaat, oorsprong, actor en tijdstip. Logbestanden zijn beschermd tegen ongeautoriseerde
+  wijziging en te exporteren in een gestandaardiseerd formaat.
+per_niveau:
+  n1: De bewaartermijn is door de opdrachtgever in te stellen.
+  n2: >-
+    De bewaartermijn is door de opdrachtgever in te stellen, tot minimaal 12 maanden. Het product is te koppelen
+    aan de beveiligingsmonitoring (SIEM) van de opdrachtgever.
+  n3: >-
+    De bewaartermijn is door de opdrachtgever in te stellen, tot minimaal 12 maanden. Het product is gekoppeld
+    aan de beveiligingsmonitoring (SIEM) van de opdrachtgever, met automatische meldingen.
 niveau: normatief
-moscow: should
+moscow: must
 activatie: always
 van_toepassing:
   type:
   - cots
   - maatwerk
   - ot
-  borging_min: n2
+  borging_min: n1
 verificatie:
-  n1: N.v.t.
+  n1: Logfunctie gedemonstreerd; inhoud van logregels gecontroleerd.
   n2: Logfunctionaliteit gedemonstreerd; formaat gecontroleerd; retentie aantoonbaar.
   n3: SIEM-koppeling operationeel; geautomatiseerde alerting.
 bronnen:
 - Cbb:8-lid-6
 - ISO27002:8.15
+- Cbw:21-lid-3-sub-b
+- BIO2:8.15.01
+- AVG:32-lid-1-sub-d
 grondslag_oorspronkelijk: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
 status: concept

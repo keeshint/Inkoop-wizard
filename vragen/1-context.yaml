@@ -10,10 +10,33 @@ vragen:
     label: Ja
   - waarde: nee
     label: Nee
+- sleutel: bestuurslaag
+  code: A1
+  vraag: Tot welke bestuurslaag hoort uw organisatie?
+  toelichting: >-
+    Bepaalt welke tabel van de Cyberbeveiligingsregeling sector overheid (Cbr) geldt voor cruciale systemen.
+    Rijk: bijlage 1, te beschermen belangen; de stap TBB verschijnt dan. Provincie, gemeente of gemeenschappelijke
+    regeling: bijlage 2, impactniveaus. Voor waterschappen geldt de Cbr niet (art. 2 Cbr). Kies Rijk ook voor
+    zelfstandige bestuursorganen van de centrale overheid.
+  tonen_als:
+    vraag: bio2
+    in:
+    - ja
+  opties:
+  - waarde: rijk
+    label: Rijk (centrale overheid)
+  - waarde: decentraal
+    label: Provincie, gemeente of gemeenschappelijke regeling
+  - waarde: waterschap
+    label: Waterschap
+  - waarde: anders
+    label: Andere organisatie die de BIO2 toepast
 - sleutel: cbw
   code: B
   vraag: Valt uw organisatie onder de Cyberbeveiligingswet (Cbw)?
-  toelichting: 'Essentieel of Belangrijk: motor Cbw + BIO2 + Cbb + UV 2024/2690 is van toepassing.'
+  toelichting: >-
+    Bepaalt de grondslag van de eisen. Bij Nee tonen de eisen geen Cbw en Cbb als bron; de grondslag is dan de eigen
+    risicoanalyse, met de BIO2 en de AVG waar die gelden. De eisen op N1 zijn voor iedereen gelijk.
   opties:
   - waarde: ess
     label: Essentiële entiteit

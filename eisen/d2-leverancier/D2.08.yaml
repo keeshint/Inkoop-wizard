@@ -3,21 +3,26 @@ titel: Aantoonbaar inzicht sub-leveranciersketen
 domein: D2
 categorie: d2-leverancier
 eis: >-
-  De leverancier verschaft voorafgaand aan contractsluiting een overzicht van zijn sub-leveranciersketen
-  voor de gecontracteerde dienst, inclusief locaties en beveiligingsniveaus. Wijzigingen worden minimaal
-  30 dagen vooraf gemeld. De leverancier toont aantoonbaar aan dat beveiligingseisen ook van toepassing
-  zijn op sub-leveranciers.
+  De leverancier geeft vóór contractsluiting inzicht in de keten van toeleveranciers die nodig is voor de gecontracteerde
+  dienst of het product, en in de risico's daarin. Wijzigingen worden minimaal 30 dagen vooraf gemeld.
 pve_tekst: >-
-  Opdrachtnemer verschaft bij contractsluiting een overzicht van de sub-leveranciersketen voor de geleverde
-  dienst (naam, locatie, beveiligingsniveau). Wijzigingen worden minimaal 30 dagen vooraf gemeld. Bewijs
-  van doorleggen eisen naar sub-leveranciers jaarlijks aantoonbaar.
+  Opdrachtnemer verstrekt vóór contractsluiting een overzicht van de toeleveranciers die nodig zijn voor de
+  levering (naam, land en rol) en beschrijft de risico's in die keten. Wijzigingen worden minimaal 30 dagen
+  vooraf gemeld.
+per_niveau:
+  n1: >-
+    Het overzicht omvat de toeleveranciers die toegang hebben tot gegevens of systemen van de opdrachtgever,
+    of zonder wie de levering stopt.
+  n2: >-
+    Het overzicht vermeldt per toeleverancier ook het beveiligingsniveau en het bewijs daarvan.
+  n3: >-
+    Het overzicht vermeldt per toeleverancier ook het beveiligingsniveau en het bewijs daarvan, en wordt jaarlijks
+    samen met de opdrachtgever beoordeeld.
 niveau: normatief
 moscow: must
 activatie: always
-van_toepassing:
-  borging_min: n2
 verificatie:
-  n1: N.v.t.
+  n1: Overzicht ontvangen vóór contractsluiting.
   n2: Overzicht ontvangen en beoordeeld.
   n3: Auditrecht inclusief sub-leveranciers; jaarlijkse ketentoets.
 bronnen:
@@ -27,6 +32,7 @@ bronnen:
 - Cbw:21-lid-4
 - UV2024-2690:Bijlage-5.1.4-sub-g
 - ISO27002:5.21
-grondslag_oorspronkelijk: BIO2 5.21.02–5.21.04 | Cbw art. 21 lid 4 | UV 2024/2690 Bijlage 5.1.4 sub g | ISO 27002:2022
-  §5.21
+- Cbw:21-lid-3-sub-d
+grondslag_oorspronkelijk: BIO2 5.21.02–5.21.04 | Cbw art. 21 lid 4 | UV 2024/2690 Bijlage 5.1.4 sub g | ISO
+  27002:2022 §5.21
 status: concept

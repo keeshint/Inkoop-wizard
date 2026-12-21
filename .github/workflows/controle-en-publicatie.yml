@@ -23,6 +23,8 @@ jobs:
       - run: pip install -r scripts/requirements.txt
       - name: Eisen en vragen controleren en bouwen
         run: python scripts/build.py
+      - name: Ondergrens N1 en activatie testen
+        run: python scripts/test_ondergrens.py
       - name: Site klaarzetten
         if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v4

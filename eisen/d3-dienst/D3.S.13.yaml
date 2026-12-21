@@ -3,8 +3,8 @@ titel: Incident response en escalatieprocedure (SLA-termijnen)
 domein: D3
 categorie: d3-dienst
 eis: >-
-  Het SLA bevat gedocumenteerde escalatieprocedures richting de opdrachtgever: kritiek ≤1 uur, hoog ≤4
-  uur, midden ≤24 uur. De procedure is minimaal jaarlijks getest; testresultaten zijn beschikbaar op verzoek.
+  Het SLA bevat gedocumenteerde escalatieprocedures richting de opdrachtgever: kritiek ≤1 uur, hoog ≤4 uur,
+  midden ≤24 uur. De procedure is minimaal jaarlijks getest; testresultaten zijn beschikbaar op verzoek.
 pve_tekst: >-
   SLA bevat escalatieprocedures: kritiek ≤1 uur, hoog ≤4 uur, midden ≤24 uur. Procedure minimaal jaarlijks
   getest; testresultaten beschikbaar op verzoek.
@@ -26,5 +26,6 @@ bronnen:
 - UV2024-2690:Bijlage-5.1.4-sub-d
 - ISO27002:5.24
 - ISO27002:5.26
+- Cbw:21-lid-3-sub-b
 grondslag_oorspronkelijk: Cbb art. 11 lid 1 | UV 2024/2690 Bijlage 5.1.4 sub d | ISO 27002:2022 §5.14
 status: concept

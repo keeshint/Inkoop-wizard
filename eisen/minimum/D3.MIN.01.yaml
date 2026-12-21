@@ -3,9 +3,8 @@ titel: Basale beveiligingsconfiguratie (hardened)
 domein: D3
 categorie: minimum
 eis: >-
-  Het geleverde product of de dienst is voorzien van een basale beveiligingsconfiguratie: niet-benodigde
-  diensten uitgeschakeld, standaardwachtwoorden gewijzigd, patches actueel. De leverancier verstrekt een
-  hardening-richtlijn.
+  Het geleverde product of de dienst is voorzien van een basale beveiligingsconfiguratie: niet-benodigde diensten
+  uitgeschakeld, standaardwachtwoorden gewijzigd, patches actueel. De leverancier verstrekt een hardening-richtlijn.
 pve_tekst: >-
   Opdrachtnemer levert het product of de dienst in een geharde standaardconfiguratie. Niet-benodigde diensten
   zijn uitgeschakeld; standaardwachtwoorden gewijzigd. Een actuele hardening-richtlijn wordt bij oplevering
@@ -20,5 +19,6 @@ verificatie:
 bronnen:
 - Cbb:11-lid-3
 - ISO27002:8.9
+- Cbw:21-lid-3-sub-e
 grondslag_oorspronkelijk: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
 status: concept

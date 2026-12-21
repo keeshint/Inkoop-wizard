@@ -10,7 +10,7 @@ pve_tekst: >-
   schriftelijke instemming en passende waarborgen.
 niveau: verplicht
 moscow: must
-activatie: nen7510
+activatie: zorg_soevereiniteit
 van_toepassing:
   type:
   - saas
@@ -29,5 +29,9 @@ bronnen:
 - AVG:49
 - Wkkgz:4
 - NEN7510-2:5.14
+opmerkingen:
+- >-
+  Sinds 21 december 2026 alleen bij een aangetoond locatierisico (BIA of baselinetoets). Zonder dat risico
+  geldt D3.S.04.
 grondslag_oorspronkelijk: AVG art. 44 e.v. | Wkkgz art. 4 | NEN 7510-2 §5.14
 status: concept
