@@ -59,6 +59,17 @@ def main():
         if not st:
             continue
         st["_bestand"] = pad.name
+        if st.get("impacttabel"):
+            # één vraag per categorie uit de impacttabel (bijlage 2 Cbr); de teksten blijven letterlijk
+            tab = yaml.safe_load((ROOT / st["impacttabel"]).read_text(encoding="utf-8"))
+            labels = {"zeer_laag": "Zeer laag", "laag": "Laag", "middel": "Middel", "hoog": "Hoog", "zeer_hoog": "Zeer hoog"}
+            impact = [{"sleutel": f"imp_{i:02d}", "code": f"B{i}", "vraag": c["categorie"], "toelichting": c["omschrijving"],
+                       "lijst": True, "impact": True,
+                       "opties": [{"waarde": k, "label": v, "toelichting": c["niveaus"].get(k, "")} for k, v in labels.items()]}
+                      for i, c in enumerate(tab["categorieen"], 1)]
+            st["vragen"] = st["vragen"][:1] + impact + st["vragen"][1:]
+            st["impactbron"] = tab["bron"]
+            del st["impacttabel"]
         stappen.append(st)
         for q in st["vragen"]:
             if q["sleutel"] in sleutels:

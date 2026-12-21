@@ -16,7 +16,7 @@ afgeleid:
     - n1
     - n2
     - n3
-    berekend_in: biv_hoogste
+    berekend_in: impact_hoogste
 regels:
 - id: always
   omschrijving: Altijd van toepassing
@@ -86,15 +86,11 @@ regels:
       - tbb2
       - tbb1
 - id: soevereiniteit
-  omschrijving: BIA of risicoanalyse toont een risico door locatie of jurisdictie
+  omschrijving: Baselinetoets, BIA of risicoanalyse toont een risico door locatie of jurisdictie
   voorwaarde:
-    alle:
-    - vraag: bia
-      in:
-      - ja
-    - vraag: locatie_risico
-      in:
-      - ja
+    vraag: locatie_risico
+    in:
+    - ja
 - id: n2
   omschrijving: Borgingsniveau N2 of hoger
   voorwaarde:
