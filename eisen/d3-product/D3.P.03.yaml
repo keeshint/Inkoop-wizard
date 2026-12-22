@@ -1,24 +1,28 @@
 id: D3.P.03
-titel: Multifactorauthenticatie (MFA), centraal afdwingbaar
+titel: Single sign-on (SSO) en multifactorauthenticatie (MFA)
 domein: D3
 categorie: d3-product
 eis: >-
-  Het product dwingt multifactorauthenticatie (MFA) af, met een eigen voorziening of via koppeling met de
-  identiteitsvoorziening van de opdrachtgever. De opdrachtgever kan MFA centraal verplichten. Is MFA technisch
-  niet mogelijk, bijvoorbeeld bij OT, dan beschrijft de leverancier vervangende maatregelen; de proceseigenaar
-  bij de opdrachtgever keurt die goed.
+  Het product ondersteunt single sign-on (SSO) via koppeling met de identiteitsvoorziening van de
+  opdrachtgever, op basis van een open standaard zoals SAML of OpenID Connect. Multifactorauthenticatie (MFA)
+  is verplicht en loopt bij voorkeur via die koppeling. Voor accounts zonder SSO dwingt het product zelf MFA
+  af: bij voorkeur zonder wachtwoord (passkey of hardwaretoken), anders met een wachtwoord en een tweede
+  factor. Is SSO of MFA technisch niet mogelijk, bijvoorbeeld bij OT, dan beschrijft de leverancier
+  vervangende maatregelen; die gelden pas na goedkeuring door de opdrachtgever.
 pve_tekst: >-
-  Opdrachtnemer levert een product dat multifactorauthenticatie (MFA) afdwingt, met een eigen voorziening of
-  via koppeling met de identiteitsvoorziening van opdrachtgever. Opdrachtgever kan MFA centraal verplichten.
-  Is MFA technisch niet mogelijk, bijvoorbeeld bij OT, dan beschrijft opdrachtnemer vervangende maatregelen;
-  die gelden pas na goedkeuring door opdrachtgever.
+  Het product ondersteunt single sign-on (SSO) via koppeling met de identiteitsvoorziening van opdrachtgever,
+  op basis van een open standaard zoals SAML of OpenID Connect. Multifactorauthenticatie (MFA) is verplicht en
+  loopt bij voorkeur via die koppeling. Voor accounts zonder SSO dwingt het product zelf MFA af: bij voorkeur
+  zonder wachtwoord (passkey of hardwaretoken), anders met een wachtwoord en een tweede factor. Is SSO of MFA
+  technisch niet mogelijk, bijvoorbeeld bij OT, dan beschrijft opdrachtnemer vervangende maatregelen; die
+  gelden pas na goedkeuring door opdrachtgever.
 per_niveau:
   n1: >-
-    Dit geldt ten minste voor beheerders, voor personeel van de leverancier met toegang en voor alle
+    MFA geldt ten minste voor beheerders, voor personeel van de leverancier met toegang en voor alle
     accounts die via internet bereikbaar zijn.
-  n2: Dit geldt voor alle gebruikers en beheerders.
+  n2: MFA geldt voor alle gebruikers en beheerders.
   n3: >-
-    Dit geldt voor alle gebruikers en beheerders. Beheerders gebruiken een vorm die bestand is tegen
+    MFA geldt voor alle gebruikers en beheerders. Beheerders gebruiken een vorm die bestand is tegen
     phishing, zoals een hardwaretoken of passkey.
 niveau: normatief
 moscow: must
@@ -30,8 +34,8 @@ van_toepassing:
   - ot
   borging_min: n1
 verificatie:
-  n1: MFA voor beheer en toegang via internet gedemonstreerd.
-  n2: MFA-functionaliteit gedemonstreerd; productdocumentatie aanwezig.
+  n1: SSO-koppeling en MFA voor beheer en toegang via internet gedemonstreerd.
+  n2: SSO-koppeling in gebruik; MFA voor alle accounts gedemonstreerd.
   n3: MFA verplicht voor alle accounts; naleving gemonitord.
 bronnen:
 - Cbb:15-lid-1
@@ -39,5 +43,10 @@ bronnen:
 - Cbw:21-lid-3-sub-j
 - BIO2:5.17.01
 - AVG:32-lid-1-sub-b
+opmerkingen:
+- >-
+  Volgorde volgens BIO2 5.17.01: MFA waar mogelijk via SSO, eerst wachtwoordloos (passkey), daarna
+  wachtwoord met een tweede factor. Bij vervangende maatregelen keurt de proceseigenaar goed en is de CISO
+  betrokken.
 grondslag_oorspronkelijk: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
-status: concept
+status: beoordeeld
