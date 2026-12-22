@@ -96,9 +96,9 @@ eis(not {i for i in selectie(**{**AI, "ai": "nee"}) if ".AI." in i or i in ("D1.
 for t, n in product(TYPEN, ORDE):
     eis("D3.MIN.04" in selectie(**BASIS, internet="ja", type=t, borgingsniveau=n), f"{t} {n}: penetratietest ontbreekt bij een systeem op internet")
     eis(("D3.MIN.04" in selectie(**BASIS, internet="nee", type=t, borgingsniveau=n)) == (n != "n1"), f"{t} {n}: penetratietest zonder internet hoort vanaf N2")
-# 6. alle 21 aspecten van de baselinetoets tellen mee (bijlage 2 Cbr kent geen uitzondering)
+# 6. alle 21 aspecten van de impacttabel tellen mee (bijlage 2 Cbr kent geen uitzondering)
 aspecten = [q for s in M["stappen"] for q in s["vragen"] if q.get("impact")]
-eis(len(aspecten) == 21 and all(q["telt_mee"] for q in aspecten), "niet alle 21 aspecten van de baselinetoets tellen mee")
+eis(len(aspecten) == 21 and all(q["telt_mee"] for q in aspecten), "niet alle 21 aspecten van de impacttabel tellen mee")
 # 6b. elke beheersmaatregel uit ISO 27002 is zichtbaar, ook zonder overheidsmaatregel (BIO2 deel 2, inleiding)
 eis(len(M["beheersmaatregelen"]["per_nummer"]) == 93, "niet alle 93 beheersmaatregelen hebben een doel")
 met_om = {b["ouder"] for b in M["bronnen"].values() if b["kader"] == "BIO2" and b.get("status") == "actief"}

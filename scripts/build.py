@@ -89,14 +89,14 @@ def main():
                 impact.append({
                     "sleutel": f"imp_{a['nr']:02d}", "code": f"B{a['nr']}",
                     "vraag": a["aspect"].replace(" — ", ": ") + ("" if a["telt_mee"] else " (informatief, telt niet mee)"),
-                    "toelichting": a["vraag"], **({"afwijking": x["reden"]} if x else {}), "tabel": True, "impact": True, "telt_mee": a["telt_mee"], "biv": a["biv"],
+                    "toelichting": a["vraag"], **({"afwijking": x["reden"]} if x.get("reden") else {}), "tabel": True, "impact": True, "telt_mee": a["telt_mee"], "biv": a["biv"],
                     "bijlage2": cat["categorie"],
                     "tonen_als": {"vraag": "belang_bron", "in": ["baselinetoets"]},
                     "opties": [{"waarde": k, "label": v, "toelichting": a["niveaus"][k],
                                 "grondslag": cat["niveaus"].get(k, "")} for k, v in labels.items()]})
             pos = next(i for i, q in enumerate(st["vragen"]) if q["sleutel"] == "locatie_risico")
             st["vragen"] = st["vragen"][:pos] + impact + st["vragen"][pos:]
-            st["impactbron"] = f"{bt['bron']}; {tab['bron']}"
+            st["impactbron"] = tab["bron"]
             del st["baselinetoets"], st["impacttabel"]
         stappen.append(st)
         for q in st["vragen"]:

@@ -13,7 +13,9 @@ De wizard ondersteunt stap 1 (initiatief en behoefte) en stap 2 (voorbereiden en
 1. **Organisatiecontext**: BIO2, bestuurslaag, Cbw, persoonsgegevens, zorg, ABRO, soort product of dienst, inkoopvoorwaarden, AI.
 2. **TBB-classificatie**: voor het Rijk (bijlage 1 Cbr) en als de ABRO van toepassing is, in een tabel met de letterlijke tekst van bijlage 1.
 3. **Reikwijdte ABRO**: alleen als de ABRO van toepassing is.
-4. **Belang voor de organisatie (BIA of baselinetoets)**: kies de uitkomst van een eigen BIA (zeer laag t/m zeer hoog, met verplichte verwijzing) of vul de baselinetoets in als alternatieve BIA. De baselinetoets volgt de Generieke Baselinetoets BIO2 3.2 (21 aspecten; aspect 21, privacy, is in de toets informatief maar telt hier mee omdat bijlage 2 Cbr geen uitzondering kent); de aspecten staan in een tabel zoals in de toets, en per cel is de letterlijke tekst van bijlage 2 van de Cyberbeveiligingsregeling te tonen. Het hoogste aspect geeft het belang; hoog of zeer hoog vraagt volgens de toets een aanvullende risicoanalyse. Of het systeem cruciaal is, hangt af van de bestuurslaag: decentraal bij hoog of zeer hoog (art. 4, derde lid, Cbr), Rijk bij TBB3 of hoger (tweede lid); voor waterschappen geldt de Cbr niet. Zeer laag of laag geeft borgingsniveau N1, middel N2, hoog of zeer hoog N3. De toets geeft ook een indicatief BIV-profiel en de hersteldoelen RPO en RTO. De soevereiniteitseisen gelden alleen als de BIA of de toets een risico door locatie of jurisdictie toont.
+4. **Belang voor de organisatie (BIA of impacttabel)**: kies de uitkomst van een eigen BIA (zeer laag t/m zeer hoog, met verplichte verwijzing) of schat de business impact in met de impacttabel. De tabel heeft de 21 aspecten van bijlage 2 van de Cyberbeveiligingsregeling sector overheid (Cbr); per cel is de letterlijke tekst te tonen. Het hoogste aspect geeft het belang. Of het systeem cruciaal is, hangt af van de bestuurslaag: decentraal bij hoog of zeer hoog (art. 4, derde lid, Cbr), Rijk bij TBB3 of hoger (tweede lid), waterschap bij hoog of zeer hoog (art. 7, tweede lid, Cyberbeveiligingsregeling IenW). Zeer laag of laag geeft borgingsniveau N1, middel N2, hoog of zeer hoog N3. De tabel geeft ook een indicatief BIV-profiel en de hersteldoelen RPO en RTO. De soevereiniteitseisen gelden alleen als de BIA of de impactinschatting een risico door locatie of jurisdictie toont.
+
+   De impacttabel is geen baselinetoets. De Generieke Baselinetoets BIO2 bepaalt of een aanvullende risicoanalyse nodig is; de wizard bepaalt welke eisen in het programma van eisen komen. Daarom telt aspect 21 (privacy) in de wizard mee en in de toets niet. De korte celteksten zijn wel uit de toets overgenomen.
 5. **Eisen en export**: de eisen die van toepassing zijn, per domein, met MoSCoW, toepassingsafweging, verificatie per borgingsniveau en bronnen. Export als Excel, CSV of PDF; antwoorden opslaan en later weer laden.
 
 | Domein | Betekenis | Waar de eis terechtkomt |
@@ -62,7 +64,7 @@ scripts/import_eu.py           leest een EU-verordening uit het Publicatieblad (
 scripts/import_eu_geconsolideerd.py leest de geconsolideerde AI-verordening in (xhtml, met de wijziging door Verordening (EU) 2026/1744)
 scripts/import_cbr_bijlage1.py leest bijlage 1 (te beschermen belangen centrale overheden) van de Cbr letterlijk in naar model/tbbtabel.yaml
 scripts/import_cbr_bijlage2.py leest bijlage 2 (impactniveaus decentrale overheden) van de Cbr letterlijk in naar model/impacttabel.yaml
-scripts/import_baselinetoets.py leest de impactaspecten uit de Generieke Baselinetoets BIO2 3.2 (xlsx) naar model/baselinetoets.yaml
+scripts/import_baselinetoets.py leest de impactaspecten uit de Generieke Baselinetoets BIO2 3.3 (xlsx) naar model/baselinetoets.yaml
 docs/index.html                de wizard (GitHub Pages)
 docs/xlsx.js                   schrijft het Excel-bestand in de browser, zonder externe bibliotheek
 ```

@@ -206,17 +206,18 @@
     const nrs = st.vragen.map(q => T.a[q.sleutel]).filter(w => w && w !== "geen").map(w => parseInt(w.replace("tbb", ""), 10));
     return nrs.length ? "tbb" + Math.min(...nrs) : "geen";
   }
-  // baselinetoets (bijlage 2 Cbr): de categorie met de hoogste impact bepaalt het impactniveau en daarmee het borgingsniveau
+  // impacttabel (bijlage 2 Cbr): de categorie met de hoogste impact bepaalt het impactniveau en daarmee het borgingsniveau
   const ORD = { n1: 1, n2: 2, n3: 3 };
   const IMPACT_ORDE = ["zeer_laag", "laag", "middel", "hoog", "zeer_hoog"];
-  // bestuurslaag bepaalt welke tabel van de Cbr geldt: bijlage 1 (Rijk), bijlage 2 (decentraal) of geen (waterschap, overig)
+  // bestuurslaag bepaalt welke tabel van de Cbr geldt: bijlage 1 (Rijk), bijlage 2 (decentraal) ; een waterschap valt onder de Cyberbeveiligingsregeling IenW
   const laag = () => T.a.bio2 === "ja" ? T.a.bestuurslaag || null : null;
   const metCbw = () => T.a.cbw !== "nee";   // "onbekend" telt mee tot is vastgesteld dat de Cbw niet geldt
   const TBB_CRUCIAAL = ["tbb3", "tbb2", "tbb1"];
   function cruciaalTekst(hoog) {
-    if (T.a.cbw !== "ess") return "";       // de Cbr geldt alleen voor essentiële entiteiten in de sector overheid
+    if (T.a.cbw !== "ess") return "";       // de regelingen gelden alleen voor essentiële entiteiten
     if (laag() === "decentraal" && hoog) return "cruciaal netwerk- en informatiesysteem (art. 4, derde lid, Cbr)";
     if (laag() === "rijk" && TBB_CRUCIAAL.includes(tbbNiveau())) return `cruciaal netwerk- en informatiesysteem (art. 4, tweede lid, Cbr; ${tbbNiveau().toUpperCase()})`;
+    if (laag() === "waterschap" && hoog) return "cruciaal netwerk- en informatiesysteem (art. 7, tweede lid, Cyberbeveiligingsregeling IenW)";
     return "";
   }
   const IMPACT_LABEL = { zeer_laag: "zeer laag", laag: "laag", middel: "middel", hoog: "hoog", zeer_hoog: "zeer hoog" };
@@ -269,26 +270,26 @@
     const l = laag();
     if (l === "decentraal") return T.a.cbw === "ess" ? "Bijlage 2 van de Cbr geldt voor uw organisatie. Bij hoog of zeer hoog is het systeem cruciaal (art. 4, derde lid, Cbr)." : "Bijlage 2 van de Cbr geldt voor essentiële entiteiten; hier is de tabel alleen een meetlat.";
     if (l === "rijk") return "Voor het Rijk bepaalt bijlage 1 van de Cbr (stap TBB) of een systeem cruciaal is. Bijlage 2 is hier alleen een meetlat voor het belang. Een cruciaal systeem krijgt altijd N3.";
-    if (l === "waterschap") return "De Cbr geldt niet voor waterschappen (art. 2 Cbr). Bijlage 2 is hier alleen een meetlat voor het belang.";
+    if (l === "waterschap") return T.a.cbw === "ess" ? "Voor uw waterschap geldt de Cyberbeveiligingsregeling IenW (Stcrt. 2026, 24093). De bijlage daarvan kent dezelfde 21 impactcategorieën als deze tabel. Bij hoog of zeer hoog is het systeem cruciaal (art. 7, tweede lid)." : "De tabel in de Cyberbeveiligingsregeling IenW geldt voor essentiële entiteiten; hier is de tabel alleen een meetlat.";
     return "Bijlage 2 van de Cbr is geschreven voor decentrale overheden en is hier alleen een meetlat voor het belang.";
   }
   function impactTekst(b) {
     if (!b.impact) return "";
     const bep = b.bepalend.length > 3 ? b.bepalend.slice(0, 3).join("; ") + ` en ${b.bepalend.length - 3} andere categorieën` : b.bepalend.join("; ");
     if (b.bron === "eigen_bia") return `Belang voor de organisatie ${IMPACT_LABEL[b.impact]} (uit eigen BIA)${b.cruciaal ? "; " + b.cruciaal : ""}.`;
-    return `Belang voor de organisatie ${IMPACT_LABEL[b.impact]} (baselinetoets)${b.cruciaal ? "; " + b.cruciaal : ""}. Bepalend: ${bep}.`;
+    return `Belang voor de organisatie ${IMPACT_LABEL[b.impact]} (impacttabel)${b.cruciaal ? "; " + b.cruciaal : ""}. Bepalend: ${bep}.`;
   }
   function meldingOnderbouwing() {
     const b = borging();
-    if (!b.impact) return "Het belang voor de organisatie is nog niet bepaald (eigen BIA of baselinetoets). Het borgingsniveau is daardoor niet bepaald en alle eisen worden getoond.";
-    if (T.a.bio2 === "ja" && !laag()) return "De bestuurslaag (vraag A1) is niet ingevuld. Daardoor is niet bepaald of het systeem cruciaal is volgens de Cbr.";
+    if (!b.impact) return "Het belang voor de organisatie is nog niet bepaald (eigen BIA of impacttabel). Het borgingsniveau is daardoor niet bepaald en alle eisen worden getoond.";
+    if (T.a.bio2 === "ja" && !laag()) return "De bestuurslaag (vraag A1) is niet ingevuld. Daardoor is niet bepaald of het systeem cruciaal is.";
     if (laag() === "rijk" && !tbbBeoordeeld()) return "De te beschermen belangen (stap TBB) zijn niet volledig beoordeeld. Voor het Rijk bepaalt die tabel of het systeem cruciaal is.";
-    if (b.bron === "baselinetoets" && b.hoog) return "Volgens de baselinetoets (werkwijze Basis, kans 3) is een aanvullende risicoanalyse vereist: het risiconiveau is Hoog. Betrek de proceseigenaar, systeemeigenaar en CISO.";
+    if (b.bron === "baselinetoets" && b.hoog) return "De impact is hoog of zeer hoog. Deze wizard bepaalt alleen welke eisen in het programma van eisen komen. Of een aanvullende risicoanalyse nodig is, stelt u apart vast, bijvoorbeeld met de Generieke Baselinetoets BIO2.";
     return "";
   }
   function onderbouwingTekst() {
     const b = borging(); const niv = (waarden().borgingsniveau || "-").toUpperCase();
-    if (!b.impact) return b.bron === "baselinetoets" ? `Baselinetoets onvolledig (${b.ingevuld} van ${b.totaal} aspecten)` : "Belang voor de organisatie niet bepaald";
+    if (!b.impact) return b.bron === "baselinetoets" ? `Impacttabel onvolledig (${b.ingevuld} van ${b.totaal} aspecten)` : "Belang voor de organisatie niet bepaald";
     if (b.bron === "eigen_bia") return `${impactTekst(b)} Bron: ${String(T.a.bia_verwijzing || "").trim() || "verwijzing ontbreekt"}. Borgingsniveau ${niv}.`;
     return `${impactTekst(b)} Impactprofiel (indicatief): ${["B", "I", "V"].map(l => l + " " + (b.biv[l] ? IMPACT_LABEL[b.biv[l]] : "-")).join(", ")}. Borgingsniveau ${niv}. Hersteldoelen: RPO ${b.rpo}; RTO ${b.rto}.`;
   }
@@ -376,7 +377,7 @@
     </fieldset>`;
   }
 
-  // aspect 5 van de baselinetoets hoort bij de uitkomst van stap TBB te passen (bijlage 2 Cbr: TBB4 laag of middel, TBB3 hoog, TBB2 en TBB1 zeer hoog)
+  // aspect 5 van de impacttabel hoort bij de uitkomst van stap TBB te passen (bijlage 2 Cbr: TBB4 laag of middel, TBB3 hoog, TBB2 en TBB1 zeer hoog)
   function tbbWijktAf() {
     const past = { geen: ["zeer_laag"], tbb4: ["laag", "middel"], tbb3: ["hoog"], tbb2: ["zeer_hoog"], tbb1: ["zeer_hoog"] };
     return !!T.a.imp_05 && tbbBeoordeeld() && !(past[tbbNiveau()] || []).includes(T.a.imp_05);
@@ -384,7 +385,7 @@
   // tabel zoals in de Generieke Baselinetoets: per aspect een rij, per niveau een kolom; de hele cel is aan te klikken
   function tabelHtml(st, qs) {
     const imp = st.berekening.soort === "impact_hoogste"; const letterlijk = imp && T.letterlijk;
-    const cruciaal = (w) => T.a.cbw === "ess" && (imp ? laag() === "decentraal" && ["hoog", "zeer_hoog"].includes(w) : laag() === "rijk" && TBB_CRUCIAAL.includes(w));
+    const cruciaal = (w) => T.a.cbw === "ess" && (imp ? ["decentraal", "waterschap"].includes(laag()) && ["hoog", "zeer_hoog"].includes(w) : laag() === "rijk" && TBB_CRUCIAAL.includes(w));
     const kolommen = imp ? IMPACT_ORDE.map((w, i) => [w, `${i + 1}. ${qs[0].opties[i].label}`]) : [["geen", "Geen"], ["tbb4", "TBB4"], ["tbb3", "TBB3"], ["tbb2", "TBB2"], ["tbb1", "TBB1"]];
     const rubr = { geen: "onder de drempel", tbb4: "laagste", tbb1: "hoogste" };
     const tbbSt = D.stappen.find(s => s.berekening && s.berekening.soort === "tbb_hoogste");
@@ -607,14 +608,14 @@
   function grondslagTekst() {
     const d = [];
     if (metCbw()) d.push("Cyberbeveiligingswet (zorgplicht art. 21) en Cyberbeveiligingsbesluit" + (T.a.cbw === "onbekend" ? " (nog vast te stellen of de Cbw geldt)" : ""));
-    if (T.a.bio2 === "ja") d.push("BIO2");
+    if (T.a.bio2 === "ja") d.push("BIO2" + (T.a.cbw !== "ess" ? "" : ["rijk", "decentraal"].includes(laag()) ? " (Cyberbeveiligingsregeling sector overheid, art. 5)" : laag() === "waterschap" ? " (Cyberbeveiligingsregeling IenW, art. 8)" : ""));
     if (!d.length) d.push("eigen risicoanalyse");
     if (T.a.ai === "ja") d.push("AI-verordening");
     if (voldoet(regels.privacy.voorwaarde)) d.push("AVG (art. 28 en 32)");
     if (T.a.nen7510 === "ja") d.push("NEN 7510");
     return d.join("; ");
   }
-  // eis of PvE-tekst voor het gekozen borgingsniveau, met de hersteldoelen uit de baselinetoets
+  // eis of PvE-tekst voor het gekozen borgingsniveau, met de hersteldoelen uit de impacttabel
   function hersteldoelen() {
     const b = borging(); const m = (s) => (String(s || "").match(/≤\s*\d+\s*[a-z]+/i) || [""])[0];
     return m(b.rpo) && m(b.rto) ? `maximaal dataverlies (RPO) ${m(b.rpo)}, maximale hersteltijd (RTO) ${m(b.rto)}` : "[RPO en RTO uit de BIA invullen]";
@@ -894,7 +895,7 @@
       <ul>
         <li><strong>Verplicht, normatief, aanbevolen.</strong> Verplichte eisen volgen uit een wet of kader dat voor uw organisatie geldt; geldt dat kader niet, dan toont de wizard de eis als normatief. Normatieve eisen kunt u met motivering buiten toepassing laten. Aanbevolen eisen zijn goede praktijk.</li>
         <li><strong>MoSCoW.</strong> Per eis kunt u must, should, could of won't kiezen voor het programma van eisen.</li>
-        <li><strong>Borgingsniveau N1 tot en met N3.</strong> Volgt uit het belang van het proces of de applicatie voor de organisatie (stap 4): de uitkomst van een eigen BIA of van de baselinetoets, op de schaal van bijlage 2 van de Cyberbeveiligingsregeling sector overheid. Zeer laag of laag geeft N1, middel N2, hoog of zeer hoog N3. N1 is de ondergrens en is voor iedereen gelijk; de Cbw, de BIO2 en de AVG bepalen de grondslag. Het niveau bepaalt welke zwaardere eisen gelden en hoe zwaar de verificatie bij de leverancier is.</li>
+        <li><strong>Borgingsniveau N1 tot en met N3.</strong> Volgt uit het belang van het proces of de applicatie voor de organisatie (stap 4): de uitkomst van een eigen BIA of van de impacttabel, op de schaal van bijlage 2 van de Cyberbeveiligingsregeling sector overheid. Zeer laag of laag geeft N1, middel N2, hoog of zeer hoog N3. N1 is de ondergrens en is voor iedereen gelijk; de Cbw, de BIO2 en de AVG bepalen de grondslag. Het niveau bepaalt welke zwaardere eisen gelden en hoe zwaar de verificatie bij de leverancier is.</li>
         <li><strong>TBB-niveau (ABRO 2026).</strong> TBB4 Departementaal VERTROUWELIJK, TBB3 Stg. CONFIDENTIEEL, TBB2 Stg. GEHEIM, TBB1 Stg. ZEER GEHEIM. Het niveau en de aard van de opdracht bepalen welke ABRO-eisen gelden. Eisen met een open bolletje uit bijlage 11 waarvan de voorwaarde nog onbekend is, staan op should.</li>
         <li><strong>Domeinen.</strong> D1 eigen organisatie, D2 de leverancier als organisatie, D3 het product of de dienst.</li>
       </ul>

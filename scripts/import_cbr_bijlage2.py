@@ -42,10 +42,10 @@ def celtekst(woorden):
         l = l.replace("(cid:129)", "•").replace("\u00ad", "-")
         if not t:
             t = l
-        elif t.endswith("-") and l[:1].islower() and not re.search(r"(^|\s)(en|of)-$", t):
+        elif t.endswith("-") and l[:1].islower() and not re.search(r"(^|\s)(en|of)-$", t) and not re.match(r"(en|of)\b", l):
             voor = re.search(r"(\w+)-$", t).group(1)
             na = re.match(r"\w+", l).group(0)
-            if (voor + na).lower() in WOORDEN or (voor + "-" + na).lower() not in WOORDEN and not re.match(r"^(niet|media)$", voor.lower()):
+            if (voor + na).lower() in WOORDEN or (voor + "-" + na).lower() not in WOORDEN and not re.match(r"^(niet|media|visa)$", voor.lower()):
                 t = t[:-1] + l
             else:
                 t += l

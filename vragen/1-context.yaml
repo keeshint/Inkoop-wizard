@@ -14,9 +14,11 @@ vragen:
   code: A1
   vraag: Tot welke bestuurslaag hoort uw organisatie?
   toelichting: >-
-    Bepaalt welke tabel van de Cyberbeveiligingsregeling sector overheid (Cbr) geldt voor cruciale systemen.
+    Bepaalt welke regeling en welke tabel gelden voor cruciale systemen. Rijk en decentraal vallen onder de
+    Cyberbeveiligingsregeling sector overheid (Cbr).
     Rijk: bijlage 1, te beschermen belangen; de stap TBB verschijnt dan. Provincie, gemeente of gemeenschappelijke
-    regeling: bijlage 2, impactniveaus. Voor waterschappen geldt de Cbr niet (art. 2 Cbr). Kies Rijk ook voor
+    regeling: bijlage 2, impactniveaus. Waterschap: de Cyberbeveiligingsregeling IenW, met dezelfde
+    impactcategorieën in de bijlage. Kies Rijk ook voor
     zelfstandige bestuursorganen van de centrale overheid.
   tonen_als:
     vraag: bio2

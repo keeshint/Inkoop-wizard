@@ -1,10 +1,9 @@
 stap: 4
-titel: Belang voor de organisatie (BIA of baselinetoets)
+titel: Belang voor de organisatie (BIA of impacttabel)
 toelichting: >-
   Bepaal hoe belangrijk het proces of de applicatie is voor de organisatie. Dat kan met de uitkomst van een eigen
-  BIA, of met de baselinetoets als alternatieve BIA. De baselinetoets volgt de Generieke Baselinetoets BIO2
-  (versie 3.2) en de impactniveaus uit bijlage 2 van de Cyberbeveiligingsregeling sector overheid (Stcrt. 2026,
-  27679); de letterlijke tekst van de regeling is per cel te tonen. Het hoogste aspect bepaalt het belang, en het belang
+  BIA, of met de impacttabel: een inschatting van de business impact op 21 aspecten. De tabel volgt bijlage 2 van de
+  Cyberbeveiligingsregeling sector overheid (Stcrt. 2026, 27679); de letterlijke tekst van de regeling is per cel te tonen. Het hoogste aspect bepaalt het belang, en het belang
   bepaalt het borgingsniveau: zeer laag of laag geeft N1, middel N2, hoog of zeer hoog N3.
 berekening:
   soort: impact_hoogste
@@ -15,19 +14,18 @@ berekening:
     middel: n2
     hoog: n3
     zeer_hoog: n3
+# De korte celteksten komen uit de Generieke Baselinetoets BIO2 (zelfde aspecten). Het doel verschilt: de toets bepaalt of een
+# aanvullende risicoanalyse nodig is, de wizard bepaalt welke eisen in het PvE komen. Daarom telt aspect 21 hier wel mee en in
+# de toets niet (besluit van Kees Hintzbergen, 22 december 2026).
 baselinetoets: model/baselinetoets.yaml
 afwijkingen:
   '5':
     vraag: Welk TBB-niveau is van toepassing? Vul de uitkomst van de stap TBB in; is die stap er niet, kies dan zeer laag.
-    reden: In de Generieke Baselinetoets komt deze score uit tabblad 1b.
   '21':
     telt_mee: true
     biv:
     - V
     vraag: Hoe ernstig is de privacyinbreuk voor betrokkenen bij een incident? Een hoog privacyrisico vraagt daarnaast een DPIA (AVG art. 35).
-    reden: >-
-      In de Generieke Baselinetoets 3.2 is dit aspect informatief. Bijlage 2 van de Cbr kent die uitzondering niet: de
-      categorie met de hoogste impact bepaalt de uitkomst. In de wizard telt het aspect daarom mee.
 impacttabel: model/impacttabel.yaml
 niveaus:
 - waarde: n1
@@ -48,7 +46,7 @@ vragen:
     label: Uit een eigen BIA
     toelichting: Vul de uitkomst van de BIA in en verwijs naar het document.
   - waarde: baselinetoets
-    label: Met de baselinetoets als alternatieve BIA
+    label: Met de impacttabel (inschatting van de business impact)
     toelichting: Beoordeel per aspect de impact bij uitval, manipulatie of openbaarmaking.
 - sleutel: belang_bia
   code: B0a
@@ -82,7 +80,7 @@ vragen:
 - sleutel: locatie_risico
   code: B99
   vraag: >-
-    Blijkt uit de BIA of de baselinetoets een risico door de locatie van de gegevens of de jurisdictie van de
+    Blijkt uit de BIA of de impactinschatting een risico door de locatie van de gegevens of de jurisdictie van de
     leverancier?
   toelichting: >-
     Alleen bij ja worden de soevereiniteitseisen opgenomen. Geen wet verplicht deze eisen; zonder onderbouwing zijn

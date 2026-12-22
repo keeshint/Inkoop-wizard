@@ -385,7 +385,7 @@
    },
    {
     "id": "soevereiniteit",
-    "omschrijving": "Baselinetoets, BIA of risicoanalyse toont een risico door locatie of jurisdictie",
+    "omschrijving": "BIA, impactinschatting of risicoanalyse toont een risico door locatie of jurisdictie",
     "voorwaarde": {
      "vraag": "locatie_risico",
      "in": [
@@ -545,7 +545,7 @@
      "sleutel": "bestuurslaag",
      "code": "A1",
      "vraag": "Tot welke bestuurslaag hoort uw organisatie?",
-     "toelichting": "Bepaalt welke tabel van de Cyberbeveiligingsregeling sector overheid (Cbr) geldt voor cruciale systemen. Rijk: bijlage 1, te beschermen belangen; de stap TBB verschijnt dan. Provincie, gemeente of gemeenschappelijke regeling: bijlage 2, impactniveaus. Voor waterschappen geldt de Cbr niet (art. 2 Cbr). Kies Rijk ook voor zelfstandige bestuursorganen van de centrale overheid.",
+     "toelichting": "Bepaalt welke regeling en welke tabel gelden voor cruciale systemen. Rijk en decentraal vallen onder de Cyberbeveiligingsregeling sector overheid (Cbr). Rijk: bijlage 1, te beschermen belangen; de stap TBB verschijnt dan. Provincie, gemeente of gemeenschappelijke regeling: bijlage 2, impactniveaus. Waterschap: de Cyberbeveiligingsregeling IenW, met dezelfde impactcategorieën in de bijlage. Kies Rijk ook voor zelfstandige bestuursorganen van de centrale overheid.",
      "tonen_als": {
       "vraag": "bio2",
       "in": [
@@ -1374,8 +1374,8 @@
   },
   {
    "stap": 4,
-   "titel": "Belang voor de organisatie (BIA of baselinetoets)",
-   "toelichting": "Bepaal hoe belangrijk het proces of de applicatie is voor de organisatie. Dat kan met de uitkomst van een eigen BIA, of met de baselinetoets als alternatieve BIA. De baselinetoets volgt de Generieke Baselinetoets BIO2 (versie 3.2) en de impactniveaus uit bijlage 2 van de Cyberbeveiligingsregeling sector overheid (Stcrt. 2026, 27679); de letterlijke tekst van de regeling is per cel te tonen. Het hoogste aspect bepaalt het belang, en het belang bepaalt het borgingsniveau: zeer laag of laag geeft N1, middel N2, hoog of zeer hoog N3.",
+   "titel": "Belang voor de organisatie (BIA of impacttabel)",
+   "toelichting": "Bepaal hoe belangrijk het proces of de applicatie is voor de organisatie. Dat kan met de uitkomst van een eigen BIA, of met de impacttabel: een inschatting van de business impact op 21 aspecten. De tabel volgt bijlage 2 van de Cyberbeveiligingsregeling sector overheid (Stcrt. 2026, 27679); de letterlijke tekst van de regeling is per cel te tonen. Het hoogste aspect bepaalt het belang, en het belang bepaalt het borgingsniveau: zeer laag of laag geeft N1, middel N2, hoog of zeer hoog N3.",
    "berekening": {
     "soort": "impact_hoogste",
     "uitkomst": "borgingsniveau",
@@ -1417,7 +1417,7 @@
       },
       {
        "waarde": "baselinetoets",
-       "label": "Met de baselinetoets als alternatieve BIA",
+       "label": "Met de impacttabel (inschatting van de business impact)",
        "toelichting": "Beoordeel per aspect de impact bij uitval, manipulatie of openbaarmaking."
       }
      ]
@@ -1682,7 +1682,6 @@
      "code": "B5",
      "vraag": "Te beschermen belangen (ABDO/ABRO/TBB)",
      "toelichting": "Welk TBB-niveau is van toepassing? Vul de uitkomst van de stap TBB in; is die stap er niet, kies dan zeer laag.",
-     "afwijking": "In de Generieke Baselinetoets komt deze score uit tabblad 1b.",
      "tabel": true,
      "impact": true,
      "telt_mee": true,
@@ -1814,7 +1813,7 @@
       {
        "waarde": "middel",
        "label": "Middel",
-       "toelichting": "Schade aan belangen gemeente/provincie/GR",
+       "toelichting": "Schade aan belangen van de entiteit",
        "grondslag": "Indien kennisname door niet-geautoriseerden schade kan toebrengen aan de belangen van de essentiële entiteit"
       },
       {
@@ -1958,31 +1957,31 @@
       {
        "waarde": "zeer_laag",
        "label": "Zeer laag",
-       "toelichting": "Geen politieke gevolgen; nauwelijks merkbaar",
+       "toelichting": "Geen politieke aandacht of risico",
        "grondslag": "Geen politieke aandacht of risico. De situatie heeft geen invloed op bestuurders of vertegenwoordigend orgaan, en blijft binnen de organisatie."
       },
       {
        "waarde": "laag",
        "label": "Laag",
-       "toelichting": "Beperkte politieke gevolgen; klein effect op beleid",
+       "toelichting": "Beperkte gevoeligheid; geen publieke aandacht",
        "grondslag": "Beperkte politieke gevoeligheid. Mogelijk bestuurlijke notitie of korte interne afstemming, maar geen publieke aandacht of aandacht van het vertegenwoordigend orgaan."
       },
       {
        "waarde": "middel",
        "label": "Middel",
-       "toelichting": "Duidelijke politieke gevolgen; invloed op beleid/relaties",
+       "toelichting": "Matige impact; kans op vragen of lokale media",
        "grondslag": "Matige politieke impact. Er is kans op vragen uit het vertegenwoordigend orgaan of lokale media-aandacht. Bestuurders moeten intern of in het vertegenwoordigend orgaan toelichten wat er is gebeurd."
       },
       {
        "waarde": "hoog",
        "label": "Hoog",
-       "toelichting": "Aanzienlijke politieke gevolgen; mogelijk grote beleidswijzigingen",
+       "toelichting": "Duidelijke gevolgen; bestuurders moeten zich verantwoorden",
        "grondslag": "Duidelijke politieke gevolgen. De kwestie leidt tot publieke discussie of mediabelangstelling, politieke druk of reputatieschade. Bestuurders worden ter verantwoording geroepen en moeten zich verantwoorden naar aanleiding van verantwoordingsvragen (vragen in het vertegenwoordigend lichaam gesteld). Er wordt een (lokaal) parlementair onderzoek ingesteld."
       },
       {
        "waarde": "zeer_hoog",
        "label": "Zeer hoog",
-       "toelichting": "Catastrofale politieke gevolgen; ontslag of grote beleidscrises",
+       "toelichting": "Ernstige impact; moties van wantrouwen of aftreden bestuurders",
        "grondslag": "Ernstige politieke impact. De kwestie veroorzaakt grote politieke en publieke ophef, mogelijk moties van wantrouwen of aftreden van bestuurders. Vertrouwen in bestuurders of vertegenwoordigers komt ernstig onder druk te staan. Er is sprake van een enquête."
       }
      ]
@@ -2023,13 +2022,13 @@
        "waarde": "middel",
        "label": "Middel",
        "toelichting": "Merkbare diplomatieke schade; samenwerking moeilijker",
-       "grondslag": "• Merkbare diplomatieke schade. Relaties met andere landen verslechteren tot een punt waarop samenwerking in bepaalde gebieden moeilijker wordt. Dit kan bijvoorbeeld leiden tot vertragingen in internationale handel, samenwerking of informatieuitwisseling.\n• Effect op burgergerichte processen: Burgers kunnen langere wachttijden ondervinden bij grensoverschrijdende diensten zoals visaaanvragen, internationale handel of hulp in het buitenland. Er kunnen ook meer bureaucratische hindernissen ontstaan bij internationale procedures."
+       "grondslag": "• Merkbare diplomatieke schade. Relaties met andere landen verslechteren tot een punt waarop samenwerking in bepaalde gebieden moeilijker wordt. Dit kan bijvoorbeeld leiden tot vertragingen in internationale handel, samenwerking of informatieuitwisseling.\n• Effect op burgergerichte processen: Burgers kunnen langere wachttijden ondervinden bij grensoverschrijdende diensten zoals visa-aanvragen, internationale handel of hulp in het buitenland. Er kunnen ook meer bureaucratische hindernissen ontstaan bij internationale procedures."
       },
       {
        "waarde": "hoog",
        "label": "Hoog",
        "toelichting": "Aanzienlijke diplomatieke schade; verlies strategische samenwerking",
-       "grondslag": "• Aanzienlijke diplomatieke schade. De relaties met belangrijke diplomatieke partners verslechteren aanzienlijk, wat leidt tot vertragingen of beperkingen in internationale samenwerking, en tot verlies van toegang tot strategische informatie of samenwerkingsovereenkomsten.\n• Effect op burgergerichte processen: Burgers ondervinden duidelijke problemen, zoals een aanzienlijke afname in toegang tot consulaire diensten in het buitenland, problemen bij internationale reisof handelsregelingen, en moeilijkheden in grensoverschrijdende communicatie en samenwerking. Er is sprake van toenemende ontevredenheid."
+       "grondslag": "• Aanzienlijke diplomatieke schade. De relaties met belangrijke diplomatieke partners verslechteren aanzienlijk, wat leidt tot vertragingen of beperkingen in internationale samenwerking, en tot verlies van toegang tot strategische informatie of samenwerkingsovereenkomsten.\n• Effect op burgergerichte processen: Burgers ondervinden duidelijke problemen, zoals een aanzienlijke afname in toegang tot consulaire diensten in het buitenland, problemen bij internationale reis- of handelsregelingen, en moeilijkheden in grensoverschrijdende communicatie en samenwerking. Er is sprake van toenemende ontevredenheid."
       },
       {
        "waarde": "zeer_hoog",
@@ -2081,13 +2080,13 @@
       {
        "waarde": "hoog",
        "label": "Hoog",
-       "toelichting": "Niet meer opvangbaar binnen begr. gemeente/prov./GR",
+       "toelichting": "Niet meer opvangbaar binnen de begroting van de entiteit",
        "grondslag": "Niet meer op te vangen binnen de begroting van de essentiële entiteit"
       },
       {
        "waarde": "zeer_hoog",
        "label": "Zeer hoog",
-       "toelichting": "Catastrofale financiële schade; leidt tot provinciaal toezicht",
+       "toelichting": "Niet meer opvangbaar in de begroting van de entiteit; financieel toezicht",
        "grondslag": "Niet meer op te vangen binnen de begroting van de essentiële entiteit; leidt tot financieel toezicht"
       }
      ]
@@ -2511,7 +2510,6 @@
      "code": "B21",
      "vraag": "Inbreuk persoonlijke levenssfeer",
      "toelichting": "Hoe ernstig is de privacyinbreuk voor betrokkenen bij een incident? Een hoog privacyrisico vraagt daarnaast een DPIA (AVG art. 35).",
-     "afwijking": "In de Generieke Baselinetoets 3.2 is dit aspect informatief. Bijlage 2 van de Cbr kent die uitzondering niet: de categorie met de hoogste impact bepaalt de uitkomst. In de wizard telt het aspect daarom mee.",
      "tabel": true,
      "impact": true,
      "telt_mee": true,
@@ -2529,31 +2527,31 @@
       {
        "waarde": "zeer_laag",
        "label": "Zeer laag",
-       "toelichting": "Geen of minimale inbreuk; geen risico betrokkenen",
+       "toelichting": "Geen of minimale inbreuk; geen impact betrokkenen",
        "grondslag": "Geen of minimale inbreuk op privacy, geen impact op betrokkenen."
       },
       {
        "waarde": "laag",
        "label": "Laag",
-       "toelichting": "Lichte inbreuk; geen blijvende gevolgen",
+       "toelichting": "Beperkte inbreuk; gering risico betrokkenen",
        "grondslag": "Beperkte inbreuk op privacy; gering risico voor betrokkenen."
       },
       {
        "waarde": "middel",
        "label": "Middel",
-       "toelichting": "Merkbare inbreuk; aantasting levenssfeer",
+       "toelichting": "Duidelijke inbreuk; aanzienlijke impact op betrokkenen",
        "grondslag": "Duidelijke inbreuk op privacy; aanzienlijke impact op betrokkenen."
       },
       {
        "waarde": "hoog",
        "label": "Hoog",
-       "toelichting": "Ernstige inbreuk; mogelijk juridische gevolgen",
+       "toelichting": "Aanzienlijke inbreuk; ernstige impact, verlies van vertrouwen",
        "grondslag": "Aanzienlijke inbreuk op privacy; ernstige impact en grote impact voor betrokkenen en verlies van vertrouwen."
       },
       {
        "waarde": "zeer_hoog",
        "label": "Zeer hoog",
-       "toelichting": "Catastrofale privacyinbreuk; ernstige, blijvende gevolgen",
+       "toelichting": "Catastrofale inbreuk; ernstige gevolgen, mogelijk juridische gevolgen",
        "grondslag": "Catastrofale inbreuk op privacy; ernstige gevolgen voor betrokkenen, mogelijk juridische gevolgen."
       }
      ]
@@ -2561,7 +2559,7 @@
     {
      "sleutel": "locatie_risico",
      "code": "B99",
-     "vraag": "Blijkt uit de BIA of de baselinetoets een risico door de locatie van de gegevens of de jurisdictie van de leverancier?",
+     "vraag": "Blijkt uit de BIA of de impactinschatting een risico door de locatie van de gegevens of de jurisdictie van de leverancier?",
      "toelichting": "Alleen bij ja worden de soevereiniteitseisen opgenomen. Geen wet verplicht deze eisen; zonder onderbouwing zijn ze bij een aanbestedingsgeschil moeilijk te verdedigen.",
      "tonen_als": {
       "vraag": "belang_bron",
@@ -2586,7 +2584,7 @@
      ]
     }
    ],
-   "impactbron": "Generieke Baselinetoets BIO2, versie 3.2 (definitief, 14 oktober 2026), tabblad 1. IMPACT; Cyberbeveiligingsregeling sector overheid, bijlage 2 (Impactniveaus decentrale overheden), Stcrt. 2026, 27679 (regeling van 3 juli 2026)"
+   "impactbron": "Cyberbeveiligingsregeling sector overheid, bijlage 2 (Impactniveaus decentrale overheden), Stcrt. 2026, 27679 (regeling van 3 juli 2026)"
   }
  ],
  "kaders": {

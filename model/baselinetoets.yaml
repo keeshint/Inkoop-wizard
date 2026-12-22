@@ -1,5 +1,5 @@
-# Overgenomen uit de Generieke Baselinetoets BIO2 3.2 met scripts/import_baselinetoets.py. Niet met de hand wijzigen.
-bron: Generieke Baselinetoets BIO2, versie 3.2 (definitief, 14 oktober 2026), tabblad 1. IMPACT
+# Overgenomen uit de Generieke Baselinetoets BIO2 3.3 met scripts/import_baselinetoets.py. Niet met de hand wijzigen.
+bron: Generieke Baselinetoets BIO2, versie 3.3 (definitief, 22 december 2026), tabblad 1. IMPACT
 werkwijze: 'Basis: de hoogste impactscore over de meetellende aspecten bepaalt het belang; de kans staat vast op
   3 (Midden). Kans x impact geeft het risiconiveau; vanaf 10 (Hoog) is een aanvullende risicoanalyse vereist.'
 aspecten:
@@ -60,8 +60,8 @@ aspecten:
   bijlage2: 4
 - nr: 5
   aspect: Te beschermen belangen (ABDO/ABRO/TBB)
-  vraag: Welk TBB-niveau is van toepassing? Score wordt automatisch overgenomen uit tab '1b. IMPACT Rijksoverheid
-    (TBB)'.
+  vraag: Welk TBB-niveau is van toepassing? De score volgt automatisch uit tab '1b. IMPACT Rijksoverheid (TBB)',
+    omgezet naar de kolommen van bijlage 2.
   niveaus:
     zeer_laag: Niet van toepassing (geen TBB-classificatie)
     laag: TBB 4 (laagste TBB-niveau)
@@ -91,7 +91,7 @@ aspecten:
   niveaus:
     zeer_laag: Geen schade bij onbevoegde kennisname
     laag: Nadeel voor belangen van één of meer afdelingen
-    middel: Schade aan belangen gemeente/provincie/GR
+    middel: Schade aan belangen van de entiteit
     hoog: Aanzienlijke schade aan vitale belangen van de entiteit
     zeer_hoog: Ernstige of zeer ernstige schade aan vitale belangen
   telt_mee: true
@@ -130,11 +130,11 @@ aspecten:
   aspect: Politieke schade
   vraag: Wat zijn de bestuurlijke en politieke gevolgen?
   niveaus:
-    zeer_laag: Geen politieke gevolgen; nauwelijks merkbaar
-    laag: Beperkte politieke gevolgen; klein effect op beleid
-    middel: Duidelijke politieke gevolgen; invloed op beleid/relaties
-    hoog: Aanzienlijke politieke gevolgen; mogelijk grote beleidswijzigingen
-    zeer_hoog: Catastrofale politieke gevolgen; ontslag of grote beleidscrises
+    zeer_laag: Geen politieke aandacht of risico
+    laag: Beperkte gevoeligheid; geen publieke aandacht
+    middel: Matige impact; kans op vragen of lokale media
+    hoog: Duidelijke gevolgen; bestuurders moeten zich verantwoorden
+    zeer_hoog: Ernstige impact; moties van wantrouwen of aftreden bestuurders
   telt_mee: true
   biv:
   - I
@@ -161,8 +161,8 @@ aspecten:
     zeer_laag: Binnen afdelingsbudget opvangbaar
     laag: Niet meer opvangbaar binnen afdelingsbudget
     middel: Niet meer opvangbaar binnen directiebudget
-    hoog: Niet meer opvangbaar binnen begr. gemeente/prov./GR
-    zeer_hoog: Catastrofale financiële schade; leidt tot provinciaal toezicht
+    hoog: Niet meer opvangbaar binnen de begroting van de entiteit
+    zeer_hoog: Niet meer opvangbaar in de begroting van de entiteit; financieel toezicht
   telt_mee: true
   biv:
   - B
@@ -321,11 +321,11 @@ aspecten:
     invloed op het risiconiveau van de baselinetoets. Persoonsgegevensverwerking met hoog privacyrisico vereist
     een afzonderlijke DPIA (AVG art. 35) — dat is een apart wettelijk traject naast de BIO2-toets.'
   niveaus:
-    zeer_laag: Geen of minimale inbreuk; geen risico betrokkenen
-    laag: Lichte inbreuk; geen blijvende gevolgen
-    middel: Merkbare inbreuk; aantasting levenssfeer
-    hoog: Ernstige inbreuk; mogelijk juridische gevolgen
-    zeer_hoog: Catastrofale privacyinbreuk; ernstige, blijvende gevolgen
+    zeer_laag: Geen of minimale inbreuk; geen impact betrokkenen
+    laag: Beperkte inbreuk; gering risico betrokkenen
+    middel: Duidelijke inbreuk; aanzienlijke impact op betrokkenen
+    hoog: Aanzienlijke inbreuk; ernstige impact, verlies van vertrouwen
+    zeer_hoog: Catastrofale inbreuk; ernstige gevolgen, mogelijk juridische gevolgen
   telt_mee: false
   biv: []
   bijlage2: 21
