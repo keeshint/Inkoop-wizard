@@ -1,0 +1,14 @@
+# Bronnen uit de Toolbox veilig inkopen. Id = KADER:vindplaats; eisen verwijzen hiernaar.
+# Hulpmiddel, geen norm: alleen verwijzingen, de vragen en teksten zelf staan hier niet.
+kader:
+  code: NCTV-TVI
+  naam: Toolbox veilig inkopen (NCTV)
+  soort: overig
+  publicatie: NCTV, Quickscan en Risicoanalyse nationale veiligheid bij inkoop en aanbesteden (1 februari 2024)
+items:
+- id: NCTV-TVI:Quickscan
+  vindplaats: Quickscan
+  titel: Quickscan nationale veiligheid bij inkoop en aanbesteden
+- id: NCTV-TVI:Risicoanalyse
+  vindplaats: Risicoanalyse
+  titel: Risicoanalyse nationale veiligheid bij inkoop en aanbesteden

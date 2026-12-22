@@ -302,7 +302,7 @@ def main():
     for st in stappen:
         st.pop("_bestand", None)
     volgorde = ["BIO2", "ISO27002", "Cbw", "Cbb", "Cbr", "UV2024-2690", "AVG", "IBD-BP-AVG", "CRA", "AIAct", "NEN7510-1", "NEN7510-2", "NCS7510",
-                "Wkkgz", "Begz", "ABRO2026", "Wvo", "CADA", "Awb", "Grondwet", "Algoritmeregister", "Besluit"]
+                "Wkkgz", "Begz", "ABRO2026", "Wvo", "CADA", "Awb", "Grondwet", "Algoritmeregister", "NCTV-TVI", "Besluit"]
     kaders = dict(sorted(kaders.items(), key=lambda kv: volgorde.index(kv[0]) if kv[0] in volgorde else 99))
     model = {
         "meta": {"gebouwd": date.today().isoformat(), "aantal_eisen": len(eisen), "vervallen_eisen": vervallen, "aantal_bronnen": len(bronnen)},

@@ -1,7 +1,7 @@
 {
  "meta": {
   "gebouwd": "2026-12-22",
-  "aantal_eisen": 75,
+  "aantal_eisen": 76,
   "vervallen_eisen": [
    "D2.ABRO.01",
    "D2.ABRO.02",
@@ -76,7 +76,7 @@
    "D2.P.10",
    "D2.P.11"
   ],
-  "aantal_bronnen": 5051
+  "aantal_bronnen": 5053
  },
  "categorieen": [
   {
@@ -385,7 +385,7 @@
    },
    {
     "id": "soevereiniteit",
-    "omschrijving": "BIA, impactinschatting of risicoanalyse toont een risico door locatie of jurisdictie",
+    "omschrijving": "BIA, impactinschatting of risicoanalyse (ook nationale veiligheid) toont een risico door locatie of jurisdictie",
     "voorwaarde": {
      "vraag": "locatie_risico",
      "in": [
@@ -629,6 +629,45 @@
        "label": "Nee"
       }
      ]
+    },
+    {
+     "sleutel": "quickscan",
+     "code": "E0",
+     "vraag": "Is de Quickscan nationale veiligheid van de NCTV gedaan?",
+     "toelichting": "De quickscan signaleert risico's door statelijke actoren en hoort bij de Toolbox veilig inkopen. Hij is bedoeld voor Rijk, provincies, gemeenten, waterschappen en andere aanbestedende diensten. De interne opdrachtgever vult hem in, ruim vóór de publicatie of de offerteaanvraag. Staat er één keer \"ja\" of \"mogelijk\", dan volgt een risicoanalyse. De vragen staan niet in deze wizard; gebruik het document van de NCTV.",
+     "link": {
+      "label": "Toolbox veilig inkopen (NCTV)",
+      "url": "https://www.nctv.nl/onderwerpen/economische-veiligheid/toolbox-veilig-inkopen"
+     },
+     "opties": [
+      {
+       "waarde": "nee",
+       "label": "Nee, nog niet"
+      },
+      {
+       "waarde": "geen_risico",
+       "label": "Ja, geen risico gevonden"
+      },
+      {
+       "waarde": "risico",
+       "label": "Ja, risico of mogelijk risico"
+      }
+     ]
+    },
+    {
+     "sleutel": "quickscan_verwijzing",
+     "code": "E0a",
+     "vraag": "Verwijzing naar de risicoanalyse nationale veiligheid",
+     "toelichting": "Titel, versie en datum. De verwijzing komt bovenaan het programma van eisen en in de export. Zet er geen gerubriceerde informatie in. Is de risicoanalyse nog niet klaar, laat het veld dan leeg.",
+     "invoer": "tekst",
+     "verplicht": false,
+     "placeholder": "Bijvoorbeeld: Risicoanalyse nationale veiligheid zaaksysteem, versie 1.0, 3 november 2026",
+     "tonen_als": {
+      "vraag": "quickscan",
+      "in": [
+       "risico"
+      ]
+     }
     },
     {
      "sleutel": "abro",
@@ -2559,7 +2598,7 @@
     {
      "sleutel": "locatie_risico",
      "code": "B99",
-     "vraag": "Blijkt uit de BIA of de impactinschatting een risico door de locatie van de gegevens of de jurisdictie van de leverancier?",
+     "vraag": "Blijkt uit de BIA, de impactinschatting of de risicoanalyse nationale veiligheid een risico door de locatie van de gegevens of de jurisdictie van de leverancier?",
      "toelichting": "Alleen bij ja worden de soevereiniteitseisen opgenomen. Geen wet verplicht deze eisen; zonder onderbouwing zijn ze bij een aanbestedingsgeschil moeilijk te verdedigen.",
      "tonen_als": {
       "vraag": "belang_bron",
@@ -2718,6 +2757,12 @@
    "naam": "Algoritmeregister",
    "soort": "beleid",
    "publicatie": "algoritmes.overheid.nl"
+  },
+  "NCTV-TVI": {
+   "code": "NCTV-TVI",
+   "naam": "Toolbox veilig inkopen (NCTV)",
+   "soort": "overig",
+   "publicatie": "NCTV, Quickscan en Risicoanalyse nationale veiligheid bij inkoop en aanbesteden (1 februari 2024)"
   },
   "Besluit": {
    "code": "Besluit",
@@ -37429,6 +37474,18 @@
    "vindplaats": "algemeen",
    "kader": "NCS7510"
   },
+  "NCTV-TVI:Quickscan": {
+   "id": "NCTV-TVI:Quickscan",
+   "vindplaats": "Quickscan",
+   "titel": "Quickscan nationale veiligheid bij inkoop en aanbesteden",
+   "kader": "NCTV-TVI"
+  },
+  "NCTV-TVI:Risicoanalyse": {
+   "id": "NCTV-TVI:Risicoanalyse",
+   "vindplaats": "Risicoanalyse",
+   "titel": "Risicoanalyse nationale veiligheid bij inkoop en aanbesteden",
+   "kader": "NCTV-TVI"
+  },
   "NEN7510-1:9.3": {
    "id": "NEN7510-1:9.3",
    "vindplaats": "§9.3",
@@ -41695,6 +41752,30 @@
    "status": "concept"
   },
   {
+   "id": "D1.18",
+   "titel": "Quickscan nationale veiligheid vóór de aanbesteding",
+   "domein": "D1",
+   "categorie": "d1-eigen-organisatie",
+   "eis": "De interne opdrachtgever voert de Quickscan nationale veiligheid van de NCTV uit, ruim vóór de publicatie van de aankondiging of de offerteaanvraag, en legt de uitkomst vast. Geeft de quickscan een risico of een mogelijk risico, dan volgt een risicoanalyse nationale veiligheid. Eisen die daaruit volgen, zoals over locatie, eigendom of zeggenschap, verwijzen naar die analyse. Verandert de opdracht, dan wordt de quickscan opnieuw gedaan.",
+   "niveau": "aanbevolen",
+   "moscow": "should",
+   "activatie": "always",
+   "verificatie": {
+    "n1": "Ingevulde quickscan aanwezig, met datum en naam van de opdrachtgever.",
+    "n2": "Quickscan aanwezig; bij een risico ook de risicoanalyse, met de gekozen maatregelen.",
+    "n3": "Quickscan en risicoanalyse aanwezig en beoordeeld door de CISO of een andere onafhankelijke functionaris."
+   },
+   "bronnen": [
+    "NCTV-TVI:Quickscan",
+    "NCTV-TVI:Risicoanalyse"
+   ],
+   "opmerkingen": [
+    "De toolbox is een hulpmiddel en geen wettelijke plicht; daarom should. Voor opdrachten van het Rijk en de politie bepaalt de opdrachtgever met de quickscan en de risicoanalyse of de ABRO 2026 van toepassing is (vraag E).",
+    "Verschil met D1.02: de risicoclassificatie gaat over het belang van de opdracht voor de eigen organisatie, de quickscan over de nationale veiligheid en dreiging door statelijke actoren."
+   ],
+   "status": "concept"
+  },
+  {
    "id": "D2.01",
    "titel": "Doorlichting ISMS-beleid leverancier",
    "domein": "D2",
@@ -43677,6 +43758,12 @@
   ],
   "AIAct:27-lid-4": [
    "D1.17"
+  ],
+  "NCTV-TVI:Quickscan": [
+   "D1.18"
+  ],
+  "NCTV-TVI:Risicoanalyse": [
+   "D1.18"
   ],
   "Cbb:10-lid-2": [
    "D2.01",

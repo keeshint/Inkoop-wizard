@@ -67,6 +67,37 @@ vragen:
     label: Ja
   - waarde: nee
     label: Nee
+- sleutel: quickscan
+  code: E0
+  vraag: Is de Quickscan nationale veiligheid van de NCTV gedaan?
+  toelichting: >-
+    De quickscan signaleert risico's door statelijke actoren en hoort bij de Toolbox veilig inkopen. Hij is bedoeld voor
+    Rijk, provincies, gemeenten, waterschappen en andere aanbestedende diensten. De interne opdrachtgever vult hem in,
+    ruim vóór de publicatie of de offerteaanvraag. Staat er één keer "ja" of "mogelijk", dan volgt een risicoanalyse.
+    De vragen staan niet in deze wizard; gebruik het document van de NCTV.
+  link:
+    label: Toolbox veilig inkopen (NCTV)
+    url: https://www.nctv.nl/onderwerpen/economische-veiligheid/toolbox-veilig-inkopen
+  opties:
+  - waarde: nee
+    label: Nee, nog niet
+  - waarde: geen_risico
+    label: Ja, geen risico gevonden
+  - waarde: risico
+    label: Ja, risico of mogelijk risico
+- sleutel: quickscan_verwijzing
+  code: E0a
+  vraag: Verwijzing naar de risicoanalyse nationale veiligheid
+  toelichting: >-
+    Titel, versie en datum. De verwijzing komt bovenaan het programma van eisen en in de export. Zet er geen
+    gerubriceerde informatie in. Is de risicoanalyse nog niet klaar, laat het veld dan leeg.
+  invoer: tekst
+  verplicht: false
+  placeholder: 'Bijvoorbeeld: Risicoanalyse nationale veiligheid zaaksysteem, versie 1.0, 3 november 2026'
+  tonen_als:
+    vraag: quickscan
+    in:
+    - risico
 - sleutel: abro
   code: E
   vraag: Betreft het een Rijksoverheidsopdracht met Te Beschermen Belang (ABRO 2026)?

@@ -264,7 +264,26 @@
       : T.a.ai === "ja" && !T.a.ai_risico ? "Vraag I1 (hoog risico bij AI) is niet ingevuld. De eisen voor AI met een hoog risico ontbreken daardoor mogelijk."
       : T.a.ai === "ja" && T.a.ai_risico === "onbekend" ? "Het risico van het AI-systeem is nog niet vastgesteld. De wizard gaat uit van een hoog risico; stel het risico vast vóór de aankoop." : "";
     const net = !T.a.internet ? "Vraag F2 (bereikbaar via internet) is niet ingevuld. De eis voor een penetratietest op elk niveau ontbreekt daardoor mogelijk." : "";
-    return [meldingOnderbouwing(), meldingGebruiksduur(), open, net, ai].filter(Boolean);
+    return [meldingOnderbouwing(), ...meldingenQuickscan(), meldingGebruiksduur(), open, net, ai].filter(Boolean);
+  }
+  // quickscan nationale veiligheid (Toolbox veilig inkopen): onderbouwt vraag E (ABRO) en B99 (locatie of jurisdictie), maar beslist er niet over
+  function meldingAbroQuickscan() {
+    if (T.a.quickscan === "risico" && T.a.abro === "nee-nee" && laag() === "rijk") return "De quickscan geeft een risico voor de nationale veiligheid, maar bij vraag E staat dat de ABRO niet geldt. Controleer vraag E.";
+    if (T.a.quickscan === "geen_risico" && T.a.abro === "ja") return "De quickscan geeft geen risico voor de nationale veiligheid, maar bij vraag E staat dat de ABRO verplicht geldt. Controleer de quickscan en vraag E.";
+    return "";
+  }
+  function meldingenQuickscan() {
+    const q = T.a.quickscan; const verw = String(T.a.quickscan_verwijzing || "").trim();
+    return [
+      !q ? "Vraag E0 (Quickscan nationale veiligheid) is niet ingevuld." : "",
+      q === "nee" ? "De Quickscan nationale veiligheid is nog niet gedaan. Doe dat vóór de publicatie of de offerteaanvraag (D1.18); de uitkomst kan de eisen veranderen." : "",
+      q === "risico" && !verw ? "De quickscan geeft een risico, maar de verwijzing naar de risicoanalyse nationale veiligheid ontbreekt (vraag E0a). Eisen die op dit risico steunen, zijn dan moeilijk te verdedigen." : "",
+      q === "risico" && !["ja", "nee"].includes(T.a.locatie_risico) ? "De quickscan geeft een risico voor de nationale veiligheid, maar vraag B99 is niet onderzocht; er zijn daarom geen soevereiniteitseisen opgenomen. Ga na of de risicoanalyse een risico door locatie of jurisdictie toont." : "",
+      meldingAbroQuickscan()];
+  }
+  function quickscanTekst() {
+    const q = T.a.quickscan; const verw = String(T.a.quickscan_verwijzing || "").trim();
+    return !q ? "" : " Quickscan nationale veiligheid: " + (q === "nee" ? "nog niet gedaan." : q === "geen_risico" ? "gedaan, geen risico gevonden." : `risico of mogelijk risico; risicoanalyse: ${verw || "verwijzing ontbreekt"}.`);
   }
   function tabelTekst() {
     const l = laag();
@@ -287,7 +306,8 @@
     if (b.bron === "baselinetoets" && b.hoog) return "De impact is hoog of zeer hoog. Deze wizard bepaalt alleen welke eisen in het programma van eisen komen. Of een aanvullende risicoanalyse nodig is, stelt u apart vast, bijvoorbeeld met de Generieke Baselinetoets BIO2.";
     return "";
   }
-  function onderbouwingTekst() {
+  const onderbouwingTekst = () => belangTekst().replace(/([^.])$/, "$1.") + quickscanTekst();
+  function belangTekst() {
     const b = borging(); const niv = (waarden().borgingsniveau || "-").toUpperCase();
     if (!b.impact) return b.bron === "baselinetoets" ? `Impacttabel onvolledig (${b.ingevuld} van ${b.totaal} aspecten)` : "Belang voor de organisatie niet bepaald";
     if (b.bron === "eigen_bia") return `${impactTekst(b)} Bron: ${String(T.a.bia_verwijzing || "").trim() || "verwijzing ontbreekt"}. Borgingsniveau ${niv}.`;
@@ -364,7 +384,7 @@
 
   function vraagHtml(q) {
     return `<fieldset><legend><span class="code">${esc(q.code)}</span>${esc(q.vraag)}</legend>
-      ${q.toelichting ? `<p class="uitleg">${esc(q.toelichting)}</p>` : ""}${q.afwijking ? `<p class="uitleg"><em>${esc(q.afwijking)}</em></p>` : ""}
+      ${q.toelichting ? `<p class="uitleg">${esc(q.toelichting)}${q.link ? ` <a href="${esc(q.link.url)}" target="_blank" rel="noopener">${esc(q.link.label)}</a>` : ""}</p>` : ""}${q.afwijking ? `<p class="uitleg"><em>${esc(q.afwijking)}</em></p>` : ""}
       ${q.invoer === "getal"
         ? `<input type="number" min="1" max="60" step="1" data-getal="${esc(q.sleutel)}" value="${esc(T.a[q.sleutel] || "")}" placeholder="${esc(q.placeholder || "")}" style="max-width:200px">${q.sleutel === "gebruiksduur" && meldingGebruiksduur() ? `<p class="let-op">${esc(meldingGebruiksduur())}</p>` : ""}`
         : q.invoer === "tekst"
@@ -373,7 +393,7 @@
         ? `<div class="opties" style="flex-direction:column">${q.opties.map(o => `<label><input type="radio" name="${esc(q.sleutel)}" value="${esc(o.waarde)}" ${T.a[q.sleutel] === o.waarde ? "checked" : ""}><strong>${esc(o.label)}</strong><span style="display:block;margin-left:22px;white-space:pre-line;font-size:.85rem">${esc(o.toelichting || "")}</span></label>`).join("")}</div>`
         : q.meerkeuze
         ? `<div class="opties" style="flex-direction:column">${q.opties.map(o => `<label><input type="checkbox" data-meer="${esc(q.sleutel)}" value="${esc(o.waarde)}" ${(T.a[q.sleutel] || []).includes(o.waarde) ? "checked" : ""}>${esc(o.label)}${o.toelichting ? `<span class="mono" style="display:block;margin-left:22px">${esc(o.toelichting)}</span>` : ""}</label>`).join("")}</div>`
-        : `<div class="opties">${q.opties.map(o => `<label title="${esc(o.toelichting || "")}"><input type="radio" name="${esc(q.sleutel)}" value="${esc(o.waarde)}" ${T.a[q.sleutel] === o.waarde ? "checked" : ""}>${esc(o.label)}</label>`).join("")}</div>`}
+        : `<div class="opties">${q.opties.map(o => `<label title="${esc(o.toelichting || "")}"><input type="radio" name="${esc(q.sleutel)}" value="${esc(o.waarde)}" ${T.a[q.sleutel] === o.waarde ? "checked" : ""}>${esc(o.label)}</label>`).join("")}</div>`}${q.sleutel === "abro" && meldingAbroQuickscan() ? `<p class="let-op">${esc(meldingAbroQuickscan())}</p>` : ""}
     </fieldset>`;
   }
 
@@ -602,7 +622,7 @@
   }
   const bronnenVan = (e) => e.bronnen.filter(bronGeldt);
   // ISO 27002, de CRA (geldt pas volledig vanaf 11-12-2027) en CADA (voorstel) maken een eis voor de opdrachtgever niet verplicht
-  const NIET_BINDEND = ["ISO27002", "IBD-BP-AVG", "CRA", "CADA", "Besluit"];
+  const NIET_BINDEND = ["ISO27002", "IBD-BP-AVG", "CRA", "CADA", "Besluit", "NCTV-TVI"];
   const heeftGrondslag = (e) => bronnenVan(e).some(b => !NIET_BINDEND.includes(D.bronnen[b].kader));
   const effNiveau = (e) => e.niveau === "verplicht" && !heeftGrondslag(e) ? "normatief" : e.niveau;
   function grondslagTekst() {

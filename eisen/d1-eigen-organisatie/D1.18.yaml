@@ -1,0 +1,27 @@
+id: D1.18
+titel: Quickscan nationale veiligheid vóór de aanbesteding
+domein: D1
+categorie: d1-eigen-organisatie
+eis: >-
+  De interne opdrachtgever voert de Quickscan nationale veiligheid van de NCTV uit, ruim vóór de publicatie van de
+  aankondiging of de offerteaanvraag, en legt de uitkomst vast. Geeft de quickscan een risico of een mogelijk risico,
+  dan volgt een risicoanalyse nationale veiligheid. Eisen die daaruit volgen, zoals over locatie, eigendom of
+  zeggenschap, verwijzen naar die analyse. Verandert de opdracht, dan wordt de quickscan opnieuw gedaan.
+niveau: aanbevolen
+moscow: should
+activatie: always
+verificatie:
+  n1: Ingevulde quickscan aanwezig, met datum en naam van de opdrachtgever.
+  n2: Quickscan aanwezig; bij een risico ook de risicoanalyse, met de gekozen maatregelen.
+  n3: Quickscan en risicoanalyse aanwezig en beoordeeld door de CISO of een andere onafhankelijke functionaris.
+bronnen:
+- NCTV-TVI:Quickscan
+- NCTV-TVI:Risicoanalyse
+opmerkingen:
+- >-
+  De toolbox is een hulpmiddel en geen wettelijke plicht; daarom should. Voor opdrachten van het Rijk en de politie
+  bepaalt de opdrachtgever met de quickscan en de risicoanalyse of de ABRO 2026 van toepassing is (vraag E).
+- >-
+  Verschil met D1.02: de risicoclassificatie gaat over het belang van de opdracht voor de eigen organisatie, de
+  quickscan over de nationale veiligheid en dreiging door statelijke actoren.
+status: concept

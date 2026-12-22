@@ -149,7 +149,7 @@ regels:
       - tbb2
       - tbb1
 - id: soevereiniteit
-  omschrijving: BIA, impactinschatting of risicoanalyse toont een risico door locatie of jurisdictie
+  omschrijving: BIA, impactinschatting of risicoanalyse (ook nationale veiligheid) toont een risico door locatie of jurisdictie
   voorwaarde:
     vraag: locatie_risico
     in:
