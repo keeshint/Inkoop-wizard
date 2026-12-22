@@ -15,5 +15,7 @@ verificatie:
 bronnen:
 - BIO2:5.20.05
 - ISO27002:5.20
+opmerkingen:
+- 'Vervallen op 22 december 2026: samengevoegd met D1.03; de leverancierseis staat in D2.MIN.03.'
 grondslag_oorspronkelijk: BIO2 5.20.05 OVM | ISO 27002:2022 §5.20
-status: concept
+status: vervallen

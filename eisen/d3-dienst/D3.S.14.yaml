@@ -1,13 +1,17 @@
 id: D3.S.14
-titel: Changemanagement — voorafgaande kennisgeving ≥30 dagen
+titel: Wijzigingen in de dienst vooraf gemeld
 domein: D3
 categorie: d3-dienst
 eis: >-
-  Substantiële wijzigingen worden minimaal 30 dagen vooraf schriftelijk gemeld. De leverancier onderhoudt
-  een wijzigingsregister. De opdrachtgever heeft het recht bezwaar te maken tegen wijzigingen met beveiligingsimpact.
+  De leverancier meldt belangrijke wijzigingen in de dienst minimaal 30 dagen vooraf schriftelijk.
+  Beveiligingsupdates vallen hier niet onder; die worden zo snel mogelijk doorgevoerd en uiterlijk op dat
+  moment gemeld. De leverancier houdt een wijzigingsregister bij dat op verzoek beschikbaar is. De
+  opdrachtgever kan bezwaar maken tegen een wijziging die de beveiliging raakt.
 pve_tekst: >-
-  Substantiële wijzigingen worden minimaal 30 dagen vooraf schriftelijk gemeld. Wijzigingsregister beschikbaar
-  op verzoek. Opdrachtgever heeft bezwaarrecht bij wijzigingen met beveiligingsimpact.
+  Opdrachtnemer meldt belangrijke wijzigingen in de dienst minimaal 30 dagen vooraf schriftelijk.
+  Beveiligingsupdates vallen hier niet onder; die worden zo snel mogelijk doorgevoerd en uiterlijk op dat
+  moment gemeld. Opdrachtnemer houdt een wijzigingsregister bij dat op verzoek beschikbaar is. Opdrachtgever
+  kan bezwaar maken tegen een wijziging die de beveiliging raakt.
 niveau: normatief
 moscow: must
 activatie: always

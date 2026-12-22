@@ -1,12 +1,12 @@
 id: D2.12
-titel: Veilig ontwikkelproces (maatwerk)
+titel: Veilig ontwikkelproces
 domein: D2
 categorie: d2-leverancier
 eis: >-
-  De leverancier ontwikkelt volgens een vastgelegd veilig ontwikkelproces: risico's worden vooraf geanalyseerd,
-  code wordt door een tweede persoon beoordeeld, bekende veelvoorkomende fouten (zoals de OWASP Top 10) worden
-  voorkomen, en code en afhankelijkheden worden automatisch op kwetsbaarheden getest. Alleen bevoegde personen
-  hebben toegang tot de broncode en wijzigingen daarin zijn te herleiden.
+  De leverancier ontwikkelt volgens een vastgelegd veilig ontwikkelproces: risico's worden vooraf
+  geanalyseerd, code wordt door een tweede persoon beoordeeld, bekende veelvoorkomende fouten (zoals de OWASP
+  Top 10) worden voorkomen, en code en afhankelijkheden worden automatisch op kwetsbaarheden getest. Alleen
+  bevoegde personen hebben toegang tot de broncode en wijzigingen daarin zijn te herleiden.
 pve_tekst: >-
   Opdrachtnemer ontwikkelt volgens een vastgelegd veilig ontwikkelproces: risico's worden vooraf geanalyseerd,
   code wordt door een tweede persoon beoordeeld, bekende veelvoorkomende fouten (zoals de OWASP Top 10) worden
@@ -20,10 +20,12 @@ per_niveau:
     er staan geen kritieke bevindingen open.
 niveau: normatief
 moscow: must
-activatie: always
+activatie: ontwikkelproces
 van_toepassing:
   type:
   - maatwerk
+  - cots
+  - ot
   borging_min: n1
 verificatie:
   n1: S-SDLC-beschrijving beschikbaar.
@@ -38,5 +40,11 @@ bronnen:
 - Cbw:21-lid-3-sub-e
 - ISO27002:8.4
 - ISO27002:8.26
+- ISO27002:8.27
+opmerkingen:
+- >-
+  D3.P.12 is hierin opgegaan (22 december 2026): bij standaardsoftware en OT geldt deze eis alleen op N3.
+  Het is een eigen eis; de CRA verplicht de fabrikant tot veilig ontwerp, maar geeft de koper geen recht op
+  dit bewijs.
 grondslag_oorspronkelijk: Cbb art. 10 lid 2 | Cbb art. 11 lid 1 | ISO 27002:2022 §5.20
 status: concept

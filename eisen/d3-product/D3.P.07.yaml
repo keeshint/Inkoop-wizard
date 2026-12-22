@@ -1,14 +1,15 @@
 id: D3.P.07
-titel: SBOM — softwarecomponenten en afhankelijkheden
+titel: Overzicht van softwarecomponenten (SBOM)
 domein: D3
 categorie: d3-product
 eis: >-
-  De leverancier verstrekt een volledige Software Bill of Materials (SBOM) in SPDX of CycloneDX-formaat, inclusief
-  alle componenten, afhankelijkheden en versienummers. De SBOM wordt bij iedere releaseupdate bijgewerkt. Bekende
-  kwetsbaarheden in SBOM-componenten worden proactief gemeld.
+  De leverancier levert bij elke grote release een overzicht van alle softwarecomponenten (SBOM), met versies
+  en afhankelijkheden, in een gangbaar en machineleesbaar formaat, zoals SPDX of CycloneDX. Op verzoek levert
+  hij het overzicht binnen 10 werkdagen.
 pve_tekst: >-
-  Opdrachtnemer verstrekt een SBOM in SPDX of CycloneDX-formaat bij iedere major release. SBOM bevat: componenten,
-  versies, licenties en directe afhankelijkheden. Beschikbaar binnen 10 werkdagen na verzoek.
+  Opdrachtnemer levert bij elke grote release een overzicht van alle softwarecomponenten (SBOM), met versies
+  en afhankelijkheden, in een gangbaar en machineleesbaar formaat, zoals SPDX of CycloneDX. Op verzoek levert
+  hij het overzicht binnen 10 werkdagen.
 niveau: normatief
 moscow: should
 activatie: always
@@ -21,13 +22,13 @@ van_toepassing:
 verificatie:
   n1: N.v.t.
   n2: SBOM beschikbaar en actueel bij major release; formaat gevalideerd.
-  n3: Continue SBOM-generatie; integratie in CI/CD; automatische CVE-koppeling.
+  n3: SBOM actueel bij elke release; componenten worden vergeleken met bekende kwetsbaarheden.
 bronnen:
 - Cbb:10-lid-1
 - ISO27002:5.21
 opmerkingen:
 - >-
-  Eigen eis van de opdrachtgever. De CRA laat de fabrikant kiezen of hij de softwarestuklijst aan de gebruiker
-  geeft (bijlage II, punt 9).
+  Eigen eis van de opdrachtgever. De CRA laat de fabrikant kiezen of hij de softwarestuklijst aan de
+  gebruiker geeft (bijlage II, punt 9).
 grondslag_oorspronkelijk: CRA Bijlage I | Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
 status: concept

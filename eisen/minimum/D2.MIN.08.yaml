@@ -3,17 +3,14 @@ titel: Weren van producten of diensten op last van de minister (nationale veilig
 domein: D2
 categorie: minimum
 eis: >-
-  De overeenkomst voorziet in de mogelijkheid dat de opdrachtgever, op grond van een verplichting die
-  Onze Minister die het aangaat aan de opdrachtgever oplegt, de leverancier verplicht om in de daarbij
-  aangewezen onderdelen uitsluitend gebruik te maken van producten of diensten van andere partijen dan
-  een door de minister genoemde partij. De leverancier werkt hieraan mee, ook wanneer dit vervanging van
-  reeds geleverde producten of diensten betekent binnen een door de minister gestelde termijn.
+  De minister kan de opdrachtgever verplichten om producten of diensten van een bepaalde partij niet te
+  gebruiken in aangewezen onderdelen van zijn systemen (Cbw art. 21a). De leverancier werkt daaraan mee en
+  vervangt ook wat al geleverd is, binnen de termijn die de minister stelt.
 pve_tekst: >-
-  Indien Onze Minister die het aangaat op grond van artikel 21a Cbw aan opdrachtgever de verplichting
-  oplegt om in aangewezen onderdelen van de netwerk- en informatiesystemen uitsluitend producten of diensten
-  van andere partijen te gebruiken dan een door de minister genoemde partij, werkt opdrachtnemer hieraan
-  mee. Bij reeds geleverde producten of diensten geldt een door de minister vast te stellen vervangings-
-  of beëindigingstermijn, met inachtneming van de continuïteit van de dienstverlening.
+  De minister kan opdrachtgever verplichten om producten of diensten van een bepaalde partij niet te gebruiken
+  in aangewezen onderdelen van zijn systemen (Cbw art. 21a). Opdrachtnemer werkt daaraan mee en vervangt ook
+  wat al geleverd is, binnen de termijn die de minister stelt. Partijen maken afspraken over de continuïteit
+  tijdens de vervanging.
 niveau: normatief
 moscow: should
 activatie: cbw

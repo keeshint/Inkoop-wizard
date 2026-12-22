@@ -186,6 +186,7 @@
     "status": {
       "enum": [
         "concept",
+        "beoordeeld",
         "vastgesteld",
         "vervallen"
       ]

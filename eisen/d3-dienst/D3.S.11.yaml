@@ -1,14 +1,13 @@
 id: D3.S.11
-titel: Tenant-segmentatie — data geisoleerd van andere huurders
+titel: Gegevens gescheiden van andere klanten
 domein: D3
 categorie: d3-dienst
 eis: >-
-  Data van de opdrachtgever is technisch gescheiden van die van andere huurders door architecturele isolatie.
-  De scheiding wordt jaarlijks gevalideerd via onafhankelijke audit of penetratietesting. Resultaten zijn
-  op verzoek beschikbaar.
+  Gegevens van de opdrachtgever zijn technisch gescheiden van die van andere klanten. De scheiding hoort bij
+  de jaarlijkse beveiligingstest (D3.MIN.04).
 pve_tekst: >-
-  Data van opdrachtgever is technisch geisoleerd van overige huurders. Scheiding jaarlijks gevalideerd
-  via onafhankelijke audit of penetratietest. Resultaten beschikbaar op verzoek.
+  Gegevens van opdrachtgever zijn technisch gescheiden van die van andere klanten. De scheiding hoort bij de
+  jaarlijkse beveiligingstest (D3.MIN.04).
 niveau: normatief
 moscow: should
 activatie: always
@@ -16,12 +15,11 @@ van_toepassing:
   type:
   - saas
   - iaas
-  - managed
   borging_min: n2
 verificatie:
   n1: N.v.t.
-  n2: Isolatie-architectuur gedocumenteerd.
-  n3: Jaarlijkse validatie via onafhankelijke test; resultaten beoordeeld.
+  n2: Scheiding beschreven; onderdeel van de beveiligingstest.
+  n3: Testresultaten over de scheiding beoordeeld.
 bronnen:
 - Cbb:11-lid-1
 - ISO27002:8.22

@@ -3,15 +3,16 @@ titel: Risicoclassificatie per inkoopopdracht
 domein: D1
 categorie: d1-eigen-organisatie
 eis: >-
-  Voer vóór contractsluiting een risicoclassificatie uit per inkoopopdracht en leg de uitkomst aantoonbaar
-  vast. Gebruik de classificatie als basis voor de te stellen beveiligingseisen.
+  Bepaal vóór de offerteaanvraag per inkoopopdracht het belang voor de organisatie, met een BIA of de
+  impacttabel in deze wizard, en leg de uitkomst vast. De uitkomst bepaalt het borgingsniveau en daarmee de
+  beveiligingseisen.
 niveau: verplicht
 moscow: must
 activatie: always
 verificatie:
-  n1: Classificatiedocument aanwezig per opdracht.
-  n2: Classificatie aantoonbaar gebruikt als input voor eisenset; besluitvormer gedocumenteerd.
-  n3: Classificatie onafhankelijk getoetst; methodiek reproduceerbaar en periodiek herzien.
+  n1: Uitkomst van de BIA of de impacttabel aanwezig per opdracht.
+  n2: Uitkomst aantoonbaar gebruikt voor de keuze van de eisen; besluitvormer vastgelegd.
+  n3: Uitkomst getoetst door een onafhankelijke functionaris, zoals de CISO.
 bronnen:
 - BIO2:5.19.01
 - ISO27002:5.19

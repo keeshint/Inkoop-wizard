@@ -15,7 +15,7 @@ De wizard ondersteunt stap 1 (initiatief en behoefte) en stap 2 (voorbereiden en
    De Quickscan nationale veiligheid hoort bij de Toolbox veilig inkopen van de NCTV en gaat aan de wizard vooraf: de toolbox signaleert of er een risico voor de nationale veiligheid is, de wizard bepaalt welke eisen in het programma van eisen komen. De wizard verwijst naar de toolbox en neemt de vragen niet over. De uitkomst komt in de onderbouwing en geeft meldingen bij vraag E (ABRO) en vraag B99 (locatie en jurisdictie), maar zet zelf geen eisen aan. Alleen D2.08 krijgt bij een risico een aanvulling: toestemming vooraf voor nieuwe onderaannemers met toegang.
 2. **TBB-classificatie**: voor het Rijk (bijlage 1 Cbr) en als de ABRO van toepassing is, in een tabel met de letterlijke tekst van bijlage 1.
 3. **Reikwijdte ABRO**: alleen als de ABRO van toepassing is.
-4. **Belang voor de organisatie (BIA of impacttabel)**: kies de uitkomst van een eigen BIA (zeer laag t/m zeer hoog, met verplichte verwijzing) of schat de business impact in met de impacttabel. De tabel heeft de 21 aspecten van bijlage 2 van de Cyberbeveiligingsregeling sector overheid (Cbr); per cel is de letterlijke tekst te tonen. Het hoogste aspect geeft het belang. Of het systeem cruciaal is, hangt af van de bestuurslaag: decentraal bij hoog of zeer hoog (art. 4, derde lid, Cbr), Rijk bij TBB3 of hoger (tweede lid), waterschap bij hoog of zeer hoog (art. 7, tweede lid, Cyberbeveiligingsregeling IenW). Zeer laag of laag geeft borgingsniveau N1, middel N2, hoog of zeer hoog N3. De tabel geeft ook een indicatief BIV-profiel en de hersteldoelen RPO en RTO. De soevereiniteitseisen gelden alleen als de BIA, de impactinschatting of de risicoanalyse nationale veiligheid een risico door locatie of jurisdictie toont.
+4. **Belang voor de organisatie (BIA of impacttabel)**: kies de uitkomst van een eigen BIA (zeer laag t/m zeer hoog, met verplichte verwijzing) of schat de business impact in met de impacttabel. De tabel heeft de 21 aspecten van bijlage 2 van de Cyberbeveiligingsregeling sector overheid (Cbr); per cel is de letterlijke tekst te tonen. Het hoogste aspect geeft het belang. Of het systeem cruciaal is, hangt af van de bestuurslaag: decentraal bij hoog of zeer hoog (art. 4, derde lid, Cbr), Rijk bij TBB3 of hoger (tweede lid), waterschap bij hoog of zeer hoog (art. 7, tweede lid, Cyberbeveiligingsregeling IenW). Zeer laag of laag geeft borgingsniveau N1, middel N2, hoog of zeer hoog N3. De tabel geeft ook een indicatief BIV-profiel en de hersteldoelen RPO en RTO. De soevereiniteitseisen gelden alleen als een BIA of risicoanalyse (ook die voor nationale veiligheid) een risico door locatie of jurisdictie toont; de opdrachtgever vult dan verplicht in welk document dat risico toont en welk risico het is.
 
    De impacttabel is geen baselinetoets. De Generieke Baselinetoets BIO2 bepaalt of een aanvullende risicoanalyse nodig is; de wizard bepaalt welke eisen in het programma van eisen komen. Daarom telt aspect 21 (privacy) in de wizard mee en in de toets niet. De korte celteksten zijn wel uit de toets overgenomen.
 5. **Eisen en export**: de eisen die van toepassing zijn, per domein, met MoSCoW, toepassingsafweging, verificatie per borgingsniveau en bronnen. Export als Excel, CSV of PDF; antwoorden opslaan en later weer laden.
@@ -34,7 +34,7 @@ De eisen op N1 zijn gelijk voor elke organisatie. Alleen de grondslag verschilt:
 
 Elk onderwerp heeft één eis, met alle normen die hetzelfde vragen als bron. Zo werkt een ISMS ook: één maatregel dekt meer normen af. Vraagt een norm echt meer, dan staat dat als `aanvullingen` bij dezelfde eis en verschijnt het alleen als die norm geldt (bijvoorbeeld bij persoonsgegevens of zorggegevens). Bij verschillende termijnen geldt de strengste termijn die uit een norm volgt. De ABRO 2026 blijft als letterlijke set apart, omdat die tekst niet wordt herschreven.
 
-Een plicht die de leverancier al rechtstreeks uit de wet heeft, wordt geen eis, tenzij de opdrachtgever er iets extra's of een bewijsstuk voor nodig heeft. De opdrachtgever is geen toezichthouder. De CE-markering uit de Cyber Resilience Act staat daarom als controlepunt bij de eigen organisatie (D1.13) en niet als leverancierseis. Bij AI geldt hetzelfde, maar heeft de opdrachtgever als gebruiker ook eigen plichten uit de AI-verordening (D1.15 tot en met D1.17).
+Een plicht die de leverancier al rechtstreeks uit de wet heeft, wordt geen eis, tenzij de opdrachtgever er iets extra's of een bewijsstuk voor nodig heeft. De opdrachtgever is geen toezichthouder. De CE-markering uit de Cyber Resilience Act staat daarom als controlepunt bij de eigen organisatie (D1.13) en niet als leverancierseis. Bij AI geldt hetzelfde, maar heeft de opdrachtgever als gebruiker ook eigen plichten uit de AI-verordening (D1.15 tot en met D1.17 en D1.19).
 
 `scripts/test_ondergrens.py` controleert dat op N1 alle tien maatregelen een leverancierseis hebben, bij elk soort product of dienst.
 
@@ -85,10 +85,10 @@ Een eis ziet er zo uit:
 
 ```yaml
 id: D2.09
-titel: Business Continuity Plan (BCP) voor de geleverde dienst
+titel: Continuïteitsplan voor de dienst
 domein: D2
 categorie: d2-leverancier
-eis: De leverancier beschikt over een Business Continuity Plan ...
+eis: De leverancier heeft een continuïteitsplan voor de dienst ...
 niveau: normatief          # verplicht, normatief of aanbevolen
 moscow: must
 activatie: always          # regel-id uit regels/activatie.yaml
@@ -96,13 +96,13 @@ van_toepassing:
   borging_min: n2          # vanaf borgingsniveau N2
 verificatie:
   n1: N.v.t.
-  n2: BCP aanwezig; RTO/RPO gedocumenteerd.
-  n3: Jaarlijkse BCP-test aantoonbaar; ...
+  n2: Continuïteitsplan aanwezig; sluit aan op de hersteldoelen.
+  n3: Jaarlijkse test aantoonbaar; ...
 bronnen:
 - Cbb:10-lid-2
 - BIO2:5.20.01
 - ISO27002:5.20
-status: concept
+status: concept            # concept, beoordeeld (inhoudelijk akkoord), vastgesteld (door de beheerder) of vervallen
 ```
 
 ## Bronteksten

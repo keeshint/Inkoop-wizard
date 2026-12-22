@@ -3,11 +3,13 @@ titel: Pseudonimisering en anonimisering zorggegevens
 domein: D3
 categorie: nen7510
 eis: >-
-  De dienst ondersteunt configureerbare pseudonimisering en anonimisering van gezondheidsgegevens (AVG
-  art. 25). De effectiviteit is aantoonbaar getest en gedocumenteerd.
+  Worden gezondheidsgegevens gebruikt buiten de behandeling, bijvoorbeeld om te testen, voor onderzoek of voor
+  rapportages, dan kan de dienst ze pseudonimiseren of anonimiseren. De leverancier toont met een test aan dat
+  dit werkt.
 pve_tekst: >-
-  Opdrachtnemer ondersteunt configureerbare pseudonimisering en anonimisering van gezondheidsgegevens.
-  Effectiviteit aantoonbaar getest en gedocumenteerd.
+  Worden gezondheidsgegevens gebruikt buiten de behandeling, bijvoorbeeld om te testen, voor onderzoek of voor
+  rapportages, dan kan de dienst ze pseudonimiseren of anonimiseren. Opdrachtnemer toont met een test aan dat
+  dit werkt.
 niveau: normatief
 moscow: should
 activatie: nen7510

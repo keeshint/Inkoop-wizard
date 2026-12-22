@@ -1,14 +1,13 @@
 id: D3.P.13
-titel: Scheiding omgevingen (productie, test, acceptatie)
+titel: Ontwikkelen en testen gescheiden van productie
 domein: D3
 categorie: d3-product
 eis: >-
-  Productie-, acceptatie- en testomgevingen zijn technisch gescheiden. Cross-tenant data-toegang is onmogelijk
-  door architecturele isolatie. In multitenant-omgevingen is de scheiding jaarlijks gevalideerd via audittests
-  of penetratietesting.
+  De leverancier ontwikkelt en test in omgevingen die gescheiden zijn van de productieomgeving van de
+  opdrachtgever. Nieuwe versies worden getest voordat ze in productie gaan.
 pve_tekst: >-
-  Opdrachtnemer waarborgt technische scheiding van productie-, test- en acceptatieomgevingen. Geen cross-tenant
-  data-toegang. In multitenant-omgevingen jaarlijks gevalideerd.
+  Opdrachtnemer ontwikkelt en test in omgevingen die gescheiden zijn van de productieomgeving van
+  opdrachtgever. Nieuwe versies worden getest voordat ze in productie gaan.
 niveau: normatief
 moscow: should
 activatie: always
@@ -20,8 +19,8 @@ van_toepassing:
   borging_min: n2
 verificatie:
   n1: N.v.t.
-  n2: Scheiding gedocumenteerd; architectuurbeschrijving aanwezig.
-  n3: Scheiding jaarlijks gevalideerd via penetratietest; resultaten beschikbaar.
+  n2: Scheiding van omgevingen beschreven.
+  n3: Scheiding beschreven en gecontroleerd; testresultaten per versie beschikbaar.
 bronnen:
 - Cbb:11-lid-2
 - ISO27002:8.31

@@ -3,8 +3,8 @@ titel: FHIR/HL7 zorggegevensuitwisseling (MedMij/Nictiz)
 domein: D3
 categorie: nen7510
 eis: >-
-  De dienst ondersteunt zorggegevensuitwisseling via FHIR R4 of IHE-profielen, conform MedMij-profielen
-  en Nictiz-standaarden.
+  De dienst ondersteunt zorggegevensuitwisseling via FHIR R4 of IHE-profielen, conform MedMij-profielen en
+  Nictiz-standaarden.
 pve_tekst: >-
   Opdrachtnemer ondersteunt FHIR R4 of IHE-profielen conform MedMij en Nictiz-standaarden. Interoperabiliteit
   met ZIBs aantoonbaar getest.
@@ -24,5 +24,9 @@ bronnen:
 - Begz:3
 - Wkkgz:4
 - NEN7510-2:5.14
+opmerkingen:
+- >-
+  Vervallen op 22 december 2026: gaat over gegevensuitwisseling en niet over beveiliging; hoort bij de
+  functionele eisen.
 grondslag_oorspronkelijk: Begz art. 3 | Wkkgz art. 4 | NEN 7510-2 §5.14
-status: concept
+status: vervallen

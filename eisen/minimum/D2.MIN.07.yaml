@@ -1,22 +1,25 @@
 id: D2.MIN.07
-titel: Ketenbeveiliging — eisen doorleggen naar toeleveranciers
+titel: Eisen doorleggen naar toeleveranciers
 domein: D2
 categorie: minimum
 eis: >-
-  De informatiebeveiligingseisen in de overeenkomst zijn aantoonbaar van toepassing op de gehele toeleveringsketen
-  van de leverancier. De leverancier bevestigt jaarlijks dat sub-leveranciers aantoonbaar voldoen aan equivalente
-  eisen.
+  De leverancier legt de beveiligingseisen uit de overeenkomst ook op aan toeleveranciers die nodig zijn voor
+  de levering of toegang hebben tot gegevens of systemen van de opdrachtgever. Is een eis voor een
+  toeleverancier niet relevant, dan legt de leverancier dat uit. Hij bevestigt jaarlijks dat deze
+  toeleveranciers aan de eisen voldoen en onderbouwt dat, bijvoorbeeld met certificaten of auditresultaten.
 pve_tekst: >-
-  Opdrachtnemer garandeert dat de beveiligingseisen in dit contract ook van toepassing zijn op sub-leveranciers
-  die een materiële rol spelen in de dienstverlening. Jaarlijkse bevestiging via certificaten, contracten of
-  auditmateriaal.
+  Opdrachtnemer legt de beveiligingseisen uit de overeenkomst ook op aan toeleveranciers die nodig zijn voor
+  de levering of toegang hebben tot gegevens of systemen van opdrachtgever. Is een eis voor een toeleverancier
+  niet relevant, dan legt opdrachtnemer dat uit. Hij bevestigt jaarlijks dat deze toeleveranciers aan de eisen
+  voldoen en onderbouwt dat, bijvoorbeeld met certificaten of auditresultaten.
 niveau: verplicht
 moscow: must
 activatie: always
 verificatie:
   n1: Contractbepaling aanwezig.
-  n2: Bewijsdocument ketenverantwoordelijkheid overlegd.
-  n3: Auditrecht inclusief sub-leveranciers; jaarlijkse ketentoets.
+  n2: Jaarlijkse bevestiging met onderbouwing ontvangen.
+  n3: >-
+    Jaarlijkse bevestiging met onderbouwing beoordeeld; steekproef bij een of meer toeleveranciers.
 bronnen:
 - Cbw:21-lid-4
 - Cbb:10-lid-2
@@ -25,6 +28,6 @@ bronnen:
 - BIO2:5.21.04
 - UV2024-2690:Bijlage-5.1.4-sub-g
 - Cbw:21-lid-3-sub-d
-grondslag_oorspronkelijk: Cbw art. 21(4) | Cbb art. 10 lid 2 | BIO2 5.21.02–5.21.04 | UV 2024/2690 Bijlage
-  5.1.4 sub g
+grondslag_oorspronkelijk: >-
+  Cbw art. 21(4) | Cbb art. 10 lid 2 | BIO2 5.21.02–5.21.04 | UV 2024/2690 Bijlage 5.1.4 sub g
 status: concept

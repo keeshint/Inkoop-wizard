@@ -1,15 +1,19 @@
 id: D2.MIN.03
-titel: Incidenten en kwetsbaarheden melden binnen 24 uur
+titel: Incidenten en ernstige kwetsbaarheden melden binnen 24 uur
 domein: D2
 categorie: minimum
 eis: >-
-  De leverancier meldt beveiligingsincidenten en kwetsbaarheden die de levering of gegevens van de opdrachtgever
-  raken binnen 24 uur na ontdekking, ook als ze bij een onderaannemer spelen. De melding bevat de aard van
-  het incident, de getroffen systemen, de verwachte gevolgen en de genomen maatregelen.
+  De leverancier meldt binnen 24 uur na ontdekking elk beveiligingsincident dat de levering of gegevens van de
+  opdrachtgever raakt, en elke kwetsbaarheid daarin die kritiek is (CVSS 9.0 of hoger) of actief wordt
+  misbruikt. Dit geldt ook als het incident of de kwetsbaarheid bij een onderaannemer speelt. De melding bevat
+  de aard, de getroffen systemen, de verwachte gevolgen en de genomen maatregelen. Andere kwetsbaarheden meldt
+  hij bij het uitbrengen van de beveiligingsupdate.
 pve_tekst: >-
-  Opdrachtnemer meldt beveiligingsincidenten en kwetsbaarheden die de levering of gegevens van opdrachtgever
-  raken binnen 24 uur na ontdekking, ook als ze bij een onderaannemer spelen. De melding bevat de aard van
-  het incident, de getroffen systemen, de verwachte gevolgen en de genomen maatregelen.
+  Opdrachtnemer meldt binnen 24 uur na ontdekking elk beveiligingsincident dat de levering of gegevens van
+  opdrachtgever raakt, en elke kwetsbaarheid daarin die kritiek is (CVSS 9.0 of hoger) of actief wordt
+  misbruikt. Dit geldt ook als het incident of de kwetsbaarheid bij een onderaannemer speelt. De melding bevat
+  de aard, de getroffen systemen, de verwachte gevolgen en de genomen maatregelen. Andere kwetsbaarheden meldt
+  hij bij het uitbrengen van de beveiligingsupdate.
 aanvullingen:
 - als: privacy
   tekst: >-
@@ -25,7 +29,6 @@ verificatie:
   n2: Meldproces gedocumenteerd; incidentregister aantoonbaar.
   n3: Meldprocedure samen getest; uitkomst vastgelegd.
 bronnen:
-- Cbw:25
 - Cbw:21-lid-3-sub-b
 - Cbb:10-lid-1
 - BIO2:5.20.05
@@ -33,6 +36,10 @@ bronnen:
 - AVG:33-lid-2
 - AVG:28-lid-3-sub-f
 - BIO2:5.24.07
-grondslag_oorspronkelijk: Cbw art. 25 | Cbw art. 21.3.b | Cbb art. 8 | BIO2 5.20.05 | UV 2024/2690 Bijlage
-  5.1.4 sub d
+opmerkingen:
+- >-
+  Cbw art. 25 is de meldplicht van de opdrachtgever zelf. Die begint pas als hij het incident kent; daarom
+  moet de leverancier snel melden.
+grondslag_oorspronkelijk: >-
+  Cbw art. 25 | Cbw art. 21.3.b | Cbb art. 8 | BIO2 5.20.05 | UV 2024/2690 Bijlage 5.1.4 sub d
 status: concept

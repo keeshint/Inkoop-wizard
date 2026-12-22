@@ -29,6 +29,12 @@ regels:
     in:
     - ess
     - bel
+- id: bio2
+  omschrijving: Organisatie die verplicht is aan de BIO2
+  voorwaarde:
+    vraag: bio2
+    in:
+    - ja
 - id: privacy
   omschrijving: Verwerking van persoonsgegevens (zorggegevens zijn altijd persoonsgegevens)
   voorwaarde:
@@ -79,6 +85,25 @@ regels:
     - vraag: bio2
       in:
       - ja
+- id: ai_rijk
+  omschrijving: AI-systeem met een hoog risico of voor besluiten over personen, bij het Rijk
+  voorwaarde:
+    alle:
+    - vraag: ai
+      in:
+      - ja
+    - vraag: bestuurslaag
+      in:
+      - rijk
+    - een_van:
+      - vraag: ai_risico
+        in:
+        - bijlage3
+        - bijlage1
+        - onbekend
+      - vraag: ai_personen
+        in:
+        - ja
 - id: ai_personen
   omschrijving: AI-systeem dat wordt gebruikt voor besluiten over personen
   voorwaarde:
@@ -155,7 +180,7 @@ regels:
     in:
     - risico
 - id: soevereiniteit
-  omschrijving: BIA, impactinschatting of risicoanalyse (ook nationale veiligheid) toont een risico door locatie of jurisdictie
+  omschrijving: BIA of risicoanalyse (ook nationale veiligheid) toont een risico door locatie of jurisdictie
   voorwaarde:
     vraag: locatie_risico
     in:
@@ -200,6 +225,21 @@ regels:
     - vraag: borgingsniveau
       in:
       - n1
+- id: ontwikkelproces
+  omschrijving: Maatwerk, of standaardsoftware en OT op borgingsniveau N3
+  voorwaarde:
+    een_van:
+    - vraag: type
+      in:
+      - maatwerk
+    - alle:
+      - vraag: type
+        in:
+        - cots
+        - ot
+      - vraag: borgingsniveau
+        in:
+        - n3
 - id: internet
   omschrijving: Systeem dat via internet bereikbaar is
   voorwaarde:

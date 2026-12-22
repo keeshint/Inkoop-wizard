@@ -1,22 +1,22 @@
 id: D2.01
-titel: Doorlichting ISMS-beleid leverancier
+titel: Vragenlijst als onafhankelijk bewijs ontbreekt
 domein: D2
 categorie: d2-leverancier
 eis: >-
-  De leverancier verschaft voorafgaand aan contractsluiting inzicht in zijn informatiebeveiligingsbeleid via
-  een ingevulde vragenlijst. De vragenlijst omvat minimaal: beleid, verantwoordelijke functionarissen, incidentbeheerproces,
-  securityawareness-programma en bedrijfscontinuïteitsplan.
+  Heeft de leverancier bij inschrijving geen certificaat of onderzoeksrapport dat de levering dekt, dan vult
+  hij een vragenlijst in over zijn informatiebeveiliging: beleid, verantwoordelijke functionarissen, omgaan
+  met incidenten, bewustwording en continuïteit. De opdrachtgever mag de antwoorden controleren.
 pve_tekst: >-
-  Opdrachtnemer verschaft bij contractsluiting inzicht in zijn ISMS-beleid via een ingevulde vragenlijst. Vragenlijst
-  omvat minimaal: beleid, verantwoordelijken, incidentbeheer, awareness-programma en BCP. Opdrachtgever behoudt
-  het recht de antwoorden te verifiëren.
+  Heeft opdrachtnemer bij inschrijving geen certificaat of onderzoeksrapport dat de levering dekt, dan vult
+  hij een vragenlijst in over zijn informatiebeveiliging: beleid, verantwoordelijke functionarissen, omgaan
+  met incidenten, bewustwording en continuïteit. Opdrachtgever mag de antwoorden controleren.
 niveau: normatief
 moscow: must
 activatie: always
 verificatie:
-  n1: Vragenlijst ingevuld en ontvangen.
-  n2: Antwoorden beoordeeld door CISO; materiële afwijkingen geadresseerd.
-  n3: Antwoorden geverifieerd via auditrecht; materiële afwijkingen opgelost voor aanvang.
+  n1: Certificaat, rapport of ingevulde vragenlijst ontvangen.
+  n2: Antwoorden beoordeeld door de CISO; belangrijke afwijkingen besproken.
+  n3: Antwoorden gecontroleerd; belangrijke afwijkingen opgelost vóór de start.
 bronnen:
 - Cbb:10-lid-2
 - BIO2:5.20.01

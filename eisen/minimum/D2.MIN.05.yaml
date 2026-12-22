@@ -3,12 +3,15 @@ titel: Auditrecht opdrachtgever
 domein: D2
 categorie: minimum
 eis: >-
-  De opdrachtgever heeft het recht zelfstandig aanvullend beveiligingsonderzoek te (laten) uitvoeren bij de
-  leverancier, ook buiten het periodieke nalevingsproces. De leverancier verleent medewerking binnen redelijke
-  termijnen.
+  De opdrachtgever mag maximaal eenmaal per jaar zelf een audit of technisch beveiligingsonderzoek (laten)
+  uitvoeren bij de leverancier, na aankondiging van 30 dagen. Na een ernstig beveiligingsincident dat de
+  levering raakt, mag de opdrachtgever een extra audit (laten) uitvoeren; de aankondigingstermijn van 30 dagen
+  geldt dan niet. De leverancier werkt mee en geeft toegang tot de relevante documentatie.
 pve_tekst: >-
-  Opdrachtgever behoudt het recht opdrachtnemer te (laten) auditeren op naleving, maximaal eenmaal per jaar
-  na aankondiging van 30 dagen. Opdrachtnemer verleent medewerking en toegang tot relevante documentatie.
+  Opdrachtgever mag maximaal eenmaal per jaar zelf een audit of technisch beveiligingsonderzoek (laten)
+  uitvoeren bij opdrachtnemer, na aankondiging van 30 dagen. Na een ernstig beveiligingsincident dat de
+  levering raakt, mag opdrachtgever een extra audit (laten) uitvoeren; de aankondigingstermijn van 30 dagen
+  geldt dan niet. Opdrachtnemer werkt mee en geeft toegang tot de relevante documentatie.
 aanvullingen:
 - als: nen7510
   tekst: De leverancier werkt mee aan toezicht door de IGJ, ook bij onaangekondigd bezoek.
@@ -21,8 +24,9 @@ moscow: must
 activatie: always
 verificatie:
   n1: Auditrecht contractueel geborgd.
-  n2: Eerste audit gepland binnen 12 maanden; scope afgesproken.
-  n3: Halfjaarlijks auditrecht; technisch auditrecht inbegrepen.
+  n2: Auditrecht contractueel geborgd; scope en werkwijze afgesproken.
+  n3: >-
+    Auditrecht contractueel geborgd, inclusief technisch onderzoek; uitkomst van de audit opgevolgd.
 bronnen:
 - Cbb:10-lid-2
 - BIO2:5.20.04
@@ -32,4 +36,4 @@ bronnen:
 - Wkkgz:24
 - NEN7510-2:5.35
 grondslag_oorspronkelijk: Cbb art. 10 lid 2 | BIO2 5.20.04 | ISO 27002:2022 §5.22
-status: concept
+status: beoordeeld

@@ -3,12 +3,16 @@ titel: Wijzigingen in het product vooraf gemeld
 domein: D2
 categorie: d2-leverancier
 eis: >-
-  Significante wijzigingen in de dienst of het product worden minimaal 30 dagen vooraf schriftelijk gemeld.
-  De leverancier onderhoudt een wijzigingsregister dat op verzoek beschikbaar is. De opdrachtgever heeft het
-  recht bezwaar te maken tegen wijzigingen met beveiligingsimpact.
+  De leverancier meldt belangrijke wijzigingen in het product minimaal 30 dagen vooraf schriftelijk, met de
+  gevolgen voor de beveiliging. Beveiligingsupdates vallen hier niet onder; die worden zo snel mogelijk
+  doorgevoerd en uiterlijk op dat moment gemeld. De leverancier houdt een wijzigingsregister bij dat op
+  verzoek beschikbaar is. Bij maatwerk kan de opdrachtgever bezwaar maken tegen een wijziging die de
+  beveiliging raakt.
 pve_tekst: >-
-  Opdrachtnemer meldt significante wijzigingen minimaal 30 dagen vooraf schriftelijk. Wijzigingsregister is
-  beschikbaar op verzoek. Opdrachtgever heeft bezwaarrecht bij wijzigingen met beveiligingsimpact.
+  Opdrachtnemer meldt belangrijke wijzigingen in het product minimaal 30 dagen vooraf schriftelijk, met de
+  gevolgen voor de beveiliging. Beveiligingsupdates vallen hier niet onder; die worden zo snel mogelijk
+  doorgevoerd en uiterlijk op dat moment gemeld. Opdrachtnemer houdt een wijzigingsregister bij dat op verzoek
+  beschikbaar is. Bij maatwerk kan opdrachtgever bezwaar maken tegen een wijziging die de beveiliging raakt.
 niveau: normatief
 moscow: must
 activatie: always
@@ -21,7 +25,8 @@ van_toepassing:
 verificatie:
   n1: N.v.t.
   n2: Wijzigingsproces contractueel; register aantoonbaar.
-  n3: Meldplicht inclusief beveiligingsimpactbeoordeling; bezwaarrecht contractueel.
+  n3: >-
+    Meldingen bevatten de gevolgen voor de beveiliging; bij maatwerk staat het bezwaarrecht in het contract.
 bronnen:
 - Cbb:10-lid-2
 - BIO2:5.20.01

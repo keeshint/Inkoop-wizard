@@ -1,0 +1,23 @@
+id: D1.19
+titel: Plichten tijdens het gebruik van AI met een hoog risico
+domein: D1
+categorie: d1-eigen-organisatie
+eis: >-
+  De organisatie gebruikt het systeem volgens de gebruiksaanwijzing, volgt de werking, bewaart de logbestanden
+  die zij beheert minimaal zes maanden en meldt ernstige incidenten. Deze plichten gelden vanaf 2 december
+  2027 (gebieden uit bijlage III) of 2 augustus 2028 (producten uit bijlage I).
+niveau: verplicht
+moscow: must
+activatie: ai_hoog
+verificatie:
+  n1: Verantwoordelijke voor logging en melding aangewezen.
+  n2: Logging, toezicht en meldproces beschreven en in gebruik.
+  n3: Werking van logging, toezicht en meldproces jaarlijks beoordeeld.
+bronnen:
+- AIAct:26-lid-1
+- AIAct:26-lid-5
+- AIAct:26-lid-6
+- AIAct:113-sub-c
+opmerkingen:
+- Afgesplitst van D1.16 op 22 december 2026.
+status: concept
