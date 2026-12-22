@@ -34,7 +34,7 @@ De eisen op N1 zijn gelijk voor elke organisatie. Alleen de grondslag verschilt:
 
 Elk onderwerp heeft één eis, met alle normen die hetzelfde vragen als bron. Zo werkt een ISMS ook: één maatregel dekt meer normen af. Vraagt een norm echt meer, dan staat dat als `aanvullingen` bij dezelfde eis en verschijnt het alleen als die norm geldt (bijvoorbeeld bij persoonsgegevens of zorggegevens). Bij verschillende termijnen geldt de strengste termijn die uit een norm volgt. De ABRO 2026 blijft als letterlijke set apart, omdat die tekst niet wordt herschreven.
 
-Een plicht die de leverancier al rechtstreeks uit de wet heeft, wordt geen eis, tenzij de opdrachtgever er iets extra's of een bewijsstuk voor nodig heeft. De opdrachtgever is geen toezichthouder. De CE-markering uit de Cyber Resilience Act staat daarom als controlepunt bij de eigen organisatie (D1.13) en niet als leverancierseis. Bij AI geldt hetzelfde, maar heeft de opdrachtgever als gebruiker ook eigen plichten uit de AI-verordening (D1.15 tot en met D1.17).
+Een plicht die de leverancier al rechtstreeks uit de wet heeft, wordt geen eis, tenzij de opdrachtgever er iets extra's of een bewijsstuk voor nodig heeft. De opdrachtgever is geen toezichthouder. De CE-markering uit de Cyber Resilience Act staat daarom als controlepunt bij de eigen organisatie (D1.13) en niet als leverancierseis. Bij AI geldt hetzelfde, maar heeft de opdrachtgever als gebruiker ook eigen plichten uit de AI-verordening (D1.15 tot en met D1.17 en D1.19).
 
 `scripts/test_ondergrens.py` controleert dat op N1 alle tien maatregelen een leverancierseis hebben, bij elk soort product of dienst.
 
@@ -85,10 +85,10 @@ Een eis ziet er zo uit:
 
 ```yaml
 id: D2.09
-titel: Business Continuity Plan (BCP) voor de geleverde dienst
+titel: Continuïteitsplan voor de dienst
 domein: D2
 categorie: d2-leverancier
-eis: De leverancier beschikt over een Business Continuity Plan ...
+eis: De leverancier heeft een continuïteitsplan voor de dienst ...
 niveau: normatief          # verplicht, normatief of aanbevolen
 moscow: must
 activatie: always          # regel-id uit regels/activatie.yaml
@@ -96,13 +96,13 @@ van_toepassing:
   borging_min: n2          # vanaf borgingsniveau N2
 verificatie:
   n1: N.v.t.
-  n2: BCP aanwezig; RTO/RPO gedocumenteerd.
-  n3: Jaarlijkse BCP-test aantoonbaar; ...
+  n2: Continuïteitsplan aanwezig; sluit aan op de hersteldoelen.
+  n3: Jaarlijkse test aantoonbaar; ...
 bronnen:
 - Cbb:10-lid-2
 - BIO2:5.20.01
 - ISO27002:5.20
-status: concept
+status: concept            # concept, beoordeeld (inhoudelijk akkoord), vastgesteld (door de beheerder) of vervallen
 ```
 
 ## Bronteksten

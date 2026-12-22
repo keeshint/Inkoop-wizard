@@ -3,17 +3,14 @@ titel: Testresultaten over ongelijke behandeling (bias)
 domein: D3
 categorie: ai
 eis: >-
-  De leverancier levert vóór ingebruikname en na elke ingrijpende wijziging de resultaten van een test op ongelijke
-  behandeling van groepen personen, met de gebruikte testmethode en de bekende beperkingen.
+  De leverancier levert vóór ingebruikname en na elke ingrijpende wijziging de resultaten van een test op
+  ongelijke behandeling van groepen personen, met de gebruikte testmethode en de bekende beperkingen.
 pve_tekst: >-
-  Opdrachtnemer levert vóór ingebruikname en na elke ingrijpende wijziging de resultaten van een test op ongelijke
-  behandeling van groepen personen, met de gebruikte testmethode en de bekende beperkingen.
+  Opdrachtnemer levert vóór ingebruikname en na elke ingrijpende wijziging de resultaten van een test op
+  ongelijke behandeling van groepen personen, met de gebruikte testmethode en de bekende beperkingen.
 niveau: normatief
-moscow: should
-moscow_als:
-- als: ai_toezicht
-  moscow: must
-activatie: ai
+moscow: must
+activatie: ai_toezicht
 verificatie:
   n1: Testresultaten ontvangen vóór ingebruikname.
   n2: Testresultaten en methode beoordeeld.

@@ -3,15 +3,20 @@ titel: Versleuteling van opgeslagen gegevens
 domein: D3
 categorie: d3-product
 eis: >-
-  Het product slaat gegevens van de opdrachtgever versleuteld op, inclusief back-ups, met algemeen erkende
-  en actuele cryptografie (AES-256 of gelijkwaardig). Sleutels zijn te vervangen zonder verlies van gegevens.
+  Het product slaat gegevens van de opdrachtgever versleuteld op, inclusief back-ups, met algemeen erkende en
+  actuele cryptografie (AES-256 of gelijkwaardig). Sleutels zijn te vervangen zonder verlies van gegevens. Kan
+  het product dat niet, bijvoorbeeld bij OT-apparatuur, dan beschrijft de leverancier vervangende maatregelen
+  en stemt hij die af met de opdrachtgever.
 pve_tekst: >-
-  Het product slaat alle gegevens van opdrachtgever versleuteld op, inclusief back-ups, met AES-256 of gelijkwaardig.
-  Sleutels zijn te vervangen zonder verlies van gegevens.
+  Het product slaat alle gegevens van opdrachtgever versleuteld op, inclusief back-ups, met AES-256 of
+  gelijkwaardig. Sleutels zijn te vervangen zonder verlies van gegevens. Kan het product dat niet,
+  bijvoorbeeld bij OT-apparatuur, dan beschrijft opdrachtnemer vervangende maatregelen en stemt hij die af met
+  opdrachtgever.
 per_niveau:
   n1: Het sleutelbeheer is gescheiden van de versleutelde gegevens.
   n2: >-
-    Het sleutelbeheer is gescheiden van de versleutelde gegevens; het vervangen van sleutels is gedocumenteerd.
+    Het sleutelbeheer is gescheiden van de versleutelde gegevens; het vervangen van sleutels is
+    gedocumenteerd.
   n3: >-
     Het sleutelbeheer is gescheiden van de versleutelde gegevens; het vervangen van sleutels wordt jaarlijks
     getest en de opdrachtgever kan zelf de sleutels beheren.

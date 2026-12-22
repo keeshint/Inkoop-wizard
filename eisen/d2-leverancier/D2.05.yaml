@@ -1,14 +1,15 @@
 id: D2.05
-titel: Screening personeel met toegang (VOG/VGB)
+titel: Screening van personeel met toegang (VOG)
 domein: D2
 categorie: d2-leverancier
 eis: >-
-  Medewerkers van de leverancier met directe toegang tot systemen of data van de opdrachtgever beschikken over
-  een geldige Verklaring Omtrent Gedrag (VOG). Voor segmenten met toegang tot gerubriceerde informatie is een
-  Verklaring van Geen Bezwaar (VGB) vereist conform de Wet veiligheidsonderzoeken.
+  Medewerkers van de leverancier met toegang tot systemen of gegevens van de opdrachtgever hebben een geldige
+  Verklaring Omtrent het Gedrag (VOG). De leverancier houdt bij wie toegang heeft en geeft dat overzicht op
+  verzoek.
 pve_tekst: >-
-  Medewerkers van opdrachtnemer met toegang tot systemen of data van opdrachtgever beschikken over een geldige
-  VOG. Register van medewerkers met dergelijke toegang is actueel en op verzoek beschikbaar.
+  Medewerkers van opdrachtnemer met toegang tot systemen of gegevens van opdrachtgever hebben een geldige
+  Verklaring Omtrent het Gedrag (VOG). Opdrachtnemer houdt bij wie toegang heeft en geeft dat overzicht op
+  verzoek.
 niveau: normatief
 moscow: should
 activatie: always
@@ -17,11 +18,17 @@ van_toepassing:
 verificatie:
   n1: N.v.t.
   n2: VOG-verplichting contractueel; register beschikbaar bij steekproef.
-  n3: Register actueel; vervaldatums gemonitord; VGB waar van toepassing.
+  n3: Overzicht actueel; vervaldatums worden gevolgd.
 bronnen:
 - Cbb:10-lid-2
 - UV2024-2690:Bijlage-5.1.4-sub-c
 - ISO27002:5.20
 - Cbw:21-lid-3-sub-i
-grondslag_oorspronkelijk: Cbb art. 10 lid 2 | UV 2024/2690 Bijlage 5.1.4 sub c | ISO 27002:2022 §5.20
+opmerkingen:
+- >-
+  Een Verklaring van Geen Bezwaar (VGB) hoort bij een vertrouwensfunctie. Voor Rijksopdrachten staat die eis
+  letterlijk in de ABRO; andere overheden kunnen zulke functies niet zelf aanwijzen (oordeel Kees
+  Hintzbergen, 22 december 2026).
+grondslag_oorspronkelijk: >-
+  Cbb art. 10 lid 2 | UV 2024/2690 Bijlage 5.1.4 sub c | ISO 27002:2022 §5.20
 status: concept

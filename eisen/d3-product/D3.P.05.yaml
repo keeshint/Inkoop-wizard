@@ -1,13 +1,17 @@
 id: D3.P.05
-titel: Encryptie data in transit (TLS 1.2+)
+titel: Versleuteld transport van gegevens
 domein: D3
 categorie: d3-product
 eis: >-
-  Alle communicatie van en naar het product verloopt via TLS 1.2 of hoger. Verouderde protocollen (SSL, TLS
-  1.0/1.1) zijn standaard uitgeschakeld. Forward secrecy is ingeschakeld.
+  Alle communicatie van en naar het product is versleuteld volgens de actuele TLS-richtlijnen van het NCSC of
+  een gelijkwaardige norm. Verouderde protocollen staan uit. Kan een verbinding binnen een gecontroleerd
+  gebied niet worden versleuteld, bijvoorbeeld bij OT-protocollen, dan beschrijft de leverancier vervangende
+  maatregelen en stemt hij die af met de opdrachtgever.
 pve_tekst: >-
-  Alle communicatie van en naar het product verloopt via TLS 1.2+. Verouderde protocollen uitgeschakeld. Forward
-  secrecy ingeschakeld. TLS-configuratie aantoonbaar via technische documentatie.
+  Alle communicatie van en naar het product is versleuteld volgens de actuele TLS-richtlijnen van het NCSC of
+  een gelijkwaardige norm. Verouderde protocollen staan uit. Kan een verbinding binnen een gecontroleerd
+  gebied niet worden versleuteld, bijvoorbeeld bij OT-protocollen, dan beschrijft opdrachtnemer vervangende
+  maatregelen en stemt hij die af met opdrachtgever.
 aanvullingen:
 - als: internet_overheid
   tekst: >-
@@ -24,8 +28,8 @@ van_toepassing:
   borging_min: n1
 verificatie:
   n1: Configuratie gecontroleerd bij oplevering.
-  n2: TLS-configuratie gedocumenteerd; jaarlijkse verificatie via scan.
-  n3: Geautomatiseerde TLS-monitoring; alerting bij downgrade-aanval.
+  n2: Configuratie gedocumenteerd; jaarlijks gecontroleerd.
+  n3: Configuratie doorlopend bewaakt; afwijkingen leiden tot een melding.
 bronnen:
 - Cbb:13-lid-1
 - ISO27002:8.24

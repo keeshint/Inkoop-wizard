@@ -1,20 +1,21 @@
 id: D1.07
-titel: Exit-strategie verplicht onderdeel contract
+titel: Afhankelijkheid van de leverancier afwegen
 domein: D1
 categorie: d1-eigen-organisatie
 eis: >-
-  Maak vóór contractsluiting een risicoafweging over afhankelijkheid van de leverancier en neem een exit-strategie
-  als vast onderdeel op in elk contract (exportformaat, termijnen, kennisoverdracht).
+  Maak vóór contractsluiting een risicoafweging: is de afhankelijkheid van deze leverancier beheersbaar, en
+  kan de organisatie overstappen als dat nodig is? Leg de uitkomst en het besluit vast.
 niveau: verplicht
 moscow: must
 activatie: always
 verificatie:
-  n1: Exit-strategie opgenomen in contract; exportformaat en termijnen gespecificeerd.
-  n2: Exit-strategie getoetst op uitvoerbaarheid; escalatie- en transitieplan aanwezig.
-  n3: >-
-    Exit-strategie periodiek geoefend of geëvalueerd; afhankelijkheidsrisico jaarlijks herbeoordeeld.
+  n1: Risicoafweging en besluit vastgelegd.
+  n2: Risicoafweging en besluit vastgelegd; overstap op hoofdlijnen uitgewerkt.
+  n3: Afhankelijkheid jaarlijks opnieuw beoordeeld; overstap uitgewerkt en getoetst op haalbaarheid.
 bronnen:
 - BIO2:5.20.06
 - ISO27002:5.20
+opmerkingen:
+- De exitafspraken zelf staan in het contract (D1.03 en D2.MIN.06).
 grondslag_oorspronkelijk: BIO2 5.20.06 OVM | ISO 27002:2022 §5.20
 status: concept

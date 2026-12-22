@@ -1,7 +1,7 @@
 {
  "meta": {
   "gebouwd": "2026-12-22",
-  "aantal_eisen": 76,
+  "aantal_eisen": 73,
   "vervallen_eisen": [
    "D2.ABRO.01",
    "D2.ABRO.02",
@@ -40,6 +40,8 @@
    "D2.AI.02",
    "D3.AI.04",
    "D2.CADA.01",
+   "D1.06",
+   "D1.09",
    "D2.02",
    "D2.03",
    "D2.04",
@@ -53,6 +55,7 @@
    "D3.P.09",
    "D3.P.10",
    "D3.P.11",
+   "D3.P.12",
    "D3.P.14",
    "D3.P.15",
    "D3.MIN.03",
@@ -62,6 +65,7 @@
    "D2.NEN.04",
    "D2.NEN.05",
    "D2.NEN.06",
+   "D3.SN.01",
    "D3.SN.02",
    "D3.SN.04",
    "D3.SN.05",
@@ -163,6 +167,16 @@
     }
    },
    {
+    "id": "bio2",
+    "omschrijving": "Organisatie die verplicht is aan de BIO2",
+    "voorwaarde": {
+     "vraag": "bio2",
+     "in": [
+      "ja"
+     ]
+    }
+   },
+   {
     "id": "privacy",
     "omschrijving": "Verwerking van persoonsgegevens (zorggegevens zijn altijd persoonsgegevens)",
     "voorwaarde": {
@@ -249,6 +263,44 @@
        "vraag": "bio2",
        "in": [
         "ja"
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "ai_rijk",
+    "omschrijving": "AI-systeem met een hoog risico of voor besluiten over personen, bij het Rijk",
+    "voorwaarde": {
+     "alle": [
+      {
+       "vraag": "ai",
+       "in": [
+        "ja"
+       ]
+      },
+      {
+       "vraag": "bestuurslaag",
+       "in": [
+        "rijk"
+       ]
+      },
+      {
+       "een_van": [
+        {
+         "vraag": "ai_risico",
+         "in": [
+          "bijlage3",
+          "bijlage1",
+          "onbekend"
+         ]
+        },
+        {
+         "vraag": "ai_personen",
+         "in": [
+          "ja"
+         ]
+        }
        ]
       }
      ]
@@ -472,6 +524,37 @@
        "vraag": "borgingsniveau",
        "in": [
         "n1"
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "ontwikkelproces",
+    "omschrijving": "Maatwerk, of standaardsoftware en OT op borgingsniveau N3",
+    "voorwaarde": {
+     "een_van": [
+      {
+       "vraag": "type",
+       "in": [
+        "maatwerk"
+       ]
+      },
+      {
+       "alle": [
+        {
+         "vraag": "type",
+         "in": [
+          "cots",
+          "ot"
+         ]
+        },
+        {
+         "vraag": "borgingsniveau",
+         "in": [
+          "n3"
+         ]
+        }
        ]
       }
      ]
@@ -41189,7 +41272,7 @@
    "opmerkingen": [
     "De plichten bij hoog risico gelden vanaf 2 december 2027 (bijlage III) of 2 augustus 2028 (bijlage I). Systemen voor overheidsinstanties die al eerder in gebruik waren, moeten uiterlijk op 2 augustus 2030 voldoen (art. 111 lid 2)."
    ],
-   "status": "concept"
+   "status": "beoordeeld"
   },
   {
    "id": "D2.AI.04",
@@ -41215,15 +41298,15 @@
    "opmerkingen": [
     "Eigen eis van de opdrachtgever; volgt niet rechtstreeks uit de AI-verordening."
    ],
-   "status": "concept"
+   "status": "beoordeeld"
   },
   {
    "id": "D2.AI.05",
    "titel": "Wijziging van het AI-model vooraf gemeld",
    "domein": "D2",
    "categorie": "ai",
-   "eis": "De leverancier meldt minimaal 30 dagen vooraf dat het AI-model wordt vervangen of ingrijpend wordt gewijzigd, of dat het bedoelde gebruik verandert, met de gevolgen voor de uitkomsten en de testresultaten. De opdrachtgever kan de wijziging eerst testen.",
-   "pve_tekst": "Opdrachtnemer meldt minimaal 30 dagen vooraf dat het AI-model wordt vervangen of ingrijpend wordt gewijzigd, of dat het bedoelde gebruik verandert, met de gevolgen voor de uitkomsten en de testresultaten. Opdrachtgever kan de wijziging eerst testen.",
+   "eis": "De leverancier meldt minimaal 30 dagen vooraf dat het AI-model wordt vervangen of ingrijpend wordt gewijzigd, of dat het bedoelde gebruik verandert, met de gevolgen voor de uitkomsten en de testresultaten. De opdrachtgever kan de wijziging eerst testen. Beveiligingsupdates vallen hier niet onder; die worden zo snel mogelijk doorgevoerd en uiterlijk op dat moment gemeld.",
+   "pve_tekst": "Opdrachtnemer meldt minimaal 30 dagen vooraf dat het AI-model wordt vervangen of ingrijpend wordt gewijzigd, of dat het bedoelde gebruik verandert, met de gevolgen voor de uitkomsten en de testresultaten. Opdrachtgever kan de wijziging eerst testen. Beveiligingsupdates vallen hier niet onder; die worden zo snel mogelijk doorgevoerd en uiterlijk op dat moment gemeld.",
    "niveau": "normatief",
    "moscow": "must",
    "activatie": "ai",
@@ -41274,7 +41357,7 @@
     "Awb:3-46"
    ],
    "grondslag_oorspronkelijk": "AI Act art. 13 | Awb art. 3:46 (motiveringsbeginsel)",
-   "status": "concept"
+   "status": "beoordeeld"
   },
   {
    "id": "D3.AI.02",
@@ -41294,8 +41377,7 @@
    "bronnen": [
     "AIAct:14",
     "AIAct:26-lid-2",
-    "AVG:22",
-    "ISO27002:5.4"
+    "AVG:22"
    ],
    "grondslag_oorspronkelijk": "AI Act art. 14 | AVG art. 22",
    "status": "concept"
@@ -41308,14 +41390,8 @@
    "eis": "De leverancier levert vóór ingebruikname en na elke ingrijpende wijziging de resultaten van een test op ongelijke behandeling van groepen personen, met de gebruikte testmethode en de bekende beperkingen.",
    "pve_tekst": "Opdrachtnemer levert vóór ingebruikname en na elke ingrijpende wijziging de resultaten van een test op ongelijke behandeling van groepen personen, met de gebruikte testmethode en de bekende beperkingen.",
    "niveau": "normatief",
-   "moscow": "should",
-   "moscow_als": [
-    {
-     "als": "ai_toezicht",
-     "moscow": "must"
-    }
-   ],
-   "activatie": "ai",
+   "moscow": "must",
+   "activatie": "ai_toezicht",
    "verificatie": {
     "n1": "Testresultaten ontvangen vóór ingebruikname.",
     "n2": "Testresultaten en methode beoordeeld.",
@@ -41355,7 +41431,7 @@
     "De voorwaarde moet in redelijke verhouding staan tot de opdracht en vooraf in de aanbestedingsstukken staan. De termijn van 30 dagen is een eigen keuze. Laten toetsen door een aanbestedingsjurist."
    ],
    "grondslag_oorspronkelijk": "CADA art. 7 (L2)",
-   "status": "concept"
+   "status": "beoordeeld"
   },
   {
    "id": "D3.CADA.01",
@@ -41373,20 +41449,13 @@
     "n3": "Onafhankelijke audit op technische locatie-naleving."
    },
    "bronnen": [
-    "AVG:44",
-    "AVG:45",
-    "AVG:46",
-    "AVG:47",
-    "AVG:48",
-    "AVG:49",
-    "Besluit:algemeen",
-    "Wkkgz:4",
-    "NEN7510-2:5.14"
+    "Besluit:algemeen"
+   ],
+   "opmerkingen": [
+    "Aangepast op 22 december 2026: het risico van toegang door overheden buiten de EU/EER staat nu alleen in D2.CADA.02. CADA art. 4 is als bron vervallen, want CADA is nog geen geldend recht; de eis steunt op de eigen risicoanalyse.",
+    "AVG art. 44 tot en met 49 regelt doorgifte, maar eist geen opslag in de EU; ook Wkkgz art. 4 en NEN 7510-2 5.14 zijn daarom als bron vervallen."
    ],
    "grondslag_oorspronkelijk": "CADA art. 4 | AVG art. 44–49 | bestuurlijk soevereiniteitsbesluit",
-   "opmerkingen": [
-    "Aangepast op 22 december 2026: het risico van toegang door overheden buiten de EU/EER staat nu alleen in D2.CADA.02. CADA art. 4 is als bron vervallen, want CADA is nog geen geldend recht; de eis steunt op de eigen risicoanalyse."
-   ],
    "status": "concept"
   },
   {
@@ -41408,21 +41477,21 @@
     "ISO27002:5.19"
    ],
    "grondslag_oorspronkelijk": "BIO2 5.19.01 OVM | ISO 27002:2022 §5.19",
-   "status": "concept"
+   "status": "beoordeeld"
   },
   {
    "id": "D1.02",
    "titel": "Risicoclassificatie per inkoopopdracht",
    "domein": "D1",
    "categorie": "d1-eigen-organisatie",
-   "eis": "Voer vóór contractsluiting een risicoclassificatie uit per inkoopopdracht en leg de uitkomst aantoonbaar vast. Gebruik de classificatie als basis voor de te stellen beveiligingseisen.",
+   "eis": "Bepaal vóór de offerteaanvraag per inkoopopdracht het belang voor de organisatie, met een BIA of de impacttabel in deze wizard, en leg de uitkomst vast. De uitkomst bepaalt het borgingsniveau en daarmee de beveiligingseisen.",
    "niveau": "verplicht",
    "moscow": "must",
    "activatie": "always",
    "verificatie": {
-    "n1": "Classificatiedocument aanwezig per opdracht.",
-    "n2": "Classificatie aantoonbaar gebruikt als input voor eisenset; besluitvormer gedocumenteerd.",
-    "n3": "Classificatie onafhankelijk getoetst; methodiek reproduceerbaar en periodiek herzien."
+    "n1": "Uitkomst van de BIA of de impacttabel aanwezig per opdracht.",
+    "n2": "Uitkomst aantoonbaar gebruikt voor de keuze van de eisen; besluitvormer vastgelegd.",
+    "n3": "Uitkomst getoetst door een onafhankelijke functionaris, zoals de CISO."
    },
    "bronnen": [
     "BIO2:5.19.01",
@@ -41433,10 +41502,10 @@
   },
   {
    "id": "D1.03",
-   "titel": "Beveiligingseisen verankerd in contract",
+   "titel": "Beveiligingseisen opnemen in het contract",
    "domein": "D1",
    "categorie": "d1-eigen-organisatie",
-   "eis": "Neem beveiligingseisen uit de offerteaanvraag expliciet op in het inkoopcontract. Wijs algemene voorwaarden van de leverancier af; als dat niet lukt: documenteer restrisico's en leg een acceptatiebeslissing vast.",
+   "eis": "Neem de beveiligingseisen uit de offerteaanvraag expliciet op in het contract. Het contract regelt in elk geval het melden van incidenten en kwetsbaarheden, de exit en het doorleggen van de eisen aan toeleveranciers, met een onderbouwing van elke uitzondering. Wijs algemene voorwaarden van de leverancier af; lukt dat niet, leg dan de restrisico's en de acceptatiebeslissing vast.",
    "niveau": "verplicht",
    "moscow": "must",
    "activatie": "always",
@@ -41448,7 +41517,14 @@
    "bronnen": [
     "BIO2:5.20.01",
     "BIO2:5.20.02",
-    "ISO27002:5.20"
+    "ISO27002:5.20",
+    "BIO2:5.20.05",
+    "BIO2:5.20.06",
+    "BIO2:5.21.03",
+    "ISO27002:5.21"
+   ],
+   "opmerkingen": [
+    "D1.06 en D1.09 zijn hierin opgegaan (22 december 2026)."
    ],
    "grondslag_oorspronkelijk": "BIO2 5.20.01 OVM | BIO2 5.20.02 | ISO 27002:2022 §5.20",
    "status": "concept"
@@ -41458,125 +41534,98 @@
    "titel": "Onafhankelijke verificatie leverancier vereisen",
    "domein": "D1",
    "categorie": "d1-eigen-organisatie",
-   "eis": "Eis contractueel dat de leverancier jaarlijks via een onafhankelijke derde aantoont te voldoen aan de overeengekomen beveiligingseisen, met een scope die de gecontracteerde dienst inclusief toeleveringsketen dekt.",
+   "eis": "Eis in het contract dat de leverancier jaarlijks met onderzoek door een onafhankelijke derde aantoont dat hij aan de beveiligingseisen voldoet, in opzet, bestaan en werking. De scope dekt de gecontracteerde levering, inclusief de toeleveringsketen.",
    "niveau": "verplicht",
    "moscow": "must",
-   "activatie": "always",
+   "activatie": "onafhankelijk_bewijs",
    "verificatie": {
-    "n1": "Contractuele bepaling aanwezig; leverancier levert jaarlijks assurance-rapport aan.",
+    "n1": "Contractuele bepaling aanwezig; leverancier levert jaarlijks bewijs aan.",
     "n2": "Scope van het rapport dekkend voor gecontracteerde dienst; bevindingen beoordeeld en gedocumenteerd.",
-    "n3": "Eigen aanvullend onderzoek ter validatie; auditrecht contractueel geborgd en aantoonbaar uitgeoefend."
+    "n3": "Bewijs jaarlijks beoordeeld; afwijkingen gevolgd tot herstel."
    },
    "bronnen": [
     "BIO2:5.20.03",
     "ISO27002:5.22"
+   ],
+   "opmerkingen": [
+    "Geldt onder dezelfde voorwaarde als D2.MIN.04. Buiten de BIO2 volstaat op N1 een eigen verklaring (D2.MIN.09)."
    ],
    "grondslag_oorspronkelijk": "BIO2 5.20.03 OVM | ISO 27002:2022 §5.22",
    "status": "concept"
   },
   {
    "id": "D1.05",
-   "titel": "Auditrecht eigen aanvullend onderzoek",
+   "titel": "Eigen onderzoek naar de naleving",
    "domein": "D1",
    "categorie": "d1-eigen-organisatie",
-   "eis": "Voer zelfstandig aanvullend onderzoek uit ter validatie van door de leverancier aangeleverd bewijsmateriaal en borg het recht op externe audit contractueel.",
+   "eis": "Onderzoek zelf of het bewijs van de leverancier klopt en leg het recht op een audit vast in het contract. Restrisico's gaan mee in het eigen risicomanagement.",
+   "per_niveau": {
+    "n1": "Een beoordeling van het aangeleverde bewijs is genoeg: scope, geldigheid en bevindingen.",
+    "n2": "Een beoordeling van het aangeleverde bewijs is genoeg: scope, geldigheid, bevindingen en opvolging.",
+    "n3": "De organisatie voert naast de beoordeling van het bewijs een eigen audit uit, of laat die uitvoeren. Geldt de ABRO, dan is dat niet nodig voor onderdelen die het NBIV al controleert."
+   },
    "niveau": "verplicht",
    "moscow": "must",
    "activatie": "always",
    "verificatie": {
-    "n1": "Auditrecht opgenomen in contract.",
-    "n2": "Aanvullend onderzoek aantoonbaar uitgevoerd; bevindingen gedocumenteerd.",
-    "n3": "Structurele aanvullende toetsing periodiek; auditresultaten vertaald naar contractmanagement."
+    "n1": "Auditrecht staat in het contract; beoordeling van het bewijs vastgelegd.",
+    "n2": "Beoordeling van het bewijs en de opvolging van bevindingen vastgelegd.",
+    "n3": "Auditrapport aanwezig, of onder de ABRO de uitkomst van de controle door het NBIV."
    },
    "bronnen": [
     "BIO2:5.20.04",
     "ISO27002:5.22"
    ],
+   "opmerkingen": [
+    "BIO2 5.20.04 vraagt op elk niveau zelfstandig onderzoek. Op N1 en N2 is dat ingevuld met een eigen beoordeling van het bewijs; een eigen audit pas op N3 (oordeel Kees Hintzbergen, 22 december 2026)."
+   ],
    "grondslag_oorspronkelijk": "BIO2 5.20.04 | ISO 27002:2022 §5.22",
    "status": "concept"
   },
   {
-   "id": "D1.06",
-   "titel": "Transparantie kwetsbaarheden en incidenten",
-   "domein": "D1",
-   "categorie": "d1-eigen-organisatie",
-   "eis": "Borg contractueel dat de leverancier transparant is over kwetsbaarheden en informatiebeveiligingsincidenten (inclusief datalekken) die de dienstverlening kunnen raken.",
-   "niveau": "verplicht",
-   "moscow": "must",
-   "activatie": "always",
-   "verificatie": {
-    "n1": "Contractuele meldplichtbepaling aanwezig.",
-    "n2": "Meldplicht gedemonstreerd bij minimaal één incident/test; escalatieprocedure geborgd.",
-    "n3": "Meldproces periodiek getest; response SLA aantoonbaar nageleefd."
-   },
-   "bronnen": [
-    "BIO2:5.20.05",
-    "ISO27002:5.20"
-   ],
-   "grondslag_oorspronkelijk": "BIO2 5.20.05 OVM | ISO 27002:2022 §5.20",
-   "status": "concept"
-  },
-  {
    "id": "D1.07",
-   "titel": "Exit-strategie verplicht onderdeel contract",
+   "titel": "Afhankelijkheid van de leverancier afwegen",
    "domein": "D1",
    "categorie": "d1-eigen-organisatie",
-   "eis": "Maak vóór contractsluiting een risicoafweging over afhankelijkheid van de leverancier en neem een exit-strategie als vast onderdeel op in elk contract (exportformaat, termijnen, kennisoverdracht).",
+   "eis": "Maak vóór contractsluiting een risicoafweging: is de afhankelijkheid van deze leverancier beheersbaar, en kan de organisatie overstappen als dat nodig is? Leg de uitkomst en het besluit vast.",
    "niveau": "verplicht",
    "moscow": "must",
    "activatie": "always",
    "verificatie": {
-    "n1": "Exit-strategie opgenomen in contract; exportformaat en termijnen gespecificeerd.",
-    "n2": "Exit-strategie getoetst op uitvoerbaarheid; escalatie- en transitieplan aanwezig.",
-    "n3": "Exit-strategie periodiek geoefend of geëvalueerd; afhankelijkheidsrisico jaarlijks herbeoordeeld."
+    "n1": "Risicoafweging en besluit vastgelegd.",
+    "n2": "Risicoafweging en besluit vastgelegd; overstap op hoofdlijnen uitgewerkt.",
+    "n3": "Afhankelijkheid jaarlijks opnieuw beoordeeld; overstap uitgewerkt en getoetst op haalbaarheid."
    },
    "bronnen": [
     "BIO2:5.20.06",
     "ISO27002:5.20"
+   ],
+   "opmerkingen": [
+    "De exitafspraken zelf staan in het contract (D1.03 en D2.MIN.06)."
    ],
    "grondslag_oorspronkelijk": "BIO2 5.20.06 OVM | ISO 27002:2022 §5.20",
    "status": "concept"
   },
   {
    "id": "D1.08",
-   "titel": "Inzicht in toeleveringsketen vóór contractsluiting",
+   "titel": "Risico's in de toeleveringsketen beoordelen",
    "domein": "D1",
    "categorie": "d1-eigen-organisatie",
-   "eis": "Vraag vóór contractsluiting inzicht in de keten van toeleveranciers, beoordeel de risico's en leg de acceptatiebeslissing vast.",
+   "eis": "Beoordeel vóór contractsluiting de risico's in de keten van toeleveranciers, op basis van het overzicht van de leverancier (D2.08), en leg vast welke risico's de organisatie accepteert. Beoordeel wijzigingen in de keten opnieuw.",
    "niveau": "verplicht",
    "moscow": "must",
    "activatie": "always",
    "verificatie": {
-    "n1": "Ketenoverzicht aanwezig; risicobeoordeling gedocumenteerd.",
-    "n2": "Ketenbeoordeling systematisch; wezenlijke risico's gemitigeerd of geaccepteerd met motivering.",
-    "n3": "Ketenrisico's periodiek herbeoordeeld; wijzigingen toeleveranciers contractueel meldplichtig."
+    "n1": "Beoordeling en acceptatiebesluit vastgelegd.",
+    "n2": "Beoordeling vastgelegd; wezenlijke risico's beperkt of geaccepteerd met motivering.",
+    "n3": "Ketenrisico's jaarlijks en bij elke wijziging opnieuw beoordeeld."
    },
    "bronnen": [
     "BIO2:5.21.02",
-    "ISO27002:5.21"
+    "ISO27002:5.21",
+    "BIO2:5.21.04"
    ],
    "grondslag_oorspronkelijk": "BIO2 5.21.02 | ISO 27002:2022 §5.21",
-   "status": "concept"
-  },
-  {
-   "id": "D1.09",
-   "titel": "Beveiligingseisen doorcontracteren in keten",
-   "domein": "D1",
-   "categorie": "d1-eigen-organisatie",
-   "eis": "Borg dat de overeengekomen beveiligingseisen onverminderd van toepassing zijn op de gehele keten van toeleveranciers; documenteer uitzonderingen met onderbouwing.",
-   "niveau": "verplicht",
-   "moscow": "must",
-   "activatie": "always",
-   "verificatie": {
-    "n1": "Contractuele ketenbepalingen aanwezig.",
-    "n2": "Aantoonbare doorcontractering naar wezenlijke sub-leveranciers; uitzonderingen gemotiveerd.",
-    "n3": "Ketennalevering onafhankelijk getoetst; bevindingen aantoonbaar opgepakt."
-   },
-   "bronnen": [
-    "BIO2:5.21.03",
-    "ISO27002:5.21"
-   ],
-   "grondslag_oorspronkelijk": "BIO2 5.21.03 | ISO 27002:2022 §5.21",
    "status": "concept"
   },
   {
@@ -41598,7 +41647,7 @@
     "ISO27002:5.22"
    ],
    "grondslag_oorspronkelijk": "BIO2 5.22.01 OVM | ISO 27002:2022 §5.22",
-   "status": "concept"
+   "status": "beoordeeld"
   },
   {
    "id": "D1.11",
@@ -41619,16 +41668,22 @@
     "ISO27002:5.22"
    ],
    "grondslag_oorspronkelijk": "BIO2 5.22.02 | ISO 27002:2022 §5.22",
-   "status": "concept"
+   "status": "beoordeeld"
   },
   {
    "id": "D1.12",
-   "titel": "CSP-beleid bij cloud-inkoop",
+   "titel": "Clouddiensten inventariseren en classificeren",
    "domein": "D1",
    "categorie": "d1-eigen-organisatie",
-   "eis": "Stel beleid op voor het inventariseren, classificeren, selecteren en managen van Cloud Service Providers; herzien minimaal driejaarlijks; leg ontbindingsgronden bij significante wijzigingen contractueel vast.",
+   "eis": "Leg vast welke clouddiensten de organisatie gebruikt en hoe belangrijk ze zijn, en beschrijf kort hoe ze worden gekozen, beoordeeld en beëindigd. Dit kan een onderdeel zijn van het leveranciersbeleid; een apart document is niet nodig. Bij het sluiten van het contract en daarna in de jaarlijkse beoordeling (D1.10) wordt gecontroleerd of de afspraken nog passen. Het contract noemt de situaties waarin het mag worden ontbonden.",
    "niveau": "verplicht",
-   "moscow": "must",
+   "moscow": "should",
+   "moscow_als": [
+    {
+     "als": "bio2",
+     "moscow": "must"
+    }
+   ],
    "activatie": "always",
    "van_toepassing": {
     "type": [
@@ -41638,13 +41693,16 @@
     ]
    },
    "verificatie": {
-    "n1": "CSP-beleid aanwezig; selectiecriteria gedocumenteerd.",
-    "n2": "Beleid herzien; selectieproces aantoonbaar gevolgd; afwijkingen gemotiveerd.",
-    "n3": "Beleid onafhankelijk getoetst; CSP-register actueel; exit-drempelwaarden gedefinieerd en periodiek beoordeeld."
+    "n1": "Clouddienst staat met classificatie in het leveranciersregister; werkwijze beschreven.",
+    "n2": "Werkwijze elke drie jaar herzien; keuze volgens de werkwijze gemaakt.",
+    "n3": "Werkwijze elke drie jaar herzien en onafhankelijk getoetst; jaarlijkse beoordeling vastgelegd."
    },
    "bronnen": [
     "BIO2:5.23.01",
     "ISO27002:5.23"
+   ],
+   "opmerkingen": [
+    "Must voor BIO2-organisaties, want overheidsmaatregel 5.23.01 vraagt dit beleid en herziening minimaal eens per drie jaar. Voor andere organisaties should; voor kleine organisaties zonder leveranciersmanagement kan het te zwaar zijn."
    ],
    "grondslag_oorspronkelijk": "BIO2 5.23.01 OVM | ISO 27002:2022 §5.23",
    "status": "concept"
@@ -41683,19 +41741,19 @@
     "Brengt de organisatie zelf software op de markt, of wijzigt zij een product ingrijpend en biedt zij het aan anderen aan, dan kan zij zelf fabrikant zijn (art. 22)."
    ],
    "grondslag_oorspronkelijk": "CRA art. 13 | ISO 27002:2022 §5.14",
-   "status": "concept"
+   "status": "beoordeeld"
   },
   {
    "id": "D1.14",
    "titel": "Opname in het algoritmeregister",
    "domein": "D1",
    "categorie": "d1-eigen-organisatie",
-   "eis": "De organisatie neemt het systeem op in het algoritmeregister, met een actuele beschrijving van doel, werking en risico.",
+   "eis": "De organisatie neemt het systeem op in het Nederlandse algoritmeregister, met een actuele beschrijving van doel, werking en risico.",
    "niveau": "aanbevolen",
    "moscow": "should",
    "moscow_als": [
     {
-     "als": "ai_toezicht",
+     "als": "ai_rijk",
      "moscow": "must"
     }
    ],
@@ -41709,7 +41767,8 @@
     "Algoritmeregister:algemeen"
    ],
    "opmerkingen": [
-    "Dit is het Nederlandse algoritmeregister. Registratie in de EU-databank bij hoog risico is een aparte wettelijke plicht (D1.16)."
+    "Er is geen wettelijke plicht. Het kabinet heeft voor de departementen afgesproken dat zij ten minste algoritmes met een hoog risico registreren; daarom must voor het Rijk. Voor andere overheden is registratie vrijwillig (stand 22 december 2026).",
+    "Registratie in de EU-databank bij een hoog risico is een aparte wettelijke plicht (D1.16)."
    ],
    "status": "concept"
   },
@@ -41733,34 +41792,33 @@
    "opmerkingen": [
     "Geldt sinds 2 februari 2025. Verordening (EU) 2026/1744 heeft de plicht aangepast: ondersteunen, geen bepaald kennisniveau garanderen."
    ],
-   "status": "concept"
+   "status": "beoordeeld"
   },
   {
    "id": "D1.16",
-   "titel": "Eigen plichten bij AI met een hoog risico",
+   "titel": "Controle en registratie vóór gebruik van AI met een hoog risico",
    "domein": "D1",
    "categorie": "d1-eigen-organisatie",
-   "eis": "De organisatie controleert vóór gebruik of het systeem een CE-markering en gebruiksaanwijzing heeft en, waar dat verplicht is, in de EU-databank staat; staat het daar ten onrechte niet in, dan gebruikt zij het niet. Zij gebruikt het systeem volgens de gebruiksaanwijzing, wijst bekwame medewerkers aan voor het menselijk toezicht, bewaart de logbestanden die zij beheert minimaal zes maanden, volgt de werking en meldt ernstige incidenten. Deze plichten gelden vanaf 2 december 2027 (gebieden uit bijlage III) of 2 augustus 2028 (producten uit bijlage I).",
+   "eis": "De organisatie controleert vóór gebruik of het systeem een CE-markering en een gebruiksaanwijzing heeft en, waar dat verplicht is, in de EU-databank staat; staat het daar ten onrechte niet in, dan gebruikt zij het niet. Een overheidsorganisatie registreert bij een gebied uit bijlage III ook haar eigen gebruik in de EU-databank; voor kritieke infrastructuur is dat een nationale registratie. Zij wijst bekwame medewerkers aan voor het menselijk toezicht. Deze plichten gelden vanaf 2 december 2027 (gebieden uit bijlage III) of 2 augustus 2028 (producten uit bijlage I).",
    "niveau": "verplicht",
    "moscow": "must",
    "activatie": "ai_hoog",
    "verificatie": {
-    "n1": "Controle vóór gebruik vastgelegd; toezichthoudende medewerkers aangewezen.",
-    "n2": "Controle vastgelegd; toezicht, logging en meldproces beschreven en in gebruik.",
-    "n3": "Werking van toezicht, logging en meldproces jaarlijks beoordeeld."
+    "n1": "Controle en registratie vastgelegd; toezichthoudende medewerkers aangewezen.",
+    "n2": "Controle en registratie vastgelegd; bekwaamheid van de toezichthouders onderbouwd.",
+    "n3": "Controle en registratie vastgelegd en beoordeeld door een onafhankelijke functionaris."
    },
    "bronnen": [
-    "AIAct:26-lid-1",
     "AIAct:26-lid-2",
-    "AIAct:26-lid-5",
-    "AIAct:26-lid-6",
     "AIAct:26-lid-8",
     "AIAct:49-lid-3",
-    "AIAct:113-sub-c"
+    "AIAct:113-sub-c",
+    "AIAct:49-lid-5"
    ],
    "opmerkingen": [
     "De organisatie beoordeelt de conformiteit niet zelf; dat is de taak van de aanbieder en de toezichthouder.",
-    "Zet de organisatie haar eigen naam op het systeem, wijzigt zij het ingrijpend of geeft zij het een ander doel met een hoog risico, dan wordt zij zelf aanbieder (art. 25 lid 1)."
+    "Zet de organisatie haar eigen naam op het systeem, wijzigt zij het ingrijpend of geeft zij het een ander doel met een hoog risico, dan wordt zij zelf aanbieder (art. 25 lid 1).",
+    "Plichten tijdens het gebruik staan sinds 22 december 2026 in D1.19."
    ],
    "status": "concept"
   },
@@ -41783,7 +41841,7 @@
     "AIAct:27-lid-2",
     "AIAct:27-lid-4"
    ],
-   "status": "concept"
+   "status": "beoordeeld"
   },
   {
    "id": "D1.18",
@@ -41807,22 +41865,47 @@
     "De toolbox is een hulpmiddel en geen wettelijke plicht; daarom should. Voor opdrachten van het Rijk en de politie bepaalt de opdrachtgever met de quickscan en de risicoanalyse of de ABRO 2026 van toepassing is (vraag E).",
     "Verschil met D1.02: de risicoclassificatie gaat over het belang van de opdracht voor de eigen organisatie, de quickscan over de nationale veiligheid en dreiging door statelijke actoren."
    ],
+   "status": "beoordeeld"
+  },
+  {
+   "id": "D1.19",
+   "titel": "Plichten tijdens het gebruik van AI met een hoog risico",
+   "domein": "D1",
+   "categorie": "d1-eigen-organisatie",
+   "eis": "De organisatie gebruikt het systeem volgens de gebruiksaanwijzing, volgt de werking, bewaart de logbestanden die zij beheert minimaal zes maanden en meldt ernstige incidenten. Deze plichten gelden vanaf 2 december 2027 (gebieden uit bijlage III) of 2 augustus 2028 (producten uit bijlage I).",
+   "niveau": "verplicht",
+   "moscow": "must",
+   "activatie": "ai_hoog",
+   "verificatie": {
+    "n1": "Verantwoordelijke voor logging en melding aangewezen.",
+    "n2": "Logging, toezicht en meldproces beschreven en in gebruik.",
+    "n3": "Werking van logging, toezicht en meldproces jaarlijks beoordeeld."
+   },
+   "bronnen": [
+    "AIAct:26-lid-1",
+    "AIAct:26-lid-5",
+    "AIAct:26-lid-6",
+    "AIAct:113-sub-c"
+   ],
+   "opmerkingen": [
+    "Afgesplitst van D1.16 op 22 december 2026."
+   ],
    "status": "concept"
   },
   {
    "id": "D2.01",
-   "titel": "Doorlichting ISMS-beleid leverancier",
+   "titel": "Vragenlijst als onafhankelijk bewijs ontbreekt",
    "domein": "D2",
    "categorie": "d2-leverancier",
-   "eis": "De leverancier verschaft voorafgaand aan contractsluiting inzicht in zijn informatiebeveiligingsbeleid via een ingevulde vragenlijst. De vragenlijst omvat minimaal: beleid, verantwoordelijke functionarissen, incidentbeheerproces, securityawareness-programma en bedrijfscontinuïteitsplan.",
-   "pve_tekst": "Opdrachtnemer verschaft bij contractsluiting inzicht in zijn ISMS-beleid via een ingevulde vragenlijst. Vragenlijst omvat minimaal: beleid, verantwoordelijken, incidentbeheer, awareness-programma en BCP. Opdrachtgever behoudt het recht de antwoorden te verifiëren.",
+   "eis": "Heeft de leverancier bij inschrijving geen certificaat of onderzoeksrapport dat de levering dekt, dan vult hij een vragenlijst in over zijn informatiebeveiliging: beleid, verantwoordelijke functionarissen, omgaan met incidenten, bewustwording en continuïteit. De opdrachtgever mag de antwoorden controleren.",
+   "pve_tekst": "Heeft opdrachtnemer bij inschrijving geen certificaat of onderzoeksrapport dat de levering dekt, dan vult hij een vragenlijst in over zijn informatiebeveiliging: beleid, verantwoordelijke functionarissen, omgaan met incidenten, bewustwording en continuïteit. Opdrachtgever mag de antwoorden controleren.",
    "niveau": "normatief",
    "moscow": "must",
    "activatie": "always",
    "verificatie": {
-    "n1": "Vragenlijst ingevuld en ontvangen.",
-    "n2": "Antwoorden beoordeeld door CISO; materiële afwijkingen geadresseerd.",
-    "n3": "Antwoorden geverifieerd via auditrecht; materiële afwijkingen opgelost voor aanvang."
+    "n1": "Certificaat, rapport of ingevulde vragenlijst ontvangen.",
+    "n2": "Antwoorden beoordeeld door de CISO; belangrijke afwijkingen besproken.",
+    "n3": "Antwoorden gecontroleerd; belangrijke afwijkingen opgelost vóór de start."
    },
    "bronnen": [
     "Cbb:10-lid-2",
@@ -41835,11 +41918,11 @@
   },
   {
    "id": "D2.05",
-   "titel": "Screening personeel met toegang (VOG/VGB)",
+   "titel": "Screening van personeel met toegang (VOG)",
    "domein": "D2",
    "categorie": "d2-leverancier",
-   "eis": "Medewerkers van de leverancier met directe toegang tot systemen of data van de opdrachtgever beschikken over een geldige Verklaring Omtrent Gedrag (VOG). Voor segmenten met toegang tot gerubriceerde informatie is een Verklaring van Geen Bezwaar (VGB) vereist conform de Wet veiligheidsonderzoeken.",
-   "pve_tekst": "Medewerkers van opdrachtnemer met toegang tot systemen of data van opdrachtgever beschikken over een geldige VOG. Register van medewerkers met dergelijke toegang is actueel en op verzoek beschikbaar.",
+   "eis": "Medewerkers van de leverancier met toegang tot systemen of gegevens van de opdrachtgever hebben een geldige Verklaring Omtrent het Gedrag (VOG). De leverancier houdt bij wie toegang heeft en geeft dat overzicht op verzoek.",
+   "pve_tekst": "Medewerkers van opdrachtnemer met toegang tot systemen of gegevens van opdrachtgever hebben een geldige Verklaring Omtrent het Gedrag (VOG). Opdrachtnemer houdt bij wie toegang heeft en geeft dat overzicht op verzoek.",
    "niveau": "normatief",
    "moscow": "should",
    "activatie": "always",
@@ -41849,13 +41932,16 @@
    "verificatie": {
     "n1": "N.v.t.",
     "n2": "VOG-verplichting contractueel; register beschikbaar bij steekproef.",
-    "n3": "Register actueel; vervaldatums gemonitord; VGB waar van toepassing."
+    "n3": "Overzicht actueel; vervaldatums worden gevolgd."
    },
    "bronnen": [
     "Cbb:10-lid-2",
     "UV2024-2690:Bijlage-5.1.4-sub-c",
     "ISO27002:5.20",
     "Cbw:21-lid-3-sub-i"
+   ],
+   "opmerkingen": [
+    "Een Verklaring van Geen Bezwaar (VGB) hoort bij een vertrouwensfunctie. Voor Rijksopdrachten staat die eis letterlijk in de ABRO; andere overheden kunnen zulke functies niet zelf aanwijzen (oordeel Kees Hintzbergen, 22 december 2026)."
    ],
    "grondslag_oorspronkelijk": "Cbb art. 10 lid 2 | UV 2024/2690 Bijlage 5.1.4 sub c | ISO 27002:2022 §5.20",
    "status": "concept"
@@ -41904,25 +41990,30 @@
     "NCTV-TVI:Handvatten"
    ],
    "grondslag_oorspronkelijk": "BIO2 5.21.02–5.21.04 | Cbw art. 21 lid 4 | UV 2024/2690 Bijlage 5.1.4 sub g | ISO 27002:2022 §5.21",
-   "status": "concept"
+   "status": "beoordeeld"
   },
   {
    "id": "D2.09",
-   "titel": "Business Continuity Plan (BCP) voor de geleverde dienst",
+   "titel": "Continuïteitsplan voor de dienst",
    "domein": "D2",
    "categorie": "d2-leverancier",
-   "eis": "De leverancier beschikt over een Business Continuity Plan voor de gecontracteerde dienst met gedocumenteerde RTO- en RPO-doelstellingen, aansluitend op de beschikbaarheidseisen in de SLA. Het BCP is jaarlijks getest; testresultaten zijn beschikbaar op verzoek.",
-   "pve_tekst": "Opdrachtnemer beschikt over een BCP voor de geleverde dienst met gedocumenteerde RTO/RPO-doelstellingen. BCP wordt jaarlijks getest; testresultaten beschikbaar op verzoek. Bij activatie BCP met impact op opdrachtgever: melding binnen 4 uur.",
+   "eis": "De leverancier heeft een continuïteitsplan voor de dienst dat past bij de hersteldoelen van de opdrachtgever (D3.S.15). Het plan wordt jaarlijks getest; de resultaten zijn op verzoek beschikbaar. Zet de leverancier het plan in en raakt dat de opdrachtgever, dan meldt hij dat binnen 4 uur.",
+   "pve_tekst": "Opdrachtnemer heeft een continuïteitsplan voor de dienst dat past bij de hersteldoelen van opdrachtgever. Het plan wordt jaarlijks getest; de resultaten zijn op verzoek beschikbaar. Zet opdrachtnemer het plan in en raakt dat opdrachtgever, dan meldt hij dat binnen 4 uur.",
    "niveau": "normatief",
    "moscow": "must",
    "activatie": "always",
    "van_toepassing": {
+    "type": [
+     "saas",
+     "iaas",
+     "managed"
+    ],
     "borging_min": "n2"
    },
    "verificatie": {
     "n1": "N.v.t.",
-    "n2": "BCP aanwezig; RTO/RPO gedocumenteerd.",
-    "n3": "Jaarlijkse BCP-test aantoonbaar; testresultaten beschikbaar voor opdrachtgever; SLA-boete bij overschrijding."
+    "n2": "Continuïteitsplan aanwezig; sluit aan op de hersteldoelen.",
+    "n3": "Jaarlijkse test aantoonbaar; resultaten beoordeeld en verbeterpunten opgevolgd."
    },
    "bronnen": [
     "Cbb:10-lid-2",
@@ -41938,8 +42029,8 @@
    "titel": "Wijzigingen in het product vooraf gemeld",
    "domein": "D2",
    "categorie": "d2-leverancier",
-   "eis": "Significante wijzigingen in de dienst of het product worden minimaal 30 dagen vooraf schriftelijk gemeld. De leverancier onderhoudt een wijzigingsregister dat op verzoek beschikbaar is. De opdrachtgever heeft het recht bezwaar te maken tegen wijzigingen met beveiligingsimpact.",
-   "pve_tekst": "Opdrachtnemer meldt significante wijzigingen minimaal 30 dagen vooraf schriftelijk. Wijzigingsregister is beschikbaar op verzoek. Opdrachtgever heeft bezwaarrecht bij wijzigingen met beveiligingsimpact.",
+   "eis": "De leverancier meldt belangrijke wijzigingen in het product minimaal 30 dagen vooraf schriftelijk, met de gevolgen voor de beveiliging. Beveiligingsupdates vallen hier niet onder; die worden zo snel mogelijk doorgevoerd en uiterlijk op dat moment gemeld. De leverancier houdt een wijzigingsregister bij dat op verzoek beschikbaar is. Bij maatwerk kan de opdrachtgever bezwaar maken tegen een wijziging die de beveiliging raakt.",
+   "pve_tekst": "Opdrachtnemer meldt belangrijke wijzigingen in het product minimaal 30 dagen vooraf schriftelijk, met de gevolgen voor de beveiliging. Beveiligingsupdates vallen hier niet onder; die worden zo snel mogelijk doorgevoerd en uiterlijk op dat moment gemeld. Opdrachtnemer houdt een wijzigingsregister bij dat op verzoek beschikbaar is. Bij maatwerk kan opdrachtgever bezwaar maken tegen een wijziging die de beveiliging raakt.",
    "niveau": "normatief",
    "moscow": "must",
    "activatie": "always",
@@ -41954,7 +42045,7 @@
    "verificatie": {
     "n1": "N.v.t.",
     "n2": "Wijzigingsproces contractueel; register aantoonbaar.",
-    "n3": "Meldplicht inclusief beveiligingsimpactbeoordeling; bezwaarrecht contractueel."
+    "n3": "Meldingen bevatten de gevolgen voor de beveiliging; bij maatwerk staat het bezwaarrecht in het contract."
    },
    "bronnen": [
     "Cbb:10-lid-2",
@@ -41966,7 +42057,7 @@
   },
   {
    "id": "D2.12",
-   "titel": "Veilig ontwikkelproces (maatwerk)",
+   "titel": "Veilig ontwikkelproces",
    "domein": "D2",
    "categorie": "d2-leverancier",
    "eis": "De leverancier ontwikkelt volgens een vastgelegd veilig ontwikkelproces: risico's worden vooraf geanalyseerd, code wordt door een tweede persoon beoordeeld, bekende veelvoorkomende fouten (zoals de OWASP Top 10) worden voorkomen, en code en afhankelijkheden worden automatisch op kwetsbaarheden getest. Alleen bevoegde personen hebben toegang tot de broncode en wijzigingen daarin zijn te herleiden.",
@@ -41978,10 +42069,12 @@
    },
    "niveau": "normatief",
    "moscow": "must",
-   "activatie": "always",
+   "activatie": "ontwikkelproces",
    "van_toepassing": {
     "type": [
-     "maatwerk"
+     "maatwerk",
+     "cots",
+     "ot"
     ],
     "borging_min": "n1"
    },
@@ -41998,7 +42091,11 @@
     "ISO27002:8.28",
     "Cbw:21-lid-3-sub-e",
     "ISO27002:8.4",
-    "ISO27002:8.26"
+    "ISO27002:8.26",
+    "ISO27002:8.27"
+   ],
+   "opmerkingen": [
+    "D3.P.12 is hierin opgegaan (22 december 2026): bij standaardsoftware en OT geldt deze eis alleen op N3. Het is een eigen eis; de CRA verplicht de fabrikant tot veilig ontwerp, maar geeft de koper geen recht op dit bewijs."
    ],
    "grondslag_oorspronkelijk": "Cbb art. 10 lid 2 | Cbb art. 11 lid 1 | ISO 27002:2022 §5.20",
    "status": "concept"
@@ -42030,7 +42127,7 @@
     "ISO27002:6.3",
     "ISO27002:6.6"
    ],
-   "status": "concept"
+   "status": "beoordeeld"
   },
   {
    "id": "D3.S.01",
@@ -42068,7 +42165,7 @@
     "ISO27002:8.6"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | UV 2024/2690 Bijlage 5.1.4 | ISO 27002:2022 §5.14",
-   "status": "concept"
+   "status": "beoordeeld"
   },
   {
    "id": "D3.S.02",
@@ -42123,7 +42220,7 @@
     "ISO27002:8.17"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
-   "status": "concept"
+   "status": "beoordeeld"
   },
   {
    "id": "D3.S.04",
@@ -42162,19 +42259,19 @@
     "Tot 21 december 2026 eiste deze eis opslag binnen de EU/EER, ook zonder onderbouwing. Die eis geldt nu alleen nog via D2.CADA.01 en D3.CADA.01, als de BIA of de baselinetoets een locatierisico toont."
    ],
    "grondslag_oorspronkelijk": "AVG art. 44 e.v. | Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
-   "status": "concept"
+   "status": "beoordeeld"
   },
   {
    "id": "D3.S.06",
-   "titel": "Multifactorauthenticatie (MFA), centraal afdwingbaar",
+   "titel": "Single sign-on (SSO) en multifactorauthenticatie (MFA)",
    "domein": "D3",
    "categorie": "d3-dienst",
-   "eis": "De dienst dwingt multifactorauthenticatie (MFA) af, met een eigen voorziening of via koppeling met de identiteitsvoorziening van de opdrachtgever. De opdrachtgever kan MFA centraal verplichten.",
-   "pve_tekst": "Opdrachtnemer levert een dienst die multifactorauthenticatie (MFA) afdwingt, met een eigen voorziening of via koppeling met de identiteitsvoorziening van opdrachtgever. Opdrachtgever kan MFA centraal verplichten.",
+   "eis": "De dienst ondersteunt single sign-on (SSO) via koppeling met de identiteitsvoorziening van de opdrachtgever, op basis van een open standaard zoals SAML of OpenID Connect. Multifactorauthenticatie (MFA) is verplicht en loopt bij voorkeur via die koppeling. Voor accounts zonder SSO dwingt de dienst zelf MFA af: bij voorkeur zonder wachtwoord (passkey of hardwaretoken), anders met een wachtwoord en een tweede factor.",
+   "pve_tekst": "De dienst ondersteunt single sign-on (SSO) via koppeling met de identiteitsvoorziening van opdrachtgever, op basis van een open standaard zoals SAML of OpenID Connect. Multifactorauthenticatie (MFA) is verplicht en loopt bij voorkeur via die koppeling. Voor accounts zonder SSO dwingt de dienst zelf MFA af: bij voorkeur zonder wachtwoord (passkey of hardwaretoken), anders met een wachtwoord en een tweede factor.",
    "per_niveau": {
-    "n1": "Dit geldt ten minste voor beheerders, voor personeel van de leverancier met toegang en voor alle accounts die via internet bereikbaar zijn.",
-    "n2": "Dit geldt voor alle gebruikers en beheerders.",
-    "n3": "Dit geldt voor alle gebruikers en beheerders. Beheerders gebruiken een vorm die bestand is tegen phishing, zoals een hardwaretoken of passkey."
+    "n1": "MFA geldt ten minste voor beheerders, voor personeel van de leverancier met toegang en voor alle accounts die via internet bereikbaar zijn.",
+    "n2": "MFA geldt voor alle gebruikers en beheerders.",
+    "n3": "MFA geldt voor alle gebruikers en beheerders. Beheerders gebruiken een vorm die bestand is tegen phishing, zoals een hardwaretoken of passkey."
    },
    "niveau": "normatief",
    "moscow": "must",
@@ -42188,8 +42285,8 @@
     "borging_min": "n1"
    },
    "verificatie": {
-    "n1": "MFA voor beheer en toegang via internet gedemonstreerd.",
-    "n2": "MFA-verplichting aanwezig; centrale afdwinging gedemonstreerd.",
+    "n1": "SSO-koppeling en MFA voor beheer en toegang via internet gedemonstreerd.",
+    "n2": "SSO-koppeling in gebruik; MFA voor alle accounts gedemonstreerd.",
     "n3": "MFA voor alle accounts verplicht; leverancier-toegang gelogd en beschikbaar voor opdrachtgever."
    },
    "bronnen": [
@@ -42198,6 +42295,9 @@
     "Cbw:21-lid-3-sub-j",
     "BIO2:5.17.01",
     "AVG:32-lid-1-sub-b"
+   ],
+   "opmerkingen": [
+    "Volgorde volgens BIO2 5.17.01: MFA waar mogelijk via SSO, eerst wachtwoordloos (passkey), daarna wachtwoord met een tweede factor."
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
    "status": "concept"
@@ -42260,7 +42360,7 @@
     "NEN7510-2:5.18"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
-   "status": "concept"
+   "status": "beoordeeld"
   },
   {
    "id": "D3.S.08",
@@ -42301,7 +42401,7 @@
     "BIO2:5.14.01"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
-   "status": "concept"
+   "status": "beoordeeld"
   },
   {
    "id": "D3.S.09",
@@ -42339,30 +42439,29 @@
     "AVG:32-lid-1-sub-a"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
-   "status": "concept"
+   "status": "beoordeeld"
   },
   {
    "id": "D3.S.11",
-   "titel": "Tenant-segmentatie — data geisoleerd van andere huurders",
+   "titel": "Gegevens gescheiden van andere klanten",
    "domein": "D3",
    "categorie": "d3-dienst",
-   "eis": "Data van de opdrachtgever is technisch gescheiden van die van andere huurders door architecturele isolatie. De scheiding wordt jaarlijks gevalideerd via onafhankelijke audit of penetratietesting. Resultaten zijn op verzoek beschikbaar.",
-   "pve_tekst": "Data van opdrachtgever is technisch geisoleerd van overige huurders. Scheiding jaarlijks gevalideerd via onafhankelijke audit of penetratietest. Resultaten beschikbaar op verzoek.",
+   "eis": "Gegevens van de opdrachtgever zijn technisch gescheiden van die van andere klanten. De scheiding hoort bij de jaarlijkse beveiligingstest (D3.MIN.04).",
+   "pve_tekst": "Gegevens van opdrachtgever zijn technisch gescheiden van die van andere klanten. De scheiding hoort bij de jaarlijkse beveiligingstest (D3.MIN.04).",
    "niveau": "normatief",
    "moscow": "should",
    "activatie": "always",
    "van_toepassing": {
     "type": [
      "saas",
-     "iaas",
-     "managed"
+     "iaas"
     ],
     "borging_min": "n2"
    },
    "verificatie": {
     "n1": "N.v.t.",
-    "n2": "Isolatie-architectuur gedocumenteerd.",
-    "n3": "Jaarlijkse validatie via onafhankelijke test; resultaten beoordeeld."
+    "n2": "Scheiding beschreven; onderdeel van de beveiligingstest.",
+    "n3": "Testresultaten over de scheiding beoordeeld."
    },
    "bronnen": [
     "Cbb:11-lid-1",
@@ -42374,11 +42473,11 @@
   },
   {
    "id": "D3.S.12",
-   "titel": "Scheiding beheeromgeving — leverancier-toegang gelogd",
+   "titel": "Toegang van beheerders van de leverancier",
    "domein": "D3",
    "categorie": "d3-dienst",
-   "eis": "De toegang van leveranciersbeheerders tot de omgeving van de opdrachtgever is technisch gescheiden van de dienstomgeving, beperkt in tijd (just-in-time access) en volledig gelogd. Beheeracceslogs zijn beschikbaar voor de opdrachtgever.",
-   "pve_tekst": "Leverancier-beheerderstoegang is gescheiden van de dienstomgeving, tijdgebonden (JIT) en volledig gelogd. Beheeracceslogs beschikbaar voor opdrachtgever op verzoek.",
+   "eis": "Beheerders van de leverancier hebben alleen toegang tot de omgeving van de opdrachtgever voor de duur van het werk. Beheer loopt gescheiden van het gewone gebruik van de dienst en wordt volledig gelogd. De logbestanden zijn op verzoek beschikbaar voor de opdrachtgever.",
+   "pve_tekst": "Beheerders van opdrachtnemer hebben alleen toegang tot de omgeving van opdrachtgever voor de duur van het werk. Beheer loopt gescheiden van het gewone gebruik van de dienst en wordt volledig gelogd. De logbestanden zijn op verzoek beschikbaar voor opdrachtgever.",
    "niveau": "normatief",
    "moscow": "should",
    "activatie": "always",
@@ -42392,8 +42491,8 @@
    },
    "verificatie": {
     "n1": "N.v.t.",
-    "n2": "Beheeraccess-procedure gedocumenteerd; logs beschikbaar.",
-    "n3": "JIT-toegang technisch afgedwongen; logs real-time beschikbaar."
+    "n2": "Procedure voor beheertoegang beschreven; logbestanden beschikbaar.",
+    "n3": "Tijdelijke toegang technisch afgedwongen; logbestanden doorlopend beschikbaar."
    },
    "bronnen": [
     "Cbb:15-lid-1",
@@ -42435,15 +42534,15 @@
     "Cbw:21-lid-3-sub-b"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | UV 2024/2690 Bijlage 5.1.4 sub d | ISO 27002:2022 §5.14",
-   "status": "concept"
+   "status": "beoordeeld"
   },
   {
    "id": "D3.S.14",
-   "titel": "Changemanagement — voorafgaande kennisgeving ≥30 dagen",
+   "titel": "Wijzigingen in de dienst vooraf gemeld",
    "domein": "D3",
    "categorie": "d3-dienst",
-   "eis": "Substantiële wijzigingen worden minimaal 30 dagen vooraf schriftelijk gemeld. De leverancier onderhoudt een wijzigingsregister. De opdrachtgever heeft het recht bezwaar te maken tegen wijzigingen met beveiligingsimpact.",
-   "pve_tekst": "Substantiële wijzigingen worden minimaal 30 dagen vooraf schriftelijk gemeld. Wijzigingsregister beschikbaar op verzoek. Opdrachtgever heeft bezwaarrecht bij wijzigingen met beveiligingsimpact.",
+   "eis": "De leverancier meldt belangrijke wijzigingen in de dienst minimaal 30 dagen vooraf schriftelijk. Beveiligingsupdates vallen hier niet onder; die worden zo snel mogelijk doorgevoerd en uiterlijk op dat moment gemeld. De leverancier houdt een wijzigingsregister bij dat op verzoek beschikbaar is. De opdrachtgever kan bezwaar maken tegen een wijziging die de beveiliging raakt.",
+   "pve_tekst": "Opdrachtnemer meldt belangrijke wijzigingen in de dienst minimaal 30 dagen vooraf schriftelijk. Beveiligingsupdates vallen hier niet onder; die worden zo snel mogelijk doorgevoerd en uiterlijk op dat moment gemeld. Opdrachtnemer houdt een wijzigingsregister bij dat op verzoek beschikbaar is. Opdrachtgever kan bezwaar maken tegen een wijziging die de beveiliging raakt.",
    "niveau": "normatief",
    "moscow": "must",
    "activatie": "always",
@@ -42506,7 +42605,7 @@
     "AVG:32-lid-1-sub-c",
     "ISO27002:8.13"
    ],
-   "status": "concept"
+   "status": "beoordeeld"
   },
   {
    "id": "D3.P.02",
@@ -42559,15 +42658,15 @@
     "ISO27002:8.17"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
-   "status": "concept"
+   "status": "beoordeeld"
   },
   {
    "id": "D3.P.03",
    "titel": "Multifactorauthenticatie (MFA), centraal afdwingbaar",
    "domein": "D3",
    "categorie": "d3-product",
-   "eis": "Het product dwingt multifactorauthenticatie (MFA) af, met een eigen voorziening of via koppeling met de identiteitsvoorziening van de opdrachtgever. De opdrachtgever kan MFA centraal verplichten.",
-   "pve_tekst": "Opdrachtnemer levert een product dat multifactorauthenticatie (MFA) afdwingt, met een eigen voorziening of via koppeling met de identiteitsvoorziening van opdrachtgever. Opdrachtgever kan MFA centraal verplichten.",
+   "eis": "Het product dwingt multifactorauthenticatie (MFA) af, met een eigen voorziening of via koppeling met de identiteitsvoorziening van de opdrachtgever. De opdrachtgever kan MFA centraal verplichten. Is MFA technisch niet mogelijk, bijvoorbeeld bij OT, dan beschrijft de leverancier vervangende maatregelen; de proceseigenaar bij de opdrachtgever keurt die goed.",
+   "pve_tekst": "Opdrachtnemer levert een product dat multifactorauthenticatie (MFA) afdwingt, met een eigen voorziening of via koppeling met de identiteitsvoorziening van opdrachtgever. Opdrachtgever kan MFA centraal verplichten. Is MFA technisch niet mogelijk, bijvoorbeeld bij OT, dan beschrijft opdrachtnemer vervangende maatregelen; die gelden pas na goedkeuring door opdrachtgever.",
    "per_niveau": {
     "n1": "Dit geldt ten minste voor beheerders, voor personeel van de leverancier met toegang en voor alle accounts die via internet bereikbaar zijn.",
     "n2": "Dit geldt voor alle gebruikers en beheerders.",
@@ -42657,15 +42756,15 @@
     "NEN7510-2:5.18"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
-   "status": "concept"
+   "status": "beoordeeld"
   },
   {
    "id": "D3.P.05",
-   "titel": "Encryptie data in transit (TLS 1.2+)",
+   "titel": "Versleuteld transport van gegevens",
    "domein": "D3",
    "categorie": "d3-product",
-   "eis": "Alle communicatie van en naar het product verloopt via TLS 1.2 of hoger. Verouderde protocollen (SSL, TLS 1.0/1.1) zijn standaard uitgeschakeld. Forward secrecy is ingeschakeld.",
-   "pve_tekst": "Alle communicatie van en naar het product verloopt via TLS 1.2+. Verouderde protocollen uitgeschakeld. Forward secrecy ingeschakeld. TLS-configuratie aantoonbaar via technische documentatie.",
+   "eis": "Alle communicatie van en naar het product is versleuteld volgens de actuele TLS-richtlijnen van het NCSC of een gelijkwaardige norm. Verouderde protocollen staan uit. Kan een verbinding binnen een gecontroleerd gebied niet worden versleuteld, bijvoorbeeld bij OT-protocollen, dan beschrijft de leverancier vervangende maatregelen en stemt hij die af met de opdrachtgever.",
+   "pve_tekst": "Alle communicatie van en naar het product is versleuteld volgens de actuele TLS-richtlijnen van het NCSC of een gelijkwaardige norm. Verouderde protocollen staan uit. Kan een verbinding binnen een gecontroleerd gebied niet worden versleuteld, bijvoorbeeld bij OT-protocollen, dan beschrijft opdrachtnemer vervangende maatregelen en stemt hij die af met opdrachtgever.",
    "aanvullingen": [
     {
      "als": "internet_overheid",
@@ -42685,8 +42784,8 @@
    },
    "verificatie": {
     "n1": "Configuratie gecontroleerd bij oplevering.",
-    "n2": "TLS-configuratie gedocumenteerd; jaarlijkse verificatie via scan.",
-    "n3": "Geautomatiseerde TLS-monitoring; alerting bij downgrade-aanval."
+    "n2": "Configuratie gedocumenteerd; jaarlijks gecontroleerd.",
+    "n3": "Configuratie doorlopend bewaakt; afwijkingen leiden tot een melding."
    },
    "bronnen": [
     "Cbb:13-lid-1",
@@ -42705,8 +42804,8 @@
    "titel": "Versleuteling van opgeslagen gegevens",
    "domein": "D3",
    "categorie": "d3-product",
-   "eis": "Het product slaat gegevens van de opdrachtgever versleuteld op, inclusief back-ups, met algemeen erkende en actuele cryptografie (AES-256 of gelijkwaardig). Sleutels zijn te vervangen zonder verlies van gegevens.",
-   "pve_tekst": "Het product slaat alle gegevens van opdrachtgever versleuteld op, inclusief back-ups, met AES-256 of gelijkwaardig. Sleutels zijn te vervangen zonder verlies van gegevens.",
+   "eis": "Het product slaat gegevens van de opdrachtgever versleuteld op, inclusief back-ups, met algemeen erkende en actuele cryptografie (AES-256 of gelijkwaardig). Sleutels zijn te vervangen zonder verlies van gegevens. Kan het product dat niet, bijvoorbeeld bij OT-apparatuur, dan beschrijft de leverancier vervangende maatregelen en stemt hij die af met de opdrachtgever.",
+   "pve_tekst": "Het product slaat alle gegevens van opdrachtgever versleuteld op, inclusief back-ups, met AES-256 of gelijkwaardig. Sleutels zijn te vervangen zonder verlies van gegevens. Kan het product dat niet, bijvoorbeeld bij OT-apparatuur, dan beschrijft opdrachtnemer vervangende maatregelen en stemt hij die af met opdrachtgever.",
    "per_niveau": {
     "n1": "Het sleutelbeheer is gescheiden van de versleutelde gegevens.",
     "n2": "Het sleutelbeheer is gescheiden van de versleutelde gegevens; het vervangen van sleutels is gedocumenteerd.",
@@ -42740,11 +42839,11 @@
   },
   {
    "id": "D3.P.07",
-   "titel": "SBOM — softwarecomponenten en afhankelijkheden",
+   "titel": "Overzicht van softwarecomponenten (SBOM)",
    "domein": "D3",
    "categorie": "d3-product",
-   "eis": "De leverancier verstrekt een volledige Software Bill of Materials (SBOM) in SPDX of CycloneDX-formaat, inclusief alle componenten, afhankelijkheden en versienummers. De SBOM wordt bij iedere releaseupdate bijgewerkt. Bekende kwetsbaarheden in SBOM-componenten worden proactief gemeld.",
-   "pve_tekst": "Opdrachtnemer verstrekt een SBOM in SPDX of CycloneDX-formaat bij iedere major release. SBOM bevat: componenten, versies, licenties en directe afhankelijkheden. Beschikbaar binnen 10 werkdagen na verzoek.",
+   "eis": "De leverancier levert bij elke grote release een overzicht van alle softwarecomponenten (SBOM), met versies en afhankelijkheden, in een gangbaar en machineleesbaar formaat, zoals SPDX of CycloneDX. Op verzoek levert hij het overzicht binnen 10 werkdagen.",
+   "pve_tekst": "Opdrachtnemer levert bij elke grote release een overzicht van alle softwarecomponenten (SBOM), met versies en afhankelijkheden, in een gangbaar en machineleesbaar formaat, zoals SPDX of CycloneDX. Op verzoek levert hij het overzicht binnen 10 werkdagen.",
    "niveau": "normatief",
    "moscow": "should",
    "activatie": "always",
@@ -42759,7 +42858,7 @@
    "verificatie": {
     "n1": "N.v.t.",
     "n2": "SBOM beschikbaar en actueel bij major release; formaat gevalideerd.",
-    "n3": "Continue SBOM-generatie; integratie in CI/CD; automatische CVE-koppeling."
+    "n3": "SBOM actueel bij elke release; componenten worden vergeleken met bekende kwetsbaarheden."
    },
    "bronnen": [
     "Cbb:10-lid-1",
@@ -42804,48 +42903,15 @@
     "De CRA koppelt de ondersteuning aan de verwachte gebruiksduur; vijf jaar is alleen de ondergrens (art. 13 lid 8, overweging 60). De opdrachtgever bepaalt de gebruiksduur zelf, omdat de CRA niet geldt voor alle producten die nu worden gekocht (art. 69 lid 2)."
    ],
    "grondslag_oorspronkelijk": "CRA art. 13 lid 8 | Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
-   "status": "concept"
-  },
-  {
-   "id": "D3.P.12",
-   "titel": "Security-by-design bewijs (N3)",
-   "domein": "D3",
-   "categorie": "d3-product",
-   "eis": "De leverancier toont aan dat het product is ontwikkeld conform security-by-design-principes. Bewijslast omvat: documentatie van threat modeling per releasecyclus, S-SDLC-beschrijving, en bewijs van aantoonbaar secure coding-processen.",
-   "pve_tekst": "Opdrachtnemer toont security-by-design aan via: threat modeling per releasecyclus, S-SDLC-beschrijving, en bewijs van secure coding-processen. Documentatie beschikbaar op verzoek.",
-   "niveau": "normatief",
-   "moscow": "must",
-   "activatie": "always",
-   "van_toepassing": {
-    "type": [
-     "cots",
-     "ot"
-    ],
-    "borging_min": "n3"
-   },
-   "verificatie": {
-    "n1": "N.v.t.",
-    "n2": "N.v.t.",
-    "n3": "Documentatie beoordeeld door de CISO; dreigingsanalyse actueel."
-   },
-   "bronnen": [
-    "Cbb:11-lid-2",
-    "ISO27002:8.27",
-    "ISO27002:8.25"
-   ],
-   "opmerkingen": [
-    "Eigen eis van de opdrachtgever bij N3. De CRA verplicht de fabrikant tot veilig ontwerp, maar geeft de koper geen recht op dit bewijs."
-   ],
-   "grondslag_oorspronkelijk": "CRA Bijlage I | Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
-   "status": "concept"
+   "status": "beoordeeld"
   },
   {
    "id": "D3.P.13",
-   "titel": "Scheiding omgevingen (productie, test, acceptatie)",
+   "titel": "Ontwikkelen en testen gescheiden van productie",
    "domein": "D3",
    "categorie": "d3-product",
-   "eis": "Productie-, acceptatie- en testomgevingen zijn technisch gescheiden. Cross-tenant data-toegang is onmogelijk door architecturele isolatie. In multitenant-omgevingen is de scheiding jaarlijks gevalideerd via audittests of penetratietesting.",
-   "pve_tekst": "Opdrachtnemer waarborgt technische scheiding van productie-, test- en acceptatieomgevingen. Geen cross-tenant data-toegang. In multitenant-omgevingen jaarlijks gevalideerd.",
+   "eis": "De leverancier ontwikkelt en test in omgevingen die gescheiden zijn van de productieomgeving van de opdrachtgever. Nieuwe versies worden getest voordat ze in productie gaan.",
+   "pve_tekst": "Opdrachtnemer ontwikkelt en test in omgevingen die gescheiden zijn van de productieomgeving van opdrachtgever. Nieuwe versies worden getest voordat ze in productie gaan.",
    "niveau": "normatief",
    "moscow": "should",
    "activatie": "always",
@@ -42859,8 +42925,8 @@
    },
    "verificatie": {
     "n1": "N.v.t.",
-    "n2": "Scheiding gedocumenteerd; architectuurbeschrijving aanwezig.",
-    "n3": "Scheiding jaarlijks gevalideerd via penetratietest; resultaten beschikbaar."
+    "n2": "Scheiding van omgevingen beschreven.",
+    "n3": "Scheiding beschreven en gecontroleerd; testresultaten per versie beschikbaar."
    },
    "bronnen": [
     "Cbb:11-lid-2",
@@ -42906,15 +42972,15 @@
     "AVG:32-lid-1-sub-c",
     "ISO27002:8.13"
    ],
-   "status": "concept"
+   "status": "beoordeeld"
   },
   {
    "id": "D2.MIN.01",
    "titel": "Schriftelijke beveiligingsafspraken",
    "domein": "D2",
    "categorie": "minimum",
-   "eis": "De overeenkomst bevat expliciete schriftelijke afspraken over informatiebeveiliging als onderdeel van het contract of als onlosmakelijke bijlage. Algemene voorwaarden van de leverancier zijn uitdrukkelijk uitgesloten.",
-   "pve_tekst": "De overeenkomst bevat expliciete schriftelijke beveiligingsafspraken. Algemene voorwaarden van de leverancier zijn uitgesloten; bij onmogelijkheid worden risico's gedocumenteerd en een acceptatiebeslissing vastgelegd.",
+   "eis": "De overeenkomst bevat schriftelijke afspraken over informatiebeveiliging, in het contract zelf of in een bijlage die er deel van uitmaakt. Algemene voorwaarden van de leverancier gelden niet. Zijn ze bij uitzondering toch van toepassing, dan gaan bij strijdigheid de beveiligingsafspraken voor.",
+   "pve_tekst": "De overeenkomst bevat schriftelijke afspraken over informatiebeveiliging, in het contract zelf of in een bijlage die er deel van uitmaakt. Algemene voorwaarden van opdrachtnemer gelden niet. Zijn ze bij uitzondering toch van toepassing, dan gaan bij strijdigheid de beveiligingsafspraken voor.",
    "niveau": "verplicht",
    "moscow": "must",
    "activatie": "always",
@@ -42926,7 +42992,8 @@
    "bronnen": [
     "Cbb:10-lid-2",
     "BIO2:5.20.01",
-    "ISO27002:5.20"
+    "ISO27002:5.20",
+    "BIO2:5.20.02"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 10 lid 2 | BIO2 5.20.01 | ISO 27002:2022 §5.20",
    "status": "concept"
@@ -42952,15 +43019,15 @@
     "UV2024-2690:Bijlage-5.1.4"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 10 lid 2 | ISO 27002:2022 §5.20 | UV 2024/2690 Bijlage 5.1.4",
-   "status": "concept"
+   "status": "beoordeeld"
   },
   {
    "id": "D2.MIN.03",
-   "titel": "Incidenten en kwetsbaarheden melden binnen 24 uur",
+   "titel": "Incidenten en ernstige kwetsbaarheden melden binnen 24 uur",
    "domein": "D2",
    "categorie": "minimum",
-   "eis": "De leverancier meldt beveiligingsincidenten en kwetsbaarheden die de levering of gegevens van de opdrachtgever raken binnen 24 uur na ontdekking, ook als ze bij een onderaannemer spelen. De melding bevat de aard van het incident, de getroffen systemen, de verwachte gevolgen en de genomen maatregelen.",
-   "pve_tekst": "Opdrachtnemer meldt beveiligingsincidenten en kwetsbaarheden die de levering of gegevens van opdrachtgever raken binnen 24 uur na ontdekking, ook als ze bij een onderaannemer spelen. De melding bevat de aard van het incident, de getroffen systemen, de verwachte gevolgen en de genomen maatregelen.",
+   "eis": "De leverancier meldt binnen 24 uur na ontdekking elk beveiligingsincident dat de levering of gegevens van de opdrachtgever raakt, en elke kwetsbaarheid daarin die kritiek is (CVSS 9.0 of hoger) of actief wordt misbruikt. Dit geldt ook als het incident of de kwetsbaarheid bij een onderaannemer speelt. De melding bevat de aard, de getroffen systemen, de verwachte gevolgen en de genomen maatregelen. Andere kwetsbaarheden meldt hij bij het uitbrengen van de beveiligingsupdate.",
+   "pve_tekst": "Opdrachtnemer meldt binnen 24 uur na ontdekking elk beveiligingsincident dat de levering of gegevens van opdrachtgever raakt, en elke kwetsbaarheid daarin die kritiek is (CVSS 9.0 of hoger) of actief wordt misbruikt. Dit geldt ook als het incident of de kwetsbaarheid bij een onderaannemer speelt. De melding bevat de aard, de getroffen systemen, de verwachte gevolgen en de genomen maatregelen. Andere kwetsbaarheden meldt hij bij het uitbrengen van de beveiligingsupdate.",
    "aanvullingen": [
     {
      "als": "privacy",
@@ -42980,7 +43047,6 @@
     "n3": "Meldprocedure samen getest; uitkomst vastgelegd."
    },
    "bronnen": [
-    "Cbw:25",
     "Cbw:21-lid-3-sub-b",
     "Cbb:10-lid-1",
     "BIO2:5.20.05",
@@ -42988,6 +43054,9 @@
     "AVG:33-lid-2",
     "AVG:28-lid-3-sub-f",
     "BIO2:5.24.07"
+   ],
+   "opmerkingen": [
+    "Cbw art. 25 is de meldplicht van de opdrachtgever zelf. Die begint pas als hij het incident kent; daarom moet de leverancier snel melden."
    ],
    "grondslag_oorspronkelijk": "Cbw art. 25 | Cbw art. 21.3.b | Cbb art. 8 | BIO2 5.20.05 | UV 2024/2690 Bijlage 5.1.4 sub d",
    "status": "concept"
@@ -43002,7 +43071,7 @@
    "per_niveau": {
     "n1": "Bewijs is bijvoorbeeld een geldig ISO 27001-certificaat of een ander onafhankelijk onderzoeksrapport.",
     "n2": "Bewijs is een geldig geaccrediteerd ISO 27001-certificaat met verklaring van toepasselijkheid, een SOC 2 Type II-rapport, een ISAE 3000-rapport of een gelijkwaardig bewijsmiddel.",
-    "n3": "Bewijs is een rapport over de werking van de maatregelen voor deze levering over een periode van minimaal 6 maanden (SOC 2 Type II, ISAE 3000 type II of gelijkwaardig). Een certificaat alleen is niet genoeg."
+    "n3": "Bewijs is een SOC 2 Type II-rapport, een ISAE 3000 type II-rapport, of een geldig geaccrediteerd ISO 27001-certificaat met verklaring van toepasselijkheid en het laatste auditrapport. Uit het bewijs blijkt dat de werking van de maatregelen voor deze levering is beoordeeld."
    },
    "aanvullingen": [
     {
@@ -43016,7 +43085,7 @@
    "verificatie": {
     "n1": "Bewijs ontvangen; scope gecontroleerd.",
     "n2": "Scope dekt de levering; verklaring van toepasselijkheid of rapport beoordeeld door de CISO.",
-    "n3": "Rapport over de werking jaarlijks beoordeeld; afwijkingen gevolgd tot herstel."
+    "n3": "Bewijs jaarlijks beoordeeld, ook op de werking van de maatregelen voor deze levering; afwijkingen gevolgd tot herstel."
    },
    "bronnen": [
     "Cbb:10-lid-2",
@@ -43031,6 +43100,9 @@
     "Wkkgz:4",
     "Begz:3"
    ],
+   "opmerkingen": [
+    "Een ISO 27001-audit beoordeelt ook de werking van het managementsysteem en de maatregelen. Een certificaat telt daarom ook op N3, mits scope en auditrapport de levering dekken (oordeel Kees Hintzbergen, 22 december 2026)."
+   ],
    "grondslag_oorspronkelijk": "Cbb art. 10 lid 2 | BIO2 5.20.03 | ISO 27002:2022 §5.22",
    "status": "concept"
   },
@@ -43039,8 +43111,8 @@
    "titel": "Auditrecht opdrachtgever",
    "domein": "D2",
    "categorie": "minimum",
-   "eis": "De opdrachtgever heeft het recht zelfstandig aanvullend beveiligingsonderzoek te (laten) uitvoeren bij de leverancier, ook buiten het periodieke nalevingsproces. De leverancier verleent medewerking binnen redelijke termijnen.",
-   "pve_tekst": "Opdrachtgever behoudt het recht opdrachtnemer te (laten) auditeren op naleving, maximaal eenmaal per jaar na aankondiging van 30 dagen. Opdrachtnemer verleent medewerking en toegang tot relevante documentatie.",
+   "eis": "De opdrachtgever mag maximaal eenmaal per jaar zelf een audit of technisch beveiligingsonderzoek (laten) uitvoeren bij de leverancier, na aankondiging van 30 dagen. De leverancier werkt mee en geeft toegang tot de relevante documentatie.",
+   "pve_tekst": "Opdrachtgever mag maximaal eenmaal per jaar zelf een audit of technisch beveiligingsonderzoek (laten) uitvoeren bij opdrachtnemer, na aankondiging van 30 dagen. Opdrachtnemer werkt mee en geeft toegang tot de relevante documentatie.",
    "aanvullingen": [
     {
      "als": "nen7510",
@@ -43056,8 +43128,8 @@
    "activatie": "always",
    "verificatie": {
     "n1": "Auditrecht contractueel geborgd.",
-    "n2": "Eerste audit gepland binnen 12 maanden; scope afgesproken.",
-    "n3": "Halfjaarlijks auditrecht; technisch auditrecht inbegrepen."
+    "n2": "Auditrecht contractueel geborgd; scope en werkwijze afgesproken.",
+    "n3": "Auditrecht contractueel geborgd, inclusief technisch onderzoek; uitkomst van de audit opgevolgd."
    },
    "bronnen": [
     "Cbb:10-lid-2",
@@ -43076,8 +43148,8 @@
    "titel": "Exit: export en vernietiging van gegevens",
    "domein": "D2",
    "categorie": "minimum",
-   "eis": "Gegevens blijven van de opdrachtgever. Bij het einde van het contract levert de leverancier alle gegevens, inclusief metadata, binnen 30 dagen zonder extra kosten in een open en gedocumenteerd formaat. Daarna vernietigt de leverancier binnen 90 dagen alle kopieën, inclusief back-ups, en bevestigt dat schriftelijk. Verdere hulp bij de overdracht is hooguit kostendekkend.",
-   "pve_tekst": "Gegevens blijven van opdrachtgever. Bij het einde van het contract levert opdrachtnemer alle gegevens, inclusief metadata, binnen 30 dagen zonder extra kosten in een open en gedocumenteerd formaat. Daarna vernietigt opdrachtnemer binnen 90 dagen alle kopieën, inclusief back-ups, en bevestigt dat schriftelijk. Verdere hulp bij de overdracht is hooguit kostendekkend.",
+   "eis": "Gegevens blijven van de opdrachtgever. Bij het einde van het contract levert de leverancier alle gegevens, inclusief metadata, binnen 30 dagen zonder extra kosten in een open en gedocumenteerd formaat. Bij grote hoeveelheden gegevens kan in het exitplan vooraf een langere termijn worden afgesproken. Daarna vernietigt de leverancier binnen 90 dagen alle kopieën, inclusief back-ups, en bevestigt dat schriftelijk. Verdere hulp bij de overdracht is hooguit kostendekkend.",
+   "pve_tekst": "Gegevens blijven van opdrachtgever. Bij het einde van het contract levert opdrachtnemer alle gegevens, inclusief metadata, binnen 30 dagen zonder extra kosten in een open en gedocumenteerd formaat. Bij grote hoeveelheden gegevens kan in het exitplan vooraf een langere termijn worden afgesproken. Daarna vernietigt opdrachtnemer binnen 90 dagen alle kopieën, inclusief back-ups, en bevestigt dat schriftelijk. Verdere hulp bij de overdracht is hooguit kostendekkend.",
    "per_niveau": {
     "n1": "De exitprocedure staat in het contract.",
     "n2": "De exitprocedure staat in het contract en de export is bij acceptatie getest.",
@@ -43110,18 +43182,18 @@
   },
   {
    "id": "D2.MIN.07",
-   "titel": "Ketenbeveiliging — eisen doorleggen naar toeleveranciers",
+   "titel": "Eisen doorleggen naar toeleveranciers",
    "domein": "D2",
    "categorie": "minimum",
-   "eis": "De informatiebeveiligingseisen in de overeenkomst zijn aantoonbaar van toepassing op de gehele toeleveringsketen van de leverancier. De leverancier bevestigt jaarlijks dat sub-leveranciers aantoonbaar voldoen aan equivalente eisen.",
-   "pve_tekst": "Opdrachtnemer garandeert dat de beveiligingseisen in dit contract ook van toepassing zijn op sub-leveranciers die een materiële rol spelen in de dienstverlening. Jaarlijkse bevestiging via certificaten, contracten of auditmateriaal.",
+   "eis": "De leverancier legt de beveiligingseisen uit de overeenkomst ook op aan toeleveranciers die nodig zijn voor de levering of toegang hebben tot gegevens of systemen van de opdrachtgever. Is een eis voor een toeleverancier niet relevant, dan legt de leverancier dat uit. Hij bevestigt jaarlijks dat deze toeleveranciers aan de eisen voldoen en onderbouwt dat, bijvoorbeeld met certificaten of auditresultaten.",
+   "pve_tekst": "Opdrachtnemer legt de beveiligingseisen uit de overeenkomst ook op aan toeleveranciers die nodig zijn voor de levering of toegang hebben tot gegevens of systemen van opdrachtgever. Is een eis voor een toeleverancier niet relevant, dan legt opdrachtnemer dat uit. Hij bevestigt jaarlijks dat deze toeleveranciers aan de eisen voldoen en onderbouwt dat, bijvoorbeeld met certificaten of auditresultaten.",
    "niveau": "verplicht",
    "moscow": "must",
    "activatie": "always",
    "verificatie": {
     "n1": "Contractbepaling aanwezig.",
-    "n2": "Bewijsdocument ketenverantwoordelijkheid overlegd.",
-    "n3": "Auditrecht inclusief sub-leveranciers; jaarlijkse ketentoets."
+    "n2": "Jaarlijkse bevestiging met onderbouwing ontvangen.",
+    "n3": "Jaarlijkse bevestiging met onderbouwing beoordeeld; steekproef bij een of meer toeleveranciers."
    },
    "bronnen": [
     "Cbw:21-lid-4",
@@ -43140,8 +43212,8 @@
    "titel": "Weren van producten of diensten op last van de minister (nationale veiligheid)",
    "domein": "D2",
    "categorie": "minimum",
-   "eis": "De overeenkomst voorziet in de mogelijkheid dat de opdrachtgever, op grond van een verplichting die Onze Minister die het aangaat aan de opdrachtgever oplegt, de leverancier verplicht om in de daarbij aangewezen onderdelen uitsluitend gebruik te maken van producten of diensten van andere partijen dan een door de minister genoemde partij. De leverancier werkt hieraan mee, ook wanneer dit vervanging van reeds geleverde producten of diensten betekent binnen een door de minister gestelde termijn.",
-   "pve_tekst": "Indien Onze Minister die het aangaat op grond van artikel 21a Cbw aan opdrachtgever de verplichting oplegt om in aangewezen onderdelen van de netwerk- en informatiesystemen uitsluitend producten of diensten van andere partijen te gebruiken dan een door de minister genoemde partij, werkt opdrachtnemer hieraan mee. Bij reeds geleverde producten of diensten geldt een door de minister vast te stellen vervangings- of beëindigingstermijn, met inachtneming van de continuïteit van de dienstverlening.",
+   "eis": "De minister kan de opdrachtgever verplichten om producten of diensten van een bepaalde partij niet te gebruiken in aangewezen onderdelen van zijn systemen (Cbw art. 21a). De leverancier werkt daaraan mee en vervangt ook wat al geleverd is, binnen de termijn die de minister stelt.",
+   "pve_tekst": "De minister kan opdrachtgever verplichten om producten of diensten van een bepaalde partij niet te gebruiken in aangewezen onderdelen van zijn systemen (Cbw art. 21a). Opdrachtnemer werkt daaraan mee en vervangt ook wat al geleverd is, binnen de termijn die de minister stelt. Partijen maken afspraken over de continuïteit tijdens de vervanging.",
    "niveau": "normatief",
    "moscow": "should",
    "activatie": "cbw",
@@ -43179,7 +43251,7 @@
    "opmerkingen": [
     "Alleen bij N1 en buiten de BIO2. Voor BIO2-organisaties vraagt overheidsmaatregel 5.20.03 altijd onderzoek door onafhankelijke derden."
    ],
-   "status": "concept"
+   "status": "beoordeeld"
   },
   {
    "id": "D3.MIN.01",
@@ -43207,7 +43279,7 @@
     "Cbw:21-lid-3-sub-e"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
-   "status": "concept"
+   "status": "beoordeeld"
   },
   {
    "id": "D3.MIN.02",
@@ -43241,7 +43313,7 @@
     "AVG:32-lid-1"
    ],
    "grondslag_oorspronkelijk": "CRA Bijlage I | Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
-   "status": "concept"
+   "status": "beoordeeld"
   },
   {
    "id": "D3.MIN.04",
@@ -43278,7 +43350,7 @@
     "ISO27002:8.8",
     "ISO27002:8.29"
    ],
-   "status": "concept"
+   "status": "beoordeeld"
   },
   {
    "id": "D3.NEN.01",
@@ -43425,42 +43497,12 @@
    "status": "concept"
   },
   {
-   "id": "D3.SN.01",
-   "titel": "FHIR/HL7 zorggegevensuitwisseling (MedMij/Nictiz)",
-   "domein": "D3",
-   "categorie": "nen7510",
-   "eis": "De dienst ondersteunt zorggegevensuitwisseling via FHIR R4 of IHE-profielen, conform MedMij-profielen en Nictiz-standaarden.",
-   "pve_tekst": "Opdrachtnemer ondersteunt FHIR R4 of IHE-profielen conform MedMij en Nictiz-standaarden. Interoperabiliteit met ZIBs aantoonbaar getest.",
-   "niveau": "normatief",
-   "moscow": "should",
-   "activatie": "nen7510",
-   "van_toepassing": {
-    "type": [
-     "saas",
-     "iaas",
-     "managed"
-    ]
-   },
-   "verificatie": {
-    "n1": "Ondersteuning gedocumenteerd.",
-    "n2": "FHIR R4-implementatie getoetst; ZIB-interoperabiliteit aangetoond.",
-    "n3": "Interoperabiliteitstest door onafhankelijke derde."
-   },
-   "bronnen": [
-    "Begz:3",
-    "Wkkgz:4",
-    "NEN7510-2:5.14"
-   ],
-   "grondslag_oorspronkelijk": "Begz art. 3 | Wkkgz art. 4 | NEN 7510-2 §5.14",
-   "status": "concept"
-  },
-  {
    "id": "D3.SN.03",
    "titel": "Pseudonimisering en anonimisering zorggegevens",
    "domein": "D3",
    "categorie": "nen7510",
-   "eis": "De dienst ondersteunt configureerbare pseudonimisering en anonimisering van gezondheidsgegevens (AVG art. 25). De effectiviteit is aantoonbaar getest en gedocumenteerd.",
-   "pve_tekst": "Opdrachtnemer ondersteunt configureerbare pseudonimisering en anonimisering van gezondheidsgegevens. Effectiviteit aantoonbaar getest en gedocumenteerd.",
+   "eis": "Worden gezondheidsgegevens gebruikt buiten de behandeling, bijvoorbeeld om te testen, voor onderzoek of voor rapportages, dan kan de dienst ze pseudonimiseren of anonimiseren. De leverancier toont met een test aan dat dit werkt.",
+   "pve_tekst": "Worden gezondheidsgegevens gebruikt buiten de behandeling, bijvoorbeeld om te testen, voor onderzoek of voor rapportages, dan kan de dienst ze pseudonimiseren of anonimiseren. Opdrachtnemer toont met een test aan dat dit werkt.",
    "niveau": "normatief",
    "moscow": "should",
    "activatie": "nen7510",
@@ -43512,7 +43554,7 @@
     "NEN7510-2:5.34"
    ],
    "grondslag_oorspronkelijk": "AVG art. 15–17 | AVG art. 20 | ISO 27002:2022 §5.34",
-   "status": "concept"
+   "status": "beoordeeld"
   },
   {
    "id": "D2.P.12",
@@ -43548,7 +43590,7 @@
    "opmerkingen": [
     "Een leverancier die geen persoonsgegevens voor de opdrachtgever verwerkt (bijvoorbeeld bij software in eigen beheer zonder toegang), is geen verwerker."
    ],
-   "status": "concept"
+   "status": "beoordeeld"
   }
  ],
  "eisen_per_bron": {
@@ -43560,12 +43602,12 @@
   ],
   "AIAct:113-sub-c": [
    "D2.AI.03",
-   "D1.16"
+   "D1.16",
+   "D1.19"
   ],
   "ISO27002:5.20": [
    "D2.AI.03",
    "D1.03",
-   "D1.06",
    "D1.07",
    "D2.01",
    "D2.05",
@@ -43626,9 +43668,6 @@
   "AVG:22": [
    "D3.AI.02"
   ],
-  "ISO27002:5.4": [
-   "D3.AI.02"
-  ],
   "AIAct:10": [
    "D3.AI.03"
   ],
@@ -43646,41 +43685,8 @@
    "D2.CADA.02",
    "D2.08"
   ],
-  "AVG:44": [
-   "D3.CADA.01",
-   "D3.S.04"
-  ],
-  "AVG:45": [
-   "D3.CADA.01",
-   "D3.S.04"
-  ],
-  "AVG:46": [
-   "D3.CADA.01",
-   "D3.S.04"
-  ],
-  "AVG:47": [
-   "D3.CADA.01",
-   "D3.S.04"
-  ],
-  "AVG:48": [
-   "D3.CADA.01",
-   "D3.S.04"
-  ],
-  "AVG:49": [
-   "D3.CADA.01",
-   "D3.S.04"
-  ],
   "Besluit:algemeen": [
    "D3.CADA.01"
-  ],
-  "Wkkgz:4": [
-   "D3.CADA.01",
-   "D2.MIN.04",
-   "D3.SN.01"
-  ],
-  "NEN7510-2:5.14": [
-   "D3.CADA.01",
-   "D3.SN.01"
   ],
   "BIO2:5.19.01": [
    "D1.01",
@@ -43699,7 +43705,30 @@
    "D2.P.12"
   ],
   "BIO2:5.20.02": [
-   "D1.03"
+   "D1.03",
+   "D2.MIN.01"
+  ],
+  "BIO2:5.20.05": [
+   "D1.03",
+   "D2.MIN.03"
+  ],
+  "BIO2:5.20.06": [
+   "D1.03",
+   "D1.07",
+   "D2.MIN.06"
+  ],
+  "BIO2:5.21.03": [
+   "D1.03",
+   "D2.08",
+   "D2.MIN.07"
+  ],
+  "ISO27002:5.21": [
+   "D1.03",
+   "D1.08",
+   "D1.13",
+   "D2.08",
+   "D3.P.07",
+   "D3.P.08"
   ],
   "BIO2:5.20.03": [
    "D1.04",
@@ -43709,29 +43738,13 @@
    "D1.05",
    "D2.MIN.05"
   ],
-  "BIO2:5.20.05": [
-   "D1.06",
-   "D2.MIN.03"
-  ],
-  "BIO2:5.20.06": [
-   "D1.07",
-   "D2.MIN.06"
-  ],
   "BIO2:5.21.02": [
    "D1.08",
    "D2.08",
    "D2.MIN.07"
   ],
-  "ISO27002:5.21": [
+  "BIO2:5.21.04": [
    "D1.08",
-   "D1.09",
-   "D1.13",
-   "D2.08",
-   "D3.P.07",
-   "D3.P.08"
-  ],
-  "BIO2:5.21.03": [
-   "D1.09",
    "D2.08",
    "D2.MIN.07"
   ],
@@ -43776,19 +43789,13 @@
   "AIAct:4-lid-1": [
    "D1.15"
   ],
-  "AIAct:26-lid-1": [
-   "D1.16"
-  ],
-  "AIAct:26-lid-5": [
-   "D1.16"
-  ],
-  "AIAct:26-lid-6": [
-   "D1.16"
-  ],
   "AIAct:26-lid-8": [
    "D1.16"
   ],
   "AIAct:49-lid-3": [
+   "D1.16"
+  ],
+  "AIAct:49-lid-5": [
    "D1.16"
   ],
   "AIAct:27-lid-2": [
@@ -43802,6 +43809,15 @@
   ],
   "NCTV-TVI:Risicoanalyse": [
    "D1.18"
+  ],
+  "AIAct:26-lid-1": [
+   "D1.19"
+  ],
+  "AIAct:26-lid-5": [
+   "D1.19"
+  ],
+  "AIAct:26-lid-6": [
+   "D1.19"
   ],
   "Cbb:10-lid-2": [
    "D2.01",
@@ -43832,10 +43848,6 @@
    "D3.P.04",
    "D3.NEN.02"
   ],
-  "BIO2:5.21.04": [
-   "D2.08",
-   "D2.MIN.07"
-  ],
   "Cbw:21-lid-4": [
    "D2.08",
    "D2.MIN.07"
@@ -43863,12 +43875,10 @@
   ],
   "Cbb:11-lid-2": [
    "D2.12",
-   "D3.P.12",
    "D3.P.13"
   ],
   "ISO27002:8.25": [
-   "D2.12",
-   "D3.P.12"
+   "D2.12"
   ],
   "ISO27002:8.28": [
    "D2.12"
@@ -43884,6 +43894,9 @@
    "D2.12"
   ],
   "ISO27002:8.26": [
+   "D2.12"
+  ],
+  "ISO27002:8.27": [
    "D2.12"
   ],
   "Cbw:21-lid-3-sub-g": [
@@ -43977,8 +43990,7 @@
   "Begz:3": [
    "D3.S.02",
    "D3.P.02",
-   "D2.MIN.04",
-   "D3.SN.01"
+   "D2.MIN.04"
   ],
   "NEN7510-2:8.15": [
    "D3.S.02",
@@ -43993,6 +44005,24 @@
   "ISO27002:8.17": [
    "D3.S.02",
    "D3.P.02"
+  ],
+  "AVG:44": [
+   "D3.S.04"
+  ],
+  "AVG:45": [
+   "D3.S.04"
+  ],
+  "AVG:46": [
+   "D3.S.04"
+  ],
+  "AVG:47": [
+   "D3.S.04"
+  ],
+  "AVG:48": [
+   "D3.S.04"
+  ],
+  "AVG:49": [
+   "D3.S.04"
   ],
   "Cbb:15-lid-1": [
    "D3.S.06",
@@ -44136,14 +44166,8 @@
    "D3.P.07",
    "D2.MIN.03"
   ],
-  "ISO27002:8.27": [
-   "D3.P.12"
-  ],
   "ISO27002:8.31": [
    "D3.P.13"
-  ],
-  "Cbw:25": [
-   "D2.MIN.03"
   ],
   "AVG:33-lid-2": [
    "D2.MIN.03"
@@ -44168,6 +44192,9 @@
    "D2.MIN.04"
   ],
   "NCS7510:algemeen": [
+   "D2.MIN.04"
+  ],
+  "Wkkgz:4": [
    "D2.MIN.04"
   ],
   "Wkkgz:24": [

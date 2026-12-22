@@ -3,9 +3,9 @@ titel: Security-by-design bewijs (N3)
 domein: D3
 categorie: d3-product
 eis: >-
-  De leverancier toont aan dat het product is ontwikkeld conform security-by-design-principes. Bewijslast omvat:
-  documentatie van threat modeling per releasecyclus, S-SDLC-beschrijving, en bewijs van aantoonbaar secure
-  coding-processen.
+  De leverancier toont aan dat het product is ontwikkeld conform security-by-design-principes. Bewijslast
+  omvat: documentatie van threat modeling per releasecyclus, S-SDLC-beschrijving, en bewijs van aantoonbaar
+  secure coding-processen.
 pve_tekst: >-
   Opdrachtnemer toont security-by-design aan via: threat modeling per releasecyclus, S-SDLC-beschrijving, en
   bewijs van secure coding-processen. Documentatie beschikbaar op verzoek.
@@ -27,7 +27,10 @@ bronnen:
 - ISO27002:8.25
 opmerkingen:
 - >-
-  Eigen eis van de opdrachtgever bij N3. De CRA verplicht de fabrikant tot veilig ontwerp, maar geeft de koper
-  geen recht op dit bewijs.
+  Eigen eis van de opdrachtgever bij N3. De CRA verplicht de fabrikant tot veilig ontwerp, maar geeft de
+  koper geen recht op dit bewijs.
+- >-
+  Vervallen op 22 december 2026: samengevoegd met D2.12, dat op N3 nu ook voor standaardsoftware en OT
+  geldt.
 grondslag_oorspronkelijk: CRA Bijlage I | Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
-status: concept
+status: vervallen

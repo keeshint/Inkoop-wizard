@@ -4,14 +4,16 @@ domein: D2
 categorie: minimum
 eis: >-
   Gegevens blijven van de opdrachtgever. Bij het einde van het contract levert de leverancier alle gegevens,
-  inclusief metadata, binnen 30 dagen zonder extra kosten in een open en gedocumenteerd formaat. Daarna vernietigt
+  inclusief metadata, binnen 30 dagen zonder extra kosten in een open en gedocumenteerd formaat. Bij grote
+  hoeveelheden gegevens kan in het exitplan vooraf een langere termijn worden afgesproken. Daarna vernietigt
   de leverancier binnen 90 dagen alle kopieën, inclusief back-ups, en bevestigt dat schriftelijk. Verdere hulp
   bij de overdracht is hooguit kostendekkend.
 pve_tekst: >-
-  Gegevens blijven van opdrachtgever. Bij het einde van het contract levert opdrachtnemer alle gegevens, inclusief
-  metadata, binnen 30 dagen zonder extra kosten in een open en gedocumenteerd formaat. Daarna vernietigt opdrachtnemer
-  binnen 90 dagen alle kopieën, inclusief back-ups, en bevestigt dat schriftelijk. Verdere hulp bij de overdracht
-  is hooguit kostendekkend.
+  Gegevens blijven van opdrachtgever. Bij het einde van het contract levert opdrachtnemer alle gegevens,
+  inclusief metadata, binnen 30 dagen zonder extra kosten in een open en gedocumenteerd formaat. Bij grote
+  hoeveelheden gegevens kan in het exitplan vooraf een langere termijn worden afgesproken. Daarna vernietigt
+  opdrachtnemer binnen 90 dagen alle kopieën, inclusief back-ups, en bevestigt dat schriftelijk. Verdere hulp
+  bij de overdracht is hooguit kostendekkend.
 per_niveau:
   n1: De exitprocedure staat in het contract.
   n2: De exitprocedure staat in het contract en de export is bij acceptatie getest.
@@ -20,8 +22,8 @@ per_niveau:
 aanvullingen:
 - als: privacy
   tekst: >-
-    Persoonsgegevens worden, naar keuze van de opdrachtgever, teruggegeven of gewist, tenzij een wet bewaring
-    verplicht.
+    Persoonsgegevens worden, naar keuze van de opdrachtgever, teruggegeven of gewist, tenzij een wet
+    bewaring verplicht.
 niveau: verplicht
 moscow: must
 activatie: always

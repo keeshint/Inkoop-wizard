@@ -3,11 +3,13 @@ titel: Menselijk toezicht mogelijk
 domein: D3
 categorie: ai
 eis: >-
-  Een bevoegde medewerker kan de uitkomst van het systeem beoordelen, corrigeren of negeren voordat die gevolgen
-  heeft, en kan het gebruik van het systeem stoppen. Het systeem legt vast wanneer van de uitkomst is afgeweken.
+  Een bevoegde medewerker kan de uitkomst van het systeem beoordelen, corrigeren of negeren voordat die
+  gevolgen heeft, en kan het gebruik van het systeem stoppen. Het systeem legt vast wanneer van de uitkomst is
+  afgeweken.
 pve_tekst: >-
-  Een bevoegde medewerker kan de uitkomst van het systeem beoordelen, corrigeren of negeren voordat die gevolgen
-  heeft, en kan het gebruik van het systeem stoppen. Het systeem legt vast wanneer van de uitkomst is afgeweken.
+  Een bevoegde medewerker kan de uitkomst van het systeem beoordelen, corrigeren of negeren voordat die
+  gevolgen heeft, en kan het gebruik van het systeem stoppen. Het systeem legt vast wanneer van de uitkomst is
+  afgeweken.
 niveau: verplicht
 moscow: must
 activatie: ai_toezicht
@@ -20,6 +22,5 @@ bronnen:
 - AIAct:14
 - AIAct:26-lid-2
 - AVG:22
-- ISO27002:5.4
 grondslag_oorspronkelijk: AI Act art. 14 | AVG art. 22
 status: concept

@@ -1,14 +1,15 @@
 id: D3.S.12
-titel: Scheiding beheeromgeving — leverancier-toegang gelogd
+titel: Toegang van beheerders van de leverancier
 domein: D3
 categorie: d3-dienst
 eis: >-
-  De toegang van leveranciersbeheerders tot de omgeving van de opdrachtgever is technisch gescheiden van
-  de dienstomgeving, beperkt in tijd (just-in-time access) en volledig gelogd. Beheeracceslogs zijn beschikbaar
-  voor de opdrachtgever.
+  Beheerders van de leverancier hebben alleen toegang tot de omgeving van de opdrachtgever voor de duur van
+  het werk. Beheer loopt gescheiden van het gewone gebruik van de dienst en wordt volledig gelogd. De
+  logbestanden zijn op verzoek beschikbaar voor de opdrachtgever.
 pve_tekst: >-
-  Leverancier-beheerderstoegang is gescheiden van de dienstomgeving, tijdgebonden (JIT) en volledig gelogd.
-  Beheeracceslogs beschikbaar voor opdrachtgever op verzoek.
+  Beheerders van opdrachtnemer hebben alleen toegang tot de omgeving van opdrachtgever voor de duur van het
+  werk. Beheer loopt gescheiden van het gewone gebruik van de dienst en wordt volledig gelogd. De logbestanden
+  zijn op verzoek beschikbaar voor opdrachtgever.
 niveau: normatief
 moscow: should
 activatie: always
@@ -20,8 +21,8 @@ van_toepassing:
   borging_min: n2
 verificatie:
   n1: N.v.t.
-  n2: Beheeraccess-procedure gedocumenteerd; logs beschikbaar.
-  n3: JIT-toegang technisch afgedwongen; logs real-time beschikbaar.
+  n2: Procedure voor beheertoegang beschreven; logbestanden beschikbaar.
+  n3: Tijdelijke toegang technisch afgedwongen; logbestanden doorlopend beschikbaar.
 bronnen:
 - Cbb:15-lid-1
 - Cbb:8-lid-6

@@ -90,12 +90,19 @@ for t, n in product(TYPEN, ORDE):
 # 5d. AI: het gebruiksdoel bepaalt het risico, niet of het systeem zelf beslist
 AI = {**BASIS, "bio2": "ja", "ai": "ja", "type": "saas", "borgingsniveau": "n1"}
 adviserend_hoog = selectie(**{**AI, "ai_risico": "bijlage3", "ai_personen": "nee"})
-eis({"D1.15", "D1.16", "D1.17", "D3.AI.02"} <= adviserend_hoog, "adviserend AI-systeem met hoog risico mist eigen plichten of menselijk toezicht")
+eis({"D1.15", "D1.16", "D1.17", "D1.19", "D3.AI.02", "D3.AI.03"} <= adviserend_hoog, "adviserend AI-systeem met hoog risico mist eigen plichten of menselijk toezicht")
 laag = selectie(**{**AI, "ai_risico": "nee", "ai_personen": "nee"})
-eis(not {"D1.16", "D1.17", "D3.AI.02"} & laag and {"D1.14", "D1.15", "D2.AI.03", "D2.AI.04"} <= laag, "verkeerde eisen bij AI zonder hoog risico")
+eis(not {"D1.16", "D1.17", "D1.19", "D3.AI.02", "D3.AI.03"} & laag and {"D1.14", "D1.15", "D2.AI.03", "D2.AI.04"} <= laag, "verkeerde eisen bij AI zonder hoog risico")
 eis("D1.17" not in selectie(**{**AI, "ai_risico": "bijlage1", "ai_personen": "nee"}), "beoordeling grondrechten hoort niet bij bijlage I")
 eis({i for i in selectie(**{**AI, "ai": "onbekend"}) if ".AI." in i} == {"D2.AI.03", "D2.AI.04"}, "bij onbekend hoort alleen de opgave en het verbod op training")
-eis(not {i for i in selectie(**{**AI, "ai": "nee"}) if ".AI." in i or i in ("D1.14", "D1.15", "D1.16", "D1.17")}, "AI-eis zonder AI")
+eis(not {i for i in selectie(**{**AI, "ai": "nee"}) if ".AI." in i or i in ("D1.14", "D1.15", "D1.16", "D1.17", "D1.19")}, "AI-eis zonder AI")
+# 5d2. veilig ontwikkelproces: maatwerk op elk niveau, standaardsoftware en OT alleen op N3
+for t, n in product(TYPEN, ORDE):
+    eis(("D2.12" in selectie(**BASIS, type=t, borgingsniveau=n)) == (t == "maatwerk" or t in ("cots", "ot") and n == "n3"), f"{t} {n}: ontwikkelproces op het verkeerde niveau")
+# 5d3. beide kanten vragen hetzelfde bewijs: D1.04 geldt precies als D2.MIN.04 geldt
+for t, n, b in product(TYPEN, ORDE, ("ja", "nee")):
+    s = selectie(**{**BASIS, "bio2": b}, type=t, borgingsniveau=n)
+    eis(("D1.04" in s) == ("D2.MIN.04" in s), f"{t} {n}: D1.04 en D2.MIN.04 spreken elkaar tegen")
 # 5e. een systeem op internet krijgt op elk niveau een penetratietest (BIO2 8.08.05); anders vanaf N2
 for t, n in product(TYPEN, ORDE):
     eis("D3.MIN.04" in selectie(**BASIS, internet="ja", type=t, borgingsniveau=n), f"{t} {n}: penetratietest ontbreekt bij een systeem op internet")

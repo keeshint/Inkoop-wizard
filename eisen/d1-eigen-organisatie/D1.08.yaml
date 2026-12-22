@@ -1,21 +1,21 @@
 id: D1.08
-titel: Inzicht in toeleveringsketen vóór contractsluiting
+titel: Risico's in de toeleveringsketen beoordelen
 domein: D1
 categorie: d1-eigen-organisatie
 eis: >-
-  Vraag vóór contractsluiting inzicht in de keten van toeleveranciers, beoordeel de risico's en leg de
-  acceptatiebeslissing vast.
+  Beoordeel vóór contractsluiting de risico's in de keten van toeleveranciers, op basis van het overzicht van
+  de leverancier (D2.08), en leg vast welke risico's de organisatie accepteert. Beoordeel wijzigingen in de
+  keten opnieuw.
 niveau: verplicht
 moscow: must
 activatie: always
 verificatie:
-  n1: Ketenoverzicht aanwezig; risicobeoordeling gedocumenteerd.
-  n2: >-
-    Ketenbeoordeling systematisch; wezenlijke risico's gemitigeerd of geaccepteerd met motivering.
-  n3: >-
-    Ketenrisico's periodiek herbeoordeeld; wijzigingen toeleveranciers contractueel meldplichtig.
+  n1: Beoordeling en acceptatiebesluit vastgelegd.
+  n2: Beoordeling vastgelegd; wezenlijke risico's beperkt of geaccepteerd met motivering.
+  n3: Ketenrisico's jaarlijks en bij elke wijziging opnieuw beoordeeld.
 bronnen:
 - BIO2:5.21.02
 - ISO27002:5.21
+- BIO2:5.21.04
 grondslag_oorspronkelijk: BIO2 5.21.02 | ISO 27002:2022 §5.21
 status: concept
