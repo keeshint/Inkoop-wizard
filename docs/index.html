@@ -266,7 +266,7 @@
     const net = !T.a.internet ? "Vraag F2 (bereikbaar via internet) is niet ingevuld. De eis voor een penetratietest op elk niveau ontbreekt daardoor mogelijk." : "";
     return [meldingOnderbouwing(), ...meldingenQuickscan(), meldingGebruiksduur(), open, net, ai].filter(Boolean);
   }
-  // quickscan nationale veiligheid (Toolbox veilig inkopen): onderbouwt vraag E (ABRO) en B99 (locatie of jurisdictie), maar beslist er niet over
+  // quickscan nationale veiligheid (Toolbox veilig inkopen): onderbouwt vraag E (ABRO) en B99 (locatie of jurisdictie), maar beslist er niet over; bij risico krijgt D2.08 een aanvulling
   function meldingAbroQuickscan() {
     if (T.a.quickscan === "risico" && T.a.abro === "nee-nee" && laag() === "rijk") return "De quickscan geeft een risico voor de nationale veiligheid, maar bij vraag E staat dat de ABRO niet geldt. Controleer vraag E.";
     if (T.a.quickscan === "geen_risico" && T.a.abro === "ja") return "De quickscan geeft geen risico voor de nationale veiligheid, maar bij vraag E staat dat de ABRO verplicht geldt. Controleer de quickscan en vraag E.";
@@ -709,7 +709,7 @@
     return h;
   }
 
-  const EXTRA = { internet: "een systeem op internet", internet_overheid: "een systeem op internet bij de overheid", ai: "AI", ai_overheid: "AI in de overheid", ai_personen: "besluiten over personen", ai_bijlage3: "AI met een hoog risico", privacy: "persoonsgegevens", privacy_bijzonder: "bijzondere persoonsgegevens", nen7510: "zorggegevens" };
+  const EXTRA = { internet: "een systeem op internet", internet_overheid: "een systeem op internet bij de overheid", ai: "AI", ai_overheid: "AI in de overheid", ai_personen: "besluiten over personen", ai_bijlage3: "AI met een hoog risico", privacy: "persoonsgegevens", privacy_bijzonder: "bijzondere persoonsgegevens", nen7510: "zorggegevens", nationale_veiligheid: "een risico voor de nationale veiligheid" };
   // verificatie voor het gekozen niveau; is het niveau nog niet bepaald, dan alle niveaus waarop de eis geldt
   function verificatieTekst(e) {
     const niv = waarden().borgingsniveau;

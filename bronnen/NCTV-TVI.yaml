@@ -4,7 +4,7 @@ kader:
   code: NCTV-TVI
   naam: Toolbox veilig inkopen (NCTV)
   soort: overig
-  publicatie: NCTV, Quickscan en Risicoanalyse nationale veiligheid bij inkoop en aanbesteden (1 februari 2024)
+  publicatie: NCTV, Quickscan en Risicoanalyse nationale veiligheid bij inkoop en aanbesteden (1 februari 2024); Handvatten risicomitigatie bij inkoop en aanbesteding (26 mei 2025)
 items:
 - id: NCTV-TVI:Quickscan
   vindplaats: Quickscan
@@ -12,3 +12,6 @@ items:
 - id: NCTV-TVI:Risicoanalyse
   vindplaats: Risicoanalyse
   titel: Risicoanalyse nationale veiligheid bij inkoop en aanbesteden
+- id: NCTV-TVI:Handvatten
+  vindplaats: Handvatten
+  titel: Handvatten risicomitigatie bij inkoop en aanbesteding

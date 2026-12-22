@@ -76,7 +76,7 @@
    "D2.P.10",
    "D2.P.11"
   ],
-  "aantal_bronnen": 5053
+  "aantal_bronnen": 5052
  },
  "categorieen": [
   {
@@ -380,6 +380,16 @@
         "tbb1"
        ]
       }
+     ]
+    }
+   },
+   {
+    "id": "nationale_veiligheid",
+    "omschrijving": "De Quickscan nationale veiligheid geeft een risico of mogelijk risico",
+    "voorwaarde": {
+     "vraag": "quickscan",
+     "in": [
+      "risico"
      ]
     }
    },
@@ -2734,12 +2744,6 @@
    "publicatie": "Staatscourant 2025 nr. 42214 (9 december 2025)",
    "volledig": true
   },
-  "CADA": {
-   "code": "CADA",
-   "naam": "Cloud and AI Development Act",
-   "soort": "verordening",
-   "publicatie": "Nog niet in werking; status controleren"
-  },
   "Awb": {
    "code": "Awb",
    "naam": "Algemene wet bestuursrecht",
@@ -2762,7 +2766,7 @@
    "code": "NCTV-TVI",
    "naam": "Toolbox veilig inkopen (NCTV)",
    "soort": "overig",
-   "publicatie": "NCTV, Quickscan en Risicoanalyse nationale veiligheid bij inkoop en aanbesteden (1 februari 2024)"
+   "publicatie": "NCTV, Quickscan en Risicoanalyse nationale veiligheid bij inkoop en aanbesteden (1 februari 2024); Handvatten risicomitigatie bij inkoop en aanbesteding (26 mei 2025)"
   },
   "Besluit": {
    "code": "Besluit",
@@ -26377,18 +26381,6 @@
    "vindplaats": "algemeen",
    "kader": "Besluit"
   },
-  "CADA:4": {
-   "id": "CADA:4",
-   "vindplaats": "art. 4",
-   "kenmerk": "L1",
-   "kader": "CADA"
-  },
-  "CADA:7": {
-   "id": "CADA:7",
-   "vindplaats": "art. 7",
-   "kenmerk": "L2",
-   "kader": "CADA"
-  },
   "CRA:1": {
    "id": "CRA:1",
    "vindplaats": "art. 1",
@@ -37486,6 +37478,12 @@
    "titel": "Risicoanalyse nationale veiligheid bij inkoop en aanbesteden",
    "kader": "NCTV-TVI"
   },
+  "NCTV-TVI:Handvatten": {
+   "id": "NCTV-TVI:Handvatten",
+   "vindplaats": "Handvatten",
+   "titel": "Handvatten risicomitigatie bij inkoop en aanbesteding",
+   "kader": "NCTV-TVI"
+  },
   "NEN7510-1:9.3": {
    "id": "NEN7510-1:9.3",
    "vindplaats": "§9.3",
@@ -41306,21 +41304,27 @@
   },
   {
    "id": "D2.CADA.02",
-   "titel": "Soevereiniteit: onafhankelijkheid overheidsinstanties derde landen (L2)",
+   "titel": "Openheid over eigendom, zeggenschap en buitenlandse wetgeving",
    "domein": "D2",
    "categorie": "cada",
-   "eis": "De leverancier toont aantoonbaar aan onafhankelijk te zijn van overheidsinstanties in derde landen (buiten de EU) en transparant te zijn over zijn eigendomsstructuur en softwareketen. Verklaring jaarlijks te actualiseren.",
-   "pve_tekst": "Opdrachtnemer overlegt een verklaring van onafhankelijkheid van derde-landoverheden. Verklaring omvat: eigendomsstructuur, supply chain transparantie en toepasselijk recht. Jaarlijks te actualiseren.",
+   "eis": "De leverancier geeft vóór contractsluiting op wie de eigenaren en uiteindelijk belanghebbenden zijn en welke wetgeving van landen buiten de EU/EER op hem en zijn moederbedrijf van toepassing is, voor zover overheden daarmee toegang tot gegevens of invloed op de levering kunnen krijgen. Een voorgenomen wijziging in eigendom of zeggenschap, zoals een fusie of overname, meldt hij vooraf, of zodra dat wettelijk mag. Levert de wijziging een risico op dat niet met maatregelen is weg te nemen, dan mag de opdrachtgever het contract beëindigen.",
+   "pve_tekst": "Opdrachtnemer geeft vóór contractsluiting schriftelijk op: de eigendomsstructuur, inclusief moederbedrijf en uiteindelijk belanghebbenden, en de wetgeving van landen buiten de EU/EER waarmee overheden via opdrachtnemer of zijn moederbedrijf toegang tot gegevens of invloed op de levering kunnen krijgen, met de maatregelen daartegen. Opdrachtnemer meldt een voorgenomen wijziging in eigendom of zeggenschap minimaal 30 dagen vooraf, of zodra dat wettelijk is toegestaan. Een verzoek van een overheid buiten de EU/EER om gegevens van opdrachtgever meldt opdrachtnemer direct, tenzij de wet dat verbiedt. Levert een wijziging een aantoonbaar risico op dat partijen niet binnen een redelijke termijn met maatregelen kunnen wegnemen, dan mag opdrachtgever de overeenkomst opzeggen, met toepassing van de afspraken over export en vernietiging van gegevens.",
    "niveau": "normatief",
-   "moscow": "should",
+   "moscow": "must",
    "activatie": "soevereiniteit",
    "verificatie": {
-    "n1": "Verklaring ontvangen.",
-    "n2": "Verklaring beoordeeld; eigendomsstructuur gecontroleerd.",
-    "n3": "Onafhankelijke juridische beoordeling jurisdictierisico."
+    "n1": "Opgave van eigendom en wetgeving ontvangen; meldplicht en opzegrecht staan in het contract.",
+    "n2": "Opgave beoordeeld en vergeleken met het handelsregister; jaarlijks bevestigd.",
+    "n3": "Opgave beoordeeld door een jurist; jaarlijks bevestigd en bij elke wijziging opnieuw beoordeeld."
    },
    "bronnen": [
-    "CADA:7"
+    "NCTV-TVI:Handvatten",
+    "ISO27002:5.22"
+   ],
+   "opmerkingen": [
+    "Herschreven op 22 december 2026. De oude eis vroeg een verklaring van onafhankelijkheid van overheden buiten de EU, met CADA art. 7 als grondslag. CADA is nog geen geldend recht.",
+    "Dit is een uitvoeringsvoorwaarde en geen uitsluitingsgrond. Volgens de Handvatten kan een onderneming uit de EU of EER onder de Aanbestedingswet op defensie- en veiligheidsgebied niet alleen vanwege een moederbedrijf buiten de EU worden uitgesloten; voor de Aanbestedingswet 2012 geven zij hierover geen uitdrukkelijke regel.",
+    "De voorwaarde moet in redelijke verhouding staan tot de opdracht en vooraf in de aanbestedingsstukken staan. De termijn van 30 dagen is een eigen keuze. Laten toetsen door een aanbestedingsjurist."
    ],
    "grondslag_oorspronkelijk": "CADA art. 7 (L2)",
    "status": "concept"
@@ -41330,8 +41334,8 @@
    "titel": "Opslag en verwerking uitsluitend binnen de EU/EER",
    "domein": "D3",
    "categorie": "cada",
-   "eis": "De leverancier slaat alle gegevens van de opdrachtgever op en verwerkt ze uitsluitend binnen de EU/EER, inclusief back-ups, replica's, uitwijk en onderaannemers. De leverancier beschrijft het risico dat overheden van landen buiten de EU toegang krijgen en welke maatregelen daartegen zijn genomen.",
-   "pve_tekst": "Opdrachtnemer slaat alle gegevens van opdrachtgever op en verwerkt ze uitsluitend binnen de EU/EER, inclusief back-ups, replica's, uitwijk en onderaannemers. Opdrachtnemer beschrijft het risico dat overheden van landen buiten de EU toegang krijgen en welke maatregelen daartegen zijn genomen.",
+   "eis": "De leverancier slaat alle gegevens van de opdrachtgever op en verwerkt ze uitsluitend binnen de EU/EER, inclusief back-ups, replica's, uitwijk en onderaannemers.",
+   "pve_tekst": "Opdrachtnemer slaat alle gegevens van opdrachtgever op en verwerkt ze uitsluitend binnen de EU/EER, inclusief back-ups, replica's, uitwijk en onderaannemers.",
    "niveau": "normatief",
    "moscow": "must",
    "activatie": "soevereiniteit",
@@ -41341,7 +41345,6 @@
     "n3": "Onafhankelijke audit op technische locatie-naleving."
    },
    "bronnen": [
-    "CADA:4",
     "AVG:44",
     "AVG:45",
     "AVG:46",
@@ -41353,6 +41356,9 @@
     "NEN7510-2:5.14"
    ],
    "grondslag_oorspronkelijk": "CADA art. 4 | AVG art. 44–49 | bestuurlijk soevereiniteitsbesluit",
+   "opmerkingen": [
+    "Aangepast op 22 december 2026: het risico van toegang door overheden buiten de EU/EER staat nu alleen in D2.CADA.02. CADA art. 4 is als bron vervallen, want CADA is nog geen geldend recht; de eis steunt op de eigen risicoanalyse."
+   ],
    "status": "concept"
   },
   {
@@ -41842,6 +41848,10 @@
     {
      "als": "privacy",
      "tekst": "Een subverwerker wordt alleen ingezet na voorafgaande schriftelijke toestemming van de opdrachtgever en is gebonden aan dezelfde verplichtingen als de leverancier."
+    },
+    {
+     "als": "nationale_veiligheid",
+     "tekst": "Een nieuwe onderaannemer of toeleverancier die toegang krijgt tot gegevens, systemen of locaties van de opdrachtgever, wordt alleen ingezet na voorafgaande schriftelijke toestemming van de opdrachtgever. De opdrachtgever motiveert een weigering schriftelijk op basis van de risicoanalyse nationale veiligheid."
     }
    ],
    "niveau": "verplicht",
@@ -41862,7 +41872,8 @@
     "Cbw:21-lid-3-sub-d",
     "AVG:28-lid-2",
     "AVG:28-lid-4",
-    "BIO2:5.22.01"
+    "BIO2:5.22.01",
+    "NCTV-TVI:Handvatten"
    ],
    "grondslag_oorspronkelijk": "BIO2 5.21.02–5.21.04 | Cbw art. 21 lid 4 | UV 2024/2690 Bijlage 5.1.4 sub g | ISO 27002:2022 §5.21",
    "status": "concept"
@@ -43559,6 +43570,7 @@
   ],
   "ISO27002:5.22": [
    "D2.AI.05",
+   "D2.CADA.02",
    "D1.04",
    "D1.05",
    "D1.10",
@@ -43602,11 +43614,9 @@
   "Grondwet:1": [
    "D3.AI.03"
   ],
-  "CADA:7": [
-   "D2.CADA.02"
-  ],
-  "CADA:4": [
-   "D3.CADA.01"
+  "NCTV-TVI:Handvatten": [
+   "D2.CADA.02",
+   "D2.08"
   ],
   "AVG:44": [
    "D3.CADA.01",
