@@ -1,4 +1,4 @@
-"""Leest de impactaspecten uit de Generieke Baselinetoets BIO2 (versie 3.2, definitief, 14 oktober 2026,
+"""Leest de impactaspecten uit de Generieke Baselinetoets BIO2 (versie 3.3, definitief, 22 december 2026,
 gemaakt voor het CIP) en schrijft model/baselinetoets.yaml.
 
 Gebruik: python scripts/import_baselinetoets.py <baselinetoets.xlsx>
@@ -51,12 +51,12 @@ def main(pad):
             "bijlage2": nr,
         })
     data = {
-        "bron": "Generieke Baselinetoets BIO2, versie 3.2 (definitief, 14 oktober 2026), tabblad 1. IMPACT",
+        "bron": "Generieke Baselinetoets BIO2, versie 3.3 (definitief, 22 december 2026), tabblad 1. IMPACT",
         "werkwijze": "Basis: de hoogste impactscore over de meetellende aspecten bepaalt het belang; de kans staat vast op 3 "
                      "(Midden). Kans x impact geeft het risiconiveau; vanaf 10 (Hoog) is een aanvullende risicoanalyse vereist.",
         "aspecten": aspecten,
     }
-    kop = "# Overgenomen uit de Generieke Baselinetoets BIO2 3.2 met scripts/import_baselinetoets.py. Niet met de hand wijzigen.\n"
+    kop = "# Overgenomen uit de Generieke Baselinetoets BIO2 3.3 met scripts/import_baselinetoets.py. Niet met de hand wijzigen.\n"
     (ROOT / "model" / "baselinetoets.yaml").write_text(kop + yaml.dump(data, allow_unicode=True, sort_keys=False, width=110), encoding="utf-8")
     print(f"{len(aspecten)} aspecten geschreven naar model/baselinetoets.yaml")
 

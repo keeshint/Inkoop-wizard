@@ -18,7 +18,7 @@
       "properties": { "soort": { "enum": ["tbb_hoogste", "impact_hoogste"] }, "uitkomst": { "type": "string" } } },
     "baselinetoets": { "type": "string", "description": "Pad naar de aspecten van de baselinetoets; build.py maakt daaruit per aspect een vraag" },
     "afwijkingen": { "type": "object", "description": "Bewuste afwijkingen van de baselinetoets per aspectnummer, met reden", "additionalProperties": {
-      "type": "object", "additionalProperties": false, "required": ["reden"], "properties": { "telt_mee": { "type": "boolean" }, "vraag": { "type": "string" },
+      "type": "object", "additionalProperties": false, "properties": { "telt_mee": { "type": "boolean" }, "vraag": { "type": "string" },
         "biv": { "type": "array", "items": { "enum": ["B", "I", "V"] } }, "reden": { "type": "string" } } } },
     "tbbtabel": { "type": "string", "description": "Pad naar bijlage 1 van de Cbr (te beschermen belangen)" },
     "impacttabel": { "type": "string", "description": "Pad naar de impacttabel; build.py maakt daaruit per categorie een vraag" },
@@ -38,6 +38,8 @@
         "lijst": { "type": "boolean", "description": "Opties onder elkaar, met de toelichting zichtbaar" },
         "invoer": { "enum": ["tekst", "getal"] },
         "placeholder": { "type": "string" },
+        "link": { "type": "object", "additionalProperties": false, "required": ["label", "url"], "description": "Verwijzing naar een extern hulpmiddel",
+          "properties": { "label": { "type": "string" }, "url": { "type": "string", "pattern": "^https://" } } },
         "verplicht": { "type": "boolean" },
         "tonen_als": { "$ref": "#/$defs/voorwaarde" },
         "opties": { "type": "array", "minItems": 2, "items": { "$ref": "#/$defs/optie" } }
