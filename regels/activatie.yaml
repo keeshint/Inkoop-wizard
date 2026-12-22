@@ -148,6 +148,12 @@ regels:
       - tbb3
       - tbb2
       - tbb1
+- id: nationale_veiligheid
+  omschrijving: De Quickscan nationale veiligheid geeft een risico of mogelijk risico
+  voorwaarde:
+    vraag: quickscan
+    in:
+    - risico
 - id: soevereiniteit
   omschrijving: BIA, impactinschatting of risicoanalyse (ook nationale veiligheid) toont een risico door locatie of jurisdictie
   voorwaarde:

@@ -4,12 +4,10 @@ domein: D3
 categorie: cada
 eis: >-
   De leverancier slaat alle gegevens van de opdrachtgever op en verwerkt ze uitsluitend binnen de EU/EER, inclusief
-  back-ups, replica's, uitwijk en onderaannemers. De leverancier beschrijft het risico dat overheden van landen
-  buiten de EU toegang krijgen en welke maatregelen daartegen zijn genomen.
+  back-ups, replica's, uitwijk en onderaannemers.
 pve_tekst: >-
   Opdrachtnemer slaat alle gegevens van opdrachtgever op en verwerkt ze uitsluitend binnen de EU/EER, inclusief
-  back-ups, replica's, uitwijk en onderaannemers. Opdrachtnemer beschrijft het risico dat overheden van landen
-  buiten de EU toegang krijgen en welke maatregelen daartegen zijn genomen.
+  back-ups, replica's, uitwijk en onderaannemers.
 niveau: normatief
 moscow: must
 activatie: soevereiniteit
@@ -18,7 +16,6 @@ verificatie:
   n2: Sub-verwerkers eveneens EU-only; locaties opgegeven.
   n3: Onafhankelijke audit op technische locatie-naleving.
 bronnen:
-- CADA:4
 - AVG:44
 - AVG:45
 - AVG:46
@@ -29,4 +26,8 @@ bronnen:
 - Wkkgz:4
 - NEN7510-2:5.14
 grondslag_oorspronkelijk: CADA art. 4 | AVG art. 44–49 | bestuurlijk soevereiniteitsbesluit
+opmerkingen:
+- >-
+  Aangepast op 22 december 2026: het risico van toegang door overheden buiten de EU/EER staat nu alleen in D2.CADA.02.
+  CADA art. 4 is als bron vervallen, want CADA is nog geen geldend recht; de eis steunt op de eigen risicoanalyse.
 status: concept

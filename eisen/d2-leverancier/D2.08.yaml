@@ -23,6 +23,11 @@ aanvullingen:
   tekst: >-
     Een subverwerker wordt alleen ingezet na voorafgaande schriftelijke toestemming van de opdrachtgever en
     is gebonden aan dezelfde verplichtingen als de leverancier.
+- als: nationale_veiligheid
+  tekst: >-
+    Een nieuwe onderaannemer of toeleverancier die toegang krijgt tot gegevens, systemen of locaties van de opdrachtgever,
+    wordt alleen ingezet na voorafgaande schriftelijke toestemming van de opdrachtgever. De opdrachtgever motiveert een
+    weigering schriftelijk op basis van de risicoanalyse nationale veiligheid.
 niveau: verplicht
 moscow: must
 activatie: always
@@ -41,6 +46,7 @@ bronnen:
 - AVG:28-lid-2
 - AVG:28-lid-4
 - BIO2:5.22.01
+- NCTV-TVI:Handvatten
 grondslag_oorspronkelijk: BIO2 5.21.02–5.21.04 | Cbw art. 21 lid 4 | UV 2024/2690 Bijlage 5.1.4 sub g | ISO
   27002:2022 §5.21
 status: concept

@@ -68,6 +68,10 @@ for t, n in product(TYPEN, ORDE):
         pn = EISEN[i].get("per_niveau")
         eis(not pn or n in pn, f"{i}: per_niveau mist {n}")
         eis(not EISEN[i]["verificatie"][n].lower().startswith("n.v.t"), f"{i}: getoond op {n}, maar verificatie is n.v.t.")
+# 5a. een risico uit de Quickscan nationale veiligheid zet zelf geen eis aan; alleen D2.08 krijgt een aanvulling
+eis(selectie(**{**BASIS, "quickscan": "risico"}, type="saas", borgingsniveau="n1") == selectie(**{**BASIS, "quickscan": "nee"}, type="saas", borgingsniveau="n1"),
+    "quickscan verandert de selectie van eisen")
+eis([i for i, e in EISEN.items() if any(a["als"] == "nationale_veiligheid" for a in e.get("aanvullingen", []))] == ["D2.08"], "aanvulling nationale veiligheid hoort alleen bij D2.08")
 # 5b. samenvoegen, niet stapelen: bij gebruik van alle normen komt geen onderwerp dubbel voor
 ONDERWERPEN = {"mfa": "8.5", "autorisaties": "8.3", "logging": "8.15", "back-up": "8.13", "configuratie": "8.9", "kwetsbaarheden": "8.8"}
 MAG_SAMEN = {"kwetsbaarheden": {"D3.MIN.02", "D3.MIN.04"}, "autorisaties": {"D3.S.07", "D3.S.11"}, "logging": {"D3.S.02", "D3.S.12"}}
