@@ -264,7 +264,7 @@
       : T.a.ai === "ja" && !T.a.ai_risico ? "Vraag I1 (hoog risico bij AI) is niet ingevuld. De eisen voor AI met een hoog risico ontbreken daardoor mogelijk."
       : T.a.ai === "ja" && T.a.ai_risico === "onbekend" ? "Het risico van het AI-systeem is nog niet vastgesteld. De wizard gaat uit van een hoog risico; stel het risico vast vóór de aankoop." : "";
     const net = !T.a.internet ? "Vraag F2 (bereikbaar via internet) is niet ingevuld. De eis voor een penetratietest op elk niveau ontbreekt daardoor mogelijk." : "";
-    return [meldingOnderbouwing(), ...meldingenQuickscan(), meldingGebruiksduur(), open, net, ai].filter(Boolean);
+    return [meldingOnderbouwing(), ...meldingenQuickscan(), meldingLocatie(), meldingGebruiksduur(), open, net, ai].filter(Boolean);
   }
   // quickscan nationale veiligheid (Toolbox veilig inkopen): onderbouwt vraag E (ABRO) en B99 (locatie of jurisdictie), maar beslist er niet over; bij risico krijgt D2.08 een aanvulling
   function meldingAbroQuickscan() {
@@ -280,6 +280,15 @@
       q === "risico" && !verw ? "De quickscan geeft een risico, maar de verwijzing naar de risicoanalyse nationale veiligheid ontbreekt (vraag E0a). Eisen die op dit risico steunen, zijn dan moeilijk te verdedigen." : "",
       q === "risico" && !["ja", "nee"].includes(T.a.locatie_risico) ? "De quickscan geeft een risico voor de nationale veiligheid, maar vraag B99 is niet onderzocht; er zijn daarom geen soevereiniteitseisen opgenomen. Ga na of de risicoanalyse een risico door locatie of jurisdictie toont." : "",
       meldingAbroQuickscan()];
+  }
+  const ingevuld = (k) => String(T.a[k] || "").trim();
+  function meldingLocatie() {
+    return T.a.locatie_risico === "ja" && !(ingevuld("locatie_document") && ingevuld("locatie_toelichting"))
+      ? "De soevereiniteitseisen zijn opgenomen, maar het document of het risico daarachter is niet ingevuld (vraag B99a en B99b). Zonder die onderbouwing zijn de eisen bij een aanbestedingsgeschil moeilijk te verdedigen." : "";
+  }
+  function locatieTekst() {
+    if (T.a.locatie_risico !== "ja") return "";
+    return ` Risico door locatie of jurisdictie: ${(ingevuld("locatie_toelichting") || "niet ingevuld").replace(/[.\s]+$/, "")}. Bron: ${(ingevuld("locatie_document") || "verwijzing ontbreekt").replace(/[.\s]+$/, "")}.`;
   }
   function quickscanTekst() {
     const q = T.a.quickscan; const verw = String(T.a.quickscan_verwijzing || "").trim();
@@ -306,7 +315,7 @@
     if (b.bron === "baselinetoets" && b.hoog) return "De impact is hoog of zeer hoog. Deze wizard bepaalt alleen welke eisen in het programma van eisen komen. Of een aanvullende risicoanalyse nodig is, stelt u apart vast, bijvoorbeeld met de Generieke Baselinetoets BIO2.";
     return "";
   }
-  const onderbouwingTekst = () => belangTekst().replace(/([^.])$/, "$1.") + quickscanTekst();
+  const onderbouwingTekst = () => belangTekst().replace(/([^.])$/, "$1.") + quickscanTekst() + locatieTekst();
   function belangTekst() {
     const b = borging(); const niv = (waarden().borgingsniveau || "-").toUpperCase();
     if (!b.impact) return b.bron === "baselinetoets" ? `Impacttabel onvolledig (${b.ingevuld} van ${b.totaal} aspecten)` : "Belang voor de organisatie niet bepaald";

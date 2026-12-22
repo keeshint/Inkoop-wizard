@@ -395,7 +395,7 @@
    },
    {
     "id": "soevereiniteit",
-    "omschrijving": "BIA, impactinschatting of risicoanalyse (ook nationale veiligheid) toont een risico door locatie of jurisdictie",
+    "omschrijving": "BIA of risicoanalyse (ook nationale veiligheid) toont een risico door locatie of jurisdictie",
     "voorwaarde": {
      "vraag": "locatie_risico",
      "in": [
@@ -2608,8 +2608,8 @@
     {
      "sleutel": "locatie_risico",
      "code": "B99",
-     "vraag": "Blijkt uit de BIA, de impactinschatting of de risicoanalyse nationale veiligheid een risico door de locatie van de gegevens of de jurisdictie van de leverancier?",
-     "toelichting": "Alleen bij ja worden de soevereiniteitseisen opgenomen. Geen wet verplicht deze eisen; zonder onderbouwing zijn ze bij een aanbestedingsgeschil moeilijk te verdedigen.",
+     "vraag": "Blijkt uit een BIA of risicoanalyse, bijvoorbeeld de risicoanalyse nationale veiligheid, een risico door de locatie van de gegevens of de jurisdictie van de leverancier?",
+     "toelichting": "Alleen bij ja worden de soevereiniteitseisen opgenomen; verwijs dan naar het document waarin het risico staat. Geen wet verplicht deze eisen; zonder onderbouwing zijn ze bij een aanbestedingsgeschil moeilijk te verdedigen.",
      "tonen_als": {
       "vraag": "belang_bron",
       "in": [
@@ -2631,6 +2631,34 @@
        "label": "Niet onderzocht"
       }
      ]
+    },
+    {
+     "sleutel": "locatie_document",
+     "code": "B99a",
+     "vraag": "In welk document staat dit risico?",
+     "toelichting": "Titel, versie en datum van de BIA of risicoanalyse. De impacttabel alleen is niet genoeg: die laat zien hoe groot de impact is, niet welk risico de locatie of de jurisdictie geeft.",
+     "invoer": "tekst",
+     "placeholder": "Bijvoorbeeld: Risicoanalyse zaaksysteem, versie 1.0, 3 november 2026",
+     "tonen_als": {
+      "vraag": "locatie_risico",
+      "in": [
+       "ja"
+      ]
+     }
+    },
+    {
+     "sleutel": "locatie_toelichting",
+     "code": "B99b",
+     "vraag": "Welk risico is dat, in één zin?",
+     "toelichting": "Deze zin komt in de onderbouwing van het programma van eisen en is daarmee zichtbaar voor inschrijvers. Zet er geen vertrouwelijke of gerubriceerde informatie in.",
+     "invoer": "tekst",
+     "placeholder": "Bijvoorbeeld: een overheid buiten de EU kan de leverancier verplichten om dossiers van inwoners af te geven",
+     "tonen_als": {
+      "vraag": "locatie_risico",
+      "in": [
+       "ja"
+      ]
+     }
     }
    ],
    "impactbron": "Cyberbeveiligingsregeling sector overheid, bijlage 2 (Impactniveaus decentrale overheden), Stcrt. 2026, 27679 (regeling van 3 juli 2026)"

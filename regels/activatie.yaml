@@ -155,7 +155,7 @@ regels:
     in:
     - risico
 - id: soevereiniteit
-  omschrijving: BIA, impactinschatting of risicoanalyse (ook nationale veiligheid) toont een risico door locatie of jurisdictie
+  omschrijving: BIA of risicoanalyse (ook nationale veiligheid) toont een risico door locatie of jurisdictie
   voorwaarde:
     vraag: locatie_risico
     in:
