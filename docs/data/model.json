@@ -83,8 +83,8 @@
   ],
   "aantal_bronnen": 5302,
   "versie": "0.10",
-  "code": "e5d453ff",
-  "gebouwd_op": "2026-12-23T15:08:40Z",
+  "code": "680c79f6",
+  "gebouwd_op": "2026-12-23T15:33:20Z",
   "adres": "https://keeshint.github.io/Inkoop-wizard/",
   "verhuisd_naar": "",
   "gebouwd": "2026-12-23"
@@ -3659,7 +3659,7 @@
    "code": "AWR",
    "naam": "Algemene wet inzake rijksbelastingen",
    "soort": "wet",
-   "publicatie": "Lid 1 gelezen in Staatsblad 2007, 376",
+   "publicatie": "Lid 1 gelezen in de geldende tekst op wetten.overheid.nl (geldend vanaf 1 oktober 2026)",
    "link": "https://wetten.overheid.nl/BWBR0002320/"
   },
   "IW1990": {
