@@ -83,6 +83,19 @@ regels:
     vraag: nen7510
     in:
     - ja
+- id: fiscaal
+  omschrijving: Fiscale gegevens (art. 67 AWR)
+  voorwaarde:
+    alle:
+    - vraag: organisatie
+      in:
+      - rijk
+      - decentraal
+      - waterschap
+      - anders
+    - vraag: fiscaal
+      in:
+      - ja
 - id: ai
   omschrijving: De levering bevat een AI-systeem
   voorwaarde:

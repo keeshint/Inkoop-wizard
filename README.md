@@ -117,7 +117,7 @@ status: concept            # concept, beoordeeld (inhoudelijk akkoord), vastgest
 
 ## Bronteksten
 
-Teksten uit de BIO2, wetten en EU-verordeningen zijn openbaar gepubliceerd (Staatscourant, Staatsblad, EUR-Lex) en mogen in `bronnen/` worden opgenomen. Van ISO 27002 staan de nummers en titels in de repository, van NEN 7510 alleen de nummers, behalve voor zover de tekst via de BIO2 in de Staatscourant is gepubliceerd.
+Teksten uit de BIO2, wetten en EU-verordeningen zijn openbaar gepubliceerd (Staatscourant, Staatsblad, EUR-Lex) en mogen in `bronnen/` worden opgenomen. Van ISO 27002, NEN 7510, NEN 7512 en NEN 7513 staan alleen nummers en titels in de repository, behalve voor zover de tekst via de BIO2 in de Staatscourant is gepubliceerd.
 
 ## Bijdragen
 

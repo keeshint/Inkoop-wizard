@@ -144,6 +144,25 @@ vragen:
     label: Gewone persoonsgegevens
   - waarde: bijzonder
     label: Bijzondere persoonsgegevens
+- sleutel: fiscaal
+  code: C1
+  vraag: Krijgt de leverancier toegang tot fiscale gegevens?
+  toelichting: >-
+    Gegevens over personen of bedrijven die uw organisatie heeft door het heffen of invorderen van belastingen, zoals
+    aangiften, aanslagen en betalingen. Dit geldt voor de Belastingdienst, en ook voor de belastingen van gemeenten, provincies
+    en waterschappen. Gegevens over bedrijven zijn geen persoonsgegevens, maar vallen wel onder de fiscale geheimhouding.
+  tonen_als:
+    vraag: organisatie
+    in:
+    - rijk
+    - decentraal
+    - waterschap
+    - anders
+  opties:
+  - waarde: ja
+    label: Ja
+  - waarde: nee
+    label: Nee
 - sleutel: nen7510
   code: D
   vraag: Betreft het zorggegevens waarop NEN 7510 van toepassing is?
