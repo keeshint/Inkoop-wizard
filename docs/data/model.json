@@ -83,8 +83,8 @@
   ],
   "aantal_bronnen": 5302,
   "versie": "0.10",
-  "code": "f4985bff",
-  "gebouwd_op": "2026-12-23T14:31:30Z",
+  "code": "b9fb1206",
+  "gebouwd_op": "2026-12-23T14:59:06Z",
   "adres": "https://keeshint.github.io/Inkoop-wizard/",
   "verhuisd_naar": "",
   "gebouwd": "2026-12-23"
@@ -44029,7 +44029,7 @@
     },
     {
      "als": "fiscaal",
-     "tekst": "Leg bij fiscale gegevens vast welke gegevens de leverancier nodig heeft en waarom. Verstrekken mag alleen voor zover dat nodig is voor de uitvoering van de belastingwet of de invordering (art. 67 AWR)."
+     "tekst": "Fiscale gegevens mogen alleen naar de leverancier voor zover dat nodig is voor de uitvoering van de belastingwet of voor de invordering (art. 67 AWR en art. 67 Invorderingswet 1990)."
     }
    ],
    "niveau": "verplicht",
@@ -44790,7 +44790,7 @@
     },
     {
      "als": "fiscaal",
-     "tekst": "Fiscale gegevens vallen onder de wettelijke geheimhoudingsplicht (art. 67 AWR en art. 67 Invorderingswet 1990), ook als ze over een bedrijf gaan. De leverancier wijst personeel hier aantoonbaar op voordat het toegang krijgt. Hij gebruikt de gegevens alleen voor de opdracht. Vraagt iemand anders om deze gegevens, dan verstrekt hij niets en stuurt hij het verzoek direct door naar de opdrachtgever, tenzij de wet hem tot verstrekken verplicht."
+     "tekst": "Fiscale gegevens vallen onder de geheimhoudingsplicht van art. 67 AWR en art. 67 Invorderingswet 1990, ook als ze over een bedrijf gaan. De leverancier maakt ze niet verder bekend dan nodig is voor de uitvoering van de belastingwet of voor de invordering."
     }
    ],
    "niveau": "normatief",
@@ -45126,7 +45126,7 @@
     },
     {
      "als": "nen7510",
-     "tekst": "Elke handeling op patiëntgegevens is te herleiden tot één persoon; toegangsrechten worden minimaal jaarlijks beoordeeld. Toegang tot een dossier is te beperken tot wie bij de behandeling van de patiënt is betrokken. Noodtoegang buiten die rechten om vraagt om een reden en is in de logging te herkennen."
+     "tekst": "Elke handeling op patiëntgegevens is te herleiden tot één persoon. Toegang tot een dossier is te beperken tot wie bij de behandeling van de patiënt is betrokken. Gebruik van noodtoegang buiten die rechten om is in de logging te herkennen."
     }
    ],
    "niveau": "normatief",
@@ -45161,11 +45161,12 @@
     "RegIenW:13-lid-2",
     "RegKGG:45-lid-2",
     "RegEZK:6-lid-2",
-    "RegLVVN:6-lid-2"
+    "RegLVVN:6-lid-2",
+    "NEN7513:9.2"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
    "opmerkingen": [
-    "De aanvulling voor zorggegevens is van 23 december 2026 en is nog niet beoordeeld. Wkkgz art. 7 gaat over kwaliteitsbewaking en is als bron verwijderd."
+    "De aanvulling voor zorggegevens is van 23 december 2026 en is nog niet beoordeeld. Wkkgz art. 7 gaat over kwaliteitsbewaking en is als bron verwijderd. De jaarlijkse beoordeling van toegangsrechten is vervallen: die termijn staat niet in NEN 7510-2."
    ],
    "status": "beoordeeld"
   },
@@ -45595,7 +45596,7 @@
     },
     {
      "als": "nen7510",
-     "tekst": "Elke handeling op patiëntgegevens is te herleiden tot één persoon; toegangsrechten worden minimaal jaarlijks beoordeeld. Toegang tot een dossier is te beperken tot wie bij de behandeling van de patiënt is betrokken. Noodtoegang buiten die rechten om vraagt om een reden en is in de logging te herkennen."
+     "tekst": "Elke handeling op patiëntgegevens is te herleiden tot één persoon. Toegang tot een dossier is te beperken tot wie bij de behandeling van de patiënt is betrokken. Gebruik van noodtoegang buiten die rechten om is in de logging te herkennen."
     }
    ],
    "niveau": "normatief",
@@ -45630,11 +45631,12 @@
     "RegIenW:13-lid-2",
     "RegKGG:45-lid-2",
     "RegEZK:6-lid-2",
-    "RegLVVN:6-lid-2"
+    "RegLVVN:6-lid-2",
+    "NEN7513:9.2"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
    "opmerkingen": [
-    "De aanvulling voor zorggegevens is van 23 december 2026 en is nog niet beoordeeld. Wkkgz art. 7 gaat over kwaliteitsbewaking en is als bron verwijderd."
+    "De aanvulling voor zorggegevens is van 23 december 2026 en is nog niet beoordeeld. Wkkgz art. 7 gaat over kwaliteitsbewaking en is als bron verwijderd. De jaarlijkse beoordeling van toegangsrechten is vervallen: die termijn staat niet in NEN 7510-2."
    ],
    "status": "beoordeeld"
   },
@@ -46372,8 +46374,8 @@
    "titel": "Patiënten uniek identificeren en dubbele dossiers samenvoegen",
    "domein": "D3",
    "categorie": "nen7510",
-   "eis": "Registreert de levering gegevens van patiënten, dan is elke patiënt uniek te identificeren. Dubbele registraties van dezelfde patiënt zijn zichtbaar te maken en samen te voegen. Het samenvoegen is voorbehouden aan bevoegde gebruikers, wordt gelogd en is te controleren.",
-   "pve_tekst": "Registreert de levering gegevens van patiënten, dan is elke patiënt uniek te identificeren. Dubbele registraties van dezelfde patiënt zijn zichtbaar te maken en samen te voegen. Het samenvoegen is voorbehouden aan bevoegde gebruikers, wordt gelogd en is te controleren.",
+   "eis": "Registreert de levering gegevens van patiënten, dan is elke patiënt uniek te identificeren en zijn dubbele registraties van dezelfde patiënt samen te voegen. Het samenvoegen wordt gelogd.",
+   "pve_tekst": "Registreert de levering gegevens van patiënten, dan is elke patiënt uniek te identificeren en zijn dubbele registraties van dezelfde patiënt samen te voegen. Het samenvoegen wordt gelogd.",
    "niveau": "verplicht",
    "moscow": "must",
    "activatie": "nen7510",
@@ -46391,10 +46393,11 @@
     "n3": "Samenvoegen getest met dubbele dossiers; logging van het samenvoegen gecontroleerd."
    },
    "bronnen": [
-    "NEN7510-2:5.39"
+    "NEN7510-2:5.39",
+    "NEN7513:6"
    ],
    "opmerkingen": [
-    "Herschreven op 23 december 2026 na toetsing aan de tekst van NEN 7510-2, 5.39. Het samenvoegen van dubbele registraties ontbrak, en de eis gold ten onrechte niet voor diensten. De eisen aan bevoegdheid en logging bij het samenvoegen zijn onze uitwerking van de zorgvuldigheid die de norm vraagt."
+    "Herschreven op 23 december 2026 na toetsing aan de tekst van NEN 7510-2, 5.39. Het samenvoegen van dubbele registraties ontbrak, en de eis gold ten onrechte niet voor diensten. Het loggen volgt uit NEN 7513, hoofdstuk 6."
    ],
    "status": "concept"
   },
@@ -47175,7 +47178,8 @@
   ],
   "NEN7513:6": [
    "D3.S.02",
-   "D3.P.02"
+   "D3.P.02",
+   "D3.NEN.02"
   ],
   "NEN7513:8.3": [
    "D3.S.02",
@@ -47183,7 +47187,9 @@
   ],
   "NEN7513:9.2": [
    "D3.S.02",
-   "D3.P.02"
+   "D3.S.07",
+   "D3.P.02",
+   "D3.P.04"
   ],
   "AVG:44": [
    "D3.S.04"

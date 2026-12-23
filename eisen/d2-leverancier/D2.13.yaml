@@ -19,11 +19,9 @@ aanvullingen:
     trainingen over digitale weerbaarheid van de opdrachtgever.
 - als: fiscaal
   tekst: >-
-    Fiscale gegevens vallen onder de wettelijke geheimhoudingsplicht (art. 67 AWR en art. 67 Invorderingswet
-    1990), ook als ze over een bedrijf gaan. De leverancier wijst personeel hier aantoonbaar op voordat het
-    toegang krijgt. Hij gebruikt de gegevens alleen voor de opdracht. Vraagt iemand anders om deze gegevens,
-    dan verstrekt hij niets en stuurt hij het verzoek direct door naar de opdrachtgever, tenzij de wet hem
-    tot verstrekken verplicht.
+    Fiscale gegevens vallen onder de geheimhoudingsplicht van art. 67 AWR en art. 67 Invorderingswet 1990,
+    ook als ze over een bedrijf gaan. De leverancier maakt ze niet verder bekend dan nodig is voor de
+    uitvoering van de belastingwet of voor de invordering.
 niveau: normatief
 moscow: must
 activatie: always

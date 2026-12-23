@@ -17,8 +17,8 @@ aanvullingen:
     beveiligingseisen daaruit volgen.
 - als: fiscaal
   tekst: >-
-    Leg bij fiscale gegevens vast welke gegevens de leverancier nodig heeft en waarom. Verstrekken mag
-    alleen voor zover dat nodig is voor de uitvoering van de belastingwet of de invordering (art. 67 AWR).
+    Fiscale gegevens mogen alleen naar de leverancier voor zover dat nodig is voor de uitvoering van de
+    belastingwet of voor de invordering (art. 67 AWR en art. 67 Invorderingswet 1990).
 niveau: verplicht
 moscow: must
 activatie: always

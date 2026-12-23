@@ -3,13 +3,11 @@ titel: Patiënten uniek identificeren en dubbele dossiers samenvoegen
 domein: D3
 categorie: nen7510
 eis: >-
-  Registreert de levering gegevens van patiënten, dan is elke patiënt uniek te identificeren. Dubbele
-  registraties van dezelfde patiënt zijn zichtbaar te maken en samen te voegen. Het samenvoegen is
-  voorbehouden aan bevoegde gebruikers, wordt gelogd en is te controleren.
+  Registreert de levering gegevens van patiënten, dan is elke patiënt uniek te identificeren en zijn dubbele
+  registraties van dezelfde patiënt samen te voegen. Het samenvoegen wordt gelogd.
 pve_tekst: >-
-  Registreert de levering gegevens van patiënten, dan is elke patiënt uniek te identificeren. Dubbele
-  registraties van dezelfde patiënt zijn zichtbaar te maken en samen te voegen. Het samenvoegen is
-  voorbehouden aan bevoegde gebruikers, wordt gelogd en is te controleren.
+  Registreert de levering gegevens van patiënten, dan is elke patiënt uniek te identificeren en zijn dubbele
+  registraties van dezelfde patiënt samen te voegen. Het samenvoegen wordt gelogd.
 niveau: verplicht
 moscow: must
 activatie: nen7510
@@ -25,9 +23,10 @@ verificatie:
   n3: Samenvoegen getest met dubbele dossiers; logging van het samenvoegen gecontroleerd.
 bronnen:
 - NEN7510-2:5.39
+- NEN7513:6
 opmerkingen:
 - >-
   Herschreven op 23 december 2026 na toetsing aan de tekst van NEN 7510-2, 5.39. Het samenvoegen van dubbele
-  registraties ontbrak, en de eis gold ten onrechte niet voor diensten. De eisen aan bevoegdheid en logging
-  bij het samenvoegen zijn onze uitwerking van de zorgvuldigheid die de norm vraagt.
+  registraties ontbrak, en de eis gold ten onrechte niet voor diensten. Het loggen volgt uit NEN 7513,
+  hoofdstuk 6.
 status: concept

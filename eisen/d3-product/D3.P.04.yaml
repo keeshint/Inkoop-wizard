@@ -28,9 +28,9 @@ aanvullingen:
     gegevens goedkeuring door een tweede persoon.
 - als: nen7510
   tekst: >-
-    Elke handeling op patiëntgegevens is te herleiden tot één persoon; toegangsrechten worden minimaal
-    jaarlijks beoordeeld. Toegang tot een dossier is te beperken tot wie bij de behandeling van de patiënt
-    is betrokken. Noodtoegang buiten die rechten om vraagt om een reden en is in de logging te herkennen.
+    Elke handeling op patiëntgegevens is te herleiden tot één persoon. Toegang tot een dossier is te
+    beperken tot wie bij de behandeling van de patiënt is betrokken. Gebruik van noodtoegang buiten die
+    rechten om is in de logging te herkennen.
 niveau: normatief
 moscow: must
 activatie: always
@@ -61,9 +61,11 @@ bronnen:
 - RegKGG:45-lid-2
 - RegEZK:6-lid-2
 - RegLVVN:6-lid-2
+- NEN7513:9.2
 grondslag_oorspronkelijk: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
 opmerkingen:
 - >-
   De aanvulling voor zorggegevens is van 23 december 2026 en is nog niet beoordeeld. Wkkgz art. 7 gaat over
-  kwaliteitsbewaking en is als bron verwijderd.
+  kwaliteitsbewaking en is als bron verwijderd. De jaarlijkse beoordeling van toegangsrechten is vervallen: die
+  termijn staat niet in NEN 7510-2.
 status: beoordeeld
