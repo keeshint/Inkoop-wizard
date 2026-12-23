@@ -1,0 +1,39 @@
+id: D2.15
+titel: Beëindiging van het contract volgens DORA
+domein: D2
+categorie: d2-leverancier
+eis: >-
+  De opdrachtgever mag de overeenkomst beëindigen, met de opzegtermijn uit het contract, als de leverancier
+  wetten, regels of contractvoorwaarden ernstig overtreedt; als veranderingen, ook bij de leverancier zelf, de
+  levering kunnen schaden; als de leverancier aantoonbaar tekortschiet in de beheersing van ICT-risico's of de
+  bescherming van gegevens; of als de toezichthouder door de overeenkomst geen goed toezicht op de opdrachtgever
+  meer kan houden. De opzegtermijn past bij wat de toezichthouders verwachten.
+pve_tekst: >-
+  Opdrachtgever mag de overeenkomst beëindigen, met de opzegtermijn uit het contract, als opdrachtnemer wetten,
+  regels of contractvoorwaarden ernstig overtreedt; als veranderingen, ook bij opdrachtnemer zelf, de levering
+  kunnen schaden; als opdrachtnemer aantoonbaar tekortschiet in de beheersing van ICT-risico's of de bescherming
+  van gegevens; of als de toezichthouder door de overeenkomst geen goed toezicht op opdrachtgever meer kan houden.
+  De opzegtermijn past bij wat de toezichthouders verwachten.
+aanvullingen:
+- als: dora_kritiek
+  tekst: >-
+    Opzeggen mag ook als de leverancier een onderdeel van de kritieke of belangrijke functie uitbesteedt zonder dat
+    het contract dat toestaat, of een belangrijke wijziging in de onderaanneming doorvoert vóór het einde van de
+    termijn of ondanks bezwaar van de opdrachtgever.
+niveau: verplicht
+moscow: must
+activatie: dora
+verificatie:
+  n1: Opzeggronden en opzegtermijn staan in het contract.
+  n2: Opzeggronden en opzegtermijn staan in het contract.
+  n3: Opzeggronden en opzegtermijn staan in het contract.
+bronnen:
+- DORA:28-lid-7
+- DORA:30-lid-2-sub-h
+- GV2025-532:4-lid-1-sub-l
+- GV2025-532:6
+opmerkingen:
+- >-
+  Alleen voor financiële entiteiten in de zin van DORA art. 2. DORA vraagt opzeggronden in het contract; de
+  termijn kiest de opdrachtgever zelf.
+status: concept

@@ -1,0 +1,189 @@
+# Gedelegeerde Verordening (EU) 2024/1773 (DORA, beleid voor contracten met ICT-leveranciers): alleen de artikelen over contract, toezicht en exit (8 t/m 10), gemaakt met scripts/import_eu_publicatieblad.py.
+# Normtekst: niet met de hand wijzigen (zie CONTRIBUTING.md).
+kader:
+  code: GV2024-1773
+  naam: Gedelegeerde Verordening (EU) 2024/1773 (DORA, beleid voor contracten met ICT-leveranciers)
+  soort: verordening
+  publicatie: Publicatieblad van de Europese Unie, L-serie, 2024/1773 van 25 juni 2024 (celex 32024R1773)
+  selectie: de artikelen over contract, toezicht en exit (8 t/m 10)
+items:
+- id: GV2024-1773:8
+  vindplaats: art. 8
+  titel: Contractuele bepalingen
+- id: GV2024-1773:8-lid-1
+  vindplaats: art. 8 lid 1
+  ouder: GV2024-1773:8
+  tekst: Het beleid specificeert dat de relevante contractuele overeenkomsten schriftelijk moeten zijn
+    opgesteld en alle in artikel 30, lid 2, en (3), van Verordening (EU) 2022/2554 bedoelde elementen
+    moet bevatten. Het beleid omvat ook elementen met betrekking tot de in artikel 1, lid 1, punt a),
+    van Verordening (EU) 2022/2554 bedoelde vereisten en, in voorkomend geval, andere relevante Unie-
+    en nationale wetgeving.
+- id: GV2024-1773:8-lid-2
+  vindplaats: art. 8 lid 2
+  ouder: GV2024-1773:8
+  tekst: 'Het beleid specificeert dat de relevante contractuele overeenkomsten het recht van de financiële
+    entiteit moeten omvatten om toegang te krijgen tot informatie en om inspecties, audits en ICT-tests
+    uit te voeren. Daartoe vereist het beleid dat de financiële entiteit de volgende methoden gebruikt,
+    onverminderd de uiteindelijke verantwoordelijkheid van de financiële entiteit:'
+- id: GV2024-1773:8-lid-2-sub-a
+  vindplaats: art. 8 lid 2 sub a
+  ouder: GV2024-1773:8-lid-2
+  tekst: haar eigen interne audit of een audit door een aangestelde derde partij;
+- id: GV2024-1773:8-lid-2-sub-b
+  vindplaats: art. 8 lid 2 sub b
+  ouder: GV2024-1773:8-lid-2
+  tekst: indien nodig, gebundelde audits en gebundelde ICT-tests, met inbegrip van dreigingsgestuurde
+    penetratietests, die worden georganiseerd samen met andere aanbestedende financiële entiteiten of
+    ondernemingen die gebruikmaken van ICT-diensten van dezelfde derde aanbieder van ICT-diensten en die
+    worden uitgevoerd door die aanbestedende financiële entiteiten of bedrijven of door een door hen aangestelde
+    derde partij;
+- id: GV2024-1773:8-lid-2-sub-c
+  vindplaats: art. 8 lid 2 sub c
+  ouder: GV2024-1773:8-lid-2
+  tekst: in voorkomend geval, certificeringen van derde partijen;
+- id: GV2024-1773:8-lid-2-sub-d
+  vindplaats: art. 8 lid 2 sub d
+  ouder: GV2024-1773:8-lid-2
+  tekst: in voorkomend geval, interne auditverslagen of auditverslagen van derde partijen die door de
+    derde aanbieder van ICT-diensten ter beschikking worden gesteld.
+- id: GV2024-1773:8-lid-3
+  vindplaats: art. 8 lid 3
+  ouder: GV2024-1773:8
+  tekst: 'De financiële entiteit mag zich in de loop der tijd niet uitsluitend blijven baseren op de in
+    lid 2, punt c), bedoelde certificeringen of in punt d) van dat lid bedoelde auditverslagen. Het beleid
+    staat het gebruik van de in lid 2, punten c) en d), bedoelde methoden alleen toe indien de financiële
+    entiteit:'
+- id: GV2024-1773:8-lid-3-sub-a
+  vindplaats: art. 8 lid 3 sub a
+  ouder: GV2024-1773:8-lid-3
+  tekst: tevreden is over het auditplan van de derde aanbieder van ICT-diensten voor de relevante contractuele
+    overeenkomsten;
+- id: GV2024-1773:8-lid-3-sub-b
+  vindplaats: art. 8 lid 3 sub b
+  ouder: GV2024-1773:8-lid-3
+  tekst: ervoor zorgt dat het toepassingsgebied van de certificeringen of auditverslagen betrekking heeft
+    op de door haar vastgestelde systemen en essentiële controles, en dat de naleving van de relevante
+    regelgevingsvereisten wordt gewaarborgd;
+- id: GV2024-1773:8-lid-3-sub-c
+  vindplaats: art. 8 lid 3 sub c
+  ouder: GV2024-1773:8-lid-3
+  tekst: de inhoud van de certificeringen of auditverslagen doorlopend grondig beoordeelt en verifieert
+    of de verslagen of certificeringen niet achterhaald zijn;
+- id: GV2024-1773:8-lid-3-sub-d
+  vindplaats: art. 8 lid 3 sub d
+  ouder: GV2024-1773:8-lid-3
+  tekst: ervoor zorgt dat essentiële systemen en controles in toekomstige versies van het certificerings-
+    of auditverslag aan bod komen;
+- id: GV2024-1773:8-lid-3-sub-e
+  vindplaats: art. 8 lid 3 sub e
+  ouder: GV2024-1773:8-lid-3
+  tekst: tevreden is over de bekwaamheid van de certificerings- of auditpartij;
+- id: GV2024-1773:8-lid-3-sub-f
+  vindplaats: art. 8 lid 3 sub f
+  ouder: GV2024-1773:8-lid-3
+  tekst: ervan overtuigd is dat de certificeringen worden afgegeven en dat de audits worden uitgevoerd
+    aan de hand van algemeen erkende relevante professionele normen en een test omvatten van de operationele
+    doeltreffendheid van de bestaande essentiële controles;
+- id: GV2024-1773:8-lid-3-sub-g
+  vindplaats: art. 8 lid 3 sub g
+  ouder: GV2024-1773:8-lid-3
+  tekst: het contractuele recht heeft om, met een uit het oogpunt van risicobeheer redelijke en gerechtvaardigde
+    frequentie, te verzoeken de certificeringen of auditverslagen uit te breiden naar andere relevante
+    systemen en controles;
+- id: GV2024-1773:8-lid-3-sub-h
+  vindplaats: art. 8 lid 3 sub h
+  ouder: GV2024-1773:8-lid-3
+  tekst: het contractuele recht heeft om naar eigen goeddunken individuele en gebundelde audits met betrekking
+    tot de contractuele overeenkomsten uit te voeren en die rechten uit te voeren in overeenstemming met
+    de afgesproken frequentie.
+- id: GV2024-1773:8-lid-4
+  vindplaats: art. 8 lid 4
+  ouder: GV2024-1773:8
+  tekst: Het beleid zorgt ervoor dat materiële wijzigingen in de contractuele overeenkomst worden geformaliseerd
+    in een schriftelijk document dat door alle partijen is gedateerd en ondertekend, en vermeldt de verlengingsprocedure
+    voor de contractuele overeenkomsten.
+- id: GV2024-1773:9
+  vindplaats: art. 9
+  titel: Toezicht op de contractuele overeenkomsten
+- id: GV2024-1773:9-lid-1
+  vindplaats: art. 9 lid 1
+  ouder: GV2024-1773:9
+  tekst: Het beleid vereist dat in de contractuele overeenkomsten de maatregelen en kernindicatoren worden
+    gespecificeerd om de prestaties van derde aanbieders van ICT-diensten doorlopend te monitoren, met
+    inbegrip van maatregelen om toe te zien op de naleving van de vereisten inzake vertrouwelijkheid,
+    beschikbaarheid, integriteit en authenticiteit van gegevens en informatie en de naleving door de derde
+    aanbieders van ICT-diensten van de relevante beleidslijnen en procedures van de financiële entiteit.
+    In het beleid worden ook maatregelen gespecificeerd die van toepassing zijn wanneer de overeenkomsten
+    inzake het dienstverleningsniveau niet worden nageleefd, met inbegrip van contractuele sancties indien
+    nodig.
+- id: GV2024-1773:9-lid-2
+  vindplaats: art. 9 lid 2
+  ouder: GV2024-1773:9
+  tekst: 'In het beleid wordt gespecificeerd hoe de financiële entiteit moet beoordelen of de derde aanbieders
+    van ICT-diensten die kritieke of belangrijke functies ondersteunen, voldoen aan passende prestatie-
+    en kwaliteitsnormen in overeenstemming met de contractuele overeenkomst en het eigen beleid van de
+    financiële entiteit. Het beleid zorgt er met name voor:'
+- id: GV2024-1773:9-lid-2-sub-a
+  vindplaats: art. 9 lid 2 sub a
+  ouder: GV2024-1773:9-lid-2
+  tekst: dat de derde aanbieders van ICT-diensten passende verslagen verstrekken over hun activiteiten
+    en diensten aan de financiële entiteit, met inbegrip van periodieke verslagen, verslagen over incidenten,
+    verslagen over de levering van diensten, verslagen over ICT-beveiliging en verslagen over bedrijfscontinuïteitsmaatregelen
+    en -tests;
+- id: GV2024-1773:9-lid-2-sub-b
+  vindplaats: art. 9 lid 2 sub b
+  ouder: GV2024-1773:9-lid-2
+  tekst: dat de prestaties van derde aanbieders van ICT-diensten worden beoordeeld aan de hand van kernprestatie-indicatoren,
+    kerncontrole-indicatoren, audits, zelfcertificeringen en onafhankelijke beoordelingen in overeenstemming
+    met het kader voor ICT-risicobeheer van de financiële entiteit;
+- id: GV2024-1773:9-lid-2-sub-c
+  vindplaats: art. 9 lid 2 sub c
+  ouder: GV2024-1773:9-lid-2
+  tekst: dat de financiële entiteit andere relevante informatie van de derde aanbieders van ICT-diensten
+    ontvangt;
+- id: GV2024-1773:9-lid-2-sub-d
+  vindplaats: art. 9 lid 2 sub d
+  ouder: GV2024-1773:9-lid-2
+  tekst: dat de financiële entiteit, in voorkomend geval, in kennis wordt gesteld van ICT-gerelateerde
+    incidenten en betalingsgerelateerde operationele of beveiligingsincidenten;
+- id: GV2024-1773:9-lid-2-sub-e
+  vindplaats: art. 9 lid 2 sub e
+  ouder: GV2024-1773:9-lid-2
+  tekst: dat een onafhankelijke evaluatie en audits worden uitgevoerd om na te gaan of de vereisten en
+    het beleid van wet- en regelgeving worden nageleefd.
+- id: GV2024-1773:9-lid-3
+  vindplaats: art. 9 lid 3
+  ouder: GV2024-1773:9
+  tekst: In het beleid wordt gespecificeerd dat de in lid 2 bedoelde beoordeling moet worden gedocumenteerd
+    en dat de resultaten ervan moeten worden gebruikt om de in artikel 6 bedoelde risicobeoordeling van
+    de financiële entiteit bij te werken.
+- id: GV2024-1773:9-lid-4
+  vindplaats: art. 9 lid 4
+  ouder: GV2024-1773:9
+  tekst: In het beleid worden de passende maatregelen vastgesteld die de financiële entiteit moet nemen
+    indien zij tekortkomingen vaststelt van de derde aanbieders van ICT-diensten, met inbegrip van ICT-gerelateerde
+    incidenten en operationele of beveiligingsbetalingsincidenten, bij de verlening van de ICT-diensten
+    ter ondersteuning van kritieke of belangrijke functies of bij de naleving van contractuele overeenkomsten
+    of wettelijke vereisten. In het beleid wordt ook gespecificeerd hoe de uitvoering van dergelijke maatregelen
+    moet worden gemonitord om ervoor te zorgen dat zij binnen een bepaalde termijn daadwerkelijk worden
+    nageleefd, rekening houdend met het relatieve belang van de tekortkomingen.
+- id: GV2024-1773:10
+  vindplaats: art. 10
+  titel: Exit uit en beëindiging van de contractuele overeenkomsten
+  tekst: 'Het beleid moet vereisten bevatten voor een gedocumenteerd exitplan voor elke contractuele overeenkomst
+    en voor de periodieke evaluatie en toetsing van het gedocumenteerde exitplan. Bij het opstellen van
+    het exitplan wordt rekening gehouden met het volgende: Het exitplan is realistisch en haalbaar, is
+    gebaseerd op plausibele scenario’s en redelijke veronderstellingen en heeft een geplande uitvoeringstiming
+    die verenigbaar is met de in de contractuele overeenkomst vastgestelde exit- en beëindigingsvoorwaarden.'
+- id: GV2024-1773:10-sub-a
+  vindplaats: art. 10 sub a
+  ouder: GV2024-1773:10
+  tekst: onvoorziene en aanhoudende onderbrekingen van de dienstverlening;
+- id: GV2024-1773:10-sub-b
+  vindplaats: art. 10 sub b
+  ouder: GV2024-1773:10
+  tekst: ongeschikte of falende dienstverlening;
+- id: GV2024-1773:10-sub-c
+  vindplaats: art. 10 sub c
+  ouder: GV2024-1773:10
+  tekst: onverwachte beëindiging van de contractuele overeenkomst.

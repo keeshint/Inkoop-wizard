@@ -2,37 +2,23 @@ stap: 1
 titel: Organisatiecontext
 toelichting: Deze vragen bepalen de wettelijke context en activeren de eisenpakketten.
 vragen:
-- sleutel: bio2
+- sleutel: organisatie
   code: A
-  vraag: Is uw organisatie een overheidsorganisatie die verplicht is aan BIO2?
-  opties:
-  - waarde: ja
-    label: Ja
-  - waarde: nee
-    label: Nee
-- sleutel: bestuurslaag
-  code: A1
-  vraag: Tot welke bestuurslaag hoort uw organisatie?
+  vraag: Wat voor organisatie koopt in?
   toelichting: >-
-    Bepaalt welke regeling en welke tabel gelden voor cruciale systemen. Rijk en decentraal vallen onder de
-    Cyberbeveiligingsregeling sector overheid (Cbr).
-    Rijk: bijlage 1, te beschermen belangen; de stap TBB verschijnt dan. Provincie, gemeente of gemeenschappelijke
-    regeling: bijlage 2, impactniveaus. Waterschap: de Cyberbeveiligingsregeling IenW, met dezelfde
-    impactcategorieën in de bijlage. Kies Rijk ook voor
-    zelfstandige bestuursorganen van de centrale overheid.
-  tonen_als:
-    vraag: bio2
-    in:
-    - ja
+    Bepaalt welke regels gelden. Overheidsorganisaties passen de BIO2 toe. Een bedrijf of instelling buiten de overheid kan
+    ook onder de Cbw vallen, met de regels van de eigen sector.
   opties:
   - waarde: rijk
-    label: Rijk (centrale overheid)
+    label: Rijk of zbo van de centrale overheid
   - waarde: decentraal
     label: Provincie, gemeente of gemeenschappelijke regeling
   - waarde: waterschap
     label: Waterschap
   - waarde: anders
-    label: Andere organisatie die de BIO2 toepast
+    label: Andere organisatie die de BIO2 toepast, zoals de politie
+  - waarde: privaat
+    label: Bedrijf of instelling buiten de overheid
 - sleutel: cbw
   code: B
   vraag: Valt uw organisatie onder de Cyberbeveiligingswet (Cbw)?
@@ -48,6 +34,105 @@ vragen:
     label: Nee
   - waarde: onbekend
     label: Onbekend
+- sleutel: sector
+  code: Ba
+  vraag: In welke sector valt uw organisatie volgens de Cbw?
+  toelichting: >-
+    Kies alle sectoren die gelden. De sector bepaalt de grondslag: per sector is er een ministeriële regeling. Voor
+    digitale dienstverleners geldt de UV 2024/2690 in plaats van Cbb art. 6 tot en met 18 (Cbb art. 4). Voor financiële
+    instellingen gaat DORA voor op de zorgplicht van de Cbw (Cbw art. 22).
+  meerkeuze: true
+  tonen_als:
+    alle:
+    - vraag: organisatie
+      in:
+      - privaat
+      - anders
+    - vraag: cbw
+      in:
+      - ess
+      - bel
+      - onbekend
+  opties:
+  - waarde: energie
+    label: Energie
+    toelichting: Regeling cyberbeveiliging en weerbaarheid kritieke entiteiten energiesector.
+  - waarde: ienw
+    label: Vervoer, drinkwater, afvalwater, afvalstoffen, chemie, nucleair, keren en beheren, meteorologie
+    toelichting: Cyberbeveiligingsregeling IenW.
+  - waarde: zorg
+    label: Gezondheidszorg en medische hulpmiddelen
+    toelichting: Cyberbeveiligingsregeling voor de zorg. De maatregelen voldoen aan NEN 7510, aan ISO 27001 en ISO 27002, of zijn gelijkwaardig.
+  - waarde: levensmiddelen
+    label: Levensmiddelen
+    toelichting: Regeling cyberbeveiliging LVVN.
+  - waarde: ezk
+    label: Internetknooppunten, telecom, post, ruimtevaart, vervaardiging
+    toelichting: Regeling cyberbeveiliging EZK.
+  - waarde: digitaal
+    label: Digitale dienstverlener
+    toelichting: Cloud, datacentrum, DNS, topleveldomeinen, CDN, beheerde (beveiligings)diensten, onlinemarktplaats, zoekmachine, sociaal netwerk of vertrouwensdiensten.
+  - waarde: financieel
+    label: Bank of infrastructuur voor de financiële markt
+    toelichting: Voor deze sector geldt DORA (Verordening (EU) 2022/2554) in plaats van de zorgplicht van de Cbw. Zie vraag Bb.
+  - waarde: anders
+    label: Andere sector of nog niet bekend
+    toelichting: Alleen de Cbw en het Cbb worden als grondslag getoond. Voor de sector onderzoek hangt de regeling af van het onderwerp.
+- sleutel: dora
+  code: Bb
+  vraag: Is uw organisatie een financiële entiteit in de zin van DORA?
+  toelichting: >-
+    Bijvoorbeeld een bank, betaalinstelling, beleggingsonderneming, verzekeraar, pensioenfonds of beheerder van
+    beleggingsfondsen (DORA art. 2, met uitzonderingen in lid 3). DORA geldt ook als uw organisatie niet onder de Cbw valt.
+    Overheidsorganisaties zoals het ministerie van Financiën en de Belastingdienst staan niet in art. 2.
+  tonen_als:
+    vraag: organisatie
+    in:
+    - privaat
+  opties:
+  - waarde: ja
+    label: Ja
+  - waarde: nee
+    label: Nee
+- sleutel: dora_dienst
+  code: Bc
+  vraag: Koopt u een ICT-dienst in, en ondersteunt die een kritieke of belangrijke functie?
+  toelichting: >-
+    Een functie is kritiek of belangrijk als verstoring wezenlijk afbreuk doet aan de financiële prestaties, de
+    continuïteit van de dienstverlening of de naleving van de vergunning en de financiële regels (DORA art. 3, punt 22). Ook
+    hardware als dienst en technische ondersteuning met updates zijn ICT-diensten (art. 3, punt 21).
+  tonen_als:
+    alle:
+    - vraag: organisatie
+      in:
+      - privaat
+    - vraag: dora
+      in:
+      - ja
+  opties:
+  - waarde: kritiek
+    label: ICT-dienst voor een kritieke of belangrijke functie
+  - waarde: gewoon
+    label: Andere ICT-dienst
+  - waarde: geen
+    label: Geen ICT-dienst
+- sleutel: abro_keten
+  code: E0
+  vraag: Voert uw organisatie zelf een opdracht uit waarvoor de ABRO 2026 geldt, en komt het te beschermen belang ook bij deze leverancier?
+  toelichting: >-
+    Dan is de leverancier onderaannemer en geldt de ABRO ook voor hem (ABRO 2026, inleiding, paragraaf 7). Weet u niet
+    of een van uw opdrachten onder de ABRO valt, vraag het dan aan uw opdrachtgever.
+  tonen_als:
+    vraag: organisatie
+    in:
+    - decentraal
+    - waterschap
+    - privaat
+  opties:
+  - waarde: ja
+    label: Ja
+  - waarde: nee
+    label: Nee
 - sleutel: privacy
   code: C
   vraag: Worden persoonsgegevens verwerkt (AVG art. 28)?
@@ -67,51 +152,6 @@ vragen:
     label: Ja
   - waarde: nee
     label: Nee
-- sleutel: quickscan
-  code: E0
-  vraag: Is de Quickscan nationale veiligheid van de NCTV gedaan?
-  toelichting: >-
-    De quickscan signaleert risico's door statelijke actoren en hoort bij de Toolbox veilig inkopen. Hij is bedoeld voor
-    Rijk, provincies, gemeenten, waterschappen en andere aanbestedende diensten. De interne opdrachtgever vult hem in,
-    ruim vóór de publicatie of de offerteaanvraag. Staat er één keer "ja" of "mogelijk", dan volgt een risicoanalyse.
-    De vragen staan niet in deze wizard; gebruik het document van de NCTV.
-  link:
-    label: Toolbox veilig inkopen (NCTV)
-    url: https://www.nctv.nl/onderwerpen/economische-veiligheid/toolbox-veilig-inkopen
-  opties:
-  - waarde: nee
-    label: Nee, nog niet
-  - waarde: geen_risico
-    label: Ja, geen risico gevonden
-  - waarde: risico
-    label: Ja, risico of mogelijk risico
-- sleutel: quickscan_verwijzing
-  code: E0a
-  vraag: Verwijzing naar de risicoanalyse nationale veiligheid
-  toelichting: >-
-    Titel, versie en datum. De verwijzing komt bovenaan het programma van eisen en in de export. Zet er geen
-    gerubriceerde informatie in. Is de risicoanalyse nog niet klaar, laat het veld dan leeg.
-  invoer: tekst
-  verplicht: false
-  placeholder: 'Bijvoorbeeld: Risicoanalyse nationale veiligheid zaaksysteem, versie 1.0, 3 november 2026'
-  tonen_als:
-    vraag: quickscan
-    in:
-    - risico
-- sleutel: abro
-  code: E
-  vraag: Betreft het een Rijksoverheidsopdracht met Te Beschermen Belang (ABRO 2026)?
-  toelichting: >-
-    Kies "Ja" als de ABRO verplicht van toepassing is. Kies "Nee, maar ABRO wel toepassen" als u de ABRO
-    vrijwillig wilt gebruiken als kwaliteitsborging. Bij beide opties wordt stap 2 (TBB-classificatie)
-    geactiveerd.
-  opties:
-  - waarde: ja
-    label: Ja
-  - waarde: nee-ja
-    label: Nee, maar ABRO wel toepassen
-  - waarde: nee-nee
-    label: Nee, ABRO niet toepassen
 - sleutel: type
   code: F
   vraag: Type in te kopen product of dienst?
@@ -153,6 +193,61 @@ vragen:
     label: Ja
   - waarde: nee
     label: Nee
+- sleutel: email
+  code: F3
+  vraag: Verstuurt het systeem e-mail namens uw organisatie?
+  toelichting: >-
+    Bijvoorbeeld bevestigingen, meldingen of nieuwsbrieven met uw domeinnaam als afzender. Dit geldt ook voor een
+    systeem dat zelf niet via internet bereikbaar is. Bij ja gelden de verplichte standaarden voor e-mail (BIO2
+    5.14.01).
+  tonen_als:
+    vraag: organisatie
+    in:
+    - rijk
+    - decentraal
+    - waterschap
+    - anders
+  opties:
+  - waarde: ja
+    label: Ja
+  - waarde: nee
+    label: Nee
+- sleutel: handtekening
+  code: F4
+  vraag: Worden er geavanceerde of gekwalificeerde elektronische handtekeningen gezet?
+  toelichting: Bij ja voldoen die aan de AdES Baseline Profiles (BIO2 5.14.03).
+  tonen_als:
+    vraag: organisatie
+    in:
+    - rijk
+    - decentraal
+    - waterschap
+    - anders
+  opties:
+  - waarde: ja
+    label: Ja
+  - waarde: nee
+    label: Nee
+- sleutel: standaarden
+  code: F5
+  vraag: Welke andere open standaarden van Forum Standaardisatie zijn relevant?
+  toelichting: >-
+    Bepaal dit met de Beslisboom van het Forum en noem de standaarden bij naam. De standaarden voor internet en
+    e-mail (vraag F2 en F3) hoeven hier niet. Is het nog niet uitgezocht, laat het veld dan leeg; de eis krijgt dan
+    een invulplek.
+  invoer: tekst
+  verplicht: false
+  placeholder: 'Bijvoorbeeld: Digitoegankelijk (EN 301 549), REST-API Design Rules, ODF, PDF'
+  link:
+    label: Beslisboom open standaarden
+    url: https://www.forumstandaardisatie.nl/beslisboom/beslisboom-open-standaarden
+  tonen_als:
+    vraag: organisatie
+    in:
+    - rijk
+    - decentraal
+    - waterschap
+    - anders
 - sleutel: ot_object
   code: G
   vraag: OT-objecttype (alleen bij GIBIT 2025 / gemeente)?

@@ -1,22 +1,14 @@
 stap: 2
-titel: TBB-classificatie
+titel: Te beschermen belang van het eigen systeem
 toelichting: >-
-  Voor het Rijk (bijlage 1 van de Cyberbeveiligingsregeling sector overheid) en bij toepassing van de ABRO. Het
-  TBB-niveau is het hoogste niveau (laagste nummer) over alle criteria. Bij een essentiële entiteit van het Rijk is
-  een systeem met TBB3, TBB2 of TBB1 cruciaal (art. 4, tweede lid, Cbr). Kies per regel de cel die past bij het ergste geval.
+  Alleen voor het Rijk en zbo's: bijlage 1 van de Cyberbeveiligingsregeling sector overheid (Cbr). De tabel gaat over het
+  eigen systeem. Bij een essentiële entiteit is een systeem met TBB3, TBB2 of TBB1 cruciaal (art. 4, tweede lid, Cbr). Wat
+  de leverancier in handen krijgt, en of de ABRO geldt, volgt in de volgende stap. Kies per regel de cel die past bij het
+  ergste geval.
 tonen_als:
-  een_van:
-  - vraag: abro
-    in:
-    - ja
-    - nee-ja
-  - alle:
-    - vraag: bio2
-      in:
-      - ja
-    - vraag: bestuurslaag
-      in:
-      - rijk
+  vraag: organisatie
+  in:
+  - rijk
 tbbtabel: model/tbbtabel.yaml
 berekening:
   soort: tbb_hoogste

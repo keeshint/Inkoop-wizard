@@ -21,6 +21,10 @@ aanvullingen:
     en een contactpersoon. De opdrachtgever beslist over melding aan de Autoriteit Persoonsgegevens.
 - als: nen7510
   tekst: De meldafspraken sluiten aan op de meldplichten van de zorginstelling aan de IGJ.
+- als: dora
+  tekst: >-
+    Bij een incident dat met de ICT-dienst samenhangt, helpt de leverancier de opdrachtgever zonder extra kosten, of
+    tegen een vooraf vastgelegde prijs.
 niveau: verplicht
 moscow: must
 activatie: always
@@ -36,7 +40,10 @@ bronnen:
 - AVG:33-lid-2
 - AVG:28-lid-3-sub-f
 - BIO2:5.24.07
+- DORA:30-lid-2-sub-f
 opmerkingen:
+- >-
+  De aanvulling voor DORA is van 23 december 2026 en is nog niet beoordeeld.
 - >-
   Cbw art. 25 is de meldplicht van de opdrachtgever zelf. Die begint pas als hij het incident kent; daarom
   moet de leverancier snel melden.

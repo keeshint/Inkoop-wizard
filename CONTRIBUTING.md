@@ -14,7 +14,7 @@ Vanuit de wizard opent de link "Wijziging voorstellen" het formulier met de code
 
 1. Maak een branch.
 2. Pas een bestand aan of voeg er een toe (zie hieronder).
-3. Draai `python scripts/build.py` en `python scripts/test_ondergrens.py` en los eventuele fouten op.
+3. Verhoog bij een publicatie het nummer in `model/versie.yaml`. Draai daarna `python scripts/build.py` en `python scripts/test_ondergrens.py` en los eventuele fouten op.
 4. Open een pull request en verwijs naar het bijbehorende issue. De controle moet slagen voordat de wijziging kan worden samengevoegd.
 
 ### Waar staat wat

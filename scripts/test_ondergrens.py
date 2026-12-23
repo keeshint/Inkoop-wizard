@@ -53,7 +53,7 @@ for t, n in product(TYPEN, ORDE):
             f"{t} {n}: geen leverancierseis voor zorgplichtmaatregel {sub}")
     # 2. dezelfde ondergrens met en zonder Cbw en BIO2; alleen het bewijs en het weren op last van de minister verschillen
     met = selectie(**{**BASIS, "bio2": "ja", "cbw": "ess"}, type=t, borgingsniveau=n)
-    verschil = {i for i in met ^ zonder if not i.startswith("D1")} - BEWIJS - {"D2.MIN.08"}
+    verschil = {i for i in met ^ zonder if not i.startswith("D1")} - BEWIJS - {"D2.MIN.08", "D3.OS.01"}   # D3.OS.01: open standaarden, alleen overheid
     eis(not verschil, f"{t} {n}: ondergrens verschilt met en zonder Cbw/BIO2: {sorted(verschil)}")
     # 3. precies één bewijseis; bij de BIO2 altijd onafhankelijk (5.20.03)
     eis(met & BEWIJS == {"D2.MIN.04"}, f"{t} {n}: BIO2-organisatie zonder onafhankelijk bewijs")
@@ -103,6 +103,34 @@ for t, n in product(TYPEN, ORDE):
 for t, n, b in product(TYPEN, ORDE, ("ja", "nee")):
     s = selectie(**{**BASIS, "bio2": b}, type=t, borgingsniveau=n)
     eis(("D1.04" in s) == ("D2.MIN.04" in s), f"{t} {n}: D1.04 en D2.MIN.04 spreken elkaar tegen")
+# 5d4. VIRBI: leverancierseis alleen bij Dep. V van het Rijk zonder ABRO; de voorbereiding (D1.20) bij elke rubricering van het Rijk
+for l, g, a in product(("rijk", "decentraal"), ("nee", "depv", "stg_c", "stg_g", "stg_zg"), ("ja", "nee-nee")):
+    s = selectie(**{**BASIS, "bestuurslaag": l, "gerubriceerd": g, "abro": a}, type="saas", borgingsniveau="n1")
+    eis(("D2.14" in s) == (l == "rijk" and g == "depv" and a == "nee-nee"), f"{l} {g} ABRO {a}: D2.14 onjuist")
+    eis(("D1.20" in s) == (l == "rijk" and g != "nee"), f"{l} {g} ABRO {a}: D1.20 onjuist")
+# 5d5. de quickscan nationale veiligheid hoort alleen bij overheidsorganisaties (Toolbox veilig inkopen)
+for b in ("ja", "nee"):
+    eis(("D1.18" in selectie(**{**BASIS, "bio2": b}, type="saas", borgingsniveau="n1")) == (b == "ja"), f"bio2 {b}: D1.18 onjuist")
+# 5d6. sectorregelingen: alleen de zorgplichtartikelen, en elke regeling hangt aan minstens een eis
+for k in ("RegIenW", "RegKGG", "RegEZK", "RegLVVN", "RegZorg"):
+    eis(any(b.startswith(k + ":") for e in EISEN.values() for b in e["bronnen"]), f"{k} is aan geen eis gekoppeld")
+# 5d7. DORA: elk contractelement uit art. 30 heeft een leverancierseis, op elk niveau en bij elk soort product of dienst
+ART30 = [b for b in M["bronnen"] if b.startswith("DORA:30-lid-2-sub-")]
+ART30K = [b for b in M["bronnen"] if b.startswith("DORA:30-lid-3-sub-")]
+eis(len(ART30) == 9 and len(ART30K) == 6, "DORA art. 30 lid 2 en 3 horen 9 en 6 onderdelen te hebben")
+for t, n, d in product(TYPEN, ORDE, ("gewoon", "kritiek")):
+    s = {i for i in selectie(**BASIS, organisatie="privaat", dora="ja", dora_dienst=d, type=t, borgingsniveau=n) if not i.startswith("D1")}
+    for b in ART30 + (ART30K if d == "kritiek" else []):
+        eis(any(b in EISEN[i]["bronnen"] for i in s), f"{t} {n} {d}: geen leverancierseis voor {b}")
+for org, d in (("privaat", "geen"), ("rijk", "kritiek")):
+    s = selectie(**BASIS, organisatie=org, dora="ja", dora_dienst=d, type="saas", borgingsniveau="n3")
+    eis(not s & {"D2.15", "D2.16"}, f"{org} {d}: DORA-eis zonder DORA")
+# 5d8. Forum Standaardisatie: D1.21 en D3.OS.01 alleen bij de overheid; transporteisen dragen beide aanvullingen
+for t, b in product(TYPEN, ("ja", "nee")):
+    s = selectie(**{**BASIS, "bio2": b}, type=t, borgingsniveau="n1")
+    eis(({"D1.21", "D3.OS.01"} <= s) if b == "ja" else not ({"D1.21", "D3.OS.01"} & s), f"{t} bio2 {b}: open standaarden onjuist")
+for i in ("D3.S.08", "D3.P.05"):
+    eis({"internet_overheid", "email_overheid", "forum_beveiliging"} <= {a["als"] for a in EISEN[i]["aanvullingen"]}, f"{i}: aanvulling Forum Standaardisatie ontbreekt")
 # 5e. een systeem op internet krijgt op elk niveau een penetratietest (BIO2 8.08.05); anders vanaf N2
 for t, n in product(TYPEN, ORDE):
     eis("D3.MIN.04" in selectie(**BASIS, internet="ja", type=t, borgingsniveau=n), f"{t} {n}: penetratietest ontbreekt bij een systeem op internet")

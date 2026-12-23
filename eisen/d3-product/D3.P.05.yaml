@@ -29,8 +29,18 @@ per_niveau:
 aanvullingen:
 - als: internet_overheid
   tekst: >-
-    Het product voldoet aan de verplichte beveiligingsstandaarden van Forum Standaardisatie voor internet en
-    e-mail, aan te tonen met een meting van internet.nl.
+    Het product voldoet aan de verplichte beveiligingsstandaarden van Forum Standaardisatie voor internet, in elk
+    geval HTTPS en HSTS, TLS, DNSSEC, RPKI en security.txt.
+- als: email_overheid
+  tekst: >-
+    E-mail die het product namens de opdrachtgever verstuurt, voldoet aan de verplichte beveiligingsstandaarden van
+    Forum Standaardisatie voor e-mail, in elk geval SPF, DKIM, DMARC, DNSSEC, en STARTTLS en DANE.
+- als: forum_beveiliging
+  tekst: >-
+    Het product blijft hieraan voldoen zolang de overeenkomst loopt. De leverancier toont dat bij oplevering en
+    daarna minstens elk halfjaar aan met een meting van internet.nl, of op een gelijkwaardige manier als internet.nl
+    niet kan meten. Afwijkingen herstelt hij binnen de termijn uit het contract. Wordt een nieuwe
+    beveiligingsstandaard verplicht, dan voert hij die in binnen een termijn die hij met de opdrachtgever afspreekt.
 niveau: verplicht
 moscow: must
 activatie: always
@@ -55,8 +65,14 @@ bronnen:
 - BIO2:8.21.04
 - AVG:32-lid-1-sub-a
 - BIO2:5.14.01
+- BesluitHTTPS:2
 - BIO2:8.24.04
+- DORA:30-lid-2-sub-c
 opmerkingen:
+- >-
+  De aanvullingen over Forum Standaardisatie zijn van 23 december 2026 en zijn nog niet beoordeeld. De BIO2 vraagt
+  dat systemen blijven voldoen, maar noemt geen meetfrequentie; elk halfjaar is een eigen keuze. De genoemde
+  standaarden volgen de lijst van het Forum op die datum.
 - >-
   Stand 22 december 2026: TLS-richtlijnen 2026-12 van het NCSC (9 december 2026). Alleen TLS 1.3 is goed,
   TLS 1.3 met TLS 1.2 ernaast voldoende, alleen TLS 1.2 uit te faseren. De eis noemt geen versie van de

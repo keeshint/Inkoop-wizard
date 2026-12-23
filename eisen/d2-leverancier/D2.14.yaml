@@ -1,0 +1,37 @@
+id: D2.14
+titel: Beveiliging van informatie met rubricering Dep. VERTROUWELIJK
+domein: D2
+categorie: d2-leverancier
+eis: >-
+  Informatie met de rubricering Departementaal VERTROUWELIJK beveiligt de leverancier volgens de maatregelen die
+  het VIRBI 2025 voor dat niveau vraagt. De opdrachtgever geeft die maatregelen in een bijlage bij het contract.
+  Zij gelden ook voor onderaannemers die de informatie krijgen. De leverancier meldt onmiddellijk aan de
+  opdrachtgever dat onbevoegden de informatie hebben gezien of hadden kunnen zien. De opdrachtgever mag toezicht
+  en controle uitoefenen op de beveiliging van deze informatie, naast het gewone auditrecht. Bij het einde van het
+  contract wordt de informatie teruggegeven of vernietigd volgens de aanwijzingen van de opdrachtgever.
+pve_tekst: >-
+  Informatie met de rubricering Departementaal VERTROUWELIJK beveiligt opdrachtnemer volgens de maatregelen die
+  het VIRBI 2025 voor dat niveau vraagt. Opdrachtgever geeft die maatregelen in een bijlage bij het contract. Zij
+  gelden ook voor onderaannemers die de informatie krijgen. Opdrachtnemer meldt onmiddellijk aan opdrachtgever dat
+  onbevoegden de informatie hebben gezien of hadden kunnen zien. Opdrachtgever mag toezicht en controle uitoefenen
+  op de beveiliging van deze informatie, naast het gewone auditrecht. Bij het einde van het contract wordt de
+  informatie teruggegeven of vernietigd volgens de aanwijzingen van opdrachtgever.
+niveau: verplicht
+moscow: must
+activatie: virbi_depv
+verificatie:
+  n1: Maatregelen voor Dep. VERTROUWELIJK staan als bijlage bij het contract; leverancier bevestigt de invoering.
+  n2: Invoering van de maatregelen aangetoond; toezicht en meldlijn afgesproken.
+  n3: Invoering van de maatregelen door de opdrachtgever gecontroleerd; meldlijn getest.
+bronnen:
+- VIRBI2025:6
+- VIRBI2025:7
+- VIRBI2025:8
+- VIRBI2025:bijlage-7-F
+opmerkingen:
+- >-
+  Geldt alleen als de ABRO niet van toepassing is. Geldt de ABRO wel, dan staan de eisen aan de leverancier daarin.
+- >-
+  Het VIRBI heeft geen directe werking buiten de Rijksdienst; daarom moeten de maatregelen in het contract staan. De wizard
+  neemt de maatregelen uit de bijlage van het VIRBI niet over.
+status: concept

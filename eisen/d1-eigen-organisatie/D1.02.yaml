@@ -6,6 +6,11 @@ eis: >-
   Bepaal vóór de offerteaanvraag per inkoopopdracht het belang voor de organisatie, met een BIA of de
   impacttabel in deze wizard, en leg de uitkomst vast. De uitkomst bepaalt het borgingsniveau en daarmee de
   beveiligingseisen.
+aanvullingen:
+- als: dora
+  tekst: >-
+    Stel vast of de ICT-dienst een kritieke of belangrijke functie ondersteunt en leg dat vast. Daarvan hangt af
+    welke eisen uit DORA gelden.
 niveau: verplicht
 moscow: must
 activatie: always
@@ -16,5 +21,9 @@ verificatie:
 bronnen:
 - BIO2:5.19.01
 - ISO27002:5.19
+- DORA:28-lid-4-sub-a
 grondslag_oorspronkelijk: BIO2 5.19.01 OVM | ISO 27002:2022 §5.19
+opmerkingen:
+- >-
+  De aanvulling voor DORA is van 23 december 2026 en is nog niet beoordeeld.
 status: concept

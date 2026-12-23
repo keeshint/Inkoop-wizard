@@ -1,0 +1,30 @@
+# Instructie rijksdienst bij aanschaf ICT-diensten of ICT-producten: alleen artikel 3, gemaakt met scripts/import_openstandaarden.py.
+# Normtekst: niet met de hand wijzigen (zie CONTRIBUTING.md).
+kader:
+  code: InstructieICT
+  naam: Instructie rijksdienst bij aanschaf ICT-diensten of ICT-producten
+  soort: regeling
+  publicatie: Staatscourant 2008, 837 (nr. 227 van 21 november 2008)
+  selectie: artikel 3
+items:
+- id: InstructieICT:3
+  vindplaats: art. 3
+  titel: Pas toe of leg uit
+- id: InstructieICT:3-lid-1
+  vindplaats: art. 3 lid 1
+  ouder: InstructieICT:3
+  tekst: Bij de aanschaf van een ICT-dienst of ICT-product voor een toepassingsgebied dat voorkomt op
+    de lijst die op de website www.forumstandaardisatie.nl is gepubliceerd, wordt gekozen voor een ICT-dienst
+    of een ICT-product dat gebruikt maakt van een bij het desbetreffende toepassingsgebied vermelde open
+    standaard.
+- id: InstructieICT:3-lid-2
+  vindplaats: art. 3 lid 2
+  ouder: InstructieICT:3
+  tekst: Van het eerste lid kan worden afgeweken indien een dergelijke dienst of product naar verwachting
+    in onvoldoende mate wordt aangeboden, onvoldoende veilig of zeker functioneert, of om andere redenen
+    van bijzonder gewicht.
+- id: InstructieICT:3-lid-3
+  vindplaats: art. 3 lid 3
+  ouder: InstructieICT:3
+  tekst: Afwijkingen van het eerste lid worden gemotiveerd vastgelegd in de departementale administratie,
+    behalve wanneer ICT-diensten of ICT-producten voor militairoperationeel gebruik worden aangeschaft.

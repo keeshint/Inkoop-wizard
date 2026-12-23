@@ -12,6 +12,11 @@ per_niveau:
   n3: >-
     De organisatie voert naast de beoordeling van het bewijs een eigen audit uit, of laat die uitvoeren.
     Geldt de ABRO, dan is dat niet nodig voor onderdelen die het NBIV al controleert.
+aanvullingen:
+- als: dora_kritiek
+  tekst: >-
+    Vertrouw niet blijvend alleen op certificaten of rapporten van de leverancier. Bepaal vooraf hoe vaak en waarop
+    de organisatie zelf controleert; dat mag ook samen met andere klanten van dezelfde leverancier.
 niveau: verplicht
 moscow: must
 activatie: always
@@ -22,7 +27,12 @@ verificatie:
 bronnen:
 - BIO2:5.20.04
 - ISO27002:5.22
+- DORA:28-lid-6
+- GV2024-1773:8-lid-2
+- GV2024-1773:8-lid-3
 opmerkingen:
+- >-
+  De aanvulling voor DORA is van 23 december 2026 en is nog niet beoordeeld.
 - >-
   BIO2 5.20.04 vraagt op elk niveau zelfstandig onderzoek. Op N1 en N2 is dat ingevuld met een eigen
   beoordeling van het bewijs; een eigen audit pas op N3 (oordeel Kees Hintzbergen, 22 december 2026).

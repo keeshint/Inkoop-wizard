@@ -39,6 +39,10 @@
         "publicatie": {
           "type": "string"
         },
+        "selectie": {
+          "type": "string",
+          "description": "Alleen dit deel van de regeling is overgenomen, met volledige tekst (bijvoorbeeld de zorgplichtartikelen)."
+        },
         "volledig": {
           "type": "boolean",
           "description": "Het hele kader is opgenomen; ongebruikte items geven dan geen waarschuwing."

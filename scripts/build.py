@@ -9,10 +9,11 @@ Controleert per bestand het schema en daarna de verwijzingen tussen de tabellen:
   regel/tonen_als -> vraag en geldige antwoordwaarden, bron -> gekoppelde bronnen.
 Stopt met foutcode 1 bij een fout. Waarschuwingen (bijv. ongebruikte bronnen) stoppen de build niet.
 """
+import hashlib
 import json
 import re
 import sys
-from datetime import date
+from datetime import datetime, timezone
 from pathlib import Path
 
 import yaml
@@ -38,6 +39,47 @@ def laad(pad, validator):
         plek = "/".join(str(p) for p in f.path) or "(bestand)"
         fouten.append(f"{rel}: {plek}: {f.message}")
     return data
+
+
+def versiegegevens(model):
+    """Versienummer plus een code die verandert zodra de inhoud of de pagina verandert.
+
+    Is de code gelijk aan die in docs/versie.json, dan blijft het bouwmoment staan. Zo houdt dezelfde inhoud dezelfde datum.
+    """
+    v = yaml.safe_load((ROOT / "model" / "versie.yaml").read_text(encoding="utf-8"))
+    if not re.fullmatch(r"\d+\.\d+", str(v.get("versie", ""))):
+        sys.exit("model/versie.yaml: versie moet de vorm 1.2 hebben, tussen aanhalingstekens")
+    for veld in ("adres", "verhuisd_naar"):
+        if v.get(veld) and not re.fullmatch(r"https://\S+/", v[veld]):
+            sys.exit(f"model/versie.yaml: {veld} moet met https:// beginnen en met / eindigen")
+    h = hashlib.sha256(json.dumps(model, ensure_ascii=False, sort_keys=True).encode("utf-8"))
+    for f in ("index.html", "xlsx.js"):
+        h.update((ROOT / "docs" / f).read_text(encoding="utf-8").encode("utf-8"))
+    code = h.hexdigest()[:8]
+    nu = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    pad = ROOT / "docs" / "versie.json"
+    try:
+        oud = json.loads(pad.read_text(encoding="utf-8"))
+        if oud["code"] == code and oud["versie"] == v["versie"]:
+            nu = oud["gebouwd_op"]
+    except (OSError, ValueError, KeyError):
+        pass
+    uit = {"versie": v["versie"], "code": code, "gebouwd_op": nu, "adres": v["adres"], "verhuisd_naar": v.get("verhuisd_naar") or ""}
+    pad.write_text(json.dumps(uit, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return uit
+
+
+def los_bestand():
+    """Zet pagina, gegevens en Excel-export in een enkel html-bestand dat zonder map en zonder internet werkt."""
+    docs = ROOT / "docs"
+    s = (docs / "index.html").read_text(encoding="utf-8")
+    for naam in ("data/data.js", "xlsx.js"):
+        tag = f'<script src="{naam}"></script>'
+        if s.count(tag) != 1:
+            sys.exit(f"docs/index.html: {tag} niet precies één keer gevonden")
+        js = re.sub(r"<(/script|!--)", r"<\\\1", (docs / naam).read_text(encoding="utf-8"), flags=re.I)   # anders sluit de tekst het scriptblok
+        s = s.replace(tag, "<script>\n" + js + "</script>")
+    (docs / "inkoop-wizard.html").write_text(s, encoding="utf-8")
 
 
 def main():
@@ -270,7 +312,7 @@ def main():
     gebruikt |= {b for d in dr["dreigingen"] for b in d.get("beheerst_door", [])}
     gebruikt |= {b["ouder"] for b in bronnen.values() if b.get("ouder") and b["id"] in gebruikt}
     for bid in bronnen:
-        if kaders[bronnen[bid]["kader"]].get("volledig"):
+        if kaders[bronnen[bid]["kader"]].get("volledig") or kaders[bronnen[bid]["kader"]].get("selectie"):
             continue
         if bid not in gebruikt and not any(bid in bronnen[x].get("koppelingen", []) for x in bronnen):
             waarschuwingen.append(f"bron {bid} wordt door geen enkele eis of dreiging gebruikt")
@@ -301,11 +343,19 @@ def main():
 
     for st in stappen:
         st.pop("_bestand", None)
-    volgorde = ["BIO2", "ISO27002", "Cbw", "Cbb", "Cbr", "UV2024-2690", "AVG", "IBD-BP-AVG", "CRA", "AIAct", "NEN7510-1", "NEN7510-2", "NCS7510",
-                "Wkkgz", "Begz", "ABRO2026", "Wvo", "CADA", "Awb", "Grondwet", "Algoritmeregister", "NCTV-TVI", "Besluit"]
+    volgorde = ["BIO2", "ISO27002", "Cbw", "Cbb", "Cbr", "InstructieICT", "ForumStd", "BesluitHTTPS", "RegIenW", "RegKGG", "RegEZK", "RegLVVN", "RegZorg", "DORA", "GV2025-532", "GV2024-1773", "UV2024-2690", "AVG", "IBD-BP-AVG", "CRA", "AIAct", "NEN7510-1", "NEN7510-2", "NCS7510",
+                "Wkkgz", "Begz", "ABRO2026", "KaderABRO", "VIRBI2025", "Wvo", "CADA", "Awb", "Grondwet", "Algoritmeregister", "NCTV-TVI", "Besluit"]
     kaders = dict(sorted(kaders.items(), key=lambda kv: volgorde.index(kv[0]) if kv[0] in volgorde else 99))
+    links = yaml.safe_load((ROOT / "model" / "bronlinks.yaml").read_text(encoding="utf-8"))
+    for c, k in kaders.items():
+        if c in links:
+            if not re.fullmatch(r"https://[^\s\"'<>]+", links[c]):
+                sys.exit(f"model/bronlinks.yaml: ongeldig adres bij {c}")
+            k["link"] = links[c]
+        elif k["soort"] != "intern":
+            sys.exit(f"model/bronlinks.yaml: geen adres voor kader {c}")
     model = {
-        "meta": {"gebouwd": date.today().isoformat(), "aantal_eisen": len(eisen), "vervallen_eisen": vervallen, "aantal_bronnen": len(bronnen)},
+        "meta": {"aantal_eisen": len(eisen), "vervallen_eisen": vervallen, "aantal_bronnen": len(bronnen)},
         "categorieen": cats,
         "regels": regels,
         "stappen": stappen,
@@ -319,9 +369,13 @@ def main():
         "beheersmaatregelen": {"verwijzing": bm["verwijzing"], "bron": bm["bron"],
                                "per_nummer": {x["nr"]: {"doel": x["doel"], "status": x["status"]} for x in bm["beheersmaatregelen"]}},
     }
+    model["meta"].update(versiegegevens(model))
+    model["meta"]["gebouwd"] = model["meta"]["gebouwd_op"][:10]
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "model.json").write_text(json.dumps(model, ensure_ascii=False, indent=1), encoding="utf-8")
     (OUT / "data.js").write_text("window.WIZARD_DATA = " + json.dumps(model, ensure_ascii=False) + ";\n", encoding="utf-8")
+    los_bestand()
+    print(f"Versie {model['meta']['versie']}, code {model['meta']['code']}.")
     print(f"Duiding: {len(duiding)} normregels, waarvan {sum(1 for d in duiding.values() if d.get('biv'))} met BIV, "
           f"{sum(1 for d in duiding.values() if d.get('pve'))} met PvE-tekst en {sum(1 for d in duiding.values() if d['status'] == 'beoordeeld')} beoordeeld.")
     print(f"OK: {len(eisen)} eisen (en {len(vervallen)} vervallen), {len(bronnen)} bronnen in {len(kaders)} kaders, "

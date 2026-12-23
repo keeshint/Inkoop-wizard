@@ -5,6 +5,11 @@ categorie: d1-eigen-organisatie
 eis: >-
   Houd een actueel register bij van leveranciers en afgesloten contracten, inclusief looptijden, verlengingsdata
   en beveiligingsclassificatie.
+aanvullingen:
+- als: dora
+  tekst: >-
+    Neem alle contracten voor ICT-diensten op in het informatieregister en geef aan of zij een kritieke of
+    belangrijke functie ondersteunen. Meld een voorgenomen contract voor zo'n functie tijdig aan de toezichthouder.
 niveau: verplicht
 moscow: must
 activatie: always
@@ -16,5 +21,9 @@ verificatie:
 bronnen:
 - BIO2:5.22.02
 - ISO27002:5.22
+- DORA:28-lid-3
 grondslag_oorspronkelijk: BIO2 5.22.02 | ISO 27002:2022 §5.22
+opmerkingen:
+- >-
+  De aanvulling voor DORA is van 23 december 2026 en is nog niet beoordeeld.
 status: beoordeeld

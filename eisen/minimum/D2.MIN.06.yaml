@@ -24,6 +24,14 @@ aanvullingen:
   tekst: >-
     Persoonsgegevens worden, naar keuze van de opdrachtgever, teruggegeven of gewist, tenzij een wet
     bewaring verplicht.
+- als: dora
+  tekst: >-
+    Dit geldt ook bij insolventie, afwikkeling of het stoppen van de bedrijfsactiviteiten van de leverancier. De
+    opdrachtgever houdt ook dan toegang tot zijn gegevens.
+- als: dora_kritiek
+  tekst: >-
+    Bij het einde van het contract levert de leverancier door gedurende een overgangsperiode die in het contract
+    staat, zodat de opdrachtgever kan overstappen naar een andere leverancier of naar een eigen oplossing.
 niveau: verplicht
 moscow: must
 activatie: always
@@ -38,5 +46,11 @@ bronnen:
 - AVG:28-lid-3-sub-g
 - ISO27002:5.23
 - ISO27002:8.10
+- DORA:28-lid-8
+- DORA:30-lid-2-sub-d
+- DORA:30-lid-3-sub-f
 grondslag_oorspronkelijk: Cbb art. 10 lid 2 | BIO2 5.20.06 | UV 2024/2690 Bijlage 5.1.4 sub h
+opmerkingen:
+- >-
+  De aanvulling voor DORA is van 23 december 2026 en is nog niet beoordeeld.
 status: concept

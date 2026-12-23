@@ -10,6 +10,12 @@ pve_tekst: >-
   De overeenkomst bevat schriftelijke afspraken over informatiebeveiliging, in het contract zelf of in een
   bijlage die er deel van uitmaakt. Algemene voorwaarden van opdrachtnemer gelden niet. Zijn ze bij
   uitzondering toch van toepassing, dan gaan bij strijdigheid de beveiligingsafspraken voor.
+aanvullingen:
+- als: dora
+  tekst: >-
+    De overeenkomst staat in één schriftelijk document en beschrijft duidelijk en volledig welke functies en
+    ICT-diensten de leverancier levert, op welk dienstenniveau, en in welke landen of regio's hij levert en gegevens
+    verwerkt en opslaat. Een wijziging van locatie meldt de leverancier vooraf.
 niveau: verplicht
 moscow: must
 activatie: always
@@ -22,5 +28,13 @@ bronnen:
 - BIO2:5.20.01
 - ISO27002:5.20
 - BIO2:5.20.02
+- DORA:30-lid-1
+- DORA:30-lid-2-sub-a
+- DORA:30-lid-2-sub-b
+- DORA:30-lid-2-sub-c
+- DORA:30-lid-2-sub-e
 grondslag_oorspronkelijk: Cbb art. 10 lid 2 | BIO2 5.20.01 | ISO 27002:2022 §5.20
+opmerkingen:
+- >-
+  De aanvulling voor DORA is van 23 december 2026 en is nog niet beoordeeld.
 status: concept

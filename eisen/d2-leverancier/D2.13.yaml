@@ -12,6 +12,11 @@ pve_tekst: >-
   onderaannemers, schriftelijk aan geheimhouding is gebonden en jaarlijks training volgt over informatiebeveiliging
   en, waar van toepassing, persoonsgegevens. De geheimhouding blijft na afloop van het werk gelden. Deelname
   wordt geregistreerd.
+aanvullingen:
+- als: dora
+  tekst: >-
+    Het contract regelt wanneer personeel van de leverancier deelneemt aan de bewustwordingsprogramma's en
+    trainingen over digitale weerbaarheid van de opdrachtgever.
 niveau: normatief
 moscow: must
 activatie: always
@@ -30,4 +35,8 @@ bronnen:
 - AVG:32-lid-4
 - ISO27002:6.3
 - ISO27002:6.6
+- DORA:30-lid-2-sub-i
+opmerkingen:
+- >-
+  De aanvulling voor DORA is van 23 december 2026 en is nog niet beoordeeld.
 status: beoordeeld

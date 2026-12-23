@@ -1,0 +1,144 @@
+# Cyberbeveiligingsregeling IenW: alleen de zorgplichtartikelen, uit Staatscourant 2026, 24093 (Regeling van 3 juli 2026), gemaakt met scripts/import_sectorregelingen.py.
+# Normtekst: niet met de hand wijzigen (zie CONTRIBUTING.md).
+kader:
+  code: RegIenW
+  naam: Cyberbeveiligingsregeling IenW
+  soort: regeling
+  publicatie: Staatscourant 2026, 24093 (Regeling van 3 juli 2026)
+  selectie: de artikelen over de zorgplicht
+items:
+- id: RegIenW:6
+  vindplaats: art. 6
+  titel: ISO 27001
+  tekst: De essentiële entiteit past de NEN-EN-ISO/IEC 27001:2023 toe op het vaststellen, implementeren,
+    bijhouden en continu verbeteren van een managementsystematiek voor de beveiliging van netwerk- en
+    informatiesystemen, als bedoeld in artikel 6, vierde lid, van het besluit, en op het vaststellen van
+    het toepassingsgebied van deze managementsystematiek.
+- id: RegIenW:7
+  vindplaats: art. 7
+  titel: Identificeren cruciale netwerk- en informatiesystemen
+- id: RegIenW:7-lid-1
+  vindplaats: art. 7 lid 1
+  ouder: RegIenW:7
+  tekst: De essentiële entiteit houdt als onderdeel van haar managementsystematiek voor de beveiliging
+    van de netwerk- en informatiesystemen, bedoeld in artikel 6, vierde lid, van het besluit, een overzicht
+    bij van haar cruciale netwerk- en informatiesystemen.
+- id: RegIenW:7-lid-2
+  vindplaats: art. 7 lid 2
+  ouder: RegIenW:7
+  tekst: Een netwerk- en informatiesysteem van een essentiële entiteit in de sector overheid, subsector
+    waterschappen, is cruciaal indien het systeem impactniveau ‘hoog’ of ‘zeer hoog’ uit de tabel in de
+    bijlage bij deze regeling heeft.
+- id: RegIenW:8
+  vindplaats: art. 8
+  titel: ISO 27002 en BIO2
+- id: RegIenW:8-lid-1
+  vindplaats: art. 8 lid 1
+  ouder: RegIenW:8
+  tekst: De essentiële entiteit gebruikt ten minste de beheersmaatregelen van de NEN-EN-ISO/IEC 27002:2022
+    voor het formuleren van passende en evenredige maatregelen voor de beveiliging van netwerk- en informatiesystemen
+    als bedoeld in artikel 21, eerste lid, van de wet, met uitzondering van de beheersmaatregelen 5.32
+    en 5.34. De passende en evenredige maatregelen omvatten ten minste de voor haar relevante overheidsmaatregelen
+    van de BIO2, met uitzondering van de overheidsmaatregelen 5.32.01 tot en met 5.34.01.
+- id: RegIenW:8-lid-2
+  vindplaats: art. 8 lid 2
+  ouder: RegIenW:8
+  tekst: In afwijking van het eerste lid kunnen bij het formuleren van passende en evenredige maatregelen
+    de beheersmaatregelen van de NEN-EN-ISO/IEC 27002:2022 en de overheidsmaatregelen van de BIO2, voor
+    zover dat noodzakelijk is, worden vervangen door of gecombineerd met beheersmaatregelen uit andere
+    normenkaders die een beveiligingsniveau bieden dat ten minste gelijkwaardig is aan het niveau van
+    de voornoemde beheers- en overheidsmaatregelen.
+- id: RegIenW:8-lid-3
+  vindplaats: art. 8 lid 3
+  ouder: RegIenW:8
+  tekst: De essentiële entiteit zorgt ervoor dat de opzet, het bestaan en de werking van de passende en
+    evenredige maatregelen aantoonbaar zijn. Indien de entiteit bij het formuleren van passende en evenredige
+    maatregelen gebruik heeft gemaakt van beheersmaatregelen uit andere normenkaders dan omschreven in
+    het tweede lid, zorgt zij er ook voor dat de noodzakelijkheid van het gebruik van die andere passende
+    en evenredige maatregelen en de gelijkwaardigheid van het beveiligingsniveau aantoonbaar zijn.
+- id: RegIenW:10
+  vindplaats: art. 10
+  titel: Beleid over beveiliging van netwerk- en informatiesystemen
+  tekst: 'Ter uitvoering van artikel 6 van het besluit legt de essentiële entiteit of de belangrijke entiteit
+    als onderdeel van haar managementsystematiek, bedoeld in artikel 6, vierde lid, van het besluit, vast:
+    a. welke maatregelen voor het beheer van cyberbeveiligingsrisico’s, met inbegrip van processen en
+    controles, moeten worden gemonitord, gemeten, geanalyseerd en geëvalueerd; b. de methoden voor het
+    monitoren, meten, analyseren en evalueren om valide resultaten te waarborgen; c. wanneer de monitoring
+    en de meting moeten worden uitgevoerd; d. wie is belast met het monitoren en meten van de doeltreffendheid
+    van de maatregelen voor het beheer van cyberbeveiligingsrisico’s; e. wanneer de resultaten van de
+    monitoring en meting moeten worden geanalyseerd en geëvalueerd; f. wie is belast met het analyseren
+    en evalueren van deze resultaten.'
+- id: RegIenW:11
+  vindplaats: art. 11
+  titel: Bedrijfscontinuïteit
+- id: RegIenW:11-lid-1
+  vindplaats: art. 11 lid 1
+  ouder: RegIenW:11
+  tekst: 'De processen en procedures voor het maken en periodiek verifiëren van de betrouwbaarheid van
+    back-ups van software en gegevens, bedoeld in artikel 9, tweede lid, van het besluit, omschrijven
+    van welke software en gegevens een back-up wordt gemaakt en bevatten ten aanzien van die software
+    en gegevens: a. hersteltijden; b. herstelpunten; c. waarborgen voor de volledigheid en nauwkeurigheid
+    van back-ups; d. waarborgen voor integriteit, vertrouwelijkheid en beschikbaarheid van back-ups; e.
+    waarborgen voor herstel van software en gegevens uit back-ups; f. bewaartermijnen.'
+- id: RegIenW:11-lid-2
+  vindplaats: art. 11 lid 2
+  ouder: RegIenW:11
+  tekst: 'Het bedrijfscontinuïteitplan, bedoeld in artikel 9, derde lid, van het besluit, houdt rekening
+    met de uitgevoerde beoordeling van risico’s, bedoeld in artikel 7 van het besluit en omvat, in ieder
+    geval: a. doel en reikwijdte; b. taken en verantwoordelijkheden; c. belangrijkste contacten en interne
+    en externe communicatiekanalen; d. voorwaarden voor activering en de-activering van het plan; e. vereiste
+    middelen, met inbegrip van back-ups en redundanties; f. voorwaarden voor herstel en hervatting van
+    activiteiten na afloop van tijdelijke maatregelen.'
+- id: RegIenW:12
+  vindplaats: art. 12
+  titel: Beveiliging bij het verwerven, ontwikkelen en onderhouden van netwerk- en informatiesystemen
+- id: RegIenW:12-lid-1
+  vindplaats: art. 12 lid 1
+  ouder: RegIenW:12
+  tekst: 'De processen en procedures, bedoeld in artikel 11, derde lid, van het besluit, hebben betrekking
+    op ten minste de processen en procedures inzake: a. beveiligingstesten; b. beveiligingspatchbeheer.'
+- id: RegIenW:12-lid-2
+  vindplaats: art. 12 lid 2
+  ouder: RegIenW:12
+  tekst: 'De processen en procedures inzake beveiligingspatchbeheer zorgen ervoor dat: a. waar passend,
+    beveiligingspatches afkomstig zijn van betrouwbare bronnen en op integriteit worden gecontroleerd;
+    b. waar passend, beveiligingspatches worden getest voordat zij in productiesystemen worden toegepast;
+    c. beveiligingspatches worden toegepast binnen een redelijke termijn nadat zij beschikbaar zijn, tenzij
+    de nadelen van de toepassing van de beveiligingspatches zwaarder wegen dan de voordelen, in welk geval
+    de essentiële entiteit of belangrijke entiteit motiveert waarom de beveiligingspatches niet of op
+    een later moment toegepast worden en dit documenteert.'
+- id: RegIenW:12-lid-3
+  vindplaats: art. 12 lid 3
+  ouder: RegIenW:12
+  tekst: 'Ter uitvoering van artikel 21, derde lid, onderdeel e, van de wet: a. implementeert de essentiële
+    entiteit of belangrijke entiteit maatregelen om het gebruik van kwaadaardige en ongeoorloofde software
+    in haar netwerk- en informatiesystemen te detecteren en te voorkomen; b. voert de essentiële entiteit
+    of belangrijke entiteit, waar passend, periodiek kwetsbaarheidsscans uit en legt zij de resultaten
+    van deze scans vast; c. evalueert de essentiële entiteit of belangrijke entiteit haar blootstelling
+    aan relevante kwetsbaarheden en dreigingen waar ze kennis van heeft, voor zover artikel 17 van het
+    besluit daar niet reeds toe verplicht; d. verhelpt de essentiële entiteit of belangrijke entiteit
+    onverwijld kwetsbaarheden die een risico vormen voor de beveiliging van haar netwerk- en informatiesystemen,
+    of motiveert waarom de kwetsbaarheid niet of op een later moment verholpen wordt en documenteert dit.'
+- id: RegIenW:12-lid-4
+  vindplaats: art. 12 lid 4
+  ouder: RegIenW:12
+  tekst: 'Ter uitvoering van artikel 21, derde lid, onderdeel g, van de wet segmenteert de essentiële
+    entiteit of belangrijke entiteit: a. haar netwerk- en informatiesystemen in netwerken of zones overeenkomstig
+    de resultaten van de in artikel 7, vijfde lid, van het besluit bedoelde risicoanalyse; b. waar passend,
+    haar netwerk- en informatiesystemen van de netwerk- en informatiesystemen van derden.'
+- id: RegIenW:13
+  vindplaats: art. 13
+  titel: Beveiligingsaspecten ten aanzien van toegangsbeleid
+- id: RegIenW:13-lid-1
+  vindplaats: art. 13 lid 1
+  ouder: RegIenW:13
+  tekst: Het beleid, bedoeld in artikel 15, eerste lid, van het besluit, omvat het beleid over bevoorrechte
+    accounts en systeembeheeraccounts.
+- id: RegIenW:13-lid-2
+  vindplaats: art. 13 lid 2
+  ouder: RegIenW:13
+  tekst: 'Het beleid, bedoeld in artikel 15, eerste lid, van het besluit, zorgt ervoor dat: a. sterke
+    identificatie-, authenticatie-, en autorisatieprocedures voor bevoorrechte accounts en systeembeheeraccounts
+    worden toegepast; b. voorrechten op het gebied van systeembeheer zoveel mogelijk geïndividualiseerd
+    en beperkt worden toegekend; c. voorrechten op het gebied van systeembeheer uitsluitend voor systeembeheer
+    worden gebruikt.'

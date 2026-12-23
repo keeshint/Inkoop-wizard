@@ -1,0 +1,14 @@
+# Open standaarden van Forum Standaardisatie. Id = KADER:vindplaats; eisen verwijzen hiernaar.
+# Alleen verwijzingen. De lijst verandert; de actuele stand staat op de website van het Forum.
+kader:
+  code: ForumStd
+  naam: Pas toe of leg uit (Forum Standaardisatie)
+  soort: beleid
+  publicatie: Lijst open standaarden en Beslisboom, forumstandaardisatie.nl, geraadpleegd op 23 december 2026. Voor medeoverheden een bestuurlijke afspraak, geen wet
+items:
+- id: ForumStd:Lijst
+  vindplaats: Lijst
+  titel: Lijst open standaarden, onderdeel verplicht (pas toe of leg uit)
+- id: ForumStd:Beslisboom
+  vindplaats: Beslisboom
+  titel: Beslisboom open standaarden

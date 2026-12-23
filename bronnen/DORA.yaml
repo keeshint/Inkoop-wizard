@@ -1,0 +1,536 @@
+# DORA (Verordening (EU) 2022/2554): alleen de artikelen over het toepassingsgebied en over ICT-leveranciers (2 en 28 t/m 30), gemaakt met scripts/import_eu_publicatieblad.py.
+# Normtekst: niet met de hand wijzigen (zie CONTRIBUTING.md).
+kader:
+  code: DORA
+  naam: DORA (Verordening (EU) 2022/2554)
+  soort: verordening
+  publicatie: Publicatieblad van de Europese Unie, L 333 van 27 december 2022, blz. 1 (celex 32022R2554)
+  selectie: de artikelen over het toepassingsgebied en over ICT-leveranciers (2 en 28 t/m 30)
+items:
+- id: DORA:2
+  vindplaats: art. 2
+  titel: Toepassingsgebied
+- id: DORA:2-lid-1
+  vindplaats: art. 2 lid 1
+  ouder: DORA:2
+  tekst: 'Onverminderd de leden 3 en 4 is deze verordening van toepassing op de volgende entiteiten:'
+- id: DORA:2-lid-1-sub-a
+  vindplaats: art. 2 lid 1 sub a
+  ouder: DORA:2-lid-1
+  tekst: kredietinstellingen;
+- id: DORA:2-lid-1-sub-b
+  vindplaats: art. 2 lid 1 sub b
+  ouder: DORA:2-lid-1
+  tekst: betalingsinstellingen, met inbegrip van bij Richtlijn (EU) 2015/2366 vrijgestelde betalingsinstellingen;
+- id: DORA:2-lid-1-sub-c
+  vindplaats: art. 2 lid 1 sub c
+  ouder: DORA:2-lid-1
+  tekst: aanbieders van rekeninginformatiediensten;
+- id: DORA:2-lid-1-sub-d
+  vindplaats: art. 2 lid 1 sub d
+  ouder: DORA:2-lid-1
+  tekst: instellingen voor elektronisch geld, met inbegrip van krachtens Richtlijn 2009/110/EG vrijgestelde
+    instellingen voor elektronisch geld;
+- id: DORA:2-lid-1-sub-e
+  vindplaats: art. 2 lid 1 sub e
+  ouder: DORA:2-lid-1
+  tekst: beleggingsondernemingen;
+- id: DORA:2-lid-1-sub-f
+  vindplaats: art. 2 lid 1 sub f
+  ouder: DORA:2-lid-1
+  tekst: aanbieders van cryptoactivadiensten met een vergunning op grond van een Verordening van het Europees
+    Parlement en de Raad betreffende markten in cryptoactiva en tot wijziging van Verordeningen (EU) nr.
+    1093/2010 en (EU) nr. 1095/2010 en Richtlijnen 2013/36/EU en (EU) 2019/1937 (“de verordening betreffende
+    markten in cryptoactiva”) en emittenten van asset-referenced tokens;
+- id: DORA:2-lid-1-sub-g
+  vindplaats: art. 2 lid 1 sub g
+  ouder: DORA:2-lid-1
+  tekst: centrale effectenbewaarinstellingen;
+- id: DORA:2-lid-1-sub-h
+  vindplaats: art. 2 lid 1 sub h
+  ouder: DORA:2-lid-1
+  tekst: centrale tegenpartijen;
+- id: DORA:2-lid-1-sub-i
+  vindplaats: art. 2 lid 1 sub i
+  ouder: DORA:2-lid-1
+  tekst: handelsplatformen;
+- id: DORA:2-lid-1-sub-j
+  vindplaats: art. 2 lid 1 sub j
+  ouder: DORA:2-lid-1
+  tekst: transactieregisters;
+- id: DORA:2-lid-1-sub-k
+  vindplaats: art. 2 lid 1 sub k
+  ouder: DORA:2-lid-1
+  tekst: beheerders van alternatieve beleggingsinstellingen;
+- id: DORA:2-lid-1-sub-l
+  vindplaats: art. 2 lid 1 sub l
+  ouder: DORA:2-lid-1
+  tekst: beheermaatschappijen;
+- id: DORA:2-lid-1-sub-m
+  vindplaats: art. 2 lid 1 sub m
+  ouder: DORA:2-lid-1
+  tekst: aanbieders van datarapporteringsdiensten;
+- id: DORA:2-lid-1-sub-n
+  vindplaats: art. 2 lid 1 sub n
+  ouder: DORA:2-lid-1
+  tekst: verzekerings- en herverzekeringsondernemingen;
+- id: DORA:2-lid-1-sub-o
+  vindplaats: art. 2 lid 1 sub o
+  ouder: DORA:2-lid-1
+  tekst: verzekeringstussenpersonen, herverzekeringstussenpersonen en nevenverzekeringstussenpersonen;
+- id: DORA:2-lid-1-sub-p
+  vindplaats: art. 2 lid 1 sub p
+  ouder: DORA:2-lid-1
+  tekst: instellingen voor bedrijfspensioenvoorziening;
+- id: DORA:2-lid-1-sub-q
+  vindplaats: art. 2 lid 1 sub q
+  ouder: DORA:2-lid-1
+  tekst: ratingbureaus;
+- id: DORA:2-lid-1-sub-r
+  vindplaats: art. 2 lid 1 sub r
+  ouder: DORA:2-lid-1
+  tekst: beheerders van kritieke benchmarks;
+- id: DORA:2-lid-1-sub-s
+  vindplaats: art. 2 lid 1 sub s
+  ouder: DORA:2-lid-1
+  tekst: aanbieders van crowdfundingdiensten;
+- id: DORA:2-lid-1-sub-t
+  vindplaats: art. 2 lid 1 sub t
+  ouder: DORA:2-lid-1
+  tekst: securitisatieregisters;
+- id: DORA:2-lid-1-sub-u
+  vindplaats: art. 2 lid 1 sub u
+  ouder: DORA:2-lid-1
+  tekst: derde aanbieders van ICT-diensten.
+- id: DORA:2-lid-2
+  vindplaats: art. 2 lid 2
+  ouder: DORA:2
+  tekst: Voor de toepassing van deze verordening worden de in lid 1, punten a) tot en met t), bedoelde
+    entiteiten “financiële entiteiten” genoemd.
+- id: DORA:2-lid-3
+  vindplaats: art. 2 lid 3
+  ouder: DORA:2
+  tekst: 'Deze verordening is niet van toepassing op:'
+- id: DORA:2-lid-3-sub-a
+  vindplaats: art. 2 lid 3 sub a
+  ouder: DORA:2-lid-3
+  tekst: beheerders van alternatieve beleggingsinstellingen, als bedoeld in artikel 3, lid 2, van Richtlijn
+    2011/61/EU;
+- id: DORA:2-lid-3-sub-b
+  vindplaats: art. 2 lid 3 sub b
+  ouder: DORA:2-lid-3
+  tekst: verzekerings- en herverzekeringsondernemingen, als bedoeld in artikel 4 van Richtlijn 2009/138/EG;
+- id: DORA:2-lid-3-sub-c
+  vindplaats: art. 2 lid 3 sub c
+  ouder: DORA:2-lid-3
+  tekst: instellingen voor bedrijfspensioenvoorzieningen die pensioenregelingen uitvoeren die samen niet
+    meer dan 15 leden hebben;
+- id: DORA:2-lid-3-sub-d
+  vindplaats: art. 2 lid 3 sub d
+  ouder: DORA:2-lid-3
+  tekst: bij de artikelen 2 en 3 van Richtlijn 2014/65/EU vrijgestelde natuurlijke of rechtspersonen;
+- id: DORA:2-lid-3-sub-e
+  vindplaats: art. 2 lid 3 sub e
+  ouder: DORA:2-lid-3
+  tekst: verzekeringstussenpersonen, herverzekeringstussenpersonen en nevenverzekeringstussenpersonen
+    die micro-ondernemingen, dan wel kleine of middelgrote ondernemingen zijn;
+- id: DORA:2-lid-3-sub-f
+  vindplaats: art. 2 lid 3 sub f
+  ouder: DORA:2-lid-3
+  tekst: postcheque- en girodiensten als bedoeld in artikel 2, lid 5, punt 3), van Richtlijn 2013/36/EU.
+- id: DORA:2-lid-4
+  vindplaats: art. 2 lid 4
+  ouder: DORA:2
+  tekst: De lidstaten kunnen entiteiten als bedoeld in artikel 2, lid 5, punten 4) tot en met 23), van
+    Richtlijn 2013/36/EU die op hun respectieve grondgebied gevestigd zijn, uitsluiten van het toepassingsgebied
+    van deze verordening. Wanneer een lidstaat van deze mogelijkheid gebruikmaakt, stelt hij de Commissie
+    daarvan in kennis, alsmede van alle latere wijzigingen in dat verband. De Commissie maakt die informatie
+    openbaar op haar website of via andere gemakkelijk toegankelijke middelen.
+- id: DORA:28
+  vindplaats: art. 28
+  titel: Algemene beginselen
+- id: DORA:28-lid-1
+  vindplaats: art. 28 lid 1
+  ouder: DORA:28
+  tekst: 'Financiële entiteiten beheren het ICT-risico van derde aanbieders als integrerend onderdeel
+    van het ICT-risico binnen hun kader voor ICT-risicobeheer als bedoeld in artikel 6, lid 1, en in overeenstemming
+    met de volgende beginselen:'
+- id: DORA:28-lid-1-sub-a
+  vindplaats: art. 28 lid 1 sub a
+  ouder: DORA:28-lid-1
+  tekst: financiële entiteiten die contractuele overeenkomsten voor het gebruik van ICT-diensten voor
+    hun bedrijfsactiviteiten hebben getroffen, blijven te allen tijde volledig verantwoordelijk voor de
+    naleving en de verantwoording van alle verplichtingen uit hoofde van deze verordening en het toepasselijke
+    recht inzake financiële diensten;
+- id: DORA:28-lid-1-sub-b
+  vindplaats: art. 28 lid 1 sub b
+  ouder: DORA:28-lid-1
+  tekst: 'het beheer van het ICT-risico van derde aanbieders door financiële entiteiten wordt uitgevoerd
+    aan de hand van het evenredigheidsbeginsel, rekening houdend met: i) de aard, de schaal, de complexiteit
+    en het belang van ICT-gerelateerde afhankelijkheden, ii) de risico’s die voortvloeien uit contractuele
+    overeenkomsten met derde aanbieders inzake het gebruik van ICT-diensten, rekening houdend met het
+    kritieke karakter of het belang van de respectieve diensten, processen of functies en met de potentiële
+    gevolgen voor de continuïteit en de beschikbaarheid van financiële diensten en activiteiten, op individueel
+    en groepsniveau.'
+- id: DORA:28-lid-2
+  vindplaats: art. 28 lid 2
+  ouder: DORA:28
+  tekst: Als onderdeel van hun kader voor ICT-risicobeheer stellen financiële entiteiten die geen entiteiten
+    zijn in de zin van artikel 16, lid 1, eerste alinea, en geen micro-ondernemingen zijn, een strategie
+    inzake ICT-risico van derde aanbieders vast en herzien zij deze regelmatig, rekening houdend met de
+    in artikel 6, lid 9, bedoelde multi-vendorstrategie, indien van toepassing. De strategie inzake ICT-risico
+    van derde aanbieders omvat een beleid inzake het gebruik van door derde aanbieders verleende ICT-diensten
+    die kritieke of belangrijke functies ondersteunen en is van toepassing op individuele basis en, in
+    voorkomend geval, op gesubconsolideerde en geconsolideerde basis. Op basis van een beoordeling van
+    het algehele risicoprofiel van de financiële entiteit en de schaal en complexiteit van de zakelijke
+    diensten, evalueert het leidinggevend orgaan regelmatig de vastgestelde risico’s met betrekking tot
+    de contractuele overeenkomsten inzake het gebruik van ICT-diensten die kritieke of belangrijke functies
+    ondersteunen.
+- id: DORA:28-lid-3
+  vindplaats: art. 28 lid 3
+  ouder: DORA:28
+  tekst: Als onderdeel van hun kader voor ICT-risicobeheer handhaven en actualiseren financiële entiteiten
+    op het niveau van de entiteit en op gesubconsolideerd en geconsolideerd niveau een informatieregister
+    met betrekking tot alle contractuele overeenkomsten over het gebruik van door derde aanbieders verleende
+    ICT-diensten. De in de eerste alinea bedoelde contractuele overeenkomsten worden naar behoren gedocumenteerd,
+    met een onderscheid tussen die welke van toepassing zijn op ICT-diensten ter ondersteuning van kritieke
+    of belangrijke functies en die welke daarop niet van toepassing zijn. Financiële entiteiten rapporteren
+    ten minste jaarlijks aan de bevoegde autoriteiten over het aantal nieuwe overeenkomsten inzake het
+    gebruik van ICT-diensten, de categorieën van derde aanbieders van ICT-diensten, het soort contractuele
+    overeenkomsten en de ICT-diensten en -functies die worden geleverd. Financiële entiteiten stellen
+    de bevoegde autoriteit op verzoek het volledige informatieregister of desgevraagd specifieke onderdelen
+    daarvan ter beschikking, samen met alle informatie die noodzakelijk wordt geacht om doeltreffend toezicht
+    op de financiële entiteit mogelijk te maken. Financiële entiteiten stellen de bevoegde autoriteit
+    tijdig in kennis van geplande contractuele overeenkomsten inzake het gebruik van ICT-diensten die
+    kritieke of belangrijke functies ondersteunen en van het feit dat een functie cruciaal of belangrijk
+    is geworden.
+- id: DORA:28-lid-4
+  vindplaats: art. 28 lid 4
+  ouder: DORA:28
+  tekst: 'Vóór het sluiten van een contractuele overeenkomst inzake het gebruik van ICT-diensten:'
+- id: DORA:28-lid-4-sub-a
+  vindplaats: art. 28 lid 4 sub a
+  ouder: DORA:28-lid-4
+  tekst: beoordelen financiële entiteiten of de contractuele overeenkomst betrekking heeft op het gebruik
+    van ICT-diensten die een kritieke of belangrijke functie ondersteunen;
+- id: DORA:28-lid-4-sub-b
+  vindplaats: art. 28 lid 4 sub b
+  ouder: DORA:28-lid-4
+  tekst: beoordelen zij of aan de toezichtvoorwaarden voor het sluiten van het contract is voldaan;
+- id: DORA:28-lid-4-sub-c
+  vindplaats: art. 28 lid 4 sub c
+  ouder: DORA:28-lid-4
+  tekst: identificeren en beoordelen zij alle relevante risico’s met betrekking tot de contractuele overeenkomst,
+    met inbegrip van de mogelijkheid dat deze contractuele overeenkomst kan leiden tot een versterking
+    van het ICT-concentratierisico als bedoeld in artikel 29;
+- id: DORA:28-lid-4-sub-d
+  vindplaats: art. 28 lid 4 sub d
+  ouder: DORA:28-lid-4
+  tekst: verrichten zij due-diligenceonderzoeken over toekomstige derde aanbieders van ICT-diensten en
+    waarborgen zij gedurende de gehele selectie- en beoordelingsprocedure dat de derde aanbieder van ICT-diensten
+    geschikt is;
+- id: DORA:28-lid-4-sub-e
+  vindplaats: art. 28 lid 4 sub e
+  ouder: DORA:28-lid-4
+  tekst: identificeren en beoordelen zij belangenconflicten die kunnen voortkomen uit de contractuele
+    overeenkomst.
+- id: DORA:28-lid-5
+  vindplaats: art. 28 lid 5
+  ouder: DORA:28
+  tekst: Financiële entiteiten mogen alleen contractuele overeenkomsten sluiten met derde aanbieders van
+    ICT-diensten die voldoen aan passende normen op het gebied van informatiebeveiliging. Wanneer die
+    contractuele overeenkomsten kritieke of belangrijke functies betreffen, letten financiële entiteiten
+    er vóór het sluiten van de overeenkomsten op dat derde aanbieders van ICT-diensten gebruikmaken van
+    de meest actuele en hoogste normen voor informatiebeveiliging.
+- id: DORA:28-lid-6
+  vindplaats: art. 28 lid 6
+  ouder: DORA:28
+  tekst: Bij het uitoefenen van toegangs-, inspectie- en auditrechten ten aanzien van de derde aanbieder
+    van ICT-diensten bepalen financiële entiteiten op basis van een risicogebaseerde benadering vooraf
+    de frequentie van de audits en inspecties alsook de te controleren gebieden, door algemeen aanvaarde
+    auditnormen in acht te nemen in overeenstemming met de instructies van de toezichthouder inzake het
+    gebruik en de integratie van deze auditnormen. Indien met derde aanbieders van ICT-diensten afgesloten
+    contractuele overeenkomsten inzake het gebruik van ICT-diensten een hoog niveau van technische complexiteit
+    inhouden, verifieert de financiële entiteit dat interne of externe auditors, of een pool van auditors,
+    over passende vaardigheden en kennis beschikken om de desbetreffende audits en beoordelingen doeltreffend
+    uit te voeren.
+- id: DORA:28-lid-7
+  vindplaats: art. 28 lid 7
+  ouder: DORA:28
+  tekst: 'Financiële entiteiten zorgen ervoor dat contractuele overeenkomsten inzake het gebruik van ICT-diensten
+    in elk van de volgende omstandigheden kunnen worden beëindigd:'
+- id: DORA:28-lid-7-sub-a
+  vindplaats: art. 28 lid 7 sub a
+  ouder: DORA:28-lid-7
+  tekst: bij ernstige overtreding van de toepasselijke wetten, voorschriften of contractuele voorwaarden
+    door de derde aanbieder van ICT-diensten;
+- id: DORA:28-lid-7-sub-b
+  vindplaats: art. 28 lid 7 sub b
+  ouder: DORA:28-lid-7
+  tekst: in omstandigheden die in de loop van de monitoring van het ICT-risico van derde aanbieders worden
+    vastgesteld, waarvan wordt aangenomen dat deze wijzigingen kunnen brengen in de uitvoering van de
+    functies waarin de contractuele overeenkomst voorziet, met inbegrip van materiële wijzigingen die
+    de overeenkomst of de situatie van de derde aanbieder van ICT-diensten nadelig beïnvloeden;
+- id: DORA:28-lid-7-sub-c
+  vindplaats: art. 28 lid 7 sub c
+  ouder: DORA:28-lid-7
+  tekst: bij klaarblijkelijke zwakheden van de derde aanbieder van ICT-diensten in verband met zijn algemeen
+    beheer van het ICT-risico en in het bijzonder met de manier waarop hij zorgt voor de beschikbaarheid,
+    authenticiteit, integriteit en vertrouwelijkheid van persoonlijke of anderszins gevoelige gegevens
+    of niet-persoonsgebonden gegevens;
+- id: DORA:28-lid-7-sub-d
+  vindplaats: art. 28 lid 7 sub d
+  ouder: DORA:28-lid-7
+  tekst: indien de bevoegde autoriteit niet langer doeltreffend toezicht kan uitoefenen op de financiële
+    entiteit ten gevolge van de voorwaarden van of de omstandigheden in verband met de respectieve contractuele
+    overeenkomst.
+- id: DORA:28-lid-8
+  vindplaats: art. 28 lid 8
+  ouder: DORA:28
+  tekst: 'Voor ICT-diensten die kritieke of belangrijke functies ondersteunen, voeren financiële entiteiten
+    exitstrategieën in. In de exitstrategieën wordt rekening gehouden met risico’s die zich op het niveau
+    van derde aanbieders van ICT-diensten kunnen voordoen, met name een mogelijk falen van deze aanbieders,
+    een verslechtering van de kwaliteit van de geleverde ICT-diensten, verstoring van de bedrijfsactiviteiten
+    ten gevolge van ongeschikte of falende dienstverlening van ICT-diensten of materiële risico’s in verband
+    met de passende en permanente inzet van de respectieve ICT-dienst, of de beëindiging van contractuele
+    overeenkomsten met derde aanbieders van ICT-diensten onder een van de in lid 7 bedoelde omstandigheden.
+    Financiële entiteiten zorgen ervoor dat zij de mogelijkheid hebben om contractuele overeenkomsten
+    te beëindigen: Exitplannen zijn alomvattend en gedocumenteerd en worden overeenkomstig de in artikel
+    4, lid 2, genoemde criteria voldoende getest en regelmatig geëvalueerd. Financiële entiteiten reiken
+    alternatieve oplossingen aan en ontwikkelen overgangsplannen die hen in staat stellen contractueel
+    overeengekomen ICT-diensten en de desbetreffende gegevens van de derde aanbieder van ICT-diensten
+    te verwijderen en deze veilig en integraal over te dragen aan alternatieve aanbieders of deze opnieuw
+    in het eigen bedrijf te integreren. Financiële entiteiten beschikken over passende noodmaatregelen
+    om de bedrijfscontinuïteit te handhaven indien omstandigheden als bedoeld in de eerste alinea zich
+    voordoen.'
+- id: DORA:28-lid-8-sub-a
+  vindplaats: art. 28 lid 8 sub a
+  ouder: DORA:28-lid-8
+  tekst: zonder verstoring van hun bedrijfsactiviteiten,
+- id: DORA:28-lid-8-sub-b
+  vindplaats: art. 28 lid 8 sub b
+  ouder: DORA:28-lid-8
+  tekst: zonder dat de naleving van de regelgevingsvereisten wordt beperkt,
+- id: DORA:28-lid-8-sub-c
+  vindplaats: art. 28 lid 8 sub c
+  ouder: DORA:28-lid-8
+  tekst: zonder dat afbreuk wordt gedaan aan de continuïteit en de kwaliteit van aan cliënten geleverde
+    diensten.
+- id: DORA:28-lid-9
+  vindplaats: art. 28 lid 9
+  ouder: DORA:28
+  tekst: De ETA’s ontwikkelen via het Gemengd Comité ontwerpen van technische uitvoeringsnormen voor de
+    vaststelling van standaardmodellen ten behoeve van het in lid 3 bedoelde informatieregister, waarin
+    informatie wordt opgenomen inzake het gebruik van ICT-diensten die voor alle contractuele overeenkomsten
+    van toepassing is. De ETA’s leggen deze ontwerpen van technische uitvoeringsnormen uiterlijk op 17
+    januari 2024 voor aan de Commissie. Aan de Commissie wordt de bevoegdheid verleend om de in de eerste
+    alinea bedoelde technische uitvoeringsnormen vast te stellen overeenkomstig artikel 15 van de Verordeningen
+    (EU) nr. 1093/2010, (EU) nr. 1094/2010 en (EU) nr. 1095/2010.
+- id: DORA:28-lid-10
+  vindplaats: art. 28 lid 10
+  ouder: DORA:28
+  tekst: De ETA’s ontwikkelen via het Gemengd Comité ontwerpen van technische reguleringsnormen tot nadere
+    bepaling van de gedetailleerde inhoud van het in lid 2 bedoelde beleid met betrekking tot de contractuele
+    overeenkomsten inzake het gebruik van door derde aanbieders verleende ICT-diensten die kritieke of
+    belangrijke functies ondersteunen. Bij het ontwikkelen van die ontwerpen van technische reguleringsnormen
+    houden de ETA’s rekening met de omvang en het algehele risicoprofiel van de financiële entiteit en
+    met de aard, schaal en complexiteit van de diensten, activiteiten en verrichtingen ervan. De ETA’s
+    leggen deze ontwerpen van technische reguleringsnormen uiterlijk op 17 januari 2024 voor aan de Commissie.
+    Aan de Commissie wordt de bevoegdheid gedelegeerd om deze verordening aan te vullen door de in de
+    eerste alinea bedoelde technische reguleringsnormen vast te stellen overeenkomstig de artikelen 10
+    tot en met 14 van de Verordeningen (EU) nr. 1093/2010, (EU) nr. 1094/2010 en (EU) nr. 1095/2010.
+- id: DORA:29
+  vindplaats: art. 29
+  titel: Voorlopige beoordeling van het ICT-concentratierisico op het niveau van de entiteit
+- id: DORA:29-lid-1
+  vindplaats: art. 29 lid 1
+  ouder: DORA:29
+  tekst: 'Bij het identificeren en beoordelen van de in artikel 28, lid 4, punt c), bedoelde risico’s
+    houden financiële entiteiten eveneens rekening met de vraag of de beoogde sluiting van een contractuele
+    overeenkomst inzake ICT-diensten die kritieke of belangrijke functies ondersteunen, zou leiden tot
+    een van de volgende situaties waarin: Financiële entiteiten wegen de baten en kosten af van alternatieve
+    oplossingen, zoals het gebruik van verschillende derde aanbieders van ICT-diensten, rekening houdend
+    met de vraag of en hoe de voorgenomen oplossingen aansluiten bij de zakelijke behoeften en doelstellingen
+    waarin hun strategie inzake digitale weerbaarheid voorziet.'
+- id: DORA:29-lid-1-sub-a
+  vindplaats: art. 29 lid 1 sub a
+  ouder: DORA:29-lid-1
+  tekst: zij een contract sluiten met een derde aanbieder van ICT-diensten die niet gemakkelijk substitueerbaar
+    is, of
+- id: DORA:29-lid-1-sub-b
+  vindplaats: art. 29 lid 1 sub b
+  ouder: DORA:29-lid-1
+  tekst: zij beschikken over meerdere contractuele overeenkomsten inzake de verlening van ICT-diensten
+    die kritieke of belangrijke functies ondersteunen, met dezelfde derde aanbieder van ICT-diensten of
+    met nauw verbonden derde aanbieders van ICT-diensten.
+- id: DORA:29-lid-2
+  vindplaats: art. 29 lid 2
+  ouder: DORA:29
+  tekst: Wanneer de contractuele overeenkomsten inzake het gebruik van ICT-diensten die kritieke of belangrijke
+    functies ondersteunen de mogelijkheid inhouden dat een derde aanbieder ICT-diensten die een kritieke
+    of belangrijke functie ondersteunen verder uitbesteedt aan andere derde aanbieders van ICT-diensten,
+    wegen de financiële entiteiten de baten en risico’s af die uit een dergelijke uitbesteding kunnen
+    voortkomen, met name in het geval van een in een derde land gevestigde ICT-subcontractant. Indien
+    contractuele overeenkomsten ICT-diensten betreffen die kritieke of belangrijke functies ondersteunen,
+    houden financiële entiteiten terdege rekening met bepalingen van insolventierecht die in geval van
+    faillissement van de derde aanbieder van ICT-diensten van toepassing zouden zijn alsook met beperkingen
+    die zich met betrekking tot het dringende herstel van de gegevens van de financiële entiteit zouden
+    kunnen voordoen. Indien contractuele overeenkomsten inzake het gebruik van ICT-diensten die kritieke
+    of belangrijke functies ondersteunen met een in een derde land gevestigde derde aanbieder van ICT-diensten
+    worden gesloten, houden financiële entiteiten, bovenop de in de tweede alinea bedoelde overwegingen,
+    ook rekening met de naleving van de gegevensbeschermingsregels van de Unie en de doeltreffende handhaving
+    van de wet in dat derde land. Indien contractuele overeenkomsten inzake het gebruik van ICT-diensten
+    die kritieke of belangrijke functies ondersteunen uitbesteding mogelijk maken, beoordelen financiële
+    entiteiten of en hoe potentieel lange of complexe uitbestedingsketens van invloed kunnen zijn op hun
+    vermogen om de contractueel overeengekomen functies volledig te monitoren en op het vermogen van de
+    bevoegde autoriteit om in dat verband doeltreffend toezicht uit te oefenen op de financiële entiteit.
+- id: DORA:30
+  vindplaats: art. 30
+  titel: Belangrijke contractuele bepalingen
+- id: DORA:30-lid-1
+  vindplaats: art. 30 lid 1
+  ouder: DORA:30
+  tekst: De rechten en plichten van de financiële entiteit en van de derde aanbieder van ICT-diensten
+    worden duidelijk toegewezen en schriftelijk vastgesteld. Het volledige contract omvat de overeenkomsten
+    inzake dienstverleningsniveau en wordt opgenomen in één schriftelijk document dat voor de partijen
+    beschikbaar is op papier, of in een document met een ander, downloadbaar, duurzaam en toegankelijk
+    formaat.
+- id: DORA:30-lid-2
+  vindplaats: art. 30 lid 2
+  ouder: DORA:30
+  tekst: 'De contractuele overeenkomsten inzake het gebruik van ICT-diensten bevatten ten minste de volgende
+    elementen:'
+- id: DORA:30-lid-2-sub-a
+  vindplaats: art. 30 lid 2 sub a
+  ouder: DORA:30-lid-2
+  tekst: een duidelijke en volledige beschrijving van alle door de derde aanbieder van ICT-diensten te
+    leveren functies en ICT-diensten, met vermelding of het uitbesteden van een ICT-dienst die een kritieke
+    of belangrijke functie ondersteunt, of van materiële onderdelen daarvan, is toegestaan en indien dit
+    het geval is, welke voorwaarden op die uitbesteding van toepassing zijn;
+- id: DORA:30-lid-2-sub-b
+  vindplaats: art. 30 lid 2 sub b
+  ouder: DORA:30-lid-2
+  tekst: de locaties, met name de regio’s of landen, waar de contractueel overeengekomen of uitbestede
+    functies en ICT-diensten moeten worden geleverd en waar gegevens moeten worden verwerkt, met inbegrip
+    van de opslaglocatie, en de verplichting voor de derde aanbieder van ICT-diensten om de financiële
+    entiteit vooraf in kennis te stellen indien hij voornemens is van locatie te veranderen;
+- id: DORA:30-lid-2-sub-c
+  vindplaats: art. 30 lid 2 sub c
+  ouder: DORA:30-lid-2
+  tekst: bepalingen inzake beschikbaarheid, authenticiteit, integriteit en vertrouwelijkheid met betrekking
+    tot de bescherming van gegevens, met inbegrip van persoonsgegevens;
+- id: DORA:30-lid-2-sub-d
+  vindplaats: art. 30 lid 2 sub d
+  ouder: DORA:30-lid-2
+  tekst: bepalingen inzake het waarborgen van de toegang, het herstel en de teruggave in een gemakkelijk
+    toegankelijk formaat van door de financiële entiteit verwerkte persoonsgegevens en niet-persoonsgebonden
+    gegevens in geval van insolventie, afwikkeling of stopzetting van de bedrijfsactiviteiten van de derde
+    aanbieder van ICT-diensten, of in geval van beëindiging van de contractuele overeenkomsten;
+- id: DORA:30-lid-2-sub-e
+  vindplaats: art. 30 lid 2 sub e
+  ouder: DORA:30-lid-2
+  tekst: beschrijvingen van het dienstenniveau, met inbegrip van actualiseringen en herzieningen daarvan;
+- id: DORA:30-lid-2-sub-f
+  vindplaats: art. 30 lid 2 sub f
+  ouder: DORA:30-lid-2
+  tekst: de verplichting van de derde aanbieder van ICT-diensten om de financiële entiteit zonder extra
+    kosten, of tegen een vooraf bepaalde kostprijs, bijstand te verlenen wanneer zich een incident voordoet
+    dat verband houdt met de aan de financiële entiteit geleverde ICT-dienst;
+- id: DORA:30-lid-2-sub-g
+  vindplaats: art. 30 lid 2 sub g
+  ouder: DORA:30-lid-2
+  tekst: de verplichting van de derde aanbieder van ICT-diensten om volledige medewerking te verlenen
+    aan de bevoegde autoriteiten en de afwikkelingsautoriteiten van de financiële entiteit, met inbegrip
+    van de door hen aangestelde personen;
+- id: DORA:30-lid-2-sub-h
+  vindplaats: art. 30 lid 2 sub h
+  ouder: DORA:30-lid-2
+  tekst: beëindigingsrechten en de bijbehorende minimumopzegtermijnen voor de beëindiging van de contractuele
+    overeenkomsten, in overeenstemming met de verwachtingen van de bevoegde autoriteiten en de afwikkelingsautoriteiten;
+- id: DORA:30-lid-2-sub-i
+  vindplaats: art. 30 lid 2 sub i
+  ouder: DORA:30-lid-2
+  tekst: de voorwaarden voor deelname van derde aanbieders van ICT-diensten aan bewustmakingsprogramma’s
+    op het gebied van ICT-beveiliging en opleidingen inzake digitale operationele weerbaarheid van de
+    financiële entiteiten, overeenkomstig artikel 13, lid 6.
+- id: DORA:30-lid-3
+  vindplaats: art. 30 lid 3
+  ouder: DORA:30
+  tekst: 'De contractuele overeenkomsten inzake het gebruik van ICT-diensten die kritieke of belangrijke
+    functies ondersteunen, omvatten, bovenop de in lid 2 genoemde elementen, ten minste het volgende:
+    In afwijking van punt e) kunnen de derde aanbieder van ICT-diensten en de financiële entiteit die
+    een micro-onderneming is, overeenkomen dat de rechten van toegang, inspectie en audit van de financiële
+    entiteit mogen worden gedelegeerd aan een onafhankelijke derde partij die wordt aangesteld door de
+    derde aanbieder van ICT-diensten, en dat de financiële entiteit de derde partij te allen tijde om
+    informatie en garanties kan verzoeken met betrekking tot de prestaties van de derde aanbieder van
+    ICT-diensten.'
+- id: DORA:30-lid-3-sub-a
+  vindplaats: art. 30 lid 3 sub a
+  ouder: DORA:30-lid-3
+  tekst: beschrijvingen van het niveau van volledige dienstverlening, met inbegrip van actualiseringen
+    en herzieningen daarvan met nauwkeurige kwantitatieve en kwalitatieve prestatiedoelstellingen binnen
+    de overeengekomen dienstverleningsniveaus, teneinde de financiële entiteit in staat te stellen een
+    doeltreffende monitoring van de ICT-diensten te verrichten en onverwijld passende corrigerende maatregelen
+    te nemen wanneer de overeengekomen dienstverleningsniveaus niet worden gehaald;
+- id: DORA:30-lid-3-sub-b
+  vindplaats: art. 30 lid 3 sub b
+  ouder: DORA:30-lid-3
+  tekst: kennisgevingstermijnen en rapportageverplichtingen van de derde aanbieder van ICT-diensten ten
+    aanzien van de financiële entiteit, met inbegrip van de kennisgeving van ontwikkelingen die materiële
+    gevolgen kunnen hebben voor het vermogen van de derde aanbieder om op doeltreffende wijze de ICT-diensten
+    die kritieke of belangrijke functies ondersteunen te leveren in overeenstemming met de afgesproken
+    dienstverleningsniveaus;
+- id: DORA:30-lid-3-sub-c
+  vindplaats: art. 30 lid 3 sub c
+  ouder: DORA:30-lid-3
+  tekst: verplichtingen voor de derde aanbieder van ICT-diensten om bedrijfsnoodplannen in te voeren en
+    te testen en te beschikken over ICT-beveiligingsmaatregelen, -instrumenten en -beleidslijnen waarmee
+    de financiële entiteit kan zorgen voor een passend niveau van veiligheid bij het verlenen van diensten
+    in overeenstemming met haar regelgevingskader;
+- id: DORA:30-lid-3-sub-d
+  vindplaats: art. 30 lid 3 sub d
+  ouder: DORA:30-lid-3
+  tekst: de verplichting voor de derde aanbieder van ICT-diensten om deel te nemen aan en volledig mee
+    te werken bij de TLPT van de financiële entiteit als bedoeld in de artikelen 26 en 27;
+- id: DORA:30-lid-3-sub-e
+  vindplaats: art. 30 lid 3 sub e
+  ouder: DORA:30-lid-3
+  tekst: 'het recht om de prestaties van de derde aanbieder van ICT-diensten permanent te monitoren, hetgeen
+    het volgende inhoudt: i) onbeperkte rechten van toegang, inspectie en audit door de financiële entiteit
+    of een daartoe aangestelde derde partij alsook door de bevoegde autoriteit, en het recht om ter plaatse
+    kopieën van relevante documenten te maken indien deze cruciaal zijn voor de activiteiten van de derde
+    aanbieder van ICT-diensten, waarbij de doeltreffende uitoefening van dit recht niet wordt belemmerd
+    of beperkt door andere contractuele overeenkomsten of ander uitvoeringsbeleid; ii) het recht om andere
+    garantieniveaus overeen te komen indien de rechten van andere cliënten worden aangetast; iii) de verplichting
+    van de derde aanbieder van ICT-diensten om tijdens de door de bevoegde autoriteiten, de lead overseer,
+    de financiële entiteit of een aangestelde derde partij ter plaatse uitgevoerde inspecties en audits
+    volledig mee te werken, en iv) de verplichting om bijzonderheden te verschaffen over het toepassingsgebied,
+    te volgen procedures en de frequentie van dergelijke inspecties en audits;'
+- id: DORA:30-lid-3-sub-f
+  vindplaats: art. 30 lid 3 sub f
+  ouder: DORA:30-lid-3
+  tekst: 'exitstrategieën, met name de invoering van een verplichte passende overgangsperiode: i) waarin
+    de derde aanbieder van ICT-diensten de levering van de respectieve functies of ICT-diensten zal blijven
+    voortzetten, teneinde het risico op verstoring bij de financiële entiteit te beperken of voor een
+    doeltreffende afwikkeling en herstructurering te zorgen; ii) waarin de financiële entiteit kan overstappen
+    naar een andere derde aanbieder van ICT-diensten of naar interne oplossingen in overeenstemming met
+    de complexiteit van de geleverde dienst.'
+- id: DORA:30-lid-4
+  vindplaats: art. 30 lid 4
+  ouder: DORA:30
+  tekst: Bij onderhandelingen over contractuele overeenkomsten houden financiële entiteiten en derde aanbieders
+    van ICT-diensten rekening met het gebruik van modelcontractbepalingen die door overheidsinstanties
+    zijn ontwikkeld voor specifieke diensten.
+- id: DORA:30-lid-5
+  vindplaats: art. 30 lid 5
+  ouder: DORA:30
+  tekst: De ETA’s stellen via het Gemengd Comité ontwerpen van technische reguleringsnormen op tot nadere
+    bepaling van de in lid 2, punt a), genoemde elementen die een financiële entiteit nodig heeft om te
+    kunnen bepalen en te beoordelen wanneer over te gaan tot uitbesteding van ICT-diensten die kritieke
+    of belangrijke functies ondersteunen. Bij het opstellen van die ontwerpen van technische reguleringsnormen
+    houden de ETA’s rekening met de omvang en het algehele risicoprofiel van de financiële entiteit, en
+    met de aard, schaal en complexiteit van de diensten, activiteiten en verrichtingen ervan. De ETA’s
+    leggen deze ontwerpen van technische reguleringsnormen uiterlijk op 17 juli 2024 voor aan de Commissie.
+    Aan de Commissie wordt de bevoegdheid gedelegeerd om deze verordening aan te vullen door de in de
+    eerste alinea bedoelde technische reguleringsnormen vast te stellen overeenkomstig de artikelen 10
+    tot en met 14 van de Verordeningen (EU) nr. 1093/2010, (EU) nr. 1094/2010 en (EU) nr. 1095/2010.

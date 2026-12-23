@@ -9,7 +9,28 @@ afgeleid:
     - tbb3
     - tbb2
     - tbb1
-    berekend_in: tbb
+    berekend_in: abroTbb
+  bio2:
+    label: Organisatie past de BIO2 toe
+    waarden:
+    - ja
+    - nee
+    berekend_in: leidAf
+  bestuurslaag:
+    label: Bestuurslaag
+    waarden:
+    - rijk
+    - decentraal
+    - waterschap
+    - anders
+    berekend_in: leidAf
+  abro:
+    label: ABRO van toepassing (ja, vrijwillig of nee)
+    waarden:
+    - ja
+    - nee-ja
+    - nee-nee
+    berekend_in: leidAf
   borgingsniveau:
     label: Borgingsniveau
     waarden:
@@ -173,6 +194,71 @@ regels:
       - tbb3
       - tbb2
       - tbb1
+- id: virbi_rijk
+  omschrijving: Een leverancier krijgt gerubriceerde informatie van het Rijk of een zbo
+  voorwaarde:
+    alle:
+    - vraag: bestuurslaag
+      in:
+      - rijk
+    - vraag: gerubriceerd
+      in:
+      - depv
+      - stg_c
+      - stg_g
+      - stg_zg
+- id: virbi_depv
+  omschrijving: Informatie met rubricering Dep. VERTROUWELIJK van het Rijk of een zbo, zonder ABRO
+  voorwaarde:
+    alle:
+    - vraag: bestuurslaag
+      in:
+      - rijk
+    - vraag: gerubriceerd
+      in:
+      - depv
+    - vraag: abro
+      in:
+      - nee-nee
+- id: dora
+  omschrijving: Financiële entiteit die een ICT-dienst inkoopt (DORA)
+  voorwaarde:
+    alle:
+    - vraag: organisatie
+      in:
+      - privaat
+    - vraag: dora
+      in:
+      - ja
+    - vraag: dora_dienst
+      in:
+      - kritiek
+      - gewoon
+- id: dora_kritiek
+  omschrijving: ICT-dienst voor een kritieke of belangrijke functie (DORA)
+  voorwaarde:
+    alle:
+    - vraag: organisatie
+      in:
+      - privaat
+    - vraag: dora
+      in:
+      - ja
+    - vraag: dora_dienst
+      in:
+      - kritiek
+- id: rijk
+  omschrijving: Rijk of zbo van de centrale overheid
+  voorwaarde:
+    vraag: bestuurslaag
+    in:
+    - rijk
+- id: overheid
+  omschrijving: Overheidsorganisatie of andere organisatie die de BIO2 toepast
+  voorwaarde:
+    vraag: bio2
+    in:
+    - ja
 - id: nationale_veiligheid
   omschrijving: De Quickscan nationale veiligheid geeft een risico of mogelijk risico
   voorwaarde:
@@ -256,6 +342,40 @@ regels:
     - vraag: bio2
       in:
       - ja
+- id: email_overheid
+  omschrijving: Systeem dat e-mail verstuurt namens een BIO2-organisatie
+  voorwaarde:
+    alle:
+    - vraag: bio2
+      in:
+      - ja
+    - vraag: email
+      in:
+      - ja
+- id: handtekening_overheid
+  omschrijving: Geavanceerde of gekwalificeerde elektronische handtekeningen bij een BIO2-organisatie
+  voorwaarde:
+    alle:
+    - vraag: bio2
+      in:
+      - ja
+    - vraag: handtekening
+      in:
+      - ja
+- id: forum_beveiliging
+  omschrijving: Systeem op internet of met e-mail bij een BIO2-organisatie (BIO2 5.14.01)
+  voorwaarde:
+    alle:
+    - vraag: bio2
+      in:
+      - ja
+    - een_van:
+      - vraag: internet
+        in:
+        - ja
+      - vraag: email
+        in:
+        - ja
 - id: beveiligingstest
   omschrijving: Systeem dat via internet bereikbaar is (BIO2 8.08.05, elk niveau) of borgingsniveau N2 of hoger
   voorwaarde:

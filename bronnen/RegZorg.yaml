@@ -1,0 +1,15 @@
+# Cyberbeveiligingsregeling voor de zorg: alleen de zorgplichtartikelen, uit Staatscourant 2026, 28763 (Regeling van 12 augustus 2026), gemaakt met scripts/import_sectorregelingen.py.
+# Normtekst: niet met de hand wijzigen (zie CONTRIBUTING.md).
+kader:
+  code: RegZorg
+  naam: Cyberbeveiligingsregeling voor de zorg
+  soort: regeling
+  publicatie: Staatscourant 2026, 28763 (Regeling van 12 augustus 2026)
+  selectie: de artikelen over de zorgplicht
+items:
+- id: RegZorg:2.1
+  vindplaats: art. 2.1
+  titel: Maatregelen
+  tekst: 'De maatregelen, bedoeld in artikel 21, eerste lid, van de wet en hoofdstuk 4 van het besluit:
+    a. voldoen aantoonbaar aan het bepaalde in NEN 7510; b. voldoen aantoonbaar aan het bepaalde de NEN-ISO-IEC
+    27001 en NEN-ISO-IEC-27002; of c. hebben aantoonbaar een gelijkwaardig beschermingsniveau.'
