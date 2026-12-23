@@ -1,13 +1,15 @@
 id: D3.NEN.02
-titel: NEN 7510 — Unieke identificatie van zorgontvangers in het systeem
+titel: Patiënten uniek identificeren en dubbele dossiers samenvoegen
 domein: D3
 categorie: nen7510
 eis: >-
-  Het zorginformatiesysteem identificeert zorgontvangers op een unieke, ondubbelzinnige wijze conform
-  NEN 7510-2 §5.39.
+  Registreert de levering gegevens van patiënten, dan is elke patiënt uniek te identificeren. Dubbele
+  registraties van dezelfde patiënt zijn zichtbaar te maken en samen te voegen. Het samenvoegen is
+  voorbehouden aan bevoegde gebruikers, wordt gelogd en is te controleren.
 pve_tekst: >-
-  Het zorginformatiesysteem identificeert zorgontvangers uniek en ondubbelzinnig. Verwisseling van patiëntidentiteiten
-  is door technische maatregelen voorkomen. Identificatiemechanisme gedocumenteerd in productdocumentatie.
+  Registreert de levering gegevens van patiënten, dan is elke patiënt uniek te identificeren. Dubbele
+  registraties van dezelfde patiënt zijn zichtbaar te maken en samen te voegen. Het samenvoegen is
+  voorbehouden aan bevoegde gebruikers, wordt gelogd en is te controleren.
 niveau: verplicht
 moscow: must
 activatie: nen7510
@@ -15,13 +17,17 @@ van_toepassing:
   type:
   - cots
   - maatwerk
+  - saas
+  - managed
 verificatie:
-  n1: Productdocumentatie bevestigt unieke identificatie.
-  n2: Functionele test unieke identificatie uitgevoerd.
-  n3: Onafhankelijke beveiligingstest patiëntidentificatie.
+  n1: Werking beschreven in de documentatie.
+  n2: Unieke identificatie en samenvoegen gedemonstreerd bij de acceptatie.
+  n3: Samenvoegen getest met dubbele dossiers; logging van het samenvoegen gecontroleerd.
 bronnen:
 - NEN7510-2:5.39
-- Cbw:21-lid-3-sub-i
-- Cbb:15
-grondslag_oorspronkelijk: NEN 7510-2:2024 §5.39 | Cbw art. 21.3.i | Cbb art. 15
+opmerkingen:
+- >-
+  Herschreven op 23 december 2026 na toetsing aan de tekst van NEN 7510-2, 5.39. Het samenvoegen van dubbele
+  registraties ontbrak, en de eis gold ten onrechte niet voor diensten. De eisen aan bevoegdheid en logging
+  bij het samenvoegen zijn onze uitwerking van de zorgvuldigheid die de norm vraagt.
 status: concept

@@ -20,6 +20,10 @@ per_niveau:
   n3: >-
     MFA geldt voor alle gebruikers en beheerders. Beheerders gebruiken een vorm die bestand is tegen
     phishing, zoals een hardwaretoken of passkey.
+aanvullingen:
+- als: nen7510
+  tekst: >-
+    Bij gezondheidsgegevens geldt MFA op elk borgingsniveau voor alle gebruikers.
 niveau: normatief
 moscow: must
 activatie: always
@@ -40,7 +44,10 @@ bronnen:
 - Cbw:21-lid-3-sub-j
 - BIO2:5.17.01
 - AVG:32-lid-1-sub-b
+- NEN7510-2:8.5
 opmerkingen:
+- >-
+  De aanvulling voor zorggegevens is van 23 december 2026 en is nog niet beoordeeld.
 - >-
   Volgorde volgens BIO2 5.17.01: MFA waar mogelijk via SSO, eerst wachtwoordloos (passkey), daarna
   wachtwoord met een tweede factor.

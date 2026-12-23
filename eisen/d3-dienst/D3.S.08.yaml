@@ -38,6 +38,9 @@ aanvullingen:
     minstens elk halfjaar aan met een meting van internet.nl, of op een gelijkwaardige manier als internet.nl niet
     kan meten. Afwijkingen herstelt hij binnen de termijn uit het contract. Wordt een nieuwe beveiligingsstandaard
     verplicht, dan voert hij die in binnen een termijn die hij met de opdrachtgever afspreekt.
+- als: nen7510
+  tekst: >-
+    Wisselt de levering patiëntgegevens uit met andere partijen, dan voldoet die uitwisseling aan NEN 7512.
 niveau: verplicht
 moscow: must
 activatie: always
@@ -65,7 +68,12 @@ bronnen:
 - BesluitHTTPS:2
 - BIO2:8.24.04
 - DORA:30-lid-2-sub-c
+- Begz:3
+- NEN7510-2:5.14
+- NEN7512:6.2.5
 opmerkingen:
+- >-
+  De aanvulling voor zorggegevens is van 23 december 2026 en is nog niet beoordeeld.
 - >-
   De aanvullingen over Forum Standaardisatie zijn van 23 december 2026 en zijn nog niet beoordeeld. De BIO2 vraagt
   dat systemen blijven voldoen, maar noemt geen meetfrequentie; elk halfjaar is een eigen keuze. De genoemde

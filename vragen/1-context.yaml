@@ -147,6 +147,10 @@ vragen:
 - sleutel: nen7510
   code: D
   vraag: Betreft het zorggegevens waarop NEN 7510 van toepassing is?
+  toelichting: >-
+    Bijvoorbeeld een patiëntdossier, een zorgportaal of een medisch apparaat dat gegevens van patiënten vastlegt. Zorgaanbieders
+    zijn verplicht NEN 7510, NEN 7512 en NEN 7513 te volgen (Besluit elektronische gegevensverwerking door
+    zorgaanbieders).
   opties:
   - waarde: ja
     label: Ja

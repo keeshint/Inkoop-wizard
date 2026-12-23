@@ -1,31 +1,61 @@
-# Bronnen uit NEN 7510-2:2024. Id = KADER:vindplaats; eisen verwijzen hiernaar.
+# Verwijzingen naar NEN 7510-2:2024+A1:2026. Id = KADER:vindplaats; eisen verwijzen hiernaar. Geen normtekst.
 kader:
   code: NEN7510-2
-  naam: NEN 7510-2:2024
+  naam: NEN 7510-2:2024+A1:2026
   soort: norm
-  publicatie: NEN; alleen nummers
+  publicatie: NEN; alleen nummers en titels. Van toepassing sinds 1 juni 2026 (Stcrt. 2026, 17743)
 items:
 - id: NEN7510-2:5.14
   vindplaats: §5.14
+  titel: Overdragen van informatie
 - id: NEN7510-2:5.15
   vindplaats: §5.15
+  titel: Toegangsbeveiliging
 - id: NEN7510-2:5.18
   vindplaats: §5.18
+  titel: Toegangsrechten
 - id: NEN7510-2:5.19
   vindplaats: §5.19
+  titel: Informatiebeveiliging in leveranciersrelaties
+- id: NEN7510-2:5.21
+  vindplaats: §5.21
+  titel: Beheren van informatiebeveiliging in de ICT-toeleveringsketen
+- id: NEN7510-2:5.22
+  vindplaats: §5.22
+  titel: Monitoren, beoordelen en het beheren van wijzigingen van leveranciersdiensten
 - id: NEN7510-2:5.34
   vindplaats: §5.34
+  titel: Privacy en bescherming van persoonsgegevens
 - id: NEN7510-2:5.35
   vindplaats: §5.35
+  titel: Onafhankelijke beoordeling van informatiebeveiliging
 - id: NEN7510-2:5.38
   vindplaats: §5.38
+  titel: Analyse en specificatie van informatiebeveiligingseisen (zorgspecifiek)
 - id: NEN7510-2:5.39
   vindplaats: §5.39
+  titel: Zorgontvangers op unieke wijze identificeren (zorgspecifiek)
 - id: NEN7510-2:5.40
   vindplaats: §5.40
+  titel: Validatie van getoonde/geprinte gegevens (zorgspecifiek)
 - id: NEN7510-2:5.42
   vindplaats: §5.42
+  titel: Communicatie in noodsituaties (zorgspecifiek)
+- id: NEN7510-2:5.43
+  vindplaats: §5.43
+  titel: Incidenten extern melden (zorgspecifiek)
+- id: NEN7510-2:7.10
+  vindplaats: §7.10
+  titel: Opslagmedia
+- id: NEN7510-2:8.5
+  vindplaats: §8.5
+  titel: Beveiligde authenticatie
+- id: NEN7510-2:8.13
+  vindplaats: §8.13
+  titel: Back-up van informatie
 - id: NEN7510-2:8.15
   vindplaats: §8.15
+  titel: Logging
 - id: NEN7510-2:8.35
   vindplaats: §8.35
+  titel: Zero trust-beginselen (zorgspecifiek)

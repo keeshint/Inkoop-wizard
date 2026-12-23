@@ -10,6 +10,12 @@ pve_tekst: >-
   Opdrachtnemer levert bij elke grote release een overzicht van alle softwarecomponenten (SBOM), met versies
   en afhankelijkheden, in een gangbaar en machineleesbaar formaat, zoals SPDX of CycloneDX. Op verzoek levert
   hij het overzicht binnen 10 werkdagen.
+aanvullingen:
+- als: nen7510
+  tekst: >-
+    Bij medische apparaten die gegevens vastleggen, verwerken of doorgeven levert de fabrikant ook de
+    beveiligingsverklaring voor medische apparaten (MDS2), de eisen aan een veilige configuratie en de
+    uitkomst van zijn kwetsbaarheidsanalyse.
 niveau: normatief
 moscow: should
 activatie: always
@@ -26,7 +32,10 @@ verificatie:
 bronnen:
 - Cbb:10-lid-1
 - ISO27002:5.21
+- NEN7510-2:5.21
 opmerkingen:
+- >-
+  De aanvulling voor zorggegevens is van 23 december 2026 en is nog niet beoordeeld.
 - >-
   Eigen eis van de opdrachtgever. De CRA laat de fabrikant kiezen of hij de softwarestuklijst aan de
   gebruiker geeft (bijlage II, punt 9).

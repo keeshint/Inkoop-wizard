@@ -131,6 +131,12 @@ for t, b in product(TYPEN, ("ja", "nee")):
     eis(({"D1.21", "D3.OS.01"} <= s) if b == "ja" else not ({"D1.21", "D3.OS.01"} & s), f"{t} bio2 {b}: open standaarden onjuist")
 for i in ("D3.S.08", "D3.P.05"):
     eis({"internet_overheid", "email_overheid", "forum_beveiliging"} <= {a["als"] for a in EISEN[i]["aanvullingen"]}, f"{i}: aanvulling Forum Standaardisatie ontbreekt")
+# 5d9. zorg (NEN 7510): productgerichte zorgeisen gelden ook voor diensten; MFA, logging en noodtoegang dragen de zorgaanvulling
+for t, n in product(TYPEN, ORDE):
+    s = selectie(**{**BASIS, "nen7510": "ja"}, type=t, borgingsniveau=n)
+    eis(({"D3.NEN.02", "D3.NEN.03"} <= s) == (t in ("cots", "maatwerk", "saas", "managed")), f"{t} {n}: patiëntidentificatie onjuist")
+for i in ("D3.S.02", "D3.P.02", "D3.S.06", "D3.P.03", "D3.S.07", "D3.P.04", "D3.S.08", "D3.P.05", "D3.S.09", "D3.P.06"):
+    eis("nen7510" in {a["als"] for a in EISEN[i].get("aanvullingen", [])}, f"{i}: aanvulling voor zorggegevens ontbreekt")
 # 5e. een systeem op internet krijgt op elk niveau een penetratietest (BIO2 8.08.05); anders vanaf N2
 for t, n in product(TYPEN, ORDE):
     eis("D3.MIN.04" in selectie(**BASIS, internet="ja", type=t, borgingsniveau=n), f"{t} {n}: penetratietest ontbreekt bij een systeem op internet")

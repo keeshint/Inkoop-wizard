@@ -15,6 +15,12 @@ per_niveau:
   n3: >-
     Het sleutelbeheer is gescheiden van de versleutelde gegevens; het vervangen van sleutels wordt jaarlijks
     getest en de opdrachtgever kan zelf de sleutels beheren.
+aanvullingen:
+- als: nen7510
+  tekst: >-
+    Gezondheidsgegevens op verwijderbare media en gezondheidsgegevens waar de leverancier bij kan, zijn ook
+    versleuteld. Kan dat technisch niet, bijvoorbeeld bij sommige medische apparaten, dan spreekt de
+    leverancier vervangende maatregelen af met de opdrachtgever.
 niveau: normatief
 moscow: must
 activatie: always
@@ -35,5 +41,11 @@ bronnen:
 - BIO2:8.24.01
 - AVG:32-lid-1-sub-a
 - DORA:30-lid-2-sub-c
+- NEN7510-2:5.19
+- NEN7510-2:7.10
+- NEN7510-2:8.13
 grondslag_oorspronkelijk: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
+opmerkingen:
+- >-
+  De aanvulling voor zorggegevens is van 23 december 2026 en is nog niet beoordeeld.
 status: beoordeeld

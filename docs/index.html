@@ -819,7 +819,7 @@
     if (k === "BesluitHTTPS") return voldoet(regels.internet_overheid.voorwaarde);
     if (["BIO2", "Awb", "Grondwet", "Algoritmeregister"].includes(k)) return T.a.bio2 === "ja";
     if (k === "AVG" || k === "IBD-BP-AVG") return T.a.privacy !== "nee" || T.a.nen7510 === "ja";
-    if (["NEN7510-1", "NEN7510-2", "NCS7510", "Wkkgz", "Begz"].includes(k)) return T.a.nen7510 === "ja";
+    if (["NEN7510-1", "NEN7510-2", "NEN7512", "NEN7513", "NCS7510", "Wkkgz", "Begz", "BesluitLogging"].includes(k)) return T.a.nen7510 === "ja";
     return true;
   }
   const bronnenVan = (e) => e.bronnen.filter(bronGeldt);
@@ -960,7 +960,7 @@
 
   function bronLabel(id) {
     const b = D.bronnen[id]; const kd = D.kaders[b.kader];
-    const kort = { "KaderABRO": "Kaderbesluit ABRO", "InstructieICT": "Instructie rijksdienst ICT", "ForumStd": "Forum Standaardisatie", "BesluitHTTPS": "Besluit HTTPS en HSTS", "GV2025-532": "Vo. 2025/532", "GV2024-1773": "Vo. 2024/1773", "RegIenW": "Regeling IenW", "RegKGG": "Regeling energie", "RegEZK": "Regeling EZK", "RegLVVN": "Regeling LVVN", "RegZorg": "Regeling zorg", "VIRBI2025": "VIRBI 2025", "ISO27002": "ISO 27002", "UV2024-2690": "UV 2024/2690", "AIAct": "AI-verordening", "ABRO2026": "ABRO 2026", "NEN7510-1": "NEN 7510-1", "NEN7510-2": "NEN 7510-2", "IBD-BP-AVG": "Borgingsproduct AVG" }[b.kader] || b.kader;
+    const kort = { "KaderABRO": "Kaderbesluit ABRO", "InstructieICT": "Instructie rijksdienst ICT", "ForumStd": "Forum Standaardisatie", "BesluitHTTPS": "Besluit HTTPS en HSTS", "GV2025-532": "Vo. 2025/532", "GV2024-1773": "Vo. 2024/1773", "RegIenW": "Regeling IenW", "RegKGG": "Regeling energie", "RegEZK": "Regeling EZK", "RegLVVN": "Regeling LVVN", "RegZorg": "Regeling zorg", "VIRBI2025": "VIRBI 2025", "ISO27002": "ISO 27002", "UV2024-2690": "UV 2024/2690", "AIAct": "AI-verordening", "ABRO2026": "ABRO 2026", "NEN7510-1": "NEN 7510-1", "NEN7510-2": "NEN 7510-2", "NEN7512": "NEN 7512", "NEN7513": "NEN 7513", "NCS7510": "NCS 7510", "BesluitLogging": "Besluit bewaartermijn logging", "IBD-BP-AVG": "Borgingsproduct AVG" }[b.kader] || b.kader;
     return `${kort} ${b.vindplaats === "algemeen" ? "" : b.vindplaats}${b.kenmerk ? " " + b.kenmerk : ""}`.trim();
   }
 

@@ -11,6 +11,10 @@ aanvullingen:
   tekst: >-
     Stel vast of de ICT-dienst een kritieke of belangrijke functie ondersteunt en leg dat vast. Daarvan hangt af
     welke eisen uit DORA gelden.
+- als: nen7510
+  tekst: >-
+    Weeg bij zorggegevens ook de gevolgen voor de veiligheid van patiënten mee, en leg vast welke
+    beveiligingseisen daaruit volgen.
 niveau: verplicht
 moscow: must
 activatie: always
@@ -22,8 +26,11 @@ bronnen:
 - BIO2:5.19.01
 - ISO27002:5.19
 - DORA:28-lid-4-sub-a
+- NEN7510-2:5.38
 grondslag_oorspronkelijk: BIO2 5.19.01 OVM | ISO 27002:2022 §5.19
 opmerkingen:
+- >-
+  De aanvulling voor zorggegevens is van 23 december 2026 en is nog niet beoordeeld.
 - >-
   De aanvulling voor DORA is van 23 december 2026 en is nog niet beoordeeld.
 status: concept

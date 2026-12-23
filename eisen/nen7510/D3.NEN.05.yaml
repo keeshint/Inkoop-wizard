@@ -1,13 +1,16 @@
 id: D3.NEN.05
-titel: NEN 7510 — Zero trust-beginselen in zorgsysteemarchitectuur
+titel: Kleine netwerksegmenten en geen vertrouwen op basis van locatie
 domein: D3
 categorie: nen7510
 eis: >-
-  De architectuur van het zorginformatiesysteem past zero trust-beginselen toe: verifieer altijd, ga nooit
-  uit van vertrouwen op basis van netwerklokatie conform NEN 7510-2 §8.35.
+  De omgeving waarin zorggegevens worden verwerkt, is verdeeld in zo klein mogelijke netwerksegmenten. Verkeer
+  tussen segmenten is alleen mogelijk nadat beide kanten elkaar hebben geauthenticeerd. Gebruikers, apparaten
+  en systemen worden niet vertrouwd alleen omdat ze zich binnen het netwerk bevinden.
 pve_tekst: >-
-  Het zorginformatiesysteem is architectureel gebouwd op zero trust-beginselen: continu verifiëren van
-  identiteit en apparaatstatus, ongeacht netwerklokatie. Zero trust-architectuurkeuzes zijn gedocumenteerd.
+  De omgeving waarin zorggegevens worden verwerkt, is verdeeld in zo klein mogelijke netwerksegmenten. Verkeer
+  tussen segmenten is alleen mogelijk nadat beide kanten elkaar hebben geauthenticeerd. Gebruikers, apparaten
+  en systemen worden niet vertrouwd alleen omdat ze zich binnen het netwerk bevinden. Draait de levering in
+  het netwerk van opdrachtgever, dan ondersteunt zij deze inrichting.
 niveau: normatief
 moscow: should
 activatie: nen7510
@@ -15,14 +18,20 @@ van_toepassing:
   type:
   - cots
   - maatwerk
+  - saas
+  - iaas
+  - managed
   borging_min: n2
 verificatie:
-  n1: Zero trust-architectuurdocument aanwezig.
-  n2: Technische implementatie gecontroleerd; IAM en microsegmentatie aantoonbaar.
-  n3: Onafhankelijke architectuurreview zero trust.
+  n1: N.v.t.
+  n2: Beschrijving van de segmenten en van de authenticatie ertussen beoordeeld.
+  n3: Werking van de segmentatie getest door een onafhankelijke partij.
 bronnen:
 - NEN7510-2:8.35
-- Cbw:21-lid-3-sub-j
 - Cbb:15
-grondslag_oorspronkelijk: NEN 7510-2:2024 §8.35 | Cbw art. 21.3.j | Cbb art. 15
+- ISO27002:8.22
+opmerkingen:
+- >-
+  Herschreven op 23 december 2026 na toetsing aan de tekst van NEN 7510-2, 8.35. Segmentatie en wederzijdse
+  authenticatie zijn de inhoud van de maatregel; die ontbraken in de eis. Geldt nu ook voor diensten.
 status: concept

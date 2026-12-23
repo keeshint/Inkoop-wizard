@@ -24,7 +24,11 @@ aanvullingen:
     Het raadplegen, wijzigen en verwijderen van persoonsgegevens wordt gelogd, met de betrokkene om wie het
     gaat.
 - als: nen7510
-  tekst: Loggegevens over patiëntgegevens blijven minimaal 5 jaar beschikbaar.
+  tekst: >-
+    Voor patiëntgegevens voldoet de logging aan NEN 7513: het inzien, wijzigen, zoeken en uitwisselen van
+    gegevens wordt gelogd, zonder medische inhoud in de logregel. Loggegevens blijven minimaal 5 jaar
+    beschikbaar vanaf het moment van vastleggen, ook na het einde van de overeenkomst. De opdrachtgever kan
+    een patiënt een leesbaar overzicht geven van wie zijn gegevens heeft ingezien.
 niveau: normatief
 moscow: must
 activatie: always
@@ -45,11 +49,18 @@ bronnen:
 - BIO2:8.15.01
 - AVG:32-lid-1-sub-d
 - AVG:28-lid-3-sub-h
-- Wkkgz:7
-- Begz:3
 - NEN7510-2:8.15
 - Cbb:8-lid-3
 - ISO27002:8.16
 - ISO27002:8.17
+- Begz:5
+- BesluitLogging:algemeen
+- NEN7513:6
+- NEN7513:8.3
+- NEN7513:9.2
 grondslag_oorspronkelijk: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
+opmerkingen:
+- >-
+  De aanvulling voor zorggegevens is van 23 december 2026 en is nog niet beoordeeld. Het Begz regelt logging
+  in art. 5, niet in art. 3; Wkkgz art. 7 gaat over kwaliteitsbewaking en is als bron verwijderd.
 status: beoordeeld

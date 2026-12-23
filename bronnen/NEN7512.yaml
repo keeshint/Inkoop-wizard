@@ -1,0 +1,10 @@
+# Verwijzingen naar NEN 7512:2022. Id = KADER:vindplaats; eisen verwijzen hiernaar. Geen normtekst.
+kader:
+  code: NEN7512
+  naam: NEN 7512:2022
+  soort: norm
+  publicatie: NEN; alleen nummers en titels
+items:
+- id: NEN7512:6.2.5
+  vindplaats: §6.2.5
+  titel: Versleuteling
