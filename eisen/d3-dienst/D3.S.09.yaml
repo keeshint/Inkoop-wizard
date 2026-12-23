@@ -19,8 +19,7 @@ aanvullingen:
 - als: nen7510
   tekst: >-
     Gezondheidsgegevens op verwijderbare media en gezondheidsgegevens waar de leverancier bij kan, zijn ook
-    versleuteld. Kan dat technisch niet, bijvoorbeeld bij sommige medische apparaten, dan spreekt de
-    leverancier vervangende maatregelen af met de opdrachtgever.
+    versleuteld.
 niveau: normatief
 moscow: must
 activatie: always

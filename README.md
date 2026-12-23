@@ -35,6 +35,8 @@ De eisen op N1 zijn gelijk voor elke organisatie. Alleen de grondslag verschilt:
 
 ### Normen worden samengevoegd, niet gestapeld
 
+De basis is de Cbw, met voor overheden de BIO2. Zorg (NEN 7510), fiscale gegevens, ABRO en VIRBI komen daar alleen bij als ze van toepassing zijn. Ze kunnen de basis verzwaren, niet verlichten: is een aanvullende norm op een punt lichter, dan blijft de basis gelden (vergelijk Cbr art. 5, tweede lid: een ander normenkader mag alleen als het minstens gelijkwaardig is). Uitzondering: soms zegt de wet zelf dat een andere regeling in de plaats komt, zoals DORA (Cbw art. 22) en de UV 2024/2690 (Cbb art. 4).
+
 Elk onderwerp heeft één eis, met alle normen die hetzelfde vragen als bron. Zo werkt een ISMS ook: één maatregel dekt meer normen af. Vraagt een norm echt meer, dan staat dat als `aanvullingen` bij dezelfde eis en verschijnt het alleen als die norm geldt (bijvoorbeeld bij persoonsgegevens of zorggegevens). Bij verschillende termijnen geldt de strengste termijn die uit een norm volgt. De ABRO 2026 blijft als letterlijke set apart, omdat die tekst niet wordt herschreven.
 
 Een plicht die de leverancier al rechtstreeks uit de wet heeft, wordt geen eis, tenzij de opdrachtgever er iets extra's of een bewijsstuk voor nodig heeft. De opdrachtgever is geen toezichthouder. De CE-markering uit de Cyber Resilience Act staat daarom als controlepunt bij de eigen organisatie (D1.13) en niet als leverancierseis. Bij AI geldt hetzelfde, maar heeft de opdrachtgever als gebruiker ook eigen plichten uit de AI-verordening (D1.15 tot en met D1.17 en D1.19).

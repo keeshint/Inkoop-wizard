@@ -83,8 +83,8 @@
   ],
   "aantal_bronnen": 5302,
   "versie": "0.10",
-  "code": "b9fb1206",
-  "gebouwd_op": "2026-12-23T14:59:06Z",
+  "code": "e5d453ff",
+  "gebouwd_op": "2026-12-23T15:08:40Z",
   "adres": "https://keeshint.github.io/Inkoop-wizard/",
   "verhuisd_naar": "",
   "gebouwd": "2026-12-23"
@@ -45254,7 +45254,7 @@
    "aanvullingen": [
     {
      "als": "nen7510",
-     "tekst": "Gezondheidsgegevens op verwijderbare media en gezondheidsgegevens waar de leverancier bij kan, zijn ook versleuteld. Kan dat technisch niet, bijvoorbeeld bij sommige medische apparaten, dan spreekt de leverancier vervangende maatregelen af met de opdrachtgever."
+     "tekst": "Gezondheidsgegevens op verwijderbare media en gezondheidsgegevens waar de leverancier bij kan, zijn ook versleuteld."
     }
    ],
    "niveau": "normatief",
@@ -45724,7 +45724,7 @@
    "aanvullingen": [
     {
      "als": "nen7510",
-     "tekst": "Gezondheidsgegevens op verwijderbare media en gezondheidsgegevens waar de leverancier bij kan, zijn ook versleuteld. Kan dat technisch niet, bijvoorbeeld bij sommige medische apparaten, dan spreekt de leverancier vervangende maatregelen af met de opdrachtgever."
+     "tekst": "Gezondheidsgegevens op verwijderbare media en gezondheidsgegevens waar de leverancier bij kan, zijn ook versleuteld."
     }
    ],
    "niveau": "normatief",
