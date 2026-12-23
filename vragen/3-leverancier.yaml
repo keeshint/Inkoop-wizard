@@ -1,0 +1,169 @@
+stap: 3
+titel: Wat krijgt de leverancier in handen?
+toelichting: >-
+  Deze stap gaat over de informatie, systemen en locaties waar de leverancier bij kan, niet over het eigen systeem als
+  geheel. Uit de antwoorden volgt of het VIRBI 2025, de ABRO 2026, allebei of geen van beide geldt.
+tonen_als:
+  een_van:
+  - vraag: organisatie
+    in:
+    - rijk
+    - anders
+    - decentraal
+    - waterschap
+  - vraag: abro_keten
+    in:
+    - ja
+vragen:
+- sleutel: quickscan
+  code: E1
+  vraag: Is de Quickscan nationale veiligheid van de NCTV gedaan?
+  toelichting: >-
+    De quickscan signaleert risico's door statelijke actoren en hoort bij de Toolbox veilig inkopen. Hij is bedoeld voor
+    Rijk, provincies, gemeenten, waterschappen en andere aanbestedende diensten. De interne opdrachtgever vult hem in,
+    ruim vóór de publicatie of de offerteaanvraag. Staat er één keer "ja" of "mogelijk", dan volgt een risicoanalyse.
+    De vragen staan niet in deze wizard; gebruik het document van de NCTV.
+  tonen_als:
+    vraag: organisatie
+    in:
+    - rijk
+    - anders
+    - decentraal
+    - waterschap
+  link:
+    label: Toolbox veilig inkopen (NCTV)
+    url: https://www.nctv.nl/onderwerpen/economische-veiligheid/toolbox-veilig-inkopen
+  opties:
+  - waarde: nee
+    label: Nee, nog niet
+  - waarde: geen_risico
+    label: Ja, geen risico gevonden
+  - waarde: risico
+    label: Ja, risico of mogelijk risico
+- sleutel: quickscan_verwijzing
+  code: E1a
+  vraag: Verwijzing naar de risicoanalyse nationale veiligheid
+  toelichting: >-
+    Titel, versie en datum. De verwijzing komt bovenaan het programma van eisen en in de export. Zet er geen
+    gerubriceerde informatie in. Is de risicoanalyse nog niet klaar, laat het veld dan leeg.
+  invoer: tekst
+  verplicht: false
+  placeholder: 'Bijvoorbeeld: Risicoanalyse nationale veiligheid zaaksysteem, versie 1.0, 3 november 2026'
+  tonen_als:
+    vraag: quickscan
+    in:
+    - risico
+- sleutel: gerubriceerd
+  code: E2
+  vraag: Krijgt of maakt de leverancier gerubriceerde informatie (VIRBI 2025)?
+  toelichting: >-
+    Het gaat om informatie die een ministerie of zbo heeft gerubriceerd. Eigen vertrouwelijke informatie van een gemeente,
+    provincie of waterschap valt hier niet onder. Kies het hoogste niveau dat de leverancier zelf in handen krijgt. Kies bij
+    een rubricering van de politie, de NAVO of de EU het vergelijkbare niveau (RESTRICTED is Dep. VERTROUWELIJK).
+  tonen_als:
+    vraag: organisatie
+    in:
+    - rijk
+    - anders
+    - decentraal
+    - waterschap
+  opties:
+  - waarde: nee
+    label: Nee
+  - waarde: depv
+    label: Departementaal VERTROUWELIJK
+  - waarde: stg_c
+    label: Staatsgeheim CONFIDENTIEEL
+  - waarde: stg_g
+    label: Staatsgeheim GEHEIM
+  - waarde: stg_zg
+    label: Staatsgeheim ZEER GEHEIM
+- sleutel: raakt_nv
+  code: E2a
+  vraag: Raakt deze opdracht de nationale veiligheid?
+  toelichting: >-
+    Bij Dep. VERTROUWELIJK geldt de ABRO alleen als de opdrachtgever dit heeft vastgesteld (ABRO 2026, inleiding, paragraaf
+    3). Gebruik de quickscan en de risicoanalyse nationale veiligheid. Bij Nee geldt alleen het VIRBI.
+  tonen_als:
+    alle:
+    - vraag: organisatie
+      in:
+      - rijk
+      - anders
+    - vraag: gerubriceerd
+      in:
+      - depv
+  opties:
+  - waarde: ja
+    label: Ja
+  - waarde: nee
+    label: Nee
+- sleutel: ander_belang
+  code: E3
+  vraag: Krijgt de leverancier toegang tot een ander belang dat de nationale veiligheid raakt?
+  toelichting: >-
+    Een te beschermen belang hoeft niet gerubriceerd te zijn: het kan ook een systeem, locatie, object of materieel zijn. De
+    opdrachtgever stelt vóór de inkoop vast of dat zo is en op welk niveau (ABRO 2026, inleiding, paragraaf 2). De
+    omschrijvingen volgen de tabel in paragraaf 3 van de ABRO.
+  tonen_als:
+    vraag: organisatie
+    in:
+    - rijk
+    - anders
+  opties:
+  - waarde: nee
+    label: Nee
+  - waarde: tbb4
+    label: 'Ja, TBB4: nadeel voor het belang van één of meer ministeries'
+  - waarde: tbb3
+    label: 'Ja, TBB3: schade aan het belang van de Staat of zijn bondgenoten'
+  - waarde: tbb2
+    label: 'Ja, TBB2: ernstige schade aan het belang van de Staat of zijn bondgenoten'
+  - waarde: tbb1
+    label: 'Ja, TBB1: zeer ernstige schade aan het belang van de Staat of zijn bondgenoten'
+- sleutel: keten_tbb
+  code: E4
+  vraag: Welk TBB-niveau geldt voor wat deze leverancier in handen krijgt?
+  toelichting: Uw opdrachtgever stelt het niveau vast. Alleen de opdrachtgever keurt afwijkingen goed en accepteert restrisico's; het contact loopt via NBIV.
+  tonen_als:
+    vraag: abro_keten
+    in:
+    - ja
+  opties:
+  - waarde: tbb4
+    label: 'TBB4: nadeel voor het belang van één of meer ministeries'
+  - waarde: tbb3
+    label: 'TBB3: schade aan het belang van de Staat of zijn bondgenoten'
+  - waarde: tbb2
+    label: 'TBB2: ernstige schade aan het belang van de Staat of zijn bondgenoten'
+  - waarde: tbb1
+    label: 'TBB1: zeer ernstige schade aan het belang van de Staat of zijn bondgenoten'
+- sleutel: abro_vrijwillig
+  code: E5
+  vraag: Wilt u de ABRO 2026 vrijwillig toepassen?
+  toelichting: >-
+    De ABRO geldt volgens uw antwoorden niet. U kunt de eisen wel zelf gebruiken. Zonder te beschermen belang van het Rijk
+    is er geen ABRO-Verklaring van NBIV; u controleert de naleving dan zelf.
+  tonen_als:
+    alle:
+    - vraag: organisatie
+      in:
+      - rijk
+      - anders
+      - decentraal
+      - waterschap
+    - vraag: abro
+      in:
+      - nee-ja
+      - nee-nee
+  opties:
+  - waarde: nee
+    label: Nee
+  - waarde: tbb4
+    label: Ja, op het niveau van TBB4
+  - waarde: tbb3
+    label: Ja, op het niveau van TBB3
+  - waarde: tbb2
+    label: Ja, op het niveau van TBB2
+  - waarde: tbb1
+    label: Ja, op het niveau van TBB1

@@ -1,7 +1,6 @@
 {
  "meta": {
-  "gebouwd": "2026-12-22",
-  "aantal_eisen": 73,
+  "aantal_eisen": 79,
   "vervallen_eisen": [
    "D2.ABRO.01",
    "D2.ABRO.02",
@@ -80,12 +79,18 @@
    "D2.P.10",
    "D2.P.11"
   ],
-  "aantal_bronnen": 5052
+  "aantal_bronnen": 5287,
+  "versie": "0.9",
+  "code": "a077dfb4",
+  "gebouwd_op": "2026-12-23T12:29:04Z",
+  "adres": "https://keeshint.github.io/Inkoop-wizard/",
+  "verhuisd_naar": "",
+  "gebouwd": "2026-12-23"
  },
  "categorieen": [
   {
    "id": "d1-eigen-organisatie",
-   "label": "D1: eigen organisatie (inkoopspecifieke BIO2-verplichtingen)"
+   "label": "D1: eigen organisatie (voorwaarden voor een verantwoorde inkoop)"
   },
   {
    "id": "minimum",
@@ -94,6 +99,10 @@
   {
    "id": "d2-leverancier",
    "label": "D2: leverancierseisen"
+  },
+  {
+   "id": "open-standaarden",
+   "label": "Open standaarden (Forum Standaardisatie)"
   },
   {
    "id": "nen7510",
@@ -135,7 +144,34 @@
      "tbb2",
      "tbb1"
     ],
-    "berekend_in": "tbb"
+    "berekend_in": "abroTbb"
+   },
+   "bio2": {
+    "label": "Organisatie past de BIO2 toe",
+    "waarden": [
+     "ja",
+     "nee"
+    ],
+    "berekend_in": "leidAf"
+   },
+   "bestuurslaag": {
+    "label": "Bestuurslaag",
+    "waarden": [
+     "rijk",
+     "decentraal",
+     "waterschap",
+     "anders"
+    ],
+    "berekend_in": "leidAf"
+   },
+   "abro": {
+    "label": "ABRO van toepassing (ja, vrijwillig of nee)",
+    "waarden": [
+     "ja",
+     "nee-ja",
+     "nee-nee"
+    ],
+    "berekend_in": "leidAf"
    },
    "borgingsniveau": {
     "label": "Borgingsniveau",
@@ -436,6 +472,128 @@
     }
    },
    {
+    "id": "virbi_rijk",
+    "omschrijving": "Een leverancier krijgt gerubriceerde informatie van het Rijk of een zbo",
+    "voorwaarde": {
+     "alle": [
+      {
+       "vraag": "bestuurslaag",
+       "in": [
+        "rijk"
+       ]
+      },
+      {
+       "vraag": "gerubriceerd",
+       "in": [
+        "depv",
+        "stg_c",
+        "stg_g",
+        "stg_zg"
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "virbi_depv",
+    "omschrijving": "Informatie met rubricering Dep. VERTROUWELIJK van het Rijk of een zbo, zonder ABRO",
+    "voorwaarde": {
+     "alle": [
+      {
+       "vraag": "bestuurslaag",
+       "in": [
+        "rijk"
+       ]
+      },
+      {
+       "vraag": "gerubriceerd",
+       "in": [
+        "depv"
+       ]
+      },
+      {
+       "vraag": "abro",
+       "in": [
+        "nee-nee"
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "dora",
+    "omschrijving": "Financiële entiteit die een ICT-dienst inkoopt (DORA)",
+    "voorwaarde": {
+     "alle": [
+      {
+       "vraag": "organisatie",
+       "in": [
+        "privaat"
+       ]
+      },
+      {
+       "vraag": "dora",
+       "in": [
+        "ja"
+       ]
+      },
+      {
+       "vraag": "dora_dienst",
+       "in": [
+        "kritiek",
+        "gewoon"
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "dora_kritiek",
+    "omschrijving": "ICT-dienst voor een kritieke of belangrijke functie (DORA)",
+    "voorwaarde": {
+     "alle": [
+      {
+       "vraag": "organisatie",
+       "in": [
+        "privaat"
+       ]
+      },
+      {
+       "vraag": "dora",
+       "in": [
+        "ja"
+       ]
+      },
+      {
+       "vraag": "dora_dienst",
+       "in": [
+        "kritiek"
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "rijk",
+    "omschrijving": "Rijk of zbo van de centrale overheid",
+    "voorwaarde": {
+     "vraag": "bestuurslaag",
+     "in": [
+      "rijk"
+     ]
+    }
+   },
+   {
+    "id": "overheid",
+    "omschrijving": "Overheidsorganisatie of andere organisatie die de BIO2 toepast",
+    "voorwaarde": {
+     "vraag": "bio2",
+     "in": [
+      "ja"
+     ]
+    }
+   },
+   {
     "id": "nationale_veiligheid",
     "omschrijving": "De Quickscan nationale veiligheid geeft een risico of mogelijk risico",
     "voorwaarde": {
@@ -591,6 +749,76 @@
     }
    },
    {
+    "id": "email_overheid",
+    "omschrijving": "Systeem dat e-mail verstuurt namens een BIO2-organisatie",
+    "voorwaarde": {
+     "alle": [
+      {
+       "vraag": "bio2",
+       "in": [
+        "ja"
+       ]
+      },
+      {
+       "vraag": "email",
+       "in": [
+        "ja"
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "handtekening_overheid",
+    "omschrijving": "Geavanceerde of gekwalificeerde elektronische handtekeningen bij een BIO2-organisatie",
+    "voorwaarde": {
+     "alle": [
+      {
+       "vraag": "bio2",
+       "in": [
+        "ja"
+       ]
+      },
+      {
+       "vraag": "handtekening",
+       "in": [
+        "ja"
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "forum_beveiliging",
+    "omschrijving": "Systeem op internet of met e-mail bij een BIO2-organisatie (BIO2 5.14.01)",
+    "voorwaarde": {
+     "alle": [
+      {
+       "vraag": "bio2",
+       "in": [
+        "ja"
+       ]
+      },
+      {
+       "een_van": [
+        {
+         "vraag": "internet",
+         "in": [
+          "ja"
+         ]
+        },
+        {
+         "vraag": "email",
+         "in": [
+          "ja"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
     "id": "beveiligingstest",
     "omschrijving": "Systeem dat via internet bereikbaar is (BIO2 8.08.05, elk niveau) of borgingsniveau N2 of hoger",
     "voorwaarde": {
@@ -620,35 +848,14 @@
    "toelichting": "Deze vragen bepalen de wettelijke context en activeren de eisenpakketten.",
    "vragen": [
     {
-     "sleutel": "bio2",
+     "sleutel": "organisatie",
      "code": "A",
-     "vraag": "Is uw organisatie een overheidsorganisatie die verplicht is aan BIO2?",
-     "opties": [
-      {
-       "waarde": "ja",
-       "label": "Ja"
-      },
-      {
-       "waarde": "nee",
-       "label": "Nee"
-      }
-     ]
-    },
-    {
-     "sleutel": "bestuurslaag",
-     "code": "A1",
-     "vraag": "Tot welke bestuurslaag hoort uw organisatie?",
-     "toelichting": "Bepaalt welke regeling en welke tabel gelden voor cruciale systemen. Rijk en decentraal vallen onder de Cyberbeveiligingsregeling sector overheid (Cbr). Rijk: bijlage 1, te beschermen belangen; de stap TBB verschijnt dan. Provincie, gemeente of gemeenschappelijke regeling: bijlage 2, impactniveaus. Waterschap: de Cyberbeveiligingsregeling IenW, met dezelfde impactcategorieën in de bijlage. Kies Rijk ook voor zelfstandige bestuursorganen van de centrale overheid.",
-     "tonen_als": {
-      "vraag": "bio2",
-      "in": [
-       "ja"
-      ]
-     },
+     "vraag": "Wat voor organisatie koopt in?",
+     "toelichting": "Bepaalt welke regels gelden. Overheidsorganisaties passen de BIO2 toe. Een bedrijf of instelling buiten de overheid kan ook onder de Cbw vallen, met de regels van de eigen sector.",
      "opties": [
       {
        "waarde": "rijk",
-       "label": "Rijk (centrale overheid)"
+       "label": "Rijk of zbo van de centrale overheid"
       },
       {
        "waarde": "decentraal",
@@ -660,7 +867,11 @@
       },
       {
        "waarde": "anders",
-       "label": "Andere organisatie die de BIO2 toepast"
+       "label": "Andere organisatie die de BIO2 toepast, zoals de politie"
+      },
+      {
+       "waarde": "privaat",
+       "label": "Bedrijf of instelling buiten de overheid"
       }
      ]
     },
@@ -685,6 +896,156 @@
       {
        "waarde": "onbekend",
        "label": "Onbekend"
+      }
+     ]
+    },
+    {
+     "sleutel": "sector",
+     "code": "Ba",
+     "vraag": "In welke sector valt uw organisatie volgens de Cbw?",
+     "toelichting": "Kies alle sectoren die gelden. De sector bepaalt de grondslag: per sector is er een ministeriële regeling. Voor digitale dienstverleners geldt de UV 2024/2690 in plaats van Cbb art. 6 tot en met 18 (Cbb art. 4). Voor financiële instellingen gaat DORA voor op de zorgplicht van de Cbw (Cbw art. 22).",
+     "meerkeuze": true,
+     "tonen_als": {
+      "alle": [
+       {
+        "vraag": "organisatie",
+        "in": [
+         "privaat",
+         "anders"
+        ]
+       },
+       {
+        "vraag": "cbw",
+        "in": [
+         "ess",
+         "bel",
+         "onbekend"
+        ]
+       }
+      ]
+     },
+     "opties": [
+      {
+       "waarde": "energie",
+       "label": "Energie",
+       "toelichting": "Regeling cyberbeveiliging en weerbaarheid kritieke entiteiten energiesector."
+      },
+      {
+       "waarde": "ienw",
+       "label": "Vervoer, drinkwater, afvalwater, afvalstoffen, chemie, nucleair, keren en beheren, meteorologie",
+       "toelichting": "Cyberbeveiligingsregeling IenW."
+      },
+      {
+       "waarde": "zorg",
+       "label": "Gezondheidszorg en medische hulpmiddelen",
+       "toelichting": "Cyberbeveiligingsregeling voor de zorg. De maatregelen voldoen aan NEN 7510, aan ISO 27001 en ISO 27002, of zijn gelijkwaardig."
+      },
+      {
+       "waarde": "levensmiddelen",
+       "label": "Levensmiddelen",
+       "toelichting": "Regeling cyberbeveiliging LVVN."
+      },
+      {
+       "waarde": "ezk",
+       "label": "Internetknooppunten, telecom, post, ruimtevaart, vervaardiging",
+       "toelichting": "Regeling cyberbeveiliging EZK."
+      },
+      {
+       "waarde": "digitaal",
+       "label": "Digitale dienstverlener",
+       "toelichting": "Cloud, datacentrum, DNS, topleveldomeinen, CDN, beheerde (beveiligings)diensten, onlinemarktplaats, zoekmachine, sociaal netwerk of vertrouwensdiensten."
+      },
+      {
+       "waarde": "financieel",
+       "label": "Bank of infrastructuur voor de financiële markt",
+       "toelichting": "Voor deze sector geldt DORA (Verordening (EU) 2022/2554) in plaats van de zorgplicht van de Cbw. Zie vraag Bb."
+      },
+      {
+       "waarde": "anders",
+       "label": "Andere sector of nog niet bekend",
+       "toelichting": "Alleen de Cbw en het Cbb worden als grondslag getoond. Voor de sector onderzoek hangt de regeling af van het onderwerp."
+      }
+     ]
+    },
+    {
+     "sleutel": "dora",
+     "code": "Bb",
+     "vraag": "Is uw organisatie een financiële entiteit in de zin van DORA?",
+     "toelichting": "Bijvoorbeeld een bank, betaalinstelling, beleggingsonderneming, verzekeraar, pensioenfonds of beheerder van beleggingsfondsen (DORA art. 2, met uitzonderingen in lid 3). DORA geldt ook als uw organisatie niet onder de Cbw valt. Overheidsorganisaties zoals het ministerie van Financiën en de Belastingdienst staan niet in art. 2.",
+     "tonen_als": {
+      "vraag": "organisatie",
+      "in": [
+       "privaat"
+      ]
+     },
+     "opties": [
+      {
+       "waarde": "ja",
+       "label": "Ja"
+      },
+      {
+       "waarde": "nee",
+       "label": "Nee"
+      }
+     ]
+    },
+    {
+     "sleutel": "dora_dienst",
+     "code": "Bc",
+     "vraag": "Koopt u een ICT-dienst in, en ondersteunt die een kritieke of belangrijke functie?",
+     "toelichting": "Een functie is kritiek of belangrijk als verstoring wezenlijk afbreuk doet aan de financiële prestaties, de continuïteit van de dienstverlening of de naleving van de vergunning en de financiële regels (DORA art. 3, punt 22). Ook hardware als dienst en technische ondersteuning met updates zijn ICT-diensten (art. 3, punt 21).",
+     "tonen_als": {
+      "alle": [
+       {
+        "vraag": "organisatie",
+        "in": [
+         "privaat"
+        ]
+       },
+       {
+        "vraag": "dora",
+        "in": [
+         "ja"
+        ]
+       }
+      ]
+     },
+     "opties": [
+      {
+       "waarde": "kritiek",
+       "label": "ICT-dienst voor een kritieke of belangrijke functie"
+      },
+      {
+       "waarde": "gewoon",
+       "label": "Andere ICT-dienst"
+      },
+      {
+       "waarde": "geen",
+       "label": "Geen ICT-dienst"
+      }
+     ]
+    },
+    {
+     "sleutel": "abro_keten",
+     "code": "E0",
+     "vraag": "Voert uw organisatie zelf een opdracht uit waarvoor de ABRO 2026 geldt, en komt het te beschermen belang ook bij deze leverancier?",
+     "toelichting": "Dan is de leverancier onderaannemer en geldt de ABRO ook voor hem (ABRO 2026, inleiding, paragraaf 7). Weet u niet of een van uw opdrachten onder de ABRO valt, vraag het dan aan uw opdrachtgever.",
+     "tonen_als": {
+      "vraag": "organisatie",
+      "in": [
+       "decentraal",
+       "waterschap",
+       "privaat"
+      ]
+     },
+     "opties": [
+      {
+       "waarde": "ja",
+       "label": "Ja"
+      },
+      {
+       "waarde": "nee",
+       "label": "Nee"
       }
      ]
     },
@@ -720,65 +1081,6 @@
       {
        "waarde": "nee",
        "label": "Nee"
-      }
-     ]
-    },
-    {
-     "sleutel": "quickscan",
-     "code": "E0",
-     "vraag": "Is de Quickscan nationale veiligheid van de NCTV gedaan?",
-     "toelichting": "De quickscan signaleert risico's door statelijke actoren en hoort bij de Toolbox veilig inkopen. Hij is bedoeld voor Rijk, provincies, gemeenten, waterschappen en andere aanbestedende diensten. De interne opdrachtgever vult hem in, ruim vóór de publicatie of de offerteaanvraag. Staat er één keer \"ja\" of \"mogelijk\", dan volgt een risicoanalyse. De vragen staan niet in deze wizard; gebruik het document van de NCTV.",
-     "link": {
-      "label": "Toolbox veilig inkopen (NCTV)",
-      "url": "https://www.nctv.nl/onderwerpen/economische-veiligheid/toolbox-veilig-inkopen"
-     },
-     "opties": [
-      {
-       "waarde": "nee",
-       "label": "Nee, nog niet"
-      },
-      {
-       "waarde": "geen_risico",
-       "label": "Ja, geen risico gevonden"
-      },
-      {
-       "waarde": "risico",
-       "label": "Ja, risico of mogelijk risico"
-      }
-     ]
-    },
-    {
-     "sleutel": "quickscan_verwijzing",
-     "code": "E0a",
-     "vraag": "Verwijzing naar de risicoanalyse nationale veiligheid",
-     "toelichting": "Titel, versie en datum. De verwijzing komt bovenaan het programma van eisen en in de export. Zet er geen gerubriceerde informatie in. Is de risicoanalyse nog niet klaar, laat het veld dan leeg.",
-     "invoer": "tekst",
-     "verplicht": false,
-     "placeholder": "Bijvoorbeeld: Risicoanalyse nationale veiligheid zaaksysteem, versie 1.0, 3 november 2026",
-     "tonen_als": {
-      "vraag": "quickscan",
-      "in": [
-       "risico"
-      ]
-     }
-    },
-    {
-     "sleutel": "abro",
-     "code": "E",
-     "vraag": "Betreft het een Rijksoverheidsopdracht met Te Beschermen Belang (ABRO 2026)?",
-     "toelichting": "Kies \"Ja\" als de ABRO verplicht van toepassing is. Kies \"Nee, maar ABRO wel toepassen\" als u de ABRO vrijwillig wilt gebruiken als kwaliteitsborging. Bij beide opties wordt stap 2 (TBB-classificatie) geactiveerd.",
-     "opties": [
-      {
-       "waarde": "ja",
-       "label": "Ja"
-      },
-      {
-       "waarde": "nee-ja",
-       "label": "Nee, maar ABRO wel toepassen"
-      },
-      {
-       "waarde": "nee-nee",
-       "label": "Nee, ABRO niet toepassen"
       }
      ]
     },
@@ -844,6 +1146,78 @@
        "label": "Nee"
       }
      ]
+    },
+    {
+     "sleutel": "email",
+     "code": "F3",
+     "vraag": "Verstuurt het systeem e-mail namens uw organisatie?",
+     "toelichting": "Bijvoorbeeld bevestigingen, meldingen of nieuwsbrieven met uw domeinnaam als afzender. Dit geldt ook voor een systeem dat zelf niet via internet bereikbaar is. Bij ja gelden de verplichte standaarden voor e-mail (BIO2 5.14.01).",
+     "tonen_als": {
+      "vraag": "organisatie",
+      "in": [
+       "rijk",
+       "decentraal",
+       "waterschap",
+       "anders"
+      ]
+     },
+     "opties": [
+      {
+       "waarde": "ja",
+       "label": "Ja"
+      },
+      {
+       "waarde": "nee",
+       "label": "Nee"
+      }
+     ]
+    },
+    {
+     "sleutel": "handtekening",
+     "code": "F4",
+     "vraag": "Worden er geavanceerde of gekwalificeerde elektronische handtekeningen gezet?",
+     "toelichting": "Bij ja voldoen die aan de AdES Baseline Profiles (BIO2 5.14.03).",
+     "tonen_als": {
+      "vraag": "organisatie",
+      "in": [
+       "rijk",
+       "decentraal",
+       "waterschap",
+       "anders"
+      ]
+     },
+     "opties": [
+      {
+       "waarde": "ja",
+       "label": "Ja"
+      },
+      {
+       "waarde": "nee",
+       "label": "Nee"
+      }
+     ]
+    },
+    {
+     "sleutel": "standaarden",
+     "code": "F5",
+     "vraag": "Welke andere open standaarden van Forum Standaardisatie zijn relevant?",
+     "toelichting": "Bepaal dit met de Beslisboom van het Forum en noem de standaarden bij naam. De standaarden voor internet en e-mail (vraag F2 en F3) hoeven hier niet. Is het nog niet uitgezocht, laat het veld dan leeg; de eis krijgt dan een invulplek.",
+     "invoer": "tekst",
+     "verplicht": false,
+     "placeholder": "Bijvoorbeeld: Digitoegankelijk (EN 301 549), REST-API Design Rules, ODF, PDF",
+     "link": {
+      "label": "Beslisboom open standaarden",
+      "url": "https://www.forumstandaardisatie.nl/beslisboom/beslisboom-open-standaarden"
+     },
+     "tonen_als": {
+      "vraag": "organisatie",
+      "in": [
+       "rijk",
+       "decentraal",
+       "waterschap",
+       "anders"
+      ]
+     }
     },
     {
      "sleutel": "ot_object",
@@ -1010,33 +1384,12 @@
   },
   {
    "stap": 2,
-   "titel": "TBB-classificatie",
-   "toelichting": "Voor het Rijk (bijlage 1 van de Cyberbeveiligingsregeling sector overheid) en bij toepassing van de ABRO. Het TBB-niveau is het hoogste niveau (laagste nummer) over alle criteria. Bij een essentiële entiteit van het Rijk is een systeem met TBB3, TBB2 of TBB1 cruciaal (art. 4, tweede lid, Cbr). Kies per regel de cel die past bij het ergste geval.",
+   "titel": "Te beschermen belang van het eigen systeem",
+   "toelichting": "Alleen voor het Rijk en zbo's: bijlage 1 van de Cyberbeveiligingsregeling sector overheid (Cbr). De tabel gaat over het eigen systeem. Bij een essentiële entiteit is een systeem met TBB3, TBB2 of TBB1 cruciaal (art. 4, tweede lid, Cbr). Wat de leverancier in handen krijgt, en of de ABRO geldt, volgt in de volgende stap. Kies per regel de cel die past bij het ergste geval.",
    "tonen_als": {
-    "een_van": [
-     {
-      "vraag": "abro",
-      "in": [
-       "ja",
-       "nee-ja"
-      ]
-     },
-     {
-      "alle": [
-       {
-        "vraag": "bio2",
-        "in": [
-         "ja"
-        ]
-       },
-       {
-        "vraag": "bestuurslaag",
-        "in": [
-         "rijk"
-        ]
-       }
-      ]
-     }
+    "vraag": "organisatie",
+    "in": [
+     "rijk"
     ]
    },
    "berekening": {
@@ -1406,6 +1759,263 @@
   },
   {
    "stap": 3,
+   "titel": "Wat krijgt de leverancier in handen?",
+   "toelichting": "Deze stap gaat over de informatie, systemen en locaties waar de leverancier bij kan, niet over het eigen systeem als geheel. Uit de antwoorden volgt of het VIRBI 2025, de ABRO 2026, allebei of geen van beide geldt.",
+   "tonen_als": {
+    "een_van": [
+     {
+      "vraag": "organisatie",
+      "in": [
+       "rijk",
+       "anders",
+       "decentraal",
+       "waterschap"
+      ]
+     },
+     {
+      "vraag": "abro_keten",
+      "in": [
+       "ja"
+      ]
+     }
+    ]
+   },
+   "vragen": [
+    {
+     "sleutel": "quickscan",
+     "code": "E1",
+     "vraag": "Is de Quickscan nationale veiligheid van de NCTV gedaan?",
+     "toelichting": "De quickscan signaleert risico's door statelijke actoren en hoort bij de Toolbox veilig inkopen. Hij is bedoeld voor Rijk, provincies, gemeenten, waterschappen en andere aanbestedende diensten. De interne opdrachtgever vult hem in, ruim vóór de publicatie of de offerteaanvraag. Staat er één keer \"ja\" of \"mogelijk\", dan volgt een risicoanalyse. De vragen staan niet in deze wizard; gebruik het document van de NCTV.",
+     "tonen_als": {
+      "vraag": "organisatie",
+      "in": [
+       "rijk",
+       "anders",
+       "decentraal",
+       "waterschap"
+      ]
+     },
+     "link": {
+      "label": "Toolbox veilig inkopen (NCTV)",
+      "url": "https://www.nctv.nl/onderwerpen/economische-veiligheid/toolbox-veilig-inkopen"
+     },
+     "opties": [
+      {
+       "waarde": "nee",
+       "label": "Nee, nog niet"
+      },
+      {
+       "waarde": "geen_risico",
+       "label": "Ja, geen risico gevonden"
+      },
+      {
+       "waarde": "risico",
+       "label": "Ja, risico of mogelijk risico"
+      }
+     ]
+    },
+    {
+     "sleutel": "quickscan_verwijzing",
+     "code": "E1a",
+     "vraag": "Verwijzing naar de risicoanalyse nationale veiligheid",
+     "toelichting": "Titel, versie en datum. De verwijzing komt bovenaan het programma van eisen en in de export. Zet er geen gerubriceerde informatie in. Is de risicoanalyse nog niet klaar, laat het veld dan leeg.",
+     "invoer": "tekst",
+     "verplicht": false,
+     "placeholder": "Bijvoorbeeld: Risicoanalyse nationale veiligheid zaaksysteem, versie 1.0, 3 november 2026",
+     "tonen_als": {
+      "vraag": "quickscan",
+      "in": [
+       "risico"
+      ]
+     }
+    },
+    {
+     "sleutel": "gerubriceerd",
+     "code": "E2",
+     "vraag": "Krijgt of maakt de leverancier gerubriceerde informatie (VIRBI 2025)?",
+     "toelichting": "Het gaat om informatie die een ministerie of zbo heeft gerubriceerd. Eigen vertrouwelijke informatie van een gemeente, provincie of waterschap valt hier niet onder. Kies het hoogste niveau dat de leverancier zelf in handen krijgt. Kies bij een rubricering van de politie, de NAVO of de EU het vergelijkbare niveau (RESTRICTED is Dep. VERTROUWELIJK).",
+     "tonen_als": {
+      "vraag": "organisatie",
+      "in": [
+       "rijk",
+       "anders",
+       "decentraal",
+       "waterschap"
+      ]
+     },
+     "opties": [
+      {
+       "waarde": "nee",
+       "label": "Nee"
+      },
+      {
+       "waarde": "depv",
+       "label": "Departementaal VERTROUWELIJK"
+      },
+      {
+       "waarde": "stg_c",
+       "label": "Staatsgeheim CONFIDENTIEEL"
+      },
+      {
+       "waarde": "stg_g",
+       "label": "Staatsgeheim GEHEIM"
+      },
+      {
+       "waarde": "stg_zg",
+       "label": "Staatsgeheim ZEER GEHEIM"
+      }
+     ]
+    },
+    {
+     "sleutel": "raakt_nv",
+     "code": "E2a",
+     "vraag": "Raakt deze opdracht de nationale veiligheid?",
+     "toelichting": "Bij Dep. VERTROUWELIJK geldt de ABRO alleen als de opdrachtgever dit heeft vastgesteld (ABRO 2026, inleiding, paragraaf 3). Gebruik de quickscan en de risicoanalyse nationale veiligheid. Bij Nee geldt alleen het VIRBI.",
+     "tonen_als": {
+      "alle": [
+       {
+        "vraag": "organisatie",
+        "in": [
+         "rijk",
+         "anders"
+        ]
+       },
+       {
+        "vraag": "gerubriceerd",
+        "in": [
+         "depv"
+        ]
+       }
+      ]
+     },
+     "opties": [
+      {
+       "waarde": "ja",
+       "label": "Ja"
+      },
+      {
+       "waarde": "nee",
+       "label": "Nee"
+      }
+     ]
+    },
+    {
+     "sleutel": "ander_belang",
+     "code": "E3",
+     "vraag": "Krijgt de leverancier toegang tot een ander belang dat de nationale veiligheid raakt?",
+     "toelichting": "Een te beschermen belang hoeft niet gerubriceerd te zijn: het kan ook een systeem, locatie, object of materieel zijn. De opdrachtgever stelt vóór de inkoop vast of dat zo is en op welk niveau (ABRO 2026, inleiding, paragraaf 2). De omschrijvingen volgen de tabel in paragraaf 3 van de ABRO.",
+     "tonen_als": {
+      "vraag": "organisatie",
+      "in": [
+       "rijk",
+       "anders"
+      ]
+     },
+     "opties": [
+      {
+       "waarde": "nee",
+       "label": "Nee"
+      },
+      {
+       "waarde": "tbb4",
+       "label": "Ja, TBB4: nadeel voor het belang van één of meer ministeries"
+      },
+      {
+       "waarde": "tbb3",
+       "label": "Ja, TBB3: schade aan het belang van de Staat of zijn bondgenoten"
+      },
+      {
+       "waarde": "tbb2",
+       "label": "Ja, TBB2: ernstige schade aan het belang van de Staat of zijn bondgenoten"
+      },
+      {
+       "waarde": "tbb1",
+       "label": "Ja, TBB1: zeer ernstige schade aan het belang van de Staat of zijn bondgenoten"
+      }
+     ]
+    },
+    {
+     "sleutel": "keten_tbb",
+     "code": "E4",
+     "vraag": "Welk TBB-niveau geldt voor wat deze leverancier in handen krijgt?",
+     "toelichting": "Uw opdrachtgever stelt het niveau vast. Alleen de opdrachtgever keurt afwijkingen goed en accepteert restrisico's; het contact loopt via NBIV.",
+     "tonen_als": {
+      "vraag": "abro_keten",
+      "in": [
+       "ja"
+      ]
+     },
+     "opties": [
+      {
+       "waarde": "tbb4",
+       "label": "TBB4: nadeel voor het belang van één of meer ministeries"
+      },
+      {
+       "waarde": "tbb3",
+       "label": "TBB3: schade aan het belang van de Staat of zijn bondgenoten"
+      },
+      {
+       "waarde": "tbb2",
+       "label": "TBB2: ernstige schade aan het belang van de Staat of zijn bondgenoten"
+      },
+      {
+       "waarde": "tbb1",
+       "label": "TBB1: zeer ernstige schade aan het belang van de Staat of zijn bondgenoten"
+      }
+     ]
+    },
+    {
+     "sleutel": "abro_vrijwillig",
+     "code": "E5",
+     "vraag": "Wilt u de ABRO 2026 vrijwillig toepassen?",
+     "toelichting": "De ABRO geldt volgens uw antwoorden niet. U kunt de eisen wel zelf gebruiken. Zonder te beschermen belang van het Rijk is er geen ABRO-Verklaring van NBIV; u controleert de naleving dan zelf.",
+     "tonen_als": {
+      "alle": [
+       {
+        "vraag": "organisatie",
+        "in": [
+         "rijk",
+         "anders",
+         "decentraal",
+         "waterschap"
+        ]
+       },
+       {
+        "vraag": "abro",
+        "in": [
+         "nee-ja",
+         "nee-nee"
+        ]
+       }
+      ]
+     },
+     "opties": [
+      {
+       "waarde": "nee",
+       "label": "Nee"
+      },
+      {
+       "waarde": "tbb4",
+       "label": "Ja, op het niveau van TBB4"
+      },
+      {
+       "waarde": "tbb3",
+       "label": "Ja, op het niveau van TBB3"
+      },
+      {
+       "waarde": "tbb2",
+       "label": "Ja, op het niveau van TBB2"
+      },
+      {
+       "waarde": "tbb1",
+       "label": "Ja, op het niveau van TBB1"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "stap": 4,
    "titel": "Reikwijdte ABRO",
    "toelichting": "Welke hoofdstukken van de ABRO 2026 gelden, hangt af van de aard van de Bijzondere Opdracht (ABRO 2026, paragraaf 5 van de inleiding, en bijlage 11). NBIV stelt dit vooraf definitief vast; de wizard geeft een indicatie.",
    "tonen_als": {
@@ -1505,7 +2115,7 @@
    ]
   },
   {
-   "stap": 4,
+   "stap": 5,
    "titel": "Belang voor de organisatie (BIA of impacttabel)",
    "toelichting": "Bepaal hoe belangrijk het proces of de applicatie is voor de organisatie. Dat kan met de uitkomst van een eigen BIA, of met de impacttabel: een inschatting van de business impact op 21 aspecten. De tabel volgt bijlage 2 van de Cyberbeveiligingsregeling sector overheid (Stcrt. 2026, 27679); de letterlijke tekst van de regeling is per cel te tonen. Het hoogste aspect bepaalt het belang, en het belang bepaalt het borgingsniveau: zeer laag of laag geeft N1, middel N2, hoog of zeer hoog N3.",
    "berekening": {
@@ -1813,7 +2423,7 @@
      "sleutel": "imp_05",
      "code": "B5",
      "vraag": "Te beschermen belangen (ABDO/ABRO/TBB)",
-     "toelichting": "Welk TBB-niveau is van toepassing? Vul de uitkomst van de stap TBB in; is die stap er niet, kies dan zeer laag.",
+     "toelichting": "Welk TBB-niveau is van toepassing? Vul de uitkomst van de stap Te beschermen belang van het eigen systeem in; is die stap er niet, kies dan zeer laag.",
      "tabel": true,
      "impact": true,
      "telt_mee": true,
@@ -2753,131 +3363,253 @@
    "naam": "Baseline Informatiebeveiliging Overheid 2",
    "soort": "norm",
    "publicatie": "Staatscourant 2026, nr. 7416 (2 maart 2026): BIO2 versie 1.3 definitief (9 januari 2026), deel 2 overheidsmaatregelen. Titel en tekst van de beheersmaatregelen staan in NEN-EN-ISO/IEC 27002:2022.",
-   "volledig": true
+   "volledig": true,
+   "link": "https://zoek.officielebekendmakingen.nl/stcrt-2026-7416.html"
   },
   "ISO27002": {
    "code": "ISO27002",
    "naam": "ISO/IEC 27002:2022",
    "soort": "norm",
    "publicatie": "NEN-EN-ISO/IEC 27002:2022 NL; alle 93 beheersmaatregelen met nummer en titel volgens de inhoudsopgave, de normtekst zelf wordt niet gepubliceerd",
-   "volledig": true
+   "volledig": true,
+   "link": "https://www.nen.nl/"
   },
   "Cbw": {
    "code": "Cbw",
    "naam": "Cyberbeveiligingswet",
    "soort": "wet",
    "publicatie": "Staatsblad 2026, 187 (Wet van 8 juli 2026)",
-   "volledig": true
+   "volledig": true,
+   "link": "https://zoek.officielebekendmakingen.nl/stb-2026-187.html"
   },
   "Cbb": {
    "code": "Cbb",
    "naam": "Cyberbeveiligingsbesluit",
    "soort": "amvb",
    "publicatie": "Staatsblad 2026, 189",
-   "volledig": true
+   "volledig": true,
+   "link": "https://zoek.officielebekendmakingen.nl/stb-2026-189.html"
   },
   "Cbr": {
    "code": "Cbr",
    "naam": "Cyberbeveiligingsregeling sector overheid",
    "soort": "regeling",
    "publicatie": "Staatscourant 2026, 27679 (Regeling van 3 juli 2026)",
-   "volledig": true
+   "volledig": true,
+   "link": "https://zoek.officielebekendmakingen.nl/stcrt-2026-27679.html"
+  },
+  "InstructieICT": {
+   "code": "InstructieICT",
+   "naam": "Instructie rijksdienst bij aanschaf ICT-diensten of ICT-producten",
+   "soort": "regeling",
+   "publicatie": "Staatscourant 2008, 837 (nr. 227 van 21 november 2008)",
+   "selectie": "artikel 3",
+   "link": "https://zoek.officielebekendmakingen.nl/stcrt-2008-837.html"
+  },
+  "ForumStd": {
+   "code": "ForumStd",
+   "naam": "Pas toe of leg uit (Forum Standaardisatie)",
+   "soort": "beleid",
+   "publicatie": "Lijst open standaarden en Beslisboom, forumstandaardisatie.nl, geraadpleegd op 23 december 2026. Voor medeoverheden een bestuurlijke afspraak, geen wet",
+   "link": "https://www.forumstandaardisatie.nl/open-standaarden/verplicht"
+  },
+  "BesluitHTTPS": {
+   "code": "BesluitHTTPS",
+   "naam": "Besluit beveiligde verbinding met overheidswebsites en -webapplicaties",
+   "soort": "amvb",
+   "publicatie": "Staatsblad 2023, 179 (Besluit van 11 mei 2023, in werking sinds 1 juli 2023)",
+   "selectie": "artikel 2",
+   "link": "https://zoek.officielebekendmakingen.nl/stb-2023-179.html"
+  },
+  "RegIenW": {
+   "code": "RegIenW",
+   "naam": "Cyberbeveiligingsregeling IenW",
+   "soort": "regeling",
+   "publicatie": "Staatscourant 2026, 24093 (Regeling van 3 juli 2026)",
+   "selectie": "de artikelen over de zorgplicht",
+   "link": "https://zoek.officielebekendmakingen.nl/stcrt-2026-24093.html"
+  },
+  "RegKGG": {
+   "code": "RegKGG",
+   "naam": "Regeling cyberbeveiliging en weerbaarheid kritieke entiteiten energiesector",
+   "soort": "regeling",
+   "publicatie": "Staatscourant 2026, 22078 (Regeling van 27 juni 2026)",
+   "selectie": "de artikelen over de zorgplicht",
+   "link": "https://zoek.officielebekendmakingen.nl/stcrt-2026-22078.html"
+  },
+  "RegEZK": {
+   "code": "RegEZK",
+   "naam": "Regeling cyberbeveiliging EZK",
+   "soort": "regeling",
+   "publicatie": "Staatscourant 2026, 25627",
+   "selectie": "de artikelen over de zorgplicht",
+   "link": "https://zoek.officielebekendmakingen.nl/stcrt-2026-25627.html"
+  },
+  "RegLVVN": {
+   "code": "RegLVVN",
+   "naam": "Regeling cyberbeveiliging LVVN",
+   "soort": "regeling",
+   "publicatie": "Staatscourant 2026, 25478",
+   "selectie": "de artikelen over de zorgplicht",
+   "link": "https://zoek.officielebekendmakingen.nl/stcrt-2026-25478.html"
+  },
+  "RegZorg": {
+   "code": "RegZorg",
+   "naam": "Cyberbeveiligingsregeling voor de zorg",
+   "soort": "regeling",
+   "publicatie": "Staatscourant 2026, 28763 (Regeling van 12 augustus 2026)",
+   "selectie": "de artikelen over de zorgplicht",
+   "link": "https://zoek.officielebekendmakingen.nl/stcrt-2026-28763.html"
+  },
+  "DORA": {
+   "code": "DORA",
+   "naam": "DORA (Verordening (EU) 2022/2554)",
+   "soort": "verordening",
+   "publicatie": "Publicatieblad van de Europese Unie, L 333 van 27 december 2022, blz. 1 (celex 32022R2554)",
+   "selectie": "de artikelen over het toepassingsgebied en over ICT-leveranciers (2 en 28 t/m 30)",
+   "link": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:32022R2554"
+  },
+  "GV2025-532": {
+   "code": "GV2025-532",
+   "naam": "Gedelegeerde Verordening (EU) 2025/532 (DORA, uitbesteding door ICT-leveranciers)",
+   "soort": "verordening",
+   "publicatie": "Publicatieblad van de Europese Unie, L-serie, 2025/532 van 2 juli 2025 (celex 32025R0532)",
+   "selectie": "de artikelen over onderaannemers en beëindiging (3 t/m 6)",
+   "link": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:32025R0532"
+  },
+  "GV2024-1773": {
+   "code": "GV2024-1773",
+   "naam": "Gedelegeerde Verordening (EU) 2024/1773 (DORA, beleid voor contracten met ICT-leveranciers)",
+   "soort": "verordening",
+   "publicatie": "Publicatieblad van de Europese Unie, L-serie, 2024/1773 van 25 juni 2024 (celex 32024R1773)",
+   "selectie": "de artikelen over contract, toezicht en exit (8 t/m 10)",
+   "link": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:32024R1773"
   },
   "UV2024-2690": {
    "code": "UV2024-2690",
    "naam": "Uitvoeringsverordening (EU) 2024/2690",
    "soort": "verordening",
    "publicatie": "Publicatieblad van de Europese Unie, L-serie, 2024/2690 van 18 oktober 2024 (Uitvoeringsverordening (EU) 2024/2690 van de Commissie van 17 oktober 2024)",
-   "volledig": true
+   "volledig": true,
+   "link": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:32024R2690"
   },
   "AVG": {
    "code": "AVG",
    "naam": "Algemene verordening gegevensbescherming",
    "soort": "verordening",
    "publicatie": "Publicatieblad van de Europese Unie L 119 van 4 mei 2016 (Verordening (EU) 2016/679), met rectificaties PB L 127 van 23 mei 2018 en PB L 74 van 4 maart 2021",
-   "volledig": true
+   "volledig": true,
+   "link": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:32016R0679"
   },
   "IBD-BP-AVG": {
    "code": "IBD-BP-AVG",
    "naam": "IBD Borgingsproduct AVG 3.1",
    "soort": "overig",
    "volledig": true,
-   "publicatie": "Informatiebeveiligingsdienst (IBD, VNG), Borgingsproduct AVG versie 3.1, toetsingskader, november 2025; hoofdstukken en paragrafen"
+   "publicatie": "Informatiebeveiligingsdienst (IBD, VNG), Borgingsproduct AVG versie 3.1, toetsingskader, november 2025; hoofdstukken en paragrafen",
+   "link": "https://www.informatiebeveiligingsdienst.nl/"
   },
   "CRA": {
    "code": "CRA",
    "naam": "Cyber Resilience Act (Verordening (EU) 2024/2847)",
    "soort": "verordening",
    "publicatie": "Publicatieblad van de Europese Unie, L-serie, 2024/2847 van 20 november 2024 (Verordening cyberweerbaarheid), met rectificaties PB L 2025/90555 (2 juli 2025) en PB L 2025/90828 (17 oktober 2025)",
-   "volledig": true
+   "volledig": true,
+   "link": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:32024R2847"
   },
   "AIAct": {
    "code": "AIAct",
    "naam": "AI-verordening (Verordening (EU) 2024/1689)",
    "soort": "verordening",
    "publicatie": "Geconsolideerde tekst van 27 juli 2026 (02024R1689-20260727) van PB L 2024/1689 van 12 juli 2024, met de wijziging door Verordening (EU) 2026/1744 (PB L 2026/1744 van 24 juli 2026) en de rectificaties van 19 december 2025 en 4 mei 2026. De geconsolideerde tekst is niet juridisch bindend; authentiek is het Publicatieblad",
-   "volledig": true
+   "volledig": true,
+   "link": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:02024R1689-20260727"
   },
   "NEN7510-1": {
    "code": "NEN7510-1",
    "naam": "NEN 7510-1:2024",
    "soort": "norm",
-   "publicatie": "NEN; alleen nummers"
+   "publicatie": "NEN; alleen nummers",
+   "link": "https://www.nen.nl/"
   },
   "NEN7510-2": {
    "code": "NEN7510-2",
    "naam": "NEN 7510-2:2024",
    "soort": "norm",
-   "publicatie": "NEN; alleen nummers"
+   "publicatie": "NEN; alleen nummers",
+   "link": "https://connect.nen.nl/Standard/Detail/3716055"
   },
   "NCS7510": {
    "code": "NCS7510",
    "naam": "NCS 7510",
    "soort": "norm",
-   "publicatie": "NEN"
+   "publicatie": "NEN",
+   "link": "https://www.nen.nl/"
   },
   "Wkkgz": {
    "code": "Wkkgz",
    "naam": "Wet kwaliteit, klachten en geschillen zorg",
    "soort": "wet",
-   "publicatie": "wetten.overheid.nl"
+   "publicatie": "wetten.overheid.nl",
+   "link": "https://wetten.overheid.nl/BWBR0037173/"
   },
   "Begz": {
    "code": "Begz",
    "naam": "Besluit elektronische gegevensverwerking door zorgaanbieders",
    "soort": "amvb",
-   "publicatie": "wetten.overheid.nl"
+   "publicatie": "wetten.overheid.nl",
+   "link": "https://zoek.officielebekendmakingen.nl/stb-2017-446.html"
   },
   "ABRO2026": {
    "code": "ABRO2026",
    "naam": "Algemene Beveiligingseisen voor Rijksoverheidsopdrachten 2026",
    "soort": "regeling",
    "publicatie": "Staatscourant 2025 nr. 42214 (9 december 2025)",
-   "volledig": true
+   "volledig": true,
+   "link": "https://zoek.officielebekendmakingen.nl/stcrt-2025-42214.html"
+  },
+  "KaderABRO": {
+   "code": "KaderABRO",
+   "naam": "Kaderbesluit ABRO Rijksdienst",
+   "soort": "regeling",
+   "publicatie": "Staatscourant 2025, 39538 (Besluit van 1 december 2025, in werking sinds 1 januari 2026; toepassing uiterlijk 2 jaar later)",
+   "selectie": "artikel 3",
+   "link": "https://zoek.officielebekendmakingen.nl/stcrt-2025-39538.html"
+  },
+  "VIRBI2025": {
+   "code": "VIRBI2025",
+   "naam": "Besluit voorschrift informatiebeveiliging rijksdienst bijzondere informatie 2025",
+   "soort": "regeling",
+   "publicatie": "Stcrt. 2025, 30222 (8 september 2025), in werking sinds 9 september 2025",
+   "link": "https://zoek.officielebekendmakingen.nl/stcrt-2025-30222.html"
   },
   "Awb": {
    "code": "Awb",
    "naam": "Algemene wet bestuursrecht",
    "soort": "wet",
-   "publicatie": "wetten.overheid.nl"
+   "publicatie": "wetten.overheid.nl",
+   "link": "https://wetten.overheid.nl/BWBR0005537/"
   },
   "Grondwet": {
    "code": "Grondwet",
    "naam": "Grondwet",
    "soort": "wet",
-   "publicatie": "wetten.overheid.nl"
+   "publicatie": "wetten.overheid.nl",
+   "link": "https://wetten.overheid.nl/BWBR0001840/"
   },
   "Algoritmeregister": {
    "code": "Algoritmeregister",
    "naam": "Algoritmeregister",
    "soort": "beleid",
-   "publicatie": "algoritmes.overheid.nl"
+   "publicatie": "algoritmes.overheid.nl",
+   "link": "https://algoritmes.overheid.nl/"
   },
   "NCTV-TVI": {
    "code": "NCTV-TVI",
    "naam": "Toolbox veilig inkopen (NCTV)",
    "soort": "overig",
-   "publicatie": "NCTV, Quickscan en Risicoanalyse nationale veiligheid bij inkoop en aanbesteden (1 februari 2024); Handvatten risicomitigatie bij inkoop en aanbesteding (26 mei 2025)"
+   "publicatie": "NCTV, Quickscan en Risicoanalyse nationale veiligheid bij inkoop en aanbesteden (1 februari 2024); Handvatten risicomitigatie bij inkoop en aanbesteding (26 mei 2025)",
+   "link": "https://www.nctv.nl/onderwerpen/economische-veiligheid/toolbox-veilig-inkopen"
   },
   "Besluit": {
    "code": "Besluit",
@@ -26492,6 +27224,34 @@
    "vindplaats": "algemeen",
    "kader": "Besluit"
   },
+  "BesluitHTTPS:2": {
+   "id": "BesluitHTTPS:2",
+   "vindplaats": "art. 2",
+   "titel": "Aanwijzing",
+   "tekst": "Bestuursorganen als bedoeld in artikel 1:1, eerste lid, onderdeel a, van de Algemene wet bestuursrecht, beveiligen hun publiek toegankelijke websites en webapplicaties door toepassing van HTTPS en HSTS, met dien verstande dat:",
+   "kader": "BesluitHTTPS"
+  },
+  "BesluitHTTPS:2-sub-a": {
+   "id": "BesluitHTTPS:2-sub-a",
+   "vindplaats": "art. 2 sub a",
+   "ouder": "BesluitHTTPS:2",
+   "tekst": "de standaarden worden geconfigureerd overeenkomstig de instellingen die de status voldoende of goed krijgen in de TLS-richtlijnen;",
+   "kader": "BesluitHTTPS"
+  },
+  "BesluitHTTPS:2-sub-b": {
+   "id": "BesluitHTTPS:2-sub-b",
+   "vindplaats": "art. 2 sub b",
+   "ouder": "BesluitHTTPS:2",
+   "tekst": "een bezoeker wordt doorverwezen naar de HTTPS-versie op de bezochte domeinnaam voordat naar andere domeinnamen wordt doorverwezen overeenkomstig maatregel 5 bij beveiligingsrichtlijn U/WA.05 van de Webapplicatie-richtlijnen; en",
+   "kader": "BesluitHTTPS"
+  },
+  "BesluitHTTPS:2-sub-c": {
+   "id": "BesluitHTTPS:2-sub-c",
+   "vindplaats": "art. 2 sub c",
+   "ouder": "BesluitHTTPS:2",
+   "tekst": "een HSTS-geldigheidsduur van tenminste twaalf maanden (max-age=31536000) wordt gehanteerd.",
+   "kader": "BesluitHTTPS"
+  },
   "CRA:1": {
    "id": "CRA:1",
    "vindplaats": "art. 1",
@@ -36661,6 +37421,1101 @@
    "tekst": "Deze wet wordt aangehaald als: Cyberbeveiligingswet.",
    "kader": "Cbw"
   },
+  "DORA:2": {
+   "id": "DORA:2",
+   "vindplaats": "art. 2",
+   "titel": "Toepassingsgebied",
+   "kader": "DORA"
+  },
+  "DORA:2-lid-1": {
+   "id": "DORA:2-lid-1",
+   "vindplaats": "art. 2 lid 1",
+   "ouder": "DORA:2",
+   "tekst": "Onverminderd de leden 3 en 4 is deze verordening van toepassing op de volgende entiteiten:",
+   "kader": "DORA"
+  },
+  "DORA:2-lid-1-sub-a": {
+   "id": "DORA:2-lid-1-sub-a",
+   "vindplaats": "art. 2 lid 1 sub a",
+   "ouder": "DORA:2-lid-1",
+   "tekst": "kredietinstellingen;",
+   "kader": "DORA"
+  },
+  "DORA:2-lid-1-sub-b": {
+   "id": "DORA:2-lid-1-sub-b",
+   "vindplaats": "art. 2 lid 1 sub b",
+   "ouder": "DORA:2-lid-1",
+   "tekst": "betalingsinstellingen, met inbegrip van bij Richtlijn (EU) 2015/2366 vrijgestelde betalingsinstellingen;",
+   "kader": "DORA"
+  },
+  "DORA:2-lid-1-sub-c": {
+   "id": "DORA:2-lid-1-sub-c",
+   "vindplaats": "art. 2 lid 1 sub c",
+   "ouder": "DORA:2-lid-1",
+   "tekst": "aanbieders van rekeninginformatiediensten;",
+   "kader": "DORA"
+  },
+  "DORA:2-lid-1-sub-d": {
+   "id": "DORA:2-lid-1-sub-d",
+   "vindplaats": "art. 2 lid 1 sub d",
+   "ouder": "DORA:2-lid-1",
+   "tekst": "instellingen voor elektronisch geld, met inbegrip van krachtens Richtlijn 2009/110/EG vrijgestelde instellingen voor elektronisch geld;",
+   "kader": "DORA"
+  },
+  "DORA:2-lid-1-sub-e": {
+   "id": "DORA:2-lid-1-sub-e",
+   "vindplaats": "art. 2 lid 1 sub e",
+   "ouder": "DORA:2-lid-1",
+   "tekst": "beleggingsondernemingen;",
+   "kader": "DORA"
+  },
+  "DORA:2-lid-1-sub-f": {
+   "id": "DORA:2-lid-1-sub-f",
+   "vindplaats": "art. 2 lid 1 sub f",
+   "ouder": "DORA:2-lid-1",
+   "tekst": "aanbieders van cryptoactivadiensten met een vergunning op grond van een Verordening van het Europees Parlement en de Raad betreffende markten in cryptoactiva en tot wijziging van Verordeningen (EU) nr. 1093/2010 en (EU) nr. 1095/2010 en Richtlijnen 2013/36/EU en (EU) 2019/1937 (“de verordening betreffende markten in cryptoactiva”) en emittenten van asset-referenced tokens;",
+   "kader": "DORA"
+  },
+  "DORA:2-lid-1-sub-g": {
+   "id": "DORA:2-lid-1-sub-g",
+   "vindplaats": "art. 2 lid 1 sub g",
+   "ouder": "DORA:2-lid-1",
+   "tekst": "centrale effectenbewaarinstellingen;",
+   "kader": "DORA"
+  },
+  "DORA:2-lid-1-sub-h": {
+   "id": "DORA:2-lid-1-sub-h",
+   "vindplaats": "art. 2 lid 1 sub h",
+   "ouder": "DORA:2-lid-1",
+   "tekst": "centrale tegenpartijen;",
+   "kader": "DORA"
+  },
+  "DORA:2-lid-1-sub-i": {
+   "id": "DORA:2-lid-1-sub-i",
+   "vindplaats": "art. 2 lid 1 sub i",
+   "ouder": "DORA:2-lid-1",
+   "tekst": "handelsplatformen;",
+   "kader": "DORA"
+  },
+  "DORA:2-lid-1-sub-j": {
+   "id": "DORA:2-lid-1-sub-j",
+   "vindplaats": "art. 2 lid 1 sub j",
+   "ouder": "DORA:2-lid-1",
+   "tekst": "transactieregisters;",
+   "kader": "DORA"
+  },
+  "DORA:2-lid-1-sub-k": {
+   "id": "DORA:2-lid-1-sub-k",
+   "vindplaats": "art. 2 lid 1 sub k",
+   "ouder": "DORA:2-lid-1",
+   "tekst": "beheerders van alternatieve beleggingsinstellingen;",
+   "kader": "DORA"
+  },
+  "DORA:2-lid-1-sub-l": {
+   "id": "DORA:2-lid-1-sub-l",
+   "vindplaats": "art. 2 lid 1 sub l",
+   "ouder": "DORA:2-lid-1",
+   "tekst": "beheermaatschappijen;",
+   "kader": "DORA"
+  },
+  "DORA:2-lid-1-sub-m": {
+   "id": "DORA:2-lid-1-sub-m",
+   "vindplaats": "art. 2 lid 1 sub m",
+   "ouder": "DORA:2-lid-1",
+   "tekst": "aanbieders van datarapporteringsdiensten;",
+   "kader": "DORA"
+  },
+  "DORA:2-lid-1-sub-n": {
+   "id": "DORA:2-lid-1-sub-n",
+   "vindplaats": "art. 2 lid 1 sub n",
+   "ouder": "DORA:2-lid-1",
+   "tekst": "verzekerings- en herverzekeringsondernemingen;",
+   "kader": "DORA"
+  },
+  "DORA:2-lid-1-sub-o": {
+   "id": "DORA:2-lid-1-sub-o",
+   "vindplaats": "art. 2 lid 1 sub o",
+   "ouder": "DORA:2-lid-1",
+   "tekst": "verzekeringstussenpersonen, herverzekeringstussenpersonen en nevenverzekeringstussenpersonen;",
+   "kader": "DORA"
+  },
+  "DORA:2-lid-1-sub-p": {
+   "id": "DORA:2-lid-1-sub-p",
+   "vindplaats": "art. 2 lid 1 sub p",
+   "ouder": "DORA:2-lid-1",
+   "tekst": "instellingen voor bedrijfspensioenvoorziening;",
+   "kader": "DORA"
+  },
+  "DORA:2-lid-1-sub-q": {
+   "id": "DORA:2-lid-1-sub-q",
+   "vindplaats": "art. 2 lid 1 sub q",
+   "ouder": "DORA:2-lid-1",
+   "tekst": "ratingbureaus;",
+   "kader": "DORA"
+  },
+  "DORA:2-lid-1-sub-r": {
+   "id": "DORA:2-lid-1-sub-r",
+   "vindplaats": "art. 2 lid 1 sub r",
+   "ouder": "DORA:2-lid-1",
+   "tekst": "beheerders van kritieke benchmarks;",
+   "kader": "DORA"
+  },
+  "DORA:2-lid-1-sub-s": {
+   "id": "DORA:2-lid-1-sub-s",
+   "vindplaats": "art. 2 lid 1 sub s",
+   "ouder": "DORA:2-lid-1",
+   "tekst": "aanbieders van crowdfundingdiensten;",
+   "kader": "DORA"
+  },
+  "DORA:2-lid-1-sub-t": {
+   "id": "DORA:2-lid-1-sub-t",
+   "vindplaats": "art. 2 lid 1 sub t",
+   "ouder": "DORA:2-lid-1",
+   "tekst": "securitisatieregisters;",
+   "kader": "DORA"
+  },
+  "DORA:2-lid-1-sub-u": {
+   "id": "DORA:2-lid-1-sub-u",
+   "vindplaats": "art. 2 lid 1 sub u",
+   "ouder": "DORA:2-lid-1",
+   "tekst": "derde aanbieders van ICT-diensten.",
+   "kader": "DORA"
+  },
+  "DORA:2-lid-2": {
+   "id": "DORA:2-lid-2",
+   "vindplaats": "art. 2 lid 2",
+   "ouder": "DORA:2",
+   "tekst": "Voor de toepassing van deze verordening worden de in lid 1, punten a) tot en met t), bedoelde entiteiten “financiële entiteiten” genoemd.",
+   "kader": "DORA"
+  },
+  "DORA:2-lid-3": {
+   "id": "DORA:2-lid-3",
+   "vindplaats": "art. 2 lid 3",
+   "ouder": "DORA:2",
+   "tekst": "Deze verordening is niet van toepassing op:",
+   "kader": "DORA"
+  },
+  "DORA:2-lid-3-sub-a": {
+   "id": "DORA:2-lid-3-sub-a",
+   "vindplaats": "art. 2 lid 3 sub a",
+   "ouder": "DORA:2-lid-3",
+   "tekst": "beheerders van alternatieve beleggingsinstellingen, als bedoeld in artikel 3, lid 2, van Richtlijn 2011/61/EU;",
+   "kader": "DORA"
+  },
+  "DORA:2-lid-3-sub-b": {
+   "id": "DORA:2-lid-3-sub-b",
+   "vindplaats": "art. 2 lid 3 sub b",
+   "ouder": "DORA:2-lid-3",
+   "tekst": "verzekerings- en herverzekeringsondernemingen, als bedoeld in artikel 4 van Richtlijn 2009/138/EG;",
+   "kader": "DORA"
+  },
+  "DORA:2-lid-3-sub-c": {
+   "id": "DORA:2-lid-3-sub-c",
+   "vindplaats": "art. 2 lid 3 sub c",
+   "ouder": "DORA:2-lid-3",
+   "tekst": "instellingen voor bedrijfspensioenvoorzieningen die pensioenregelingen uitvoeren die samen niet meer dan 15 leden hebben;",
+   "kader": "DORA"
+  },
+  "DORA:2-lid-3-sub-d": {
+   "id": "DORA:2-lid-3-sub-d",
+   "vindplaats": "art. 2 lid 3 sub d",
+   "ouder": "DORA:2-lid-3",
+   "tekst": "bij de artikelen 2 en 3 van Richtlijn 2014/65/EU vrijgestelde natuurlijke of rechtspersonen;",
+   "kader": "DORA"
+  },
+  "DORA:2-lid-3-sub-e": {
+   "id": "DORA:2-lid-3-sub-e",
+   "vindplaats": "art. 2 lid 3 sub e",
+   "ouder": "DORA:2-lid-3",
+   "tekst": "verzekeringstussenpersonen, herverzekeringstussenpersonen en nevenverzekeringstussenpersonen die micro-ondernemingen, dan wel kleine of middelgrote ondernemingen zijn;",
+   "kader": "DORA"
+  },
+  "DORA:2-lid-3-sub-f": {
+   "id": "DORA:2-lid-3-sub-f",
+   "vindplaats": "art. 2 lid 3 sub f",
+   "ouder": "DORA:2-lid-3",
+   "tekst": "postcheque- en girodiensten als bedoeld in artikel 2, lid 5, punt 3), van Richtlijn 2013/36/EU.",
+   "kader": "DORA"
+  },
+  "DORA:2-lid-4": {
+   "id": "DORA:2-lid-4",
+   "vindplaats": "art. 2 lid 4",
+   "ouder": "DORA:2",
+   "tekst": "De lidstaten kunnen entiteiten als bedoeld in artikel 2, lid 5, punten 4) tot en met 23), van Richtlijn 2013/36/EU die op hun respectieve grondgebied gevestigd zijn, uitsluiten van het toepassingsgebied van deze verordening. Wanneer een lidstaat van deze mogelijkheid gebruikmaakt, stelt hij de Commissie daarvan in kennis, alsmede van alle latere wijzigingen in dat verband. De Commissie maakt die informatie openbaar op haar website of via andere gemakkelijk toegankelijke middelen.",
+   "kader": "DORA"
+  },
+  "DORA:28": {
+   "id": "DORA:28",
+   "vindplaats": "art. 28",
+   "titel": "Algemene beginselen",
+   "kader": "DORA"
+  },
+  "DORA:28-lid-1": {
+   "id": "DORA:28-lid-1",
+   "vindplaats": "art. 28 lid 1",
+   "ouder": "DORA:28",
+   "tekst": "Financiële entiteiten beheren het ICT-risico van derde aanbieders als integrerend onderdeel van het ICT-risico binnen hun kader voor ICT-risicobeheer als bedoeld in artikel 6, lid 1, en in overeenstemming met de volgende beginselen:",
+   "kader": "DORA"
+  },
+  "DORA:28-lid-1-sub-a": {
+   "id": "DORA:28-lid-1-sub-a",
+   "vindplaats": "art. 28 lid 1 sub a",
+   "ouder": "DORA:28-lid-1",
+   "tekst": "financiële entiteiten die contractuele overeenkomsten voor het gebruik van ICT-diensten voor hun bedrijfsactiviteiten hebben getroffen, blijven te allen tijde volledig verantwoordelijk voor de naleving en de verantwoording van alle verplichtingen uit hoofde van deze verordening en het toepasselijke recht inzake financiële diensten;",
+   "kader": "DORA"
+  },
+  "DORA:28-lid-1-sub-b": {
+   "id": "DORA:28-lid-1-sub-b",
+   "vindplaats": "art. 28 lid 1 sub b",
+   "ouder": "DORA:28-lid-1",
+   "tekst": "het beheer van het ICT-risico van derde aanbieders door financiële entiteiten wordt uitgevoerd aan de hand van het evenredigheidsbeginsel, rekening houdend met: i) de aard, de schaal, de complexiteit en het belang van ICT-gerelateerde afhankelijkheden, ii) de risico’s die voortvloeien uit contractuele overeenkomsten met derde aanbieders inzake het gebruik van ICT-diensten, rekening houdend met het kritieke karakter of het belang van de respectieve diensten, processen of functies en met de potentiële gevolgen voor de continuïteit en de beschikbaarheid van financiële diensten en activiteiten, op individueel en groepsniveau.",
+   "kader": "DORA"
+  },
+  "DORA:28-lid-2": {
+   "id": "DORA:28-lid-2",
+   "vindplaats": "art. 28 lid 2",
+   "ouder": "DORA:28",
+   "tekst": "Als onderdeel van hun kader voor ICT-risicobeheer stellen financiële entiteiten die geen entiteiten zijn in de zin van artikel 16, lid 1, eerste alinea, en geen micro-ondernemingen zijn, een strategie inzake ICT-risico van derde aanbieders vast en herzien zij deze regelmatig, rekening houdend met de in artikel 6, lid 9, bedoelde multi-vendorstrategie, indien van toepassing. De strategie inzake ICT-risico van derde aanbieders omvat een beleid inzake het gebruik van door derde aanbieders verleende ICT-diensten die kritieke of belangrijke functies ondersteunen en is van toepassing op individuele basis en, in voorkomend geval, op gesubconsolideerde en geconsolideerde basis. Op basis van een beoordeling van het algehele risicoprofiel van de financiële entiteit en de schaal en complexiteit van de zakelijke diensten, evalueert het leidinggevend orgaan regelmatig de vastgestelde risico’s met betrekking tot de contractuele overeenkomsten inzake het gebruik van ICT-diensten die kritieke of belangrijke functies ondersteunen.",
+   "kader": "DORA"
+  },
+  "DORA:28-lid-3": {
+   "id": "DORA:28-lid-3",
+   "vindplaats": "art. 28 lid 3",
+   "ouder": "DORA:28",
+   "tekst": "Als onderdeel van hun kader voor ICT-risicobeheer handhaven en actualiseren financiële entiteiten op het niveau van de entiteit en op gesubconsolideerd en geconsolideerd niveau een informatieregister met betrekking tot alle contractuele overeenkomsten over het gebruik van door derde aanbieders verleende ICT-diensten. De in de eerste alinea bedoelde contractuele overeenkomsten worden naar behoren gedocumenteerd, met een onderscheid tussen die welke van toepassing zijn op ICT-diensten ter ondersteuning van kritieke of belangrijke functies en die welke daarop niet van toepassing zijn. Financiële entiteiten rapporteren ten minste jaarlijks aan de bevoegde autoriteiten over het aantal nieuwe overeenkomsten inzake het gebruik van ICT-diensten, de categorieën van derde aanbieders van ICT-diensten, het soort contractuele overeenkomsten en de ICT-diensten en -functies die worden geleverd. Financiële entiteiten stellen de bevoegde autoriteit op verzoek het volledige informatieregister of desgevraagd specifieke onderdelen daarvan ter beschikking, samen met alle informatie die noodzakelijk wordt geacht om doeltreffend toezicht op de financiële entiteit mogelijk te maken. Financiële entiteiten stellen de bevoegde autoriteit tijdig in kennis van geplande contractuele overeenkomsten inzake het gebruik van ICT-diensten die kritieke of belangrijke functies ondersteunen en van het feit dat een functie cruciaal of belangrijk is geworden.",
+   "kader": "DORA"
+  },
+  "DORA:28-lid-4": {
+   "id": "DORA:28-lid-4",
+   "vindplaats": "art. 28 lid 4",
+   "ouder": "DORA:28",
+   "tekst": "Vóór het sluiten van een contractuele overeenkomst inzake het gebruik van ICT-diensten:",
+   "kader": "DORA"
+  },
+  "DORA:28-lid-4-sub-a": {
+   "id": "DORA:28-lid-4-sub-a",
+   "vindplaats": "art. 28 lid 4 sub a",
+   "ouder": "DORA:28-lid-4",
+   "tekst": "beoordelen financiële entiteiten of de contractuele overeenkomst betrekking heeft op het gebruik van ICT-diensten die een kritieke of belangrijke functie ondersteunen;",
+   "kader": "DORA"
+  },
+  "DORA:28-lid-4-sub-b": {
+   "id": "DORA:28-lid-4-sub-b",
+   "vindplaats": "art. 28 lid 4 sub b",
+   "ouder": "DORA:28-lid-4",
+   "tekst": "beoordelen zij of aan de toezichtvoorwaarden voor het sluiten van het contract is voldaan;",
+   "kader": "DORA"
+  },
+  "DORA:28-lid-4-sub-c": {
+   "id": "DORA:28-lid-4-sub-c",
+   "vindplaats": "art. 28 lid 4 sub c",
+   "ouder": "DORA:28-lid-4",
+   "tekst": "identificeren en beoordelen zij alle relevante risico’s met betrekking tot de contractuele overeenkomst, met inbegrip van de mogelijkheid dat deze contractuele overeenkomst kan leiden tot een versterking van het ICT-concentratierisico als bedoeld in artikel 29;",
+   "kader": "DORA"
+  },
+  "DORA:28-lid-4-sub-d": {
+   "id": "DORA:28-lid-4-sub-d",
+   "vindplaats": "art. 28 lid 4 sub d",
+   "ouder": "DORA:28-lid-4",
+   "tekst": "verrichten zij due-diligenceonderzoeken over toekomstige derde aanbieders van ICT-diensten en waarborgen zij gedurende de gehele selectie- en beoordelingsprocedure dat de derde aanbieder van ICT-diensten geschikt is;",
+   "kader": "DORA"
+  },
+  "DORA:28-lid-4-sub-e": {
+   "id": "DORA:28-lid-4-sub-e",
+   "vindplaats": "art. 28 lid 4 sub e",
+   "ouder": "DORA:28-lid-4",
+   "tekst": "identificeren en beoordelen zij belangenconflicten die kunnen voortkomen uit de contractuele overeenkomst.",
+   "kader": "DORA"
+  },
+  "DORA:28-lid-5": {
+   "id": "DORA:28-lid-5",
+   "vindplaats": "art. 28 lid 5",
+   "ouder": "DORA:28",
+   "tekst": "Financiële entiteiten mogen alleen contractuele overeenkomsten sluiten met derde aanbieders van ICT-diensten die voldoen aan passende normen op het gebied van informatiebeveiliging. Wanneer die contractuele overeenkomsten kritieke of belangrijke functies betreffen, letten financiële entiteiten er vóór het sluiten van de overeenkomsten op dat derde aanbieders van ICT-diensten gebruikmaken van de meest actuele en hoogste normen voor informatiebeveiliging.",
+   "kader": "DORA"
+  },
+  "DORA:28-lid-6": {
+   "id": "DORA:28-lid-6",
+   "vindplaats": "art. 28 lid 6",
+   "ouder": "DORA:28",
+   "tekst": "Bij het uitoefenen van toegangs-, inspectie- en auditrechten ten aanzien van de derde aanbieder van ICT-diensten bepalen financiële entiteiten op basis van een risicogebaseerde benadering vooraf de frequentie van de audits en inspecties alsook de te controleren gebieden, door algemeen aanvaarde auditnormen in acht te nemen in overeenstemming met de instructies van de toezichthouder inzake het gebruik en de integratie van deze auditnormen. Indien met derde aanbieders van ICT-diensten afgesloten contractuele overeenkomsten inzake het gebruik van ICT-diensten een hoog niveau van technische complexiteit inhouden, verifieert de financiële entiteit dat interne of externe auditors, of een pool van auditors, over passende vaardigheden en kennis beschikken om de desbetreffende audits en beoordelingen doeltreffend uit te voeren.",
+   "kader": "DORA"
+  },
+  "DORA:28-lid-7": {
+   "id": "DORA:28-lid-7",
+   "vindplaats": "art. 28 lid 7",
+   "ouder": "DORA:28",
+   "tekst": "Financiële entiteiten zorgen ervoor dat contractuele overeenkomsten inzake het gebruik van ICT-diensten in elk van de volgende omstandigheden kunnen worden beëindigd:",
+   "kader": "DORA"
+  },
+  "DORA:28-lid-7-sub-a": {
+   "id": "DORA:28-lid-7-sub-a",
+   "vindplaats": "art. 28 lid 7 sub a",
+   "ouder": "DORA:28-lid-7",
+   "tekst": "bij ernstige overtreding van de toepasselijke wetten, voorschriften of contractuele voorwaarden door de derde aanbieder van ICT-diensten;",
+   "kader": "DORA"
+  },
+  "DORA:28-lid-7-sub-b": {
+   "id": "DORA:28-lid-7-sub-b",
+   "vindplaats": "art. 28 lid 7 sub b",
+   "ouder": "DORA:28-lid-7",
+   "tekst": "in omstandigheden die in de loop van de monitoring van het ICT-risico van derde aanbieders worden vastgesteld, waarvan wordt aangenomen dat deze wijzigingen kunnen brengen in de uitvoering van de functies waarin de contractuele overeenkomst voorziet, met inbegrip van materiële wijzigingen die de overeenkomst of de situatie van de derde aanbieder van ICT-diensten nadelig beïnvloeden;",
+   "kader": "DORA"
+  },
+  "DORA:28-lid-7-sub-c": {
+   "id": "DORA:28-lid-7-sub-c",
+   "vindplaats": "art. 28 lid 7 sub c",
+   "ouder": "DORA:28-lid-7",
+   "tekst": "bij klaarblijkelijke zwakheden van de derde aanbieder van ICT-diensten in verband met zijn algemeen beheer van het ICT-risico en in het bijzonder met de manier waarop hij zorgt voor de beschikbaarheid, authenticiteit, integriteit en vertrouwelijkheid van persoonlijke of anderszins gevoelige gegevens of niet-persoonsgebonden gegevens;",
+   "kader": "DORA"
+  },
+  "DORA:28-lid-7-sub-d": {
+   "id": "DORA:28-lid-7-sub-d",
+   "vindplaats": "art. 28 lid 7 sub d",
+   "ouder": "DORA:28-lid-7",
+   "tekst": "indien de bevoegde autoriteit niet langer doeltreffend toezicht kan uitoefenen op de financiële entiteit ten gevolge van de voorwaarden van of de omstandigheden in verband met de respectieve contractuele overeenkomst.",
+   "kader": "DORA"
+  },
+  "DORA:28-lid-8": {
+   "id": "DORA:28-lid-8",
+   "vindplaats": "art. 28 lid 8",
+   "ouder": "DORA:28",
+   "tekst": "Voor ICT-diensten die kritieke of belangrijke functies ondersteunen, voeren financiële entiteiten exitstrategieën in. In de exitstrategieën wordt rekening gehouden met risico’s die zich op het niveau van derde aanbieders van ICT-diensten kunnen voordoen, met name een mogelijk falen van deze aanbieders, een verslechtering van de kwaliteit van de geleverde ICT-diensten, verstoring van de bedrijfsactiviteiten ten gevolge van ongeschikte of falende dienstverlening van ICT-diensten of materiële risico’s in verband met de passende en permanente inzet van de respectieve ICT-dienst, of de beëindiging van contractuele overeenkomsten met derde aanbieders van ICT-diensten onder een van de in lid 7 bedoelde omstandigheden. Financiële entiteiten zorgen ervoor dat zij de mogelijkheid hebben om contractuele overeenkomsten te beëindigen: Exitplannen zijn alomvattend en gedocumenteerd en worden overeenkomstig de in artikel 4, lid 2, genoemde criteria voldoende getest en regelmatig geëvalueerd. Financiële entiteiten reiken alternatieve oplossingen aan en ontwikkelen overgangsplannen die hen in staat stellen contractueel overeengekomen ICT-diensten en de desbetreffende gegevens van de derde aanbieder van ICT-diensten te verwijderen en deze veilig en integraal over te dragen aan alternatieve aanbieders of deze opnieuw in het eigen bedrijf te integreren. Financiële entiteiten beschikken over passende noodmaatregelen om de bedrijfscontinuïteit te handhaven indien omstandigheden als bedoeld in de eerste alinea zich voordoen.",
+   "kader": "DORA"
+  },
+  "DORA:28-lid-8-sub-a": {
+   "id": "DORA:28-lid-8-sub-a",
+   "vindplaats": "art. 28 lid 8 sub a",
+   "ouder": "DORA:28-lid-8",
+   "tekst": "zonder verstoring van hun bedrijfsactiviteiten,",
+   "kader": "DORA"
+  },
+  "DORA:28-lid-8-sub-b": {
+   "id": "DORA:28-lid-8-sub-b",
+   "vindplaats": "art. 28 lid 8 sub b",
+   "ouder": "DORA:28-lid-8",
+   "tekst": "zonder dat de naleving van de regelgevingsvereisten wordt beperkt,",
+   "kader": "DORA"
+  },
+  "DORA:28-lid-8-sub-c": {
+   "id": "DORA:28-lid-8-sub-c",
+   "vindplaats": "art. 28 lid 8 sub c",
+   "ouder": "DORA:28-lid-8",
+   "tekst": "zonder dat afbreuk wordt gedaan aan de continuïteit en de kwaliteit van aan cliënten geleverde diensten.",
+   "kader": "DORA"
+  },
+  "DORA:28-lid-9": {
+   "id": "DORA:28-lid-9",
+   "vindplaats": "art. 28 lid 9",
+   "ouder": "DORA:28",
+   "tekst": "De ETA’s ontwikkelen via het Gemengd Comité ontwerpen van technische uitvoeringsnormen voor de vaststelling van standaardmodellen ten behoeve van het in lid 3 bedoelde informatieregister, waarin informatie wordt opgenomen inzake het gebruik van ICT-diensten die voor alle contractuele overeenkomsten van toepassing is. De ETA’s leggen deze ontwerpen van technische uitvoeringsnormen uiterlijk op 17 januari 2024 voor aan de Commissie. Aan de Commissie wordt de bevoegdheid verleend om de in de eerste alinea bedoelde technische uitvoeringsnormen vast te stellen overeenkomstig artikel 15 van de Verordeningen (EU) nr. 1093/2010, (EU) nr. 1094/2010 en (EU) nr. 1095/2010.",
+   "kader": "DORA"
+  },
+  "DORA:28-lid-10": {
+   "id": "DORA:28-lid-10",
+   "vindplaats": "art. 28 lid 10",
+   "ouder": "DORA:28",
+   "tekst": "De ETA’s ontwikkelen via het Gemengd Comité ontwerpen van technische reguleringsnormen tot nadere bepaling van de gedetailleerde inhoud van het in lid 2 bedoelde beleid met betrekking tot de contractuele overeenkomsten inzake het gebruik van door derde aanbieders verleende ICT-diensten die kritieke of belangrijke functies ondersteunen. Bij het ontwikkelen van die ontwerpen van technische reguleringsnormen houden de ETA’s rekening met de omvang en het algehele risicoprofiel van de financiële entiteit en met de aard, schaal en complexiteit van de diensten, activiteiten en verrichtingen ervan. De ETA’s leggen deze ontwerpen van technische reguleringsnormen uiterlijk op 17 januari 2024 voor aan de Commissie. Aan de Commissie wordt de bevoegdheid gedelegeerd om deze verordening aan te vullen door de in de eerste alinea bedoelde technische reguleringsnormen vast te stellen overeenkomstig de artikelen 10 tot en met 14 van de Verordeningen (EU) nr. 1093/2010, (EU) nr. 1094/2010 en (EU) nr. 1095/2010.",
+   "kader": "DORA"
+  },
+  "DORA:29": {
+   "id": "DORA:29",
+   "vindplaats": "art. 29",
+   "titel": "Voorlopige beoordeling van het ICT-concentratierisico op het niveau van de entiteit",
+   "kader": "DORA"
+  },
+  "DORA:29-lid-1": {
+   "id": "DORA:29-lid-1",
+   "vindplaats": "art. 29 lid 1",
+   "ouder": "DORA:29",
+   "tekst": "Bij het identificeren en beoordelen van de in artikel 28, lid 4, punt c), bedoelde risico’s houden financiële entiteiten eveneens rekening met de vraag of de beoogde sluiting van een contractuele overeenkomst inzake ICT-diensten die kritieke of belangrijke functies ondersteunen, zou leiden tot een van de volgende situaties waarin: Financiële entiteiten wegen de baten en kosten af van alternatieve oplossingen, zoals het gebruik van verschillende derde aanbieders van ICT-diensten, rekening houdend met de vraag of en hoe de voorgenomen oplossingen aansluiten bij de zakelijke behoeften en doelstellingen waarin hun strategie inzake digitale weerbaarheid voorziet.",
+   "kader": "DORA"
+  },
+  "DORA:29-lid-1-sub-a": {
+   "id": "DORA:29-lid-1-sub-a",
+   "vindplaats": "art. 29 lid 1 sub a",
+   "ouder": "DORA:29-lid-1",
+   "tekst": "zij een contract sluiten met een derde aanbieder van ICT-diensten die niet gemakkelijk substitueerbaar is, of",
+   "kader": "DORA"
+  },
+  "DORA:29-lid-1-sub-b": {
+   "id": "DORA:29-lid-1-sub-b",
+   "vindplaats": "art. 29 lid 1 sub b",
+   "ouder": "DORA:29-lid-1",
+   "tekst": "zij beschikken over meerdere contractuele overeenkomsten inzake de verlening van ICT-diensten die kritieke of belangrijke functies ondersteunen, met dezelfde derde aanbieder van ICT-diensten of met nauw verbonden derde aanbieders van ICT-diensten.",
+   "kader": "DORA"
+  },
+  "DORA:29-lid-2": {
+   "id": "DORA:29-lid-2",
+   "vindplaats": "art. 29 lid 2",
+   "ouder": "DORA:29",
+   "tekst": "Wanneer de contractuele overeenkomsten inzake het gebruik van ICT-diensten die kritieke of belangrijke functies ondersteunen de mogelijkheid inhouden dat een derde aanbieder ICT-diensten die een kritieke of belangrijke functie ondersteunen verder uitbesteedt aan andere derde aanbieders van ICT-diensten, wegen de financiële entiteiten de baten en risico’s af die uit een dergelijke uitbesteding kunnen voortkomen, met name in het geval van een in een derde land gevestigde ICT-subcontractant. Indien contractuele overeenkomsten ICT-diensten betreffen die kritieke of belangrijke functies ondersteunen, houden financiële entiteiten terdege rekening met bepalingen van insolventierecht die in geval van faillissement van de derde aanbieder van ICT-diensten van toepassing zouden zijn alsook met beperkingen die zich met betrekking tot het dringende herstel van de gegevens van de financiële entiteit zouden kunnen voordoen. Indien contractuele overeenkomsten inzake het gebruik van ICT-diensten die kritieke of belangrijke functies ondersteunen met een in een derde land gevestigde derde aanbieder van ICT-diensten worden gesloten, houden financiële entiteiten, bovenop de in de tweede alinea bedoelde overwegingen, ook rekening met de naleving van de gegevensbeschermingsregels van de Unie en de doeltreffende handhaving van de wet in dat derde land. Indien contractuele overeenkomsten inzake het gebruik van ICT-diensten die kritieke of belangrijke functies ondersteunen uitbesteding mogelijk maken, beoordelen financiële entiteiten of en hoe potentieel lange of complexe uitbestedingsketens van invloed kunnen zijn op hun vermogen om de contractueel overeengekomen functies volledig te monitoren en op het vermogen van de bevoegde autoriteit om in dat verband doeltreffend toezicht uit te oefenen op de financiële entiteit.",
+   "kader": "DORA"
+  },
+  "DORA:30": {
+   "id": "DORA:30",
+   "vindplaats": "art. 30",
+   "titel": "Belangrijke contractuele bepalingen",
+   "kader": "DORA"
+  },
+  "DORA:30-lid-1": {
+   "id": "DORA:30-lid-1",
+   "vindplaats": "art. 30 lid 1",
+   "ouder": "DORA:30",
+   "tekst": "De rechten en plichten van de financiële entiteit en van de derde aanbieder van ICT-diensten worden duidelijk toegewezen en schriftelijk vastgesteld. Het volledige contract omvat de overeenkomsten inzake dienstverleningsniveau en wordt opgenomen in één schriftelijk document dat voor de partijen beschikbaar is op papier, of in een document met een ander, downloadbaar, duurzaam en toegankelijk formaat.",
+   "kader": "DORA"
+  },
+  "DORA:30-lid-2": {
+   "id": "DORA:30-lid-2",
+   "vindplaats": "art. 30 lid 2",
+   "ouder": "DORA:30",
+   "tekst": "De contractuele overeenkomsten inzake het gebruik van ICT-diensten bevatten ten minste de volgende elementen:",
+   "kader": "DORA"
+  },
+  "DORA:30-lid-2-sub-a": {
+   "id": "DORA:30-lid-2-sub-a",
+   "vindplaats": "art. 30 lid 2 sub a",
+   "ouder": "DORA:30-lid-2",
+   "tekst": "een duidelijke en volledige beschrijving van alle door de derde aanbieder van ICT-diensten te leveren functies en ICT-diensten, met vermelding of het uitbesteden van een ICT-dienst die een kritieke of belangrijke functie ondersteunt, of van materiële onderdelen daarvan, is toegestaan en indien dit het geval is, welke voorwaarden op die uitbesteding van toepassing zijn;",
+   "kader": "DORA"
+  },
+  "DORA:30-lid-2-sub-b": {
+   "id": "DORA:30-lid-2-sub-b",
+   "vindplaats": "art. 30 lid 2 sub b",
+   "ouder": "DORA:30-lid-2",
+   "tekst": "de locaties, met name de regio’s of landen, waar de contractueel overeengekomen of uitbestede functies en ICT-diensten moeten worden geleverd en waar gegevens moeten worden verwerkt, met inbegrip van de opslaglocatie, en de verplichting voor de derde aanbieder van ICT-diensten om de financiële entiteit vooraf in kennis te stellen indien hij voornemens is van locatie te veranderen;",
+   "kader": "DORA"
+  },
+  "DORA:30-lid-2-sub-c": {
+   "id": "DORA:30-lid-2-sub-c",
+   "vindplaats": "art. 30 lid 2 sub c",
+   "ouder": "DORA:30-lid-2",
+   "tekst": "bepalingen inzake beschikbaarheid, authenticiteit, integriteit en vertrouwelijkheid met betrekking tot de bescherming van gegevens, met inbegrip van persoonsgegevens;",
+   "kader": "DORA"
+  },
+  "DORA:30-lid-2-sub-d": {
+   "id": "DORA:30-lid-2-sub-d",
+   "vindplaats": "art. 30 lid 2 sub d",
+   "ouder": "DORA:30-lid-2",
+   "tekst": "bepalingen inzake het waarborgen van de toegang, het herstel en de teruggave in een gemakkelijk toegankelijk formaat van door de financiële entiteit verwerkte persoonsgegevens en niet-persoonsgebonden gegevens in geval van insolventie, afwikkeling of stopzetting van de bedrijfsactiviteiten van de derde aanbieder van ICT-diensten, of in geval van beëindiging van de contractuele overeenkomsten;",
+   "kader": "DORA"
+  },
+  "DORA:30-lid-2-sub-e": {
+   "id": "DORA:30-lid-2-sub-e",
+   "vindplaats": "art. 30 lid 2 sub e",
+   "ouder": "DORA:30-lid-2",
+   "tekst": "beschrijvingen van het dienstenniveau, met inbegrip van actualiseringen en herzieningen daarvan;",
+   "kader": "DORA"
+  },
+  "DORA:30-lid-2-sub-f": {
+   "id": "DORA:30-lid-2-sub-f",
+   "vindplaats": "art. 30 lid 2 sub f",
+   "ouder": "DORA:30-lid-2",
+   "tekst": "de verplichting van de derde aanbieder van ICT-diensten om de financiële entiteit zonder extra kosten, of tegen een vooraf bepaalde kostprijs, bijstand te verlenen wanneer zich een incident voordoet dat verband houdt met de aan de financiële entiteit geleverde ICT-dienst;",
+   "kader": "DORA"
+  },
+  "DORA:30-lid-2-sub-g": {
+   "id": "DORA:30-lid-2-sub-g",
+   "vindplaats": "art. 30 lid 2 sub g",
+   "ouder": "DORA:30-lid-2",
+   "tekst": "de verplichting van de derde aanbieder van ICT-diensten om volledige medewerking te verlenen aan de bevoegde autoriteiten en de afwikkelingsautoriteiten van de financiële entiteit, met inbegrip van de door hen aangestelde personen;",
+   "kader": "DORA"
+  },
+  "DORA:30-lid-2-sub-h": {
+   "id": "DORA:30-lid-2-sub-h",
+   "vindplaats": "art. 30 lid 2 sub h",
+   "ouder": "DORA:30-lid-2",
+   "tekst": "beëindigingsrechten en de bijbehorende minimumopzegtermijnen voor de beëindiging van de contractuele overeenkomsten, in overeenstemming met de verwachtingen van de bevoegde autoriteiten en de afwikkelingsautoriteiten;",
+   "kader": "DORA"
+  },
+  "DORA:30-lid-2-sub-i": {
+   "id": "DORA:30-lid-2-sub-i",
+   "vindplaats": "art. 30 lid 2 sub i",
+   "ouder": "DORA:30-lid-2",
+   "tekst": "de voorwaarden voor deelname van derde aanbieders van ICT-diensten aan bewustmakingsprogramma’s op het gebied van ICT-beveiliging en opleidingen inzake digitale operationele weerbaarheid van de financiële entiteiten, overeenkomstig artikel 13, lid 6.",
+   "kader": "DORA"
+  },
+  "DORA:30-lid-3": {
+   "id": "DORA:30-lid-3",
+   "vindplaats": "art. 30 lid 3",
+   "ouder": "DORA:30",
+   "tekst": "De contractuele overeenkomsten inzake het gebruik van ICT-diensten die kritieke of belangrijke functies ondersteunen, omvatten, bovenop de in lid 2 genoemde elementen, ten minste het volgende: In afwijking van punt e) kunnen de derde aanbieder van ICT-diensten en de financiële entiteit die een micro-onderneming is, overeenkomen dat de rechten van toegang, inspectie en audit van de financiële entiteit mogen worden gedelegeerd aan een onafhankelijke derde partij die wordt aangesteld door de derde aanbieder van ICT-diensten, en dat de financiële entiteit de derde partij te allen tijde om informatie en garanties kan verzoeken met betrekking tot de prestaties van de derde aanbieder van ICT-diensten.",
+   "kader": "DORA"
+  },
+  "DORA:30-lid-3-sub-a": {
+   "id": "DORA:30-lid-3-sub-a",
+   "vindplaats": "art. 30 lid 3 sub a",
+   "ouder": "DORA:30-lid-3",
+   "tekst": "beschrijvingen van het niveau van volledige dienstverlening, met inbegrip van actualiseringen en herzieningen daarvan met nauwkeurige kwantitatieve en kwalitatieve prestatiedoelstellingen binnen de overeengekomen dienstverleningsniveaus, teneinde de financiële entiteit in staat te stellen een doeltreffende monitoring van de ICT-diensten te verrichten en onverwijld passende corrigerende maatregelen te nemen wanneer de overeengekomen dienstverleningsniveaus niet worden gehaald;",
+   "kader": "DORA"
+  },
+  "DORA:30-lid-3-sub-b": {
+   "id": "DORA:30-lid-3-sub-b",
+   "vindplaats": "art. 30 lid 3 sub b",
+   "ouder": "DORA:30-lid-3",
+   "tekst": "kennisgevingstermijnen en rapportageverplichtingen van de derde aanbieder van ICT-diensten ten aanzien van de financiële entiteit, met inbegrip van de kennisgeving van ontwikkelingen die materiële gevolgen kunnen hebben voor het vermogen van de derde aanbieder om op doeltreffende wijze de ICT-diensten die kritieke of belangrijke functies ondersteunen te leveren in overeenstemming met de afgesproken dienstverleningsniveaus;",
+   "kader": "DORA"
+  },
+  "DORA:30-lid-3-sub-c": {
+   "id": "DORA:30-lid-3-sub-c",
+   "vindplaats": "art. 30 lid 3 sub c",
+   "ouder": "DORA:30-lid-3",
+   "tekst": "verplichtingen voor de derde aanbieder van ICT-diensten om bedrijfsnoodplannen in te voeren en te testen en te beschikken over ICT-beveiligingsmaatregelen, -instrumenten en -beleidslijnen waarmee de financiële entiteit kan zorgen voor een passend niveau van veiligheid bij het verlenen van diensten in overeenstemming met haar regelgevingskader;",
+   "kader": "DORA"
+  },
+  "DORA:30-lid-3-sub-d": {
+   "id": "DORA:30-lid-3-sub-d",
+   "vindplaats": "art. 30 lid 3 sub d",
+   "ouder": "DORA:30-lid-3",
+   "tekst": "de verplichting voor de derde aanbieder van ICT-diensten om deel te nemen aan en volledig mee te werken bij de TLPT van de financiële entiteit als bedoeld in de artikelen 26 en 27;",
+   "kader": "DORA"
+  },
+  "DORA:30-lid-3-sub-e": {
+   "id": "DORA:30-lid-3-sub-e",
+   "vindplaats": "art. 30 lid 3 sub e",
+   "ouder": "DORA:30-lid-3",
+   "tekst": "het recht om de prestaties van de derde aanbieder van ICT-diensten permanent te monitoren, hetgeen het volgende inhoudt: i) onbeperkte rechten van toegang, inspectie en audit door de financiële entiteit of een daartoe aangestelde derde partij alsook door de bevoegde autoriteit, en het recht om ter plaatse kopieën van relevante documenten te maken indien deze cruciaal zijn voor de activiteiten van de derde aanbieder van ICT-diensten, waarbij de doeltreffende uitoefening van dit recht niet wordt belemmerd of beperkt door andere contractuele overeenkomsten of ander uitvoeringsbeleid; ii) het recht om andere garantieniveaus overeen te komen indien de rechten van andere cliënten worden aangetast; iii) de verplichting van de derde aanbieder van ICT-diensten om tijdens de door de bevoegde autoriteiten, de lead overseer, de financiële entiteit of een aangestelde derde partij ter plaatse uitgevoerde inspecties en audits volledig mee te werken, en iv) de verplichting om bijzonderheden te verschaffen over het toepassingsgebied, te volgen procedures en de frequentie van dergelijke inspecties en audits;",
+   "kader": "DORA"
+  },
+  "DORA:30-lid-3-sub-f": {
+   "id": "DORA:30-lid-3-sub-f",
+   "vindplaats": "art. 30 lid 3 sub f",
+   "ouder": "DORA:30-lid-3",
+   "tekst": "exitstrategieën, met name de invoering van een verplichte passende overgangsperiode: i) waarin de derde aanbieder van ICT-diensten de levering van de respectieve functies of ICT-diensten zal blijven voortzetten, teneinde het risico op verstoring bij de financiële entiteit te beperken of voor een doeltreffende afwikkeling en herstructurering te zorgen; ii) waarin de financiële entiteit kan overstappen naar een andere derde aanbieder van ICT-diensten of naar interne oplossingen in overeenstemming met de complexiteit van de geleverde dienst.",
+   "kader": "DORA"
+  },
+  "DORA:30-lid-4": {
+   "id": "DORA:30-lid-4",
+   "vindplaats": "art. 30 lid 4",
+   "ouder": "DORA:30",
+   "tekst": "Bij onderhandelingen over contractuele overeenkomsten houden financiële entiteiten en derde aanbieders van ICT-diensten rekening met het gebruik van modelcontractbepalingen die door overheidsinstanties zijn ontwikkeld voor specifieke diensten.",
+   "kader": "DORA"
+  },
+  "DORA:30-lid-5": {
+   "id": "DORA:30-lid-5",
+   "vindplaats": "art. 30 lid 5",
+   "ouder": "DORA:30",
+   "tekst": "De ETA’s stellen via het Gemengd Comité ontwerpen van technische reguleringsnormen op tot nadere bepaling van de in lid 2, punt a), genoemde elementen die een financiële entiteit nodig heeft om te kunnen bepalen en te beoordelen wanneer over te gaan tot uitbesteding van ICT-diensten die kritieke of belangrijke functies ondersteunen. Bij het opstellen van die ontwerpen van technische reguleringsnormen houden de ETA’s rekening met de omvang en het algehele risicoprofiel van de financiële entiteit, en met de aard, schaal en complexiteit van de diensten, activiteiten en verrichtingen ervan. De ETA’s leggen deze ontwerpen van technische reguleringsnormen uiterlijk op 17 juli 2024 voor aan de Commissie. Aan de Commissie wordt de bevoegdheid gedelegeerd om deze verordening aan te vullen door de in de eerste alinea bedoelde technische reguleringsnormen vast te stellen overeenkomstig de artikelen 10 tot en met 14 van de Verordeningen (EU) nr. 1093/2010, (EU) nr. 1094/2010 en (EU) nr. 1095/2010.",
+   "kader": "DORA"
+  },
+  "ForumStd:Lijst": {
+   "id": "ForumStd:Lijst",
+   "vindplaats": "Lijst",
+   "titel": "Lijst open standaarden, onderdeel verplicht (pas toe of leg uit)",
+   "kader": "ForumStd"
+  },
+  "ForumStd:Beslisboom": {
+   "id": "ForumStd:Beslisboom",
+   "vindplaats": "Beslisboom",
+   "titel": "Beslisboom open standaarden",
+   "kader": "ForumStd"
+  },
+  "GV2024-1773:8": {
+   "id": "GV2024-1773:8",
+   "vindplaats": "art. 8",
+   "titel": "Contractuele bepalingen",
+   "kader": "GV2024-1773"
+  },
+  "GV2024-1773:8-lid-1": {
+   "id": "GV2024-1773:8-lid-1",
+   "vindplaats": "art. 8 lid 1",
+   "ouder": "GV2024-1773:8",
+   "tekst": "Het beleid specificeert dat de relevante contractuele overeenkomsten schriftelijk moeten zijn opgesteld en alle in artikel 30, lid 2, en (3), van Verordening (EU) 2022/2554 bedoelde elementen moet bevatten. Het beleid omvat ook elementen met betrekking tot de in artikel 1, lid 1, punt a), van Verordening (EU) 2022/2554 bedoelde vereisten en, in voorkomend geval, andere relevante Unie- en nationale wetgeving.",
+   "kader": "GV2024-1773"
+  },
+  "GV2024-1773:8-lid-2": {
+   "id": "GV2024-1773:8-lid-2",
+   "vindplaats": "art. 8 lid 2",
+   "ouder": "GV2024-1773:8",
+   "tekst": "Het beleid specificeert dat de relevante contractuele overeenkomsten het recht van de financiële entiteit moeten omvatten om toegang te krijgen tot informatie en om inspecties, audits en ICT-tests uit te voeren. Daartoe vereist het beleid dat de financiële entiteit de volgende methoden gebruikt, onverminderd de uiteindelijke verantwoordelijkheid van de financiële entiteit:",
+   "kader": "GV2024-1773"
+  },
+  "GV2024-1773:8-lid-2-sub-a": {
+   "id": "GV2024-1773:8-lid-2-sub-a",
+   "vindplaats": "art. 8 lid 2 sub a",
+   "ouder": "GV2024-1773:8-lid-2",
+   "tekst": "haar eigen interne audit of een audit door een aangestelde derde partij;",
+   "kader": "GV2024-1773"
+  },
+  "GV2024-1773:8-lid-2-sub-b": {
+   "id": "GV2024-1773:8-lid-2-sub-b",
+   "vindplaats": "art. 8 lid 2 sub b",
+   "ouder": "GV2024-1773:8-lid-2",
+   "tekst": "indien nodig, gebundelde audits en gebundelde ICT-tests, met inbegrip van dreigingsgestuurde penetratietests, die worden georganiseerd samen met andere aanbestedende financiële entiteiten of ondernemingen die gebruikmaken van ICT-diensten van dezelfde derde aanbieder van ICT-diensten en die worden uitgevoerd door die aanbestedende financiële entiteiten of bedrijven of door een door hen aangestelde derde partij;",
+   "kader": "GV2024-1773"
+  },
+  "GV2024-1773:8-lid-2-sub-c": {
+   "id": "GV2024-1773:8-lid-2-sub-c",
+   "vindplaats": "art. 8 lid 2 sub c",
+   "ouder": "GV2024-1773:8-lid-2",
+   "tekst": "in voorkomend geval, certificeringen van derde partijen;",
+   "kader": "GV2024-1773"
+  },
+  "GV2024-1773:8-lid-2-sub-d": {
+   "id": "GV2024-1773:8-lid-2-sub-d",
+   "vindplaats": "art. 8 lid 2 sub d",
+   "ouder": "GV2024-1773:8-lid-2",
+   "tekst": "in voorkomend geval, interne auditverslagen of auditverslagen van derde partijen die door de derde aanbieder van ICT-diensten ter beschikking worden gesteld.",
+   "kader": "GV2024-1773"
+  },
+  "GV2024-1773:8-lid-3": {
+   "id": "GV2024-1773:8-lid-3",
+   "vindplaats": "art. 8 lid 3",
+   "ouder": "GV2024-1773:8",
+   "tekst": "De financiële entiteit mag zich in de loop der tijd niet uitsluitend blijven baseren op de in lid 2, punt c), bedoelde certificeringen of in punt d) van dat lid bedoelde auditverslagen. Het beleid staat het gebruik van de in lid 2, punten c) en d), bedoelde methoden alleen toe indien de financiële entiteit:",
+   "kader": "GV2024-1773"
+  },
+  "GV2024-1773:8-lid-3-sub-a": {
+   "id": "GV2024-1773:8-lid-3-sub-a",
+   "vindplaats": "art. 8 lid 3 sub a",
+   "ouder": "GV2024-1773:8-lid-3",
+   "tekst": "tevreden is over het auditplan van de derde aanbieder van ICT-diensten voor de relevante contractuele overeenkomsten;",
+   "kader": "GV2024-1773"
+  },
+  "GV2024-1773:8-lid-3-sub-b": {
+   "id": "GV2024-1773:8-lid-3-sub-b",
+   "vindplaats": "art. 8 lid 3 sub b",
+   "ouder": "GV2024-1773:8-lid-3",
+   "tekst": "ervoor zorgt dat het toepassingsgebied van de certificeringen of auditverslagen betrekking heeft op de door haar vastgestelde systemen en essentiële controles, en dat de naleving van de relevante regelgevingsvereisten wordt gewaarborgd;",
+   "kader": "GV2024-1773"
+  },
+  "GV2024-1773:8-lid-3-sub-c": {
+   "id": "GV2024-1773:8-lid-3-sub-c",
+   "vindplaats": "art. 8 lid 3 sub c",
+   "ouder": "GV2024-1773:8-lid-3",
+   "tekst": "de inhoud van de certificeringen of auditverslagen doorlopend grondig beoordeelt en verifieert of de verslagen of certificeringen niet achterhaald zijn;",
+   "kader": "GV2024-1773"
+  },
+  "GV2024-1773:8-lid-3-sub-d": {
+   "id": "GV2024-1773:8-lid-3-sub-d",
+   "vindplaats": "art. 8 lid 3 sub d",
+   "ouder": "GV2024-1773:8-lid-3",
+   "tekst": "ervoor zorgt dat essentiële systemen en controles in toekomstige versies van het certificerings- of auditverslag aan bod komen;",
+   "kader": "GV2024-1773"
+  },
+  "GV2024-1773:8-lid-3-sub-e": {
+   "id": "GV2024-1773:8-lid-3-sub-e",
+   "vindplaats": "art. 8 lid 3 sub e",
+   "ouder": "GV2024-1773:8-lid-3",
+   "tekst": "tevreden is over de bekwaamheid van de certificerings- of auditpartij;",
+   "kader": "GV2024-1773"
+  },
+  "GV2024-1773:8-lid-3-sub-f": {
+   "id": "GV2024-1773:8-lid-3-sub-f",
+   "vindplaats": "art. 8 lid 3 sub f",
+   "ouder": "GV2024-1773:8-lid-3",
+   "tekst": "ervan overtuigd is dat de certificeringen worden afgegeven en dat de audits worden uitgevoerd aan de hand van algemeen erkende relevante professionele normen en een test omvatten van de operationele doeltreffendheid van de bestaande essentiële controles;",
+   "kader": "GV2024-1773"
+  },
+  "GV2024-1773:8-lid-3-sub-g": {
+   "id": "GV2024-1773:8-lid-3-sub-g",
+   "vindplaats": "art. 8 lid 3 sub g",
+   "ouder": "GV2024-1773:8-lid-3",
+   "tekst": "het contractuele recht heeft om, met een uit het oogpunt van risicobeheer redelijke en gerechtvaardigde frequentie, te verzoeken de certificeringen of auditverslagen uit te breiden naar andere relevante systemen en controles;",
+   "kader": "GV2024-1773"
+  },
+  "GV2024-1773:8-lid-3-sub-h": {
+   "id": "GV2024-1773:8-lid-3-sub-h",
+   "vindplaats": "art. 8 lid 3 sub h",
+   "ouder": "GV2024-1773:8-lid-3",
+   "tekst": "het contractuele recht heeft om naar eigen goeddunken individuele en gebundelde audits met betrekking tot de contractuele overeenkomsten uit te voeren en die rechten uit te voeren in overeenstemming met de afgesproken frequentie.",
+   "kader": "GV2024-1773"
+  },
+  "GV2024-1773:8-lid-4": {
+   "id": "GV2024-1773:8-lid-4",
+   "vindplaats": "art. 8 lid 4",
+   "ouder": "GV2024-1773:8",
+   "tekst": "Het beleid zorgt ervoor dat materiële wijzigingen in de contractuele overeenkomst worden geformaliseerd in een schriftelijk document dat door alle partijen is gedateerd en ondertekend, en vermeldt de verlengingsprocedure voor de contractuele overeenkomsten.",
+   "kader": "GV2024-1773"
+  },
+  "GV2024-1773:9": {
+   "id": "GV2024-1773:9",
+   "vindplaats": "art. 9",
+   "titel": "Toezicht op de contractuele overeenkomsten",
+   "kader": "GV2024-1773"
+  },
+  "GV2024-1773:9-lid-1": {
+   "id": "GV2024-1773:9-lid-1",
+   "vindplaats": "art. 9 lid 1",
+   "ouder": "GV2024-1773:9",
+   "tekst": "Het beleid vereist dat in de contractuele overeenkomsten de maatregelen en kernindicatoren worden gespecificeerd om de prestaties van derde aanbieders van ICT-diensten doorlopend te monitoren, met inbegrip van maatregelen om toe te zien op de naleving van de vereisten inzake vertrouwelijkheid, beschikbaarheid, integriteit en authenticiteit van gegevens en informatie en de naleving door de derde aanbieders van ICT-diensten van de relevante beleidslijnen en procedures van de financiële entiteit. In het beleid worden ook maatregelen gespecificeerd die van toepassing zijn wanneer de overeenkomsten inzake het dienstverleningsniveau niet worden nageleefd, met inbegrip van contractuele sancties indien nodig.",
+   "kader": "GV2024-1773"
+  },
+  "GV2024-1773:9-lid-2": {
+   "id": "GV2024-1773:9-lid-2",
+   "vindplaats": "art. 9 lid 2",
+   "ouder": "GV2024-1773:9",
+   "tekst": "In het beleid wordt gespecificeerd hoe de financiële entiteit moet beoordelen of de derde aanbieders van ICT-diensten die kritieke of belangrijke functies ondersteunen, voldoen aan passende prestatie- en kwaliteitsnormen in overeenstemming met de contractuele overeenkomst en het eigen beleid van de financiële entiteit. Het beleid zorgt er met name voor:",
+   "kader": "GV2024-1773"
+  },
+  "GV2024-1773:9-lid-2-sub-a": {
+   "id": "GV2024-1773:9-lid-2-sub-a",
+   "vindplaats": "art. 9 lid 2 sub a",
+   "ouder": "GV2024-1773:9-lid-2",
+   "tekst": "dat de derde aanbieders van ICT-diensten passende verslagen verstrekken over hun activiteiten en diensten aan de financiële entiteit, met inbegrip van periodieke verslagen, verslagen over incidenten, verslagen over de levering van diensten, verslagen over ICT-beveiliging en verslagen over bedrijfscontinuïteitsmaatregelen en -tests;",
+   "kader": "GV2024-1773"
+  },
+  "GV2024-1773:9-lid-2-sub-b": {
+   "id": "GV2024-1773:9-lid-2-sub-b",
+   "vindplaats": "art. 9 lid 2 sub b",
+   "ouder": "GV2024-1773:9-lid-2",
+   "tekst": "dat de prestaties van derde aanbieders van ICT-diensten worden beoordeeld aan de hand van kernprestatie-indicatoren, kerncontrole-indicatoren, audits, zelfcertificeringen en onafhankelijke beoordelingen in overeenstemming met het kader voor ICT-risicobeheer van de financiële entiteit;",
+   "kader": "GV2024-1773"
+  },
+  "GV2024-1773:9-lid-2-sub-c": {
+   "id": "GV2024-1773:9-lid-2-sub-c",
+   "vindplaats": "art. 9 lid 2 sub c",
+   "ouder": "GV2024-1773:9-lid-2",
+   "tekst": "dat de financiële entiteit andere relevante informatie van de derde aanbieders van ICT-diensten ontvangt;",
+   "kader": "GV2024-1773"
+  },
+  "GV2024-1773:9-lid-2-sub-d": {
+   "id": "GV2024-1773:9-lid-2-sub-d",
+   "vindplaats": "art. 9 lid 2 sub d",
+   "ouder": "GV2024-1773:9-lid-2",
+   "tekst": "dat de financiële entiteit, in voorkomend geval, in kennis wordt gesteld van ICT-gerelateerde incidenten en betalingsgerelateerde operationele of beveiligingsincidenten;",
+   "kader": "GV2024-1773"
+  },
+  "GV2024-1773:9-lid-2-sub-e": {
+   "id": "GV2024-1773:9-lid-2-sub-e",
+   "vindplaats": "art. 9 lid 2 sub e",
+   "ouder": "GV2024-1773:9-lid-2",
+   "tekst": "dat een onafhankelijke evaluatie en audits worden uitgevoerd om na te gaan of de vereisten en het beleid van wet- en regelgeving worden nageleefd.",
+   "kader": "GV2024-1773"
+  },
+  "GV2024-1773:9-lid-3": {
+   "id": "GV2024-1773:9-lid-3",
+   "vindplaats": "art. 9 lid 3",
+   "ouder": "GV2024-1773:9",
+   "tekst": "In het beleid wordt gespecificeerd dat de in lid 2 bedoelde beoordeling moet worden gedocumenteerd en dat de resultaten ervan moeten worden gebruikt om de in artikel 6 bedoelde risicobeoordeling van de financiële entiteit bij te werken.",
+   "kader": "GV2024-1773"
+  },
+  "GV2024-1773:9-lid-4": {
+   "id": "GV2024-1773:9-lid-4",
+   "vindplaats": "art. 9 lid 4",
+   "ouder": "GV2024-1773:9",
+   "tekst": "In het beleid worden de passende maatregelen vastgesteld die de financiële entiteit moet nemen indien zij tekortkomingen vaststelt van de derde aanbieders van ICT-diensten, met inbegrip van ICT-gerelateerde incidenten en operationele of beveiligingsbetalingsincidenten, bij de verlening van de ICT-diensten ter ondersteuning van kritieke of belangrijke functies of bij de naleving van contractuele overeenkomsten of wettelijke vereisten. In het beleid wordt ook gespecificeerd hoe de uitvoering van dergelijke maatregelen moet worden gemonitord om ervoor te zorgen dat zij binnen een bepaalde termijn daadwerkelijk worden nageleefd, rekening houdend met het relatieve belang van de tekortkomingen.",
+   "kader": "GV2024-1773"
+  },
+  "GV2024-1773:10": {
+   "id": "GV2024-1773:10",
+   "vindplaats": "art. 10",
+   "titel": "Exit uit en beëindiging van de contractuele overeenkomsten",
+   "tekst": "Het beleid moet vereisten bevatten voor een gedocumenteerd exitplan voor elke contractuele overeenkomst en voor de periodieke evaluatie en toetsing van het gedocumenteerde exitplan. Bij het opstellen van het exitplan wordt rekening gehouden met het volgende: Het exitplan is realistisch en haalbaar, is gebaseerd op plausibele scenario’s en redelijke veronderstellingen en heeft een geplande uitvoeringstiming die verenigbaar is met de in de contractuele overeenkomst vastgestelde exit- en beëindigingsvoorwaarden.",
+   "kader": "GV2024-1773"
+  },
+  "GV2024-1773:10-sub-a": {
+   "id": "GV2024-1773:10-sub-a",
+   "vindplaats": "art. 10 sub a",
+   "ouder": "GV2024-1773:10",
+   "tekst": "onvoorziene en aanhoudende onderbrekingen van de dienstverlening;",
+   "kader": "GV2024-1773"
+  },
+  "GV2024-1773:10-sub-b": {
+   "id": "GV2024-1773:10-sub-b",
+   "vindplaats": "art. 10 sub b",
+   "ouder": "GV2024-1773:10",
+   "tekst": "ongeschikte of falende dienstverlening;",
+   "kader": "GV2024-1773"
+  },
+  "GV2024-1773:10-sub-c": {
+   "id": "GV2024-1773:10-sub-c",
+   "vindplaats": "art. 10 sub c",
+   "ouder": "GV2024-1773:10",
+   "tekst": "onverwachte beëindiging van de contractuele overeenkomst.",
+   "kader": "GV2024-1773"
+  },
+  "GV2025-532:3": {
+   "id": "GV2025-532:3",
+   "vindplaats": "art. 3",
+   "titel": "Due diligence en risicobeoordeling wat betreft het gebruik van kritieke of belangrijke functies ondersteunende onderaannemers",
+   "kader": "GV2025-532"
+  },
+  "GV2025-532:3-lid-1": {
+   "id": "GV2025-532:3-lid-1",
+   "vindplaats": "art. 3 lid 1",
+   "ouder": "GV2025-532:3",
+   "tekst": "Een financiële entiteit beslist, voordat zij een contractuele regeling met een derde aanbieder van ICT-diensten aangaat, of die derde aanbieder van ICT-diensten een ICT-dienst die kritieke of belangrijke functies, of materiële onderdelen daarvan, ondersteunt, mag uitbesteden. De financiële entiteit gaat dit soort contractuele regeling alleen aan wanneer zij zich ervan vergewist heeft dat alle volgende voorwaarden zijn nageleefd:",
+   "kader": "GV2025-532"
+  },
+  "GV2025-532:3-lid-1-sub-a": {
+   "id": "GV2025-532:3-lid-1-sub-a",
+   "vindplaats": "art. 3 lid 1 sub a",
+   "ouder": "GV2025-532:3-lid-1",
+   "tekst": "de due diligence-processen voor de derde aanbieder van ICT-diensten borgen dat deze in staat is tot het selecteren en beoordelen van de operationele en financiële mogelijkheden van potentiële ICT-onderaannemers om de ICT-diensten aan te bieden die kritieke of belangrijke functies, of materiële onderdelen daarvan, ondersteunen, onder meer door, wanneer daartoe door de financiële entiteit verzocht, deel te nemen aan tests op digitale operationele weerbaarheid als bedoeld in hoofdstuk IV van Verordening (EU) 2022/2554;",
+   "kader": "GV2025-532"
+  },
+  "GV2025-532:3-lid-1-sub-b": {
+   "id": "GV2025-532:3-lid-1-sub-b",
+   "vindplaats": "art. 3 lid 1 sub b",
+   "ouder": "GV2025-532:3-lid-1",
+   "tekst": "de derde aanbieder van ICT-diensten is in staat om alle onderaannemers te identificeren die ICT-diensten leveren die kritieke of belangrijke functies, of materiële onderdelen daarvan, ondersteunen, om de financiële entiteit van die onderaannemers kennis te geven en haar over hen te informeren, en is in staat de financiële entiteit alle informatie te verstrekken die nodig mocht zijn om de voorwaarden uit hoofde van dit artikel te toetsen;",
+   "kader": "GV2025-532"
+  },
+  "GV2025-532:3-lid-1-sub-c": {
+   "id": "GV2025-532:3-lid-1-sub-c",
+   "vindplaats": "art. 3 lid 1 sub c",
+   "ouder": "GV2025-532:3-lid-1",
+   "tekst": "de derde aanbieder van ICT-diensten zorgt ervoor dat de contractuele regelingen met de ondernemers die ICT-diensten leveren die kritieke of belangrijke functies, of materiële onderdelen daarvan, ondersteunen, de financiële entiteit in staat stellen haar eigen verplichtingen uit hoofde van Verordening (EU) 2022/2554 en toepasselijke Uniewetgeving en nationale wetgeving na te komen;",
+   "kader": "GV2025-532"
+  },
+  "GV2025-532:3-lid-1-sub-d": {
+   "id": "GV2025-532:3-lid-1-sub-d",
+   "vindplaats": "art. 3 lid 1 sub d",
+   "ouder": "GV2025-532:3-lid-1",
+   "tekst": "de onderaannemer verleent de financiële entiteit en bevoegde autoriteiten en afwikkelingsautoriteiten dezelfde contractuele rechten van toegang en inspectie als die welke door de derde aanbieder van ICT-diensten zijn verleend;",
+   "kader": "GV2025-532"
+  },
+  "GV2025-532:3-lid-1-sub-e": {
+   "id": "GV2025-532:3-lid-1-sub-e",
+   "vindplaats": "art. 3 lid 1 sub e",
+   "ouder": "GV2025-532:3-lid-1",
+   "tekst": "onverminderd de eindverantwoordelijkheid van de financiële entiteit om haar verplichtingen uit hoofde van wet- en regelgeving na te komen, beschikt de derde aanbieder van ICT-diensten zelf over voldoende mogelijkheden, deskundigheid en adequate financiële, personele en technische middelen om de ICT-risico’s op het niveau van de onderaannemers te monitoren, onder meer door het toepassen van passende standaarden inzake informatiebeveiliging en door het beschikken over een passende organisatiestructuur, risicomanagement en interne controles, en rapportage van en respons op incidenten;",
+   "kader": "GV2025-532"
+  },
+  "GV2025-532:3-lid-1-sub-f": {
+   "id": "GV2025-532:3-lid-1-sub-f",
+   "vindplaats": "art. 3 lid 1 sub f",
+   "ouder": "GV2025-532:3-lid-1",
+   "tekst": "de financiële entiteit beschikt over voldoende mogelijkheden, deskundigheid en adequate financiële, personele en technische middelen om de ICT-risico’s te monitoren met betrekking tot de uitbestede dienst die kritieke of belangrijke functies, of materiële onderdelen daarvan, ondersteunt, onder meer door het toepassen van passende standaarden inzake informatiebeveiliging en door te beschikken over een passende organisatiestructuur en risicomanagement, incidentrespons, bedrijfscontinuïteit en interne controles;",
+   "kader": "GV2025-532"
+  },
+  "GV2025-532:3-lid-1-sub-g": {
+   "id": "GV2025-532:3-lid-1-sub-g",
+   "vindplaats": "art. 3 lid 1 sub g",
+   "ouder": "GV2025-532:3-lid-1",
+   "tekst": "de financiële entiteit heeft een beoordeling gemaakt van de impact die een mogelijk falen van een onderaannemer die ICT-diensten aanbiedt die kritieke of belangrijke functies, of een materieel onderdeel daarvan, ondersteunen, heeft op de digitale operationele weerbaarheid en financiële robuustheid van de financiële entiteit;",
+   "kader": "GV2025-532"
+  },
+  "GV2025-532:3-lid-1-sub-h": {
+   "id": "GV2025-532:3-lid-1-sub-h",
+   "vindplaats": "art. 3 lid 1 sub h",
+   "ouder": "GV2025-532:3-lid-1",
+   "tekst": "de financiële entiteit heeft de risico’s beoordeeld die aan de locatie van de potentiële onderaannemers verbonden zijn ten aanzien van de door de derde aanbieder van ICT-diensten aangeboden ICT-diensten die kritieke of belangrijke functies, of een materieel onderdeel daarvan, ondersteunen;",
+   "kader": "GV2025-532"
+  },
+  "GV2025-532:3-lid-1-sub-i": {
+   "id": "GV2025-532:3-lid-1-sub-i",
+   "vindplaats": "art. 3 lid 1 sub i",
+   "ouder": "GV2025-532:3-lid-1",
+   "tekst": "de financiële entiteit heeft de ICT-concentratierisico’s op entiteitsniveau beoordeeld overeenkomstig artikel 29 van Verordening (EU) 2022/2554;",
+   "kader": "GV2025-532"
+  },
+  "GV2025-532:3-lid-1-sub-j": {
+   "id": "GV2025-532:3-lid-1-sub-j",
+   "vindplaats": "art. 3 lid 1 sub j",
+   "ouder": "GV2025-532:3-lid-1",
+   "tekst": "de financiële entiteit heeft beoordeeld of er belemmeringen zijn voor het uitoefenen van rechten inzake audit, inspectie en toegang door de bevoegde autoriteiten, afwikkelingsautoriteiten of de financiële entiteit, daaronder begrepen door hen aangestelde personen.",
+   "kader": "GV2025-532"
+  },
+  "GV2025-532:3-lid-2": {
+   "id": "GV2025-532:3-lid-2",
+   "vindplaats": "art. 3 lid 2",
+   "ouder": "GV2025-532:3",
+   "tekst": "Financiële entiteiten die gebruikmaken van derde aanbieders van ICT-diensten die ICT-diensten die kritieke of belangrijke functies, of materiële onderdelen daarvan, ondersteunen, voeren periodiek de in lid 1, punten f) tot en met j), bedoelde risicobeoordeling uit voor mogelijke veranderingen in hun zakelijke omgeving, onder meer voor veranderingen in de ondersteunde bedrijfsfuncties, in risicobeoordelingen die ICT-dreigingen, ICT-concentratierisico’s en geopolitieke risico’s omvatten.",
+   "kader": "GV2025-532"
+  },
+  "GV2025-532:3-lid-3": {
+   "id": "GV2025-532:3-lid-3",
+   "vindplaats": "art. 3 lid 3",
+   "ouder": "GV2025-532:3",
+   "tekst": "Vertrouwen op de uitkomsten van de door hun derde aanbieders van ICT-diensten uitgevoerde risicobeoordelingen van hun ondernemers wat betreft het nakomen van de in dit artikel bepaalde verplichtingen, houdt geen beperking in van de eindverantwoordelijkheid van financiële entiteiten om hun verplichtingen uit hoofde van wet- en regelgeving na te leven op grond van Verordening (EU) 2022/2554.",
+   "kader": "GV2025-532"
+  },
+  "GV2025-532:4": {
+   "id": "GV2025-532:4",
+   "vindplaats": "art. 4",
+   "titel": "Voorwaarden waarop ICT-diensten die kritieke of belangrijke functies, of een materieel onderdeel daarvan, ondersteunen, mogen worden uitbesteed",
+   "kader": "GV2025-532"
+  },
+  "GV2025-532:4-lid-1": {
+   "id": "GV2025-532:4-lid-1",
+   "vindplaats": "art. 4 lid 1",
+   "ouder": "GV2025-532:4",
+   "tekst": "De contractuele regelingen die de financiële entiteit en de derde aanbieder van ICT-diensten aangaan, identificeren welke ICT-diensten die kritieke of belangrijke functies, of materiële onderdelen daarvan, ondersteunen, in aanmerking komen voor uitbesteding en op welke voorwaarden. Dat contract specificeert:",
+   "kader": "GV2025-532"
+  },
+  "GV2025-532:4-lid-1-sub-a": {
+   "id": "GV2025-532:4-lid-1-sub-a",
+   "vindplaats": "art. 4 lid 1 sub a",
+   "ouder": "GV2025-532:4-lid-1",
+   "tekst": "dat de derde aanbieder van ICT-diensten verantwoordelijk is voor het leveren van de door de onderaannemers aangeboden diensten;",
+   "kader": "GV2025-532"
+  },
+  "GV2025-532:4-lid-1-sub-b": {
+   "id": "GV2025-532:4-lid-1-sub-b",
+   "vindplaats": "art. 4 lid 1 sub b",
+   "ouder": "GV2025-532:4-lid-1",
+   "tekst": "dat de derde aanbieder van ICT-diensten verplicht is alle uitbestede ICT-diensten die kritieke of belangrijke functies, of materiële onderdelen daarvan, ondersteunen, te monitoren zodat zijn contractuele verplichtingen ten aanzien van de financiële entiteit doorlopend worden vervuld;",
+   "kader": "GV2025-532"
+  },
+  "GV2025-532:4-lid-1-sub-c": {
+   "id": "GV2025-532:4-lid-1-sub-c",
+   "vindplaats": "art. 4 lid 1 sub c",
+   "ouder": "GV2025-532:4-lid-1",
+   "tekst": "de monitoring- en rapportageverplichtingen van de derde aanbieder van ICT-diensten ten aanzien van de financiële entiteit wat betreft onderaannemers die ICT-diensten leveren die kritieke of belangrijke functies, of materiële onderdelen daarvan, ondersteunen;",
+   "kader": "GV2025-532"
+  },
+  "GV2025-532:4-lid-1-sub-d": {
+   "id": "GV2025-532:4-lid-1-sub-d",
+   "vindplaats": "art. 4 lid 1 sub d",
+   "ouder": "GV2025-532:4-lid-1",
+   "tekst": "dat de derde aanbieder van ICT-diensten alle risico’s moet beoordelen die verbonden zijn aan de locatie van de actuele of potentiële onderaannemers die ICT-diensten leveren die kritieke of belangrijke functies, of materiële onderdelen daarvan, ondersteunen, en van hun moederonderneming, en aan de locatie van waaruit de betrokken ICT-diensten worden aangeboden;",
+   "kader": "GV2025-532"
+  },
+  "GV2025-532:4-lid-1-sub-e": {
+   "id": "GV2025-532:4-lid-1-sub-e",
+   "vindplaats": "art. 4 lid 1 sub e",
+   "ouder": "GV2025-532:4-lid-1",
+   "tekst": "de locatie van data die worden verwerkt of opgeslagen door de onderaannemer (in voorkomend geval);",
+   "kader": "GV2025-532"
+  },
+  "GV2025-532:4-lid-1-sub-f": {
+   "id": "GV2025-532:4-lid-1-sub-f",
+   "vindplaats": "art. 4 lid 1 sub f",
+   "ouder": "GV2025-532:4-lid-1",
+   "tekst": "dat de derde aanbieder van ICT-diensten in zijn contract met zijn onderaannemers de monitoring- en rapportageverplichtingen van de onderaannemer moet specificeren ten aanzien van de derde aanbieder van ICT-diensten en, wanneer overeengekomen, ten aanzien van de financiële entiteit;",
+   "kader": "GV2025-532"
+  },
+  "GV2025-532:4-lid-1-sub-g": {
+   "id": "GV2025-532:4-lid-1-sub-g",
+   "vindplaats": "art. 4 lid 1 sub g",
+   "ouder": "GV2025-532:4-lid-1",
+   "tekst": "dat de derde aanbieder van ICT-diensten de continuïteit borgt van de ICT-diensten die kritieke of belangrijke functies, of materiële onderdelen daarvan, ondersteunen, doorheen de hele keten van onderaannemers wanneer een ICT-onderaannemer zijn contractuele verplichtingen niet nakomt;",
+   "kader": "GV2025-532"
+  },
+  "GV2025-532:4-lid-1-sub-h": {
+   "id": "GV2025-532:4-lid-1-sub-h",
+   "vindplaats": "art. 4 lid 1 sub h",
+   "ouder": "GV2025-532:4-lid-1",
+   "tekst": "dat de contractuele regeling tussen de ICT-diensten en zijn onderaannemers de vereisten bevat wat betreft de bedrijfsnoodplannen als bedoeld in artikel 30, lid 3, punt c), van Verordening (EU) 2022/2554 en de met betrekking tot die plannen door de ICT-onderaannemers te leveren dienstenniveaus;",
+   "kader": "GV2025-532"
+  },
+  "GV2025-532:4-lid-1-sub-i": {
+   "id": "GV2025-532:4-lid-1-sub-i",
+   "vindplaats": "art. 4 lid 1 sub i",
+   "ouder": "GV2025-532:4-lid-1",
+   "tekst": "dat de contractuele regelingen tussen de derde aanbieder van ICT-diensten en zijn onderaannemers de ICT-beveiligingsstandaarden en eventuele aanvullende beveiligingseisen specificeert als bedoeld in artikel 30, lid 3, punt c), van Verordening (EU) 2022/2554;",
+   "kader": "GV2025-532"
+  },
+  "GV2025-532:4-lid-1-sub-j": {
+   "id": "GV2025-532:4-lid-1-sub-j",
+   "vindplaats": "art. 4 lid 1 sub j",
+   "ouder": "GV2025-532:4-lid-1",
+   "tekst": "dat de onderaannemer de financiële entiteit en de betrokken bevoegde autoriteiten en afwikkelingsautoriteiten dezelfde rechten van toegang, inspectie en audit moet verlenen als bedoeld in artikel 30, lid 3, punt e), van Verordening (EU) 2022/2554;",
+   "kader": "GV2025-532"
+  },
+  "GV2025-532:4-lid-1-sub-k": {
+   "id": "GV2025-532:4-lid-1-sub-k",
+   "vindplaats": "art. 4 lid 1 sub k",
+   "ouder": "GV2025-532:4-lid-1",
+   "tekst": "dat de derde aanbieder van ICT-diensten de financiële entiteit in kennis moet stellen van materiële veranderingen in uitbestedingsregelingen;",
+   "kader": "GV2025-532"
+  },
+  "GV2025-532:4-lid-1-sub-l": {
+   "id": "GV2025-532:4-lid-1-sub-l",
+   "vindplaats": "art. 4 lid 1 sub l",
+   "ouder": "GV2025-532:4-lid-1",
+   "tekst": "dat de financiële entiteit het recht heeft het contract met de derde aanbieder van ICT-diensten op te zeggen wanneer de voorwaarden van hetzij artikel 6 van deze verordening, hetzij artikel 28, lid 7, van Verordening (EU) 2022/2554 zijn vervuld.",
+   "kader": "GV2025-532"
+  },
+  "GV2025-532:4-lid-2": {
+   "id": "GV2025-532:4-lid-2",
+   "vindplaats": "art. 4 lid 2",
+   "ouder": "GV2025-532:4",
+   "tekst": "Wanneer veranderingen met betrekking tot contractuele overeenkomsten tussen de financiële entiteit en derde aanbieders van ICT-diensten die een ICT-dienst leveren die kritieke of belangrijke functies, of materiële onderdelen daarvan, ondersteunt, noodzakelijk zijn geworden om aan deze verordening te voldoen, worden deze tijdig en zo spoedig mogelijk geïmplementeerd. De financiële entiteit documenteert het voor de implementatie geplande tijdschema.",
+   "kader": "GV2025-532"
+  },
+  "GV2025-532:5": {
+   "id": "GV2025-532:5",
+   "vindplaats": "art. 5",
+   "titel": "Materiële veranderingen in uitbestedingsregelingen van ICT-diensten die kritieke of belangrijke functies, of materiële onderdelen daarvan, ondersteunen",
+   "kader": "GV2025-532"
+  },
+  "GV2025-532:5-lid-1": {
+   "id": "GV2025-532:5-lid-1",
+   "vindplaats": "art. 5 lid 1",
+   "ouder": "GV2025-532:5",
+   "tekst": "De contractuele regeling bepaalt dat de derde aanbieder van ICT-diensten de financiële entiteit ruim vooraf informeert over beoogde materiële veranderingen van zijn uitbestedingsregelingen, zodat de financiële entiteit een beoordeling kan maken van:",
+   "kader": "GV2025-532"
+  },
+  "GV2025-532:5-lid-1-sub-a": {
+   "id": "GV2025-532:5-lid-1-sub-a",
+   "vindplaats": "art. 5 lid 1 sub a",
+   "ouder": "GV2025-532:5-lid-1",
+   "tekst": "de impact op de risico’s waaraan zij is blootgesteld of kan worden blootgesteld;",
+   "kader": "GV2025-532"
+  },
+  "GV2025-532:5-lid-1-sub-b": {
+   "id": "GV2025-532:5-lid-1-sub-b",
+   "vindplaats": "art. 5 lid 1 sub b",
+   "ouder": "GV2025-532:5-lid-1",
+   "tekst": "de vraag of die materiële veranderingen van invloed kunnen zijn op het vermogen van de derde aanbieder van ICT-diensten om zijn contractuele verplichtingen ten aanzien van de financiële entiteit na te komen.",
+   "kader": "GV2025-532"
+  },
+  "GV2025-532:5-lid-2": {
+   "id": "GV2025-532:5-lid-2",
+   "vindplaats": "art. 5 lid 2",
+   "ouder": "GV2025-532:5",
+   "tekst": "De contractuele regeling bevat een redelijke opzegtermijn voor de financiële entiteit om de veranderingen goed te keuren of daartegen bezwaar te maken.",
+   "kader": "GV2025-532"
+  },
+  "GV2025-532:5-lid-3": {
+   "id": "GV2025-532:5-lid-3",
+   "vindplaats": "art. 5 lid 3",
+   "ouder": "GV2025-532:5",
+   "tekst": "De derde aanbieder van ICT-diensten implementeert de materiële veranderingen van zijn aanbestedingsregelingen pas nadat de financiële entiteit tegen het eind van de opzegtermijn de veranderingen ofwel heeft goedgekeurd of daartegen geen bezwaar heeft gemaakt.",
+   "kader": "GV2025-532"
+  },
+  "GV2025-532:5-lid-4": {
+   "id": "GV2025-532:5-lid-4",
+   "vindplaats": "art. 5 lid 4",
+   "ouder": "GV2025-532:5",
+   "tekst": "Wanneer de financiële entiteit van oordeel is dat de in lid 1 bedoelde materiële veranderingen de risicotolerantie van de financiële entiteit te boven gaan, doet de financiële entiteit vóór het eind van de opzegtermijn het volgende:",
+   "kader": "GV2025-532"
+  },
+  "GV2025-532:5-lid-4-sub-a": {
+   "id": "GV2025-532:5-lid-4-sub-a",
+   "vindplaats": "art. 5 lid 4 sub a",
+   "ouder": "GV2025-532:5-lid-4",
+   "tekst": "zij informeert de derde aanbieder van ICT-diensten in die zin;",
+   "kader": "GV2025-532"
+  },
+  "GV2025-532:5-lid-4-sub-b": {
+   "id": "GV2025-532:5-lid-4-sub-b",
+   "vindplaats": "art. 5 lid 4 sub b",
+   "ouder": "GV2025-532:5-lid-4",
+   "tekst": "zij maakt bezwaar tegen de veranderingen en eist aanpassingen aan die veranderingen voordat deze worden geïmplementeerd.",
+   "kader": "GV2025-532"
+  },
+  "GV2025-532:6": {
+   "id": "GV2025-532:6",
+   "vindplaats": "art. 6",
+   "titel": "Beëindiging van het contract tussen de financiële entiteit en de derde aanbieder van ICT-diensten",
+   "tekst": "De financiële entiteit heeft het recht om in de contractuele regeling met de derde aanbieder van ICT-diensten te bepalen dat de contractuele regeling wordt beëindigd in elk van de volgende gevallen:",
+   "kader": "GV2025-532"
+  },
+  "GV2025-532:6-sub-a": {
+   "id": "GV2025-532:6-sub-a",
+   "vindplaats": "art. 6 sub a",
+   "ouder": "GV2025-532:6",
+   "tekst": "de financiële entiteit heeft bezwaar gemaakt tegen materiële veranderingen in de uitbestedingsregelingen die kritieke of belangrijke functies ondersteunen, en heeft om aanpassingen van die regelingen verzocht, maar de derde aanbieder van ICT-diensten heeft die materiële veranderingen niettemin geïmplementeerd;",
+   "kader": "GV2025-532"
+  },
+  "GV2025-532:6-sub-b": {
+   "id": "GV2025-532:6-sub-b",
+   "vindplaats": "art. 6 sub b",
+   "ouder": "GV2025-532:6",
+   "tekst": "de derde aanbieder van ICT-diensten heeft zonder toestemming van de financiële entiteit materiële veranderingen van uitbestedingsregelingen die kritieke of belangrijke functies, of materiële onderdelen daarvan, ondersteunen, geïmplementeerd vóór het eind van de opzegtermijn;",
+   "kader": "GV2025-532"
+  },
+  "GV2025-532:6-sub-c": {
+   "id": "GV2025-532:6-sub-c",
+   "vindplaats": "art. 6 sub c",
+   "ouder": "GV2025-532:6",
+   "tekst": "de derde aanbieder van ICT-diensten heeft een ICT-dienst die een kritieke of belangrijke functie, of materiële onderdelen daarvan, ondersteunt, uitbesteed waarvoor er in het contract tussen de financiële entiteit en de derde aanbieder van ICT-diensten geen expliciete toestemming was om deze uit te besteden.",
+   "kader": "GV2025-532"
+  },
   "Grondwet:1": {
    "id": "Grondwet:1",
    "vindplaats": "art. 1",
@@ -37572,6 +39427,81 @@
    "titel": "Bescherming van informatiesystemen tijdens audits",
    "kader": "ISO27002"
   },
+  "InstructieICT:3": {
+   "id": "InstructieICT:3",
+   "vindplaats": "art. 3",
+   "titel": "Pas toe of leg uit",
+   "kader": "InstructieICT"
+  },
+  "InstructieICT:3-lid-1": {
+   "id": "InstructieICT:3-lid-1",
+   "vindplaats": "art. 3 lid 1",
+   "ouder": "InstructieICT:3",
+   "tekst": "Bij de aanschaf van een ICT-dienst of ICT-product voor een toepassingsgebied dat voorkomt op de lijst die op de website www.forumstandaardisatie.nl is gepubliceerd, wordt gekozen voor een ICT-dienst of een ICT-product dat gebruikt maakt van een bij het desbetreffende toepassingsgebied vermelde open standaard.",
+   "kader": "InstructieICT"
+  },
+  "InstructieICT:3-lid-2": {
+   "id": "InstructieICT:3-lid-2",
+   "vindplaats": "art. 3 lid 2",
+   "ouder": "InstructieICT:3",
+   "tekst": "Van het eerste lid kan worden afgeweken indien een dergelijke dienst of product naar verwachting in onvoldoende mate wordt aangeboden, onvoldoende veilig of zeker functioneert, of om andere redenen van bijzonder gewicht.",
+   "kader": "InstructieICT"
+  },
+  "InstructieICT:3-lid-3": {
+   "id": "InstructieICT:3-lid-3",
+   "vindplaats": "art. 3 lid 3",
+   "ouder": "InstructieICT:3",
+   "tekst": "Afwijkingen van het eerste lid worden gemotiveerd vastgelegd in de departementale administratie, behalve wanneer ICT-diensten of ICT-producten voor militairoperationeel gebruik worden aangeschaft.",
+   "kader": "InstructieICT"
+  },
+  "KaderABRO:3": {
+   "id": "KaderABRO:3",
+   "vindplaats": "art. 3",
+   "titel": "Risicomitigatie inkopen en nationale veiligheid",
+   "kader": "KaderABRO"
+  },
+  "KaderABRO:3-lid-1": {
+   "id": "KaderABRO:3-lid-1",
+   "vindplaats": "art. 3 lid 1",
+   "ouder": "KaderABRO:3",
+   "tekst": "De ministers dragen er zorg voor dat bij de voorbereiding van een inkoopopdracht, indien het vermoeden bestaat dat sprake kan zijn van risico’s voor de nationale veiligheid, een quick-scan wordt verricht, en indien de quick-scan laat zien dat dergelijke risico’s aan de orde kunnen zijn, in een risicoanalyse wordt nagegaan of sprake is van een Bijzondere opdracht, en zo ja, dan dragen zij er zorg voor dat de risico’s voor de nationale veiligheid schriftelijk worden vastgelegd en tevens of deze risico’s voldoende beheerst kunnen worden met mitigerende maatregelen.",
+   "kader": "KaderABRO"
+  },
+  "KaderABRO:3-lid-2": {
+   "id": "KaderABRO:3-lid-2",
+   "vindplaats": "art. 3 lid 2",
+   "ouder": "KaderABRO:3",
+   "tekst": "Een minister die constateert dat de risico’s voor de nationale veiligheid, bedoeld in het vorige lid, niet of onvoldoende beheerst kunnen worden met mitigerende maatregelen, past het ABRO-voorschrift toe op die voorgenomen Bijzondere opdracht.",
+   "kader": "KaderABRO"
+  },
+  "KaderABRO:3-lid-3": {
+   "id": "KaderABRO:3-lid-3",
+   "vindplaats": "art. 3 lid 3",
+   "ouder": "KaderABRO:3",
+   "tekst": "Een minister die het ABRO-voorschrift heeft toegepast op een voorgenomen Bijzondere opdracht, dient een aanvraag in bij het NBIV om te onderzoeken of de desbetreffende opdrachtnemer aan het ABRO-voorschrift voldoet.",
+   "kader": "KaderABRO"
+  },
+  "KaderABRO:3-lid-4": {
+   "id": "KaderABRO:3-lid-4",
+   "vindplaats": "art. 3 lid 4",
+   "ouder": "KaderABRO:3",
+   "tekst": "Indien het NBIV constateert dat toepassing van het ABRO-voorschrift leidt tot een disproportionele of onuitvoerbare situatie, dan vindt overleg plaats tussen de desbetreffende minister en NBIV hoe in een dergelijke uitzonderlijke situatie de proportionaliteit en uitvoerbaarheid met maatwerk het beste zijn gediend, waarbij de risico’s voor de nationale veiligheid voldoende worden beheerst of, bij uitblijven hiervan, de minister beperkte risicoacceptatie toepast.",
+   "kader": "KaderABRO"
+  },
+  "KaderABRO:3-lid-5": {
+   "id": "KaderABRO:3-lid-5",
+   "vindplaats": "art. 3 lid 5",
+   "ouder": "KaderABRO:3",
+   "tekst": "Een minister geeft een voorgenomen Bijzondere opdracht niet aan een desbetreffende opdrachtnemer van wie uit het onderzoek van het NBIV, bedoeld in het derde lid, is gebleken dat die opdrachtnemer niet voldoet aan het ABRO-voorschrift.",
+   "kader": "KaderABRO"
+  },
+  "KaderABRO:3-lid-6": {
+   "id": "KaderABRO:3-lid-6",
+   "vindplaats": "art. 3 lid 6",
+   "ouder": "KaderABRO:3",
+   "tekst": "Een minister kan gemotiveerd afwijken van het bepaalde in het vijfde lid. § 3 Slotbepalingen",
+   "kader": "KaderABRO"
+  },
   "NCS7510:algemeen": {
    "id": "NCS7510:algemeen",
    "vindplaats": "algemeen",
@@ -37659,6 +39589,391 @@
    "id": "NEN7510-2:8.35",
    "vindplaats": "§8.35",
    "kader": "NEN7510-2"
+  },
+  "RegEZK:3": {
+   "id": "RegEZK:3",
+   "vindplaats": "art. 3",
+   "titel": "Beleid over beveiliging van netwerk- en informatiesystemen",
+   "tekst": "Ter uitvoering van artikel 6 van het besluit legt de essentiële entiteit of belangrijke entiteit als onderdeel van haar managementsystematiek, bedoeld in artikel 6, vierde lid, van het besluit, vast: a. welke maatregelen voor het beheer van cyberbeveiligingsrisico’s, met inbegrip van processen en controles, moeten worden gemonitord, gemeten, geanalyseerd en geëvalueerd; b. de methoden voor het monitoren, meten, analyseren en evalueren om valide resultaten te waarborgen; c. wanneer de monitoring en de meting moeten worden uitgevoerd; d. wie is belast met het monitoren en meten van de doeltreffendheid van de maatregelen voor het beheer van cyberbeveiligingsrisico’s; e. wanneer de resultaten van de monitoring en meting moeten worden geanalyseerd en geëvalueerd; f. wie is belast met het analyseren en evalueren van deze resultaten.",
+   "kader": "RegEZK"
+  },
+  "RegEZK:4": {
+   "id": "RegEZK:4",
+   "vindplaats": "art. 4",
+   "titel": "Bedrijfscontinuïteit",
+   "kader": "RegEZK"
+  },
+  "RegEZK:4-lid-1": {
+   "id": "RegEZK:4-lid-1",
+   "vindplaats": "art. 4 lid 1",
+   "ouder": "RegEZK:4",
+   "tekst": "De processen en procedures voor het maken en periodiek verifiëren van de betrouwbaarheid van back-ups van software en gegevens, bedoeld in artikel 9, tweede lid, van het besluit, omschrijven van welke software en gegevens een back-up wordt gemaakt en bevatten ten aanzien van die software en gegevens: a. hersteltijden; b. herstelpunten; c. waarborgen voor de volledigheid en nauwkeurigheid van back-ups; d. waarborgen voor integriteit, vertrouwelijkheid en beschikbaarheid van back-ups; e. waarborgen voor herstel van software en gegevens uit back-ups; f. bewaartermijnen.",
+   "kader": "RegEZK"
+  },
+  "RegEZK:4-lid-2": {
+   "id": "RegEZK:4-lid-2",
+   "vindplaats": "art. 4 lid 2",
+   "ouder": "RegEZK:4",
+   "tekst": "Het bedrijfscontinuïteitsplan, bedoeld in artikel 9, derde lid, van het besluit, houdt rekening met de uitgevoerde beoordeling van risico’s, bedoeld in artikel 7 van het besluit, en omvat in ieder geval: a. doel en reikwijdte; b. taken en verantwoordelijkheden; c. belangrijkste contacten en interne en externe communicatiekanalen; d. voorwaarden voor activering en de-activering van het bedrijfscontinuïteitsplan; e. vereiste middelen, met inbegrip van back-ups en redundanties; f. voorwaarden voor herstel en hervatting van activiteiten na afloop van tijdelijke maatregelen.",
+   "kader": "RegEZK"
+  },
+  "RegEZK:5": {
+   "id": "RegEZK:5",
+   "vindplaats": "art. 5",
+   "titel": "Beveiliging bij het verwerven, ontwikkelen en onderhouden van netwerk- en informatiesystemen",
+   "kader": "RegEZK"
+  },
+  "RegEZK:5-lid-1": {
+   "id": "RegEZK:5-lid-1",
+   "vindplaats": "art. 5 lid 1",
+   "ouder": "RegEZK:5",
+   "tekst": "De processen en procedures, bedoeld in artikel 11, derde lid, van het besluit, hebben tevens betrekking op de processen en procedures inzake: a. beveiligingstesten; b. beveiligingspatchbeheer.",
+   "kader": "RegEZK"
+  },
+  "RegEZK:5-lid-2": {
+   "id": "RegEZK:5-lid-2",
+   "vindplaats": "art. 5 lid 2",
+   "ouder": "RegEZK:5",
+   "tekst": "De processen en procedures inzake beveiligingspatchbeheer zorgen ervoor dat beveiligingspatches: a. waar passend, afkomstig zijn van betrouwbare bronnen en op integriteit worden gecontroleerd; b. waar passend, worden getest voordat zij in productiesystemen worden toegepast; c. worden toegepast binnen een redelijke termijn nadat zij beschikbaar zijn, tenzij de nadelen van de toepassing van de beveiligingspatches zwaarder wegen dan de voordelen, in welk geval de essentiële entiteit of belangrijke entiteit motiveert waarom de beveiligingspatches niet of op een later moment worden toegepast en dit documenteert.",
+   "kader": "RegEZK"
+  },
+  "RegEZK:5-lid-3": {
+   "id": "RegEZK:5-lid-3",
+   "vindplaats": "art. 5 lid 3",
+   "ouder": "RegEZK:5",
+   "tekst": "Ter uitvoering van artikel 21, derde lid, onderdeel e, van de wet: a. implementeert de essentiële entiteit of belangrijke entiteit maatregelen om het gebruik van kwaadaardige en ongeoorloofde software in haar netwerk- en informatiesystemen te detecteren en te voorkomen; b. voert de essentiële entiteit of belangrijke entiteit, waar passend, periodiek kwetsbaarheidsscans uit op haar netwerk- en informatiesystemen en legt zij de resultaten van deze scans vast; c. evalueert de essentiële entiteit of belangrijke entiteit structureel haar blootstelling aan relevante kwetsbaarheden en dreigingen waar zij kennis van heeft ten aanzien van haar netwerk- en informatiesystemen, voor zover artikel 17 van het besluit daar niet reeds toe verplicht; d. verhelpt de essentiële entiteit of belangrijke entiteit onverwijld kwetsbaarheden die een risico vormen voor de beveiliging van haar netwerk- en informatiesystemen, of motiveert waarom de kwetsbaarheid niet of op een later moment wordt verholpen en dit documenteert.",
+   "kader": "RegEZK"
+  },
+  "RegEZK:5-lid-4": {
+   "id": "RegEZK:5-lid-4",
+   "vindplaats": "art. 5 lid 4",
+   "ouder": "RegEZK:5",
+   "tekst": "Ter uitvoering van artikel 21, derde lid, onderdeel g, van de wet segmenteert de essentiële entiteit of belangrijke entiteit: a. haar netwerk- en informatiesystemen in netwerken of zones overeenkomstig de resultaten van de in artikel 7, vijfde lid, van het besluit bedoelde risicoanalyse; b. waar passend, haar netwerk- en informatiesystemen van de netwerk- en informatiesystemen van derden.",
+   "kader": "RegEZK"
+  },
+  "RegEZK:6": {
+   "id": "RegEZK:6",
+   "vindplaats": "art. 6",
+   "titel": "Beveiligingsaspecten ten aanzien van toegangsbeleid",
+   "kader": "RegEZK"
+  },
+  "RegEZK:6-lid-1": {
+   "id": "RegEZK:6-lid-1",
+   "vindplaats": "art. 6 lid 1",
+   "ouder": "RegEZK:6",
+   "tekst": "Het beleid, bedoeld in artikel 15, eerste lid, van het besluit, omvat het beleid over bevoorrechte accounts en systeembeheeraccounts.",
+   "kader": "RegEZK"
+  },
+  "RegEZK:6-lid-2": {
+   "id": "RegEZK:6-lid-2",
+   "vindplaats": "art. 6 lid 2",
+   "ouder": "RegEZK:6",
+   "tekst": "Het beleid, bedoeld in artikel 15, eerste lid, van het besluit, zorgt ervoor dat: a. sterke identificatie-, authenticatie- en autorisatieprocedures voor bevoorrechte accounts en systeembeheeraccounts worden toegepast; b. voorrechten op het gebied van systeembeheer zoveel mogelijk geïndividualiseerd en beperkt worden toegekend; c. voorrechten op het gebied van systeembeheer uitsluitend voor systeembeheer worden gebruikt.",
+   "kader": "RegEZK"
+  },
+  "RegIenW:6": {
+   "id": "RegIenW:6",
+   "vindplaats": "art. 6",
+   "titel": "ISO 27001",
+   "tekst": "De essentiële entiteit past de NEN-EN-ISO/IEC 27001:2023 toe op het vaststellen, implementeren, bijhouden en continu verbeteren van een managementsystematiek voor de beveiliging van netwerk- en informatiesystemen, als bedoeld in artikel 6, vierde lid, van het besluit, en op het vaststellen van het toepassingsgebied van deze managementsystematiek.",
+   "kader": "RegIenW"
+  },
+  "RegIenW:7": {
+   "id": "RegIenW:7",
+   "vindplaats": "art. 7",
+   "titel": "Identificeren cruciale netwerk- en informatiesystemen",
+   "kader": "RegIenW"
+  },
+  "RegIenW:7-lid-1": {
+   "id": "RegIenW:7-lid-1",
+   "vindplaats": "art. 7 lid 1",
+   "ouder": "RegIenW:7",
+   "tekst": "De essentiële entiteit houdt als onderdeel van haar managementsystematiek voor de beveiliging van de netwerk- en informatiesystemen, bedoeld in artikel 6, vierde lid, van het besluit, een overzicht bij van haar cruciale netwerk- en informatiesystemen.",
+   "kader": "RegIenW"
+  },
+  "RegIenW:7-lid-2": {
+   "id": "RegIenW:7-lid-2",
+   "vindplaats": "art. 7 lid 2",
+   "ouder": "RegIenW:7",
+   "tekst": "Een netwerk- en informatiesysteem van een essentiële entiteit in de sector overheid, subsector waterschappen, is cruciaal indien het systeem impactniveau ‘hoog’ of ‘zeer hoog’ uit de tabel in de bijlage bij deze regeling heeft.",
+   "kader": "RegIenW"
+  },
+  "RegIenW:8": {
+   "id": "RegIenW:8",
+   "vindplaats": "art. 8",
+   "titel": "ISO 27002 en BIO2",
+   "kader": "RegIenW"
+  },
+  "RegIenW:8-lid-1": {
+   "id": "RegIenW:8-lid-1",
+   "vindplaats": "art. 8 lid 1",
+   "ouder": "RegIenW:8",
+   "tekst": "De essentiële entiteit gebruikt ten minste de beheersmaatregelen van de NEN-EN-ISO/IEC 27002:2022 voor het formuleren van passende en evenredige maatregelen voor de beveiliging van netwerk- en informatiesystemen als bedoeld in artikel 21, eerste lid, van de wet, met uitzondering van de beheersmaatregelen 5.32 en 5.34. De passende en evenredige maatregelen omvatten ten minste de voor haar relevante overheidsmaatregelen van de BIO2, met uitzondering van de overheidsmaatregelen 5.32.01 tot en met 5.34.01.",
+   "kader": "RegIenW"
+  },
+  "RegIenW:8-lid-2": {
+   "id": "RegIenW:8-lid-2",
+   "vindplaats": "art. 8 lid 2",
+   "ouder": "RegIenW:8",
+   "tekst": "In afwijking van het eerste lid kunnen bij het formuleren van passende en evenredige maatregelen de beheersmaatregelen van de NEN-EN-ISO/IEC 27002:2022 en de overheidsmaatregelen van de BIO2, voor zover dat noodzakelijk is, worden vervangen door of gecombineerd met beheersmaatregelen uit andere normenkaders die een beveiligingsniveau bieden dat ten minste gelijkwaardig is aan het niveau van de voornoemde beheers- en overheidsmaatregelen.",
+   "kader": "RegIenW"
+  },
+  "RegIenW:8-lid-3": {
+   "id": "RegIenW:8-lid-3",
+   "vindplaats": "art. 8 lid 3",
+   "ouder": "RegIenW:8",
+   "tekst": "De essentiële entiteit zorgt ervoor dat de opzet, het bestaan en de werking van de passende en evenredige maatregelen aantoonbaar zijn. Indien de entiteit bij het formuleren van passende en evenredige maatregelen gebruik heeft gemaakt van beheersmaatregelen uit andere normenkaders dan omschreven in het tweede lid, zorgt zij er ook voor dat de noodzakelijkheid van het gebruik van die andere passende en evenredige maatregelen en de gelijkwaardigheid van het beveiligingsniveau aantoonbaar zijn.",
+   "kader": "RegIenW"
+  },
+  "RegIenW:10": {
+   "id": "RegIenW:10",
+   "vindplaats": "art. 10",
+   "titel": "Beleid over beveiliging van netwerk- en informatiesystemen",
+   "tekst": "Ter uitvoering van artikel 6 van het besluit legt de essentiële entiteit of de belangrijke entiteit als onderdeel van haar managementsystematiek, bedoeld in artikel 6, vierde lid, van het besluit, vast: a. welke maatregelen voor het beheer van cyberbeveiligingsrisico’s, met inbegrip van processen en controles, moeten worden gemonitord, gemeten, geanalyseerd en geëvalueerd; b. de methoden voor het monitoren, meten, analyseren en evalueren om valide resultaten te waarborgen; c. wanneer de monitoring en de meting moeten worden uitgevoerd; d. wie is belast met het monitoren en meten van de doeltreffendheid van de maatregelen voor het beheer van cyberbeveiligingsrisico’s; e. wanneer de resultaten van de monitoring en meting moeten worden geanalyseerd en geëvalueerd; f. wie is belast met het analyseren en evalueren van deze resultaten.",
+   "kader": "RegIenW"
+  },
+  "RegIenW:11": {
+   "id": "RegIenW:11",
+   "vindplaats": "art. 11",
+   "titel": "Bedrijfscontinuïteit",
+   "kader": "RegIenW"
+  },
+  "RegIenW:11-lid-1": {
+   "id": "RegIenW:11-lid-1",
+   "vindplaats": "art. 11 lid 1",
+   "ouder": "RegIenW:11",
+   "tekst": "De processen en procedures voor het maken en periodiek verifiëren van de betrouwbaarheid van back-ups van software en gegevens, bedoeld in artikel 9, tweede lid, van het besluit, omschrijven van welke software en gegevens een back-up wordt gemaakt en bevatten ten aanzien van die software en gegevens: a. hersteltijden; b. herstelpunten; c. waarborgen voor de volledigheid en nauwkeurigheid van back-ups; d. waarborgen voor integriteit, vertrouwelijkheid en beschikbaarheid van back-ups; e. waarborgen voor herstel van software en gegevens uit back-ups; f. bewaartermijnen.",
+   "kader": "RegIenW"
+  },
+  "RegIenW:11-lid-2": {
+   "id": "RegIenW:11-lid-2",
+   "vindplaats": "art. 11 lid 2",
+   "ouder": "RegIenW:11",
+   "tekst": "Het bedrijfscontinuïteitplan, bedoeld in artikel 9, derde lid, van het besluit, houdt rekening met de uitgevoerde beoordeling van risico’s, bedoeld in artikel 7 van het besluit en omvat, in ieder geval: a. doel en reikwijdte; b. taken en verantwoordelijkheden; c. belangrijkste contacten en interne en externe communicatiekanalen; d. voorwaarden voor activering en de-activering van het plan; e. vereiste middelen, met inbegrip van back-ups en redundanties; f. voorwaarden voor herstel en hervatting van activiteiten na afloop van tijdelijke maatregelen.",
+   "kader": "RegIenW"
+  },
+  "RegIenW:12": {
+   "id": "RegIenW:12",
+   "vindplaats": "art. 12",
+   "titel": "Beveiliging bij het verwerven, ontwikkelen en onderhouden van netwerk- en informatiesystemen",
+   "kader": "RegIenW"
+  },
+  "RegIenW:12-lid-1": {
+   "id": "RegIenW:12-lid-1",
+   "vindplaats": "art. 12 lid 1",
+   "ouder": "RegIenW:12",
+   "tekst": "De processen en procedures, bedoeld in artikel 11, derde lid, van het besluit, hebben betrekking op ten minste de processen en procedures inzake: a. beveiligingstesten; b. beveiligingspatchbeheer.",
+   "kader": "RegIenW"
+  },
+  "RegIenW:12-lid-2": {
+   "id": "RegIenW:12-lid-2",
+   "vindplaats": "art. 12 lid 2",
+   "ouder": "RegIenW:12",
+   "tekst": "De processen en procedures inzake beveiligingspatchbeheer zorgen ervoor dat: a. waar passend, beveiligingspatches afkomstig zijn van betrouwbare bronnen en op integriteit worden gecontroleerd; b. waar passend, beveiligingspatches worden getest voordat zij in productiesystemen worden toegepast; c. beveiligingspatches worden toegepast binnen een redelijke termijn nadat zij beschikbaar zijn, tenzij de nadelen van de toepassing van de beveiligingspatches zwaarder wegen dan de voordelen, in welk geval de essentiële entiteit of belangrijke entiteit motiveert waarom de beveiligingspatches niet of op een later moment toegepast worden en dit documenteert.",
+   "kader": "RegIenW"
+  },
+  "RegIenW:12-lid-3": {
+   "id": "RegIenW:12-lid-3",
+   "vindplaats": "art. 12 lid 3",
+   "ouder": "RegIenW:12",
+   "tekst": "Ter uitvoering van artikel 21, derde lid, onderdeel e, van de wet: a. implementeert de essentiële entiteit of belangrijke entiteit maatregelen om het gebruik van kwaadaardige en ongeoorloofde software in haar netwerk- en informatiesystemen te detecteren en te voorkomen; b. voert de essentiële entiteit of belangrijke entiteit, waar passend, periodiek kwetsbaarheidsscans uit en legt zij de resultaten van deze scans vast; c. evalueert de essentiële entiteit of belangrijke entiteit haar blootstelling aan relevante kwetsbaarheden en dreigingen waar ze kennis van heeft, voor zover artikel 17 van het besluit daar niet reeds toe verplicht; d. verhelpt de essentiële entiteit of belangrijke entiteit onverwijld kwetsbaarheden die een risico vormen voor de beveiliging van haar netwerk- en informatiesystemen, of motiveert waarom de kwetsbaarheid niet of op een later moment verholpen wordt en documenteert dit.",
+   "kader": "RegIenW"
+  },
+  "RegIenW:12-lid-4": {
+   "id": "RegIenW:12-lid-4",
+   "vindplaats": "art. 12 lid 4",
+   "ouder": "RegIenW:12",
+   "tekst": "Ter uitvoering van artikel 21, derde lid, onderdeel g, van de wet segmenteert de essentiële entiteit of belangrijke entiteit: a. haar netwerk- en informatiesystemen in netwerken of zones overeenkomstig de resultaten van de in artikel 7, vijfde lid, van het besluit bedoelde risicoanalyse; b. waar passend, haar netwerk- en informatiesystemen van de netwerk- en informatiesystemen van derden.",
+   "kader": "RegIenW"
+  },
+  "RegIenW:13": {
+   "id": "RegIenW:13",
+   "vindplaats": "art. 13",
+   "titel": "Beveiligingsaspecten ten aanzien van toegangsbeleid",
+   "kader": "RegIenW"
+  },
+  "RegIenW:13-lid-1": {
+   "id": "RegIenW:13-lid-1",
+   "vindplaats": "art. 13 lid 1",
+   "ouder": "RegIenW:13",
+   "tekst": "Het beleid, bedoeld in artikel 15, eerste lid, van het besluit, omvat het beleid over bevoorrechte accounts en systeembeheeraccounts.",
+   "kader": "RegIenW"
+  },
+  "RegIenW:13-lid-2": {
+   "id": "RegIenW:13-lid-2",
+   "vindplaats": "art. 13 lid 2",
+   "ouder": "RegIenW:13",
+   "tekst": "Het beleid, bedoeld in artikel 15, eerste lid, van het besluit, zorgt ervoor dat: a. sterke identificatie-, authenticatie-, en autorisatieprocedures voor bevoorrechte accounts en systeembeheeraccounts worden toegepast; b. voorrechten op het gebied van systeembeheer zoveel mogelijk geïndividualiseerd en beperkt worden toegekend; c. voorrechten op het gebied van systeembeheer uitsluitend voor systeembeheer worden gebruikt.",
+   "kader": "RegIenW"
+  },
+  "RegKGG:42": {
+   "id": "RegKGG:42",
+   "vindplaats": "art. 42",
+   "titel": "Beleid over beveiliging van netwerk- en informatiesystemen",
+   "tekst": "Ter uitvoering van artikel 6 van het besluit legt de essentiële entiteit of de belangrijke entiteit als onderdeel van haar managementsystematiek, bedoeld in artikel 6, vierde lid, van het besluit, vast: a. welke maatregelen voor het beheer van cyberbeveiligingsrisico’s, met inbegrip van processen en controles, moeten worden gemonitord, gemeten, geanalyseerd en geëvalueerd; b. de methoden voor het monitoren, meten, analyseren en evalueren om valide resultaten te waarborgen; c. wanneer de monitoring en de meting moeten worden uitgevoerd; d. wie is belast met het monitoren en meten van de doeltreffendheid van de maatregelen voor het beheer van cyberbeveiligingsrisico’s; e. wanneer de resultaten van de monitoring en meting moeten worden geanalyseerd en geëvalueerd; f. wie is belast met het analyseren en evalueren van deze resultaten.",
+   "kader": "RegKGG"
+  },
+  "RegKGG:43": {
+   "id": "RegKGG:43",
+   "vindplaats": "art. 43",
+   "titel": "Bedrijfscontinuïteit",
+   "kader": "RegKGG"
+  },
+  "RegKGG:43-lid-1": {
+   "id": "RegKGG:43-lid-1",
+   "vindplaats": "art. 43 lid 1",
+   "ouder": "RegKGG:43",
+   "tekst": "De processen en procedures voor het maken en periodiek verifiëren van de betrouwbaarheid van back-ups van software en gegevens, bedoeld in artikel 9, tweede lid, van het besluit, omschrijven van welke software en gegevens een back-up wordt gemaakt en bevatten ten aanzien van die software en gegevens: a. hersteltijden; b. herstelpunten; c. waarborgen voor de volledigheid en nauwkeurigheid van back-ups; d. waarborgen voor integriteit, vertrouwelijkheid en beschikbaarheid van back-ups; e. waarborgen voor herstel van software en gegevens uit back-ups; f. bewaartermijnen.",
+   "kader": "RegKGG"
+  },
+  "RegKGG:43-lid-2": {
+   "id": "RegKGG:43-lid-2",
+   "vindplaats": "art. 43 lid 2",
+   "ouder": "RegKGG:43",
+   "tekst": "Het bedrijfscontinuïteitsplan, bedoeld in artikel 9, derde lid, van het besluit, houdt rekening met de uitgevoerde beoordeling van risico’s, bedoeld in artikel 7 van het besluit, en omvat in ieder geval: a. doel en reikwijdte; b. taken en verantwoordelijkheden; c. belangrijkste contacten en interne en externe communicatiekanalen; d. voorwaarden voor activering en de-activering van het bedrijfscontinuïteitsplan; e. vereiste middelen, met inbegrip van back-ups en redundanties; f. voorwaarden voor herstel en hervatting van activiteiten na afloop van tijdelijke maatregelen.",
+   "kader": "RegKGG"
+  },
+  "RegKGG:44": {
+   "id": "RegKGG:44",
+   "vindplaats": "art. 44",
+   "titel": "Beveiliging bij het verwerven, ontwikkelen en onderhouden van netwerk- en informatiesystemen",
+   "kader": "RegKGG"
+  },
+  "RegKGG:44-lid-1": {
+   "id": "RegKGG:44-lid-1",
+   "vindplaats": "art. 44 lid 1",
+   "ouder": "RegKGG:44",
+   "tekst": "De processen en procedures, bedoeld in artikel 11, derde lid, van het besluit, hebben tevens betrekking op de processen en procedures inzake: a. beveiligingstesten; b. beveiligingspatchbeheer.",
+   "kader": "RegKGG"
+  },
+  "RegKGG:44-lid-2": {
+   "id": "RegKGG:44-lid-2",
+   "vindplaats": "art. 44 lid 2",
+   "ouder": "RegKGG:44",
+   "tekst": "De processen en procedures inzake beveiligingspatchbeheer zorgen ervoor dat: a. waar passend, beveiligingspatches afkomstig zijn van betrouwbare bronnen en op integriteit worden gecontroleerd; b. waar passend, beveiligingspatches worden getest voordat zij in productiesystemen worden toegepast; c. beveiligingspatches worden toegepast binnen een redelijke termijn nadat zij beschikbaar zijn, tenzij de nadelen van de toepassing van de beveiligingspatches zwaarder wegen dan de voordelen, in welk geval de essentiële entiteit of belangrijke entiteit motiveert waarom de beveiligingspatches niet of op een later moment toegepast worden en dit documenteert.",
+   "kader": "RegKGG"
+  },
+  "RegKGG:44-lid-3": {
+   "id": "RegKGG:44-lid-3",
+   "vindplaats": "art. 44 lid 3",
+   "ouder": "RegKGG:44",
+   "tekst": "Ter uitvoering van artikel 21, derde lid, onderdeel e, van de wet: a. implementeert de essentiële entiteit of belangrijke entiteit maatregelen om het gebruik van kwaadaardige en ongeoorloofde software in haar netwerk- en informatiesystemen te detecteren en te voorkomen; b. voert de essentiële entiteit of belangrijke entiteit, waar passend, periodiek kwetsbaarheidsscans uit op haar netwerk- en informatiesystemen en legt zij de resultaten van deze scans vast; c. evalueert de essentiële entiteit of belangrijke entiteit structureel haar blootstelling aan relevante kwetsbaarheden en dreigingen waar ze kennis van heeft ten aanzien van haar netwerk- en informatiesystemen, voor zover artikel 17 van het besluit daar niet reeds toe verplicht; d. verhelpt de essentiële entiteit of belangrijke entiteit onverwijld kwetsbaarheden die een risico vormen voor de beveiliging van haar netwerk- en informatiesystemen, of motiveert waarom de kwetsbaarheid niet of op een later moment verholpen wordt en documenteert dit.",
+   "kader": "RegKGG"
+  },
+  "RegKGG:44-lid-4": {
+   "id": "RegKGG:44-lid-4",
+   "vindplaats": "art. 44 lid 4",
+   "ouder": "RegKGG:44",
+   "tekst": "Ter uitvoering van artikel 21, derde lid, onderdeel g, van de wet segmenteert de essentiële entiteit of belangrijke entiteit: a. haar netwerk- en informatiesystemen in netwerken of zones overeenkomstig de resultaten van de in artikel 7, vijfde lid, van het besluit bedoelde risicoanalyse; b. waar passend, haar netwerk- en informatiesystemen van de netwerk- en informatiesystemen van derden.",
+   "kader": "RegKGG"
+  },
+  "RegKGG:45": {
+   "id": "RegKGG:45",
+   "vindplaats": "art. 45",
+   "titel": "Beveiligingsaspecten ten aanzien van toegangsbeleid",
+   "kader": "RegKGG"
+  },
+  "RegKGG:45-lid-1": {
+   "id": "RegKGG:45-lid-1",
+   "vindplaats": "art. 45 lid 1",
+   "ouder": "RegKGG:45",
+   "tekst": "Het beleid, bedoeld in artikel 15, eerste lid, van het besluit, omvat het beleid over bevoorrechte accounts en systeembeheeraccounts.",
+   "kader": "RegKGG"
+  },
+  "RegKGG:45-lid-2": {
+   "id": "RegKGG:45-lid-2",
+   "vindplaats": "art. 45 lid 2",
+   "ouder": "RegKGG:45",
+   "tekst": "Het beleid, bedoeld in artikel 15, eerste lid, van het besluit, zorgt ervoor dat: a. sterke identificatie-, authenticatie-, en autorisatieprocedures voor bevoorrechte accounts en systeembeheeraccounts worden toegepast; b. voorrechten op het gebied van systeembeheer zoveel mogelijk geïndividualiseerd en beperkt worden toegekend; c. voorrechten op het gebied van systeembeheer uitsluitend voor systeembeheer worden gebruikt.",
+   "kader": "RegKGG"
+  },
+  "RegLVVN:3": {
+   "id": "RegLVVN:3",
+   "vindplaats": "art. 3",
+   "titel": "Beleid over beveiliging van netwerk- en informatiesystemen",
+   "tekst": "Ter uitvoering van artikel 6 van het besluit legt de essentiële entiteit of belangrijke entiteit als onderdeel van haar managementsystematiek, bedoeld in artikel 6, vierde lid, van het besluit, vast: a. welke maatregelen voor het beheer van cyberbeveiligingsrisico’s, met inbegrip van processen en controles, moeten worden gemonitord, gemeten, geanalyseerd en geëvalueerd; b. de methoden voor het monitoren, meten, analyseren en evalueren om valide resultaten te waarborgen; c. wanneer de monitoring en de meting moeten worden uitgevoerd; d. wie is belast met het monitoren en meten van de doeltreffendheid van de maatregelen voor het beheer van cyberbeveiligingsrisico’s; e. wanneer de resultaten van de monitoring en meting moeten worden geanalyseerd en geëvalueerd; f. wie is belast met het analyseren en evalueren van deze resultaten.",
+   "kader": "RegLVVN"
+  },
+  "RegLVVN:4": {
+   "id": "RegLVVN:4",
+   "vindplaats": "art. 4",
+   "titel": "Bedrijfscontinuïteit",
+   "kader": "RegLVVN"
+  },
+  "RegLVVN:4-lid-1": {
+   "id": "RegLVVN:4-lid-1",
+   "vindplaats": "art. 4 lid 1",
+   "ouder": "RegLVVN:4",
+   "tekst": "De processen en procedures voor het maken en periodiek verifiëren van de betrouwbaarheid van back-ups van software en gegevens, bedoeld in artikel 9, tweede lid, van het besluit, omschrijven van welke software en gegevens een back-up wordt gemaakt en bevatten ten aanzien van die software en gegevens: a. hersteltijden; b. herstelpunten; c. waarborgen voor de volledigheid en nauwkeurigheid van back-ups; d. waarborgen voor integriteit, vertrouwelijkheid en beschikbaarheid van back-ups; e. waarborgen voor herstel van software en gegevens uit back-ups; f. bewaartermijnen.",
+   "kader": "RegLVVN"
+  },
+  "RegLVVN:4-lid-2": {
+   "id": "RegLVVN:4-lid-2",
+   "vindplaats": "art. 4 lid 2",
+   "ouder": "RegLVVN:4",
+   "tekst": "Het bedrijfscontinuïteitsplan, bedoeld in artikel 9, derde lid, van het besluit, houdt rekening met de uitgevoerde beoordeling van risico’s, bedoeld in artikel 7 van het besluit, en omvat in ieder geval: a. doel en reikwijdte; b. taken en verantwoordelijkheden; c. belangrijkste contacten en interne en externe communicatiekanalen; d. voorwaarden voor activering en de-activering van het bedrijfscontinuïteitsplan; e. vereiste middelen, met inbegrip van back-ups en redundanties; f. voorwaarden voor herstel en hervatting van activiteiten na afloop van tijdelijke maatregelen.",
+   "kader": "RegLVVN"
+  },
+  "RegLVVN:5": {
+   "id": "RegLVVN:5",
+   "vindplaats": "art. 5",
+   "titel": "Beveiliging bij het verwerven, ontwikkelen en onderhouden van netwerk- en informatiesystemen",
+   "kader": "RegLVVN"
+  },
+  "RegLVVN:5-lid-1": {
+   "id": "RegLVVN:5-lid-1",
+   "vindplaats": "art. 5 lid 1",
+   "ouder": "RegLVVN:5",
+   "tekst": "De processen en procedures, bedoeld in artikel 11, derde lid, van het besluit, hebben tevens betrekking op de processen en procedures inzake: a. beveiligingstesten; b. beveiligingspatchbeheer.",
+   "kader": "RegLVVN"
+  },
+  "RegLVVN:5-lid-2": {
+   "id": "RegLVVN:5-lid-2",
+   "vindplaats": "art. 5 lid 2",
+   "ouder": "RegLVVN:5",
+   "tekst": "De processen en procedures inzake beveiligingspatchbeheer zorgen ervoor dat beveiligingspatches: a. waar passend, afkomstig zijn van betrouwbare bronnen en op integriteit worden gecontroleerd; b. waar passend, worden getest voordat zij in productiesystemen worden toegepast; c. worden toegepast binnen een redelijke termijn nadat zij beschikbaar zijn, tenzij de nadelen van de toepassing van de beveiligingspatches zwaarder wegen dan de voordelen, in welk geval de essentiële entiteit of belangrijke entiteit motiveert waarom de beveiligingspatches niet of op een later moment worden toegepast en dit documenteert.",
+   "kader": "RegLVVN"
+  },
+  "RegLVVN:5-lid-3": {
+   "id": "RegLVVN:5-lid-3",
+   "vindplaats": "art. 5 lid 3",
+   "ouder": "RegLVVN:5",
+   "tekst": "Ter uitvoering van artikel 21, derde lid, onderdeel e, van de wet: a. implementeert de essentiële entiteit of belangrijke entiteit maatregelen om het gebruik van kwaadaardige en ongeoorloofde software in haar netwerk- en informatiesystemen te detecteren en te voorkomen; b. voert de essentiële entiteit of belangrijke entiteit, waar passend, periodiek kwetsbaarheidsscans uit op haar netwerk- en informatiesystemen en legt zij de resultaten van deze scans vast; c. evalueert de essentiële entiteit of belangrijke entiteit structureel haar blootstelling aan relevante kwetsbaarheden en dreigingen waar zij kennis van heeft ten aanzien van haar netwerk- en informatiesystemen, voor zover artikel 17 van het besluit daar niet reeds toe verplicht; d. verhelpt de essentiële entiteit of belangrijke entiteit onverwijld kwetsbaarheden die een risico vormen voor de beveiliging van haar netwerk- en informatiesystemen, of motiveert waarom de kwetsbaarheid niet of op een later moment wordt verholpen en dit documenteert.",
+   "kader": "RegLVVN"
+  },
+  "RegLVVN:5-lid-4": {
+   "id": "RegLVVN:5-lid-4",
+   "vindplaats": "art. 5 lid 4",
+   "ouder": "RegLVVN:5",
+   "tekst": "Ter uitvoering van artikel 21, derde lid, onderdeel g, van de wet segmenteert de essentiële entiteit of belangrijke entiteit: a. haar netwerk- en informatiesystemen in netwerken of zones overeenkomstig de resultaten van de in artikel 7, vijfde lid, van het besluit bedoelde risicoanalyse; b. waar passend, haar netwerk- en informatiesystemen van de netwerk- en informatiesystemen van derden.",
+   "kader": "RegLVVN"
+  },
+  "RegLVVN:6": {
+   "id": "RegLVVN:6",
+   "vindplaats": "art. 6",
+   "titel": "Beveiligingsaspecten ten aanzien van toegangsbeleid",
+   "kader": "RegLVVN"
+  },
+  "RegLVVN:6-lid-1": {
+   "id": "RegLVVN:6-lid-1",
+   "vindplaats": "art. 6 lid 1",
+   "ouder": "RegLVVN:6",
+   "tekst": "Het beleid, bedoeld in artikel 15, eerste lid, van het besluit, omvat het beleid over bevoorrechte accounts en systeembeheeraccounts.",
+   "kader": "RegLVVN"
+  },
+  "RegLVVN:6-lid-2": {
+   "id": "RegLVVN:6-lid-2",
+   "vindplaats": "art. 6 lid 2",
+   "ouder": "RegLVVN:6",
+   "tekst": "Het beleid, bedoeld in artikel 15, eerste lid, van het besluit, zorgt ervoor dat: a. sterke identificatie-, authenticatie- en autorisatieprocedures voor bevoorrechte accounts en systeembeheeraccounts worden toegepast; b. voorrechten op het gebied van systeembeheer zoveel mogelijk geïndividualiseerd en beperkt worden toegekend; c. voorrechten op het gebied van systeembeheer uitsluitend voor systeembeheer worden gebruikt.",
+   "kader": "RegLVVN"
+  },
+  "RegZorg:2.1": {
+   "id": "RegZorg:2.1",
+   "vindplaats": "art. 2.1",
+   "titel": "Maatregelen",
+   "tekst": "De maatregelen, bedoeld in artikel 21, eerste lid, van de wet en hoofdstuk 4 van het besluit: a. voldoen aantoonbaar aan het bepaalde in NEN 7510; b. voldoen aantoonbaar aan het bepaalde de NEN-ISO-IEC 27001 en NEN-ISO-IEC-27002; of c. hebben aantoonbaar een gelijkwaardig beschermingsniveau.",
+   "kader": "RegZorg"
   },
   "UV2024-2690:1": {
    "id": "UV2024-2690:1",
@@ -41216,6 +43531,36 @@
    "tekst": "De relevante entiteiten testen, evalueren en, waar passend, actualiseren de fysieke toegangscontrolemaatregelen regelmatig of naar aanleiding van significante incidenten of significante wijzigingen in activiteiten of risico’s.",
    "kader": "UV2024-2690"
   },
+  "VIRBI2025:6": {
+   "id": "VIRBI2025:6",
+   "vindplaats": "art. 6",
+   "titel": "Eisen aan de beveiliging",
+   "kader": "VIRBI2025"
+  },
+  "VIRBI2025:7": {
+   "id": "VIRBI2025:7",
+   "vindplaats": "art. 7",
+   "titel": "Buiten de Rijksdienst brengen van bijzondere informatie",
+   "kader": "VIRBI2025"
+  },
+  "VIRBI2025:8": {
+   "id": "VIRBI2025:8",
+   "vindplaats": "art. 8",
+   "titel": "Compromittering van bijzondere informatie",
+   "kader": "VIRBI2025"
+  },
+  "VIRBI2025:bijlage-7-F": {
+   "id": "VIRBI2025:bijlage-7-F",
+   "vindplaats": "bijlage, tabel 7, F",
+   "titel": "Zelfde beveiligingsniveau bij uitbesteding",
+   "kader": "VIRBI2025"
+  },
+  "VIRBI2025:bijlage-7-H": {
+   "id": "VIRBI2025:bijlage-7-H",
+   "vindplaats": "bijlage, tabel 7, H",
+   "titel": "Contact met de BVA voorafgaand aan inkoop",
+   "kader": "VIRBI2025"
+  },
   "Wkkgz:4": {
    "id": "Wkkgz:4",
    "vindplaats": "art. 4",
@@ -41474,7 +43819,9 @@
    },
    "bronnen": [
     "BIO2:5.19.01",
-    "ISO27002:5.19"
+    "ISO27002:5.19",
+    "DORA:28-lid-2",
+    "GV2024-1773:8-lid-1"
    ],
    "grondslag_oorspronkelijk": "BIO2 5.19.01 OVM | ISO 27002:2022 §5.19",
    "status": "beoordeeld"
@@ -41485,6 +43832,12 @@
    "domein": "D1",
    "categorie": "d1-eigen-organisatie",
    "eis": "Bepaal vóór de offerteaanvraag per inkoopopdracht het belang voor de organisatie, met een BIA of de impacttabel in deze wizard, en leg de uitkomst vast. De uitkomst bepaalt het borgingsniveau en daarmee de beveiligingseisen.",
+   "aanvullingen": [
+    {
+     "als": "dora",
+     "tekst": "Stel vast of de ICT-dienst een kritieke of belangrijke functie ondersteunt en leg dat vast. Daarvan hangt af welke eisen uit DORA gelden."
+    }
+   ],
    "niveau": "verplicht",
    "moscow": "must",
    "activatie": "always",
@@ -41495,9 +43848,13 @@
    },
    "bronnen": [
     "BIO2:5.19.01",
-    "ISO27002:5.19"
+    "ISO27002:5.19",
+    "DORA:28-lid-4-sub-a"
    ],
    "grondslag_oorspronkelijk": "BIO2 5.19.01 OVM | ISO 27002:2022 §5.19",
+   "opmerkingen": [
+    "De aanvulling voor DORA is van 23 december 2026 en is nog niet beoordeeld."
+   ],
    "status": "concept"
   },
   {
@@ -41521,7 +43878,10 @@
     "BIO2:5.20.05",
     "BIO2:5.20.06",
     "BIO2:5.21.03",
-    "ISO27002:5.21"
+    "ISO27002:5.21",
+    "DORA:30-lid-1",
+    "DORA:30-lid-2",
+    "DORA:30-lid-3"
    ],
    "opmerkingen": [
     "D1.06 en D1.09 zijn hierin opgegaan (22 december 2026)."
@@ -41564,6 +43924,12 @@
     "n2": "Een beoordeling van het aangeleverde bewijs is genoeg: scope, geldigheid, bevindingen en opvolging.",
     "n3": "De organisatie voert naast de beoordeling van het bewijs een eigen audit uit, of laat die uitvoeren. Geldt de ABRO, dan is dat niet nodig voor onderdelen die het NBIV al controleert."
    },
+   "aanvullingen": [
+    {
+     "als": "dora_kritiek",
+     "tekst": "Vertrouw niet blijvend alleen op certificaten of rapporten van de leverancier. Bepaal vooraf hoe vaak en waarop de organisatie zelf controleert; dat mag ook samen met andere klanten van dezelfde leverancier."
+    }
+   ],
    "niveau": "verplicht",
    "moscow": "must",
    "activatie": "always",
@@ -41574,9 +43940,13 @@
    },
    "bronnen": [
     "BIO2:5.20.04",
-    "ISO27002:5.22"
+    "ISO27002:5.22",
+    "DORA:28-lid-6",
+    "GV2024-1773:8-lid-2",
+    "GV2024-1773:8-lid-3"
    ],
    "opmerkingen": [
+    "De aanvulling voor DORA is van 23 december 2026 en is nog niet beoordeeld.",
     "BIO2 5.20.04 vraagt op elk niveau zelfstandig onderzoek. Op N1 en N2 is dat ingevuld met een eigen beoordeling van het bewijs; een eigen audit pas op N3 (oordeel Kees Hintzbergen, 22 december 2026)."
    ],
    "grondslag_oorspronkelijk": "BIO2 5.20.04 | ISO 27002:2022 §5.22",
@@ -41588,6 +43958,12 @@
    "domein": "D1",
    "categorie": "d1-eigen-organisatie",
    "eis": "Maak vóór contractsluiting een risicoafweging: is de afhankelijkheid van deze leverancier beheersbaar, en kan de organisatie overstappen als dat nodig is? Leg de uitkomst en het besluit vast.",
+   "aanvullingen": [
+    {
+     "als": "dora_kritiek",
+     "tekst": "Weeg ook mee of meer kritieke of belangrijke functies van dezelfde leverancier afhangen en wat alternatieven kosten en opleveren. Maak een exitplan met een overgangsperiode, test het en beoordeel het regelmatig opnieuw."
+    }
+   ],
    "niveau": "verplicht",
    "moscow": "must",
    "activatie": "always",
@@ -41598,9 +43974,14 @@
    },
    "bronnen": [
     "BIO2:5.20.06",
-    "ISO27002:5.20"
+    "ISO27002:5.20",
+    "DORA:28-lid-4-sub-c",
+    "DORA:28-lid-8",
+    "DORA:29-lid-1",
+    "GV2024-1773:10"
    ],
    "opmerkingen": [
+    "De aanvulling voor DORA is van 23 december 2026 en is nog niet beoordeeld.",
     "De exitafspraken zelf staan in het contract (D1.03 en D2.MIN.06)."
    ],
    "grondslag_oorspronkelijk": "BIO2 5.20.06 OVM | ISO 27002:2022 §5.20",
@@ -41612,6 +43993,12 @@
    "domein": "D1",
    "categorie": "d1-eigen-organisatie",
    "eis": "Beoordeel vóór contractsluiting de risico's in de keten van toeleveranciers, op basis van het overzicht van de leverancier (D2.08), en leg vast welke risico's de organisatie accepteert. Beoordeel wijzigingen in de keten opnieuw.",
+   "aanvullingen": [
+    {
+     "als": "dora_kritiek",
+     "tekst": "Beslis vooraf of de leverancier onderaannemers mag inzetten voor de kritieke of belangrijke functie. Beoordeel daarbij de locatie, de gevolgen als een onderaannemer uitvalt, en of de organisatie en de toezichthouder ook bij hem kunnen controleren. Herhaal de beoordeling periodiek."
+    }
+   ],
    "niveau": "verplicht",
    "moscow": "must",
    "activatie": "always",
@@ -41623,9 +44010,15 @@
    "bronnen": [
     "BIO2:5.21.02",
     "ISO27002:5.21",
-    "BIO2:5.21.04"
+    "BIO2:5.21.04",
+    "DORA:29-lid-2",
+    "GV2025-532:3-lid-1",
+    "GV2025-532:3-lid-2"
    ],
    "grondslag_oorspronkelijk": "BIO2 5.21.02 | ISO 27002:2022 §5.21",
+   "opmerkingen": [
+    "De aanvulling voor DORA is van 23 december 2026 en is nog niet beoordeeld."
+   ],
    "status": "concept"
   },
   {
@@ -41644,7 +44037,10 @@
    },
    "bronnen": [
     "BIO2:5.22.01",
-    "ISO27002:5.22"
+    "ISO27002:5.22",
+    "DORA:28-lid-1",
+    "GV2024-1773:9-lid-2",
+    "GV2024-1773:9-lid-4"
    ],
    "grondslag_oorspronkelijk": "BIO2 5.22.01 OVM | ISO 27002:2022 §5.22",
    "status": "beoordeeld"
@@ -41655,6 +44051,12 @@
    "domein": "D1",
    "categorie": "d1-eigen-organisatie",
    "eis": "Houd een actueel register bij van leveranciers en afgesloten contracten, inclusief looptijden, verlengingsdata en beveiligingsclassificatie.",
+   "aanvullingen": [
+    {
+     "als": "dora",
+     "tekst": "Neem alle contracten voor ICT-diensten op in het informatieregister en geef aan of zij een kritieke of belangrijke functie ondersteunen. Meld een voorgenomen contract voor zo'n functie tijdig aan de toezichthouder."
+    }
+   ],
    "niveau": "verplicht",
    "moscow": "must",
    "activatie": "always",
@@ -41665,9 +44067,13 @@
    },
    "bronnen": [
     "BIO2:5.22.02",
-    "ISO27002:5.22"
+    "ISO27002:5.22",
+    "DORA:28-lid-3"
    ],
    "grondslag_oorspronkelijk": "BIO2 5.22.02 | ISO 27002:2022 §5.22",
+   "opmerkingen": [
+    "De aanvulling voor DORA is van 23 december 2026 en is nog niet beoordeeld."
+   ],
    "status": "beoordeeld"
   },
   {
@@ -41849,23 +44255,30 @@
    "domein": "D1",
    "categorie": "d1-eigen-organisatie",
    "eis": "De interne opdrachtgever voert de Quickscan nationale veiligheid van de NCTV uit, ruim vóór de publicatie van de aankondiging of de offerteaanvraag, en legt de uitkomst vast. Geeft de quickscan een risico of een mogelijk risico, dan volgt een risicoanalyse nationale veiligheid. Eisen die daaruit volgen, zoals over locatie, eigendom of zeggenschap, verwijzen naar die analyse. Verandert de opdracht, dan wordt de quickscan opnieuw gedaan.",
-   "niveau": "aanbevolen",
+   "niveau": "verplicht",
    "moscow": "should",
-   "activatie": "always",
+   "moscow_als": [
+    {
+     "als": "rijk",
+     "moscow": "must"
+    }
+   ],
+   "activatie": "overheid",
    "verificatie": {
     "n1": "Ingevulde quickscan aanwezig, met datum en naam van de opdrachtgever.",
     "n2": "Quickscan aanwezig; bij een risico ook de risicoanalyse, met de gekozen maatregelen.",
     "n3": "Quickscan en risicoanalyse aanwezig en beoordeeld door de CISO of een andere onafhankelijke functionaris."
    },
    "bronnen": [
+    "KaderABRO:3-lid-1",
     "NCTV-TVI:Quickscan",
     "NCTV-TVI:Risicoanalyse"
    ],
    "opmerkingen": [
-    "De toolbox is een hulpmiddel en geen wettelijke plicht; daarom should. Voor opdrachten van het Rijk en de politie bepaalt de opdrachtgever met de quickscan en de risicoanalyse of de ABRO 2026 van toepassing is (vraag E).",
+    "Gecorrigeerd op 23 december 2026. Voor ministeries en hun dienstonderdelen is de quickscan verplicht als het vermoeden bestaat van risico's voor de nationale veiligheid (Kaderbesluit ABRO Rijksdienst, art. 3, eerste lid; toepassing uiterlijk 1 januari 2028); daarom must voor het Rijk. Zbo's vallen niet onder het besluit. Voor andere organisaties is de toolbox een hulpmiddel; daarom should. Voor opdrachten van het Rijk en de politie bepaalt de opdrachtgever met de quickscan en de risicoanalyse of de ABRO 2026 van toepassing is (stap Wat krijgt de leverancier in handen).",
     "Verschil met D1.02: de risicoclassificatie gaat over het belang van de opdracht voor de eigen organisatie, de quickscan over de nationale veiligheid en dreiging door statelijke actoren."
    ],
-   "status": "beoordeeld"
+   "status": "concept"
   },
   {
    "id": "D1.19",
@@ -41889,6 +44302,53 @@
    ],
    "opmerkingen": [
     "Afgesplitst van D1.16 op 22 december 2026."
+   ],
+   "status": "concept"
+  },
+  {
+   "id": "D1.20",
+   "titel": "Gerubriceerde informatie bij een leverancier voorbereiden",
+   "domein": "D1",
+   "categorie": "d1-eigen-organisatie",
+   "eis": "Neem vóór de inkoop contact op met de beveiligingsautoriteit (BVA) over de geldende normen en de accreditatie. Zorg voordat de leverancier de informatie krijgt voor toestemming van de secretaris-generaal of de door hem aangewezen ambtenaar, en leg in het contract de beveiligingsmaatregelen en het recht op toezicht en controle vast. Komt de informatie uit een verdrag of internationale overeenkomst, dan is vooraf ook toestemming nodig van het land of de organisatie van herkomst.",
+   "niveau": "verplicht",
+   "moscow": "must",
+   "activatie": "virbi_rijk",
+   "verificatie": {
+    "n1": "Advies van de BVA en toestemming vastgelegd; maatregelen en toezicht staan in het contract.",
+    "n2": "Advies van de BVA en toestemming vastgelegd; maatregelen en toezicht staan in het contract.",
+    "n3": "Advies van de BVA en toestemming vastgelegd; toezicht wordt aantoonbaar uitgevoerd."
+   },
+   "bronnen": [
+    "VIRBI2025:7",
+    "VIRBI2025:bijlage-7-H"
+   ],
+   "opmerkingen": [
+    "De toestemming van de secretaris-generaal en het recht op toezicht en controle staan in de toelichting op art. 7. Bij structurele overdracht kan het ministerie een generieke regeling treffen."
+   ],
+   "status": "concept"
+  },
+  {
+   "id": "D1.21",
+   "titel": "Relevante open standaarden bepalen (pas toe of leg uit)",
+   "domein": "D1",
+   "categorie": "d1-eigen-organisatie",
+   "eis": "Bepaal vóór de uitvraag met de Beslisboom van Forum Standaardisatie welke verplichte open standaarden relevant zijn, en neem ze bij naam op in het programma van eisen. Laat de organisatie een relevante standaard weg, dan legt zij de reden vast en verantwoordt zij dat in het jaarverslag. Controleer bij oplevering of de standaarden echt worden gebruikt.",
+   "niveau": "verplicht",
+   "moscow": "must",
+   "activatie": "overheid",
+   "verificatie": {
+    "n1": "Lijst met relevante standaarden aanwezig; afwijkingen met reden vastgelegd.",
+    "n2": "Lijst aanwezig en gelijk aan het programma van eisen; toepassing gecontroleerd bij oplevering.",
+    "n3": "Lijst aanwezig en gelijk aan het programma van eisen; toepassing gecontroleerd bij oplevering en daarna jaarlijks."
+   },
+   "bronnen": [
+    "InstructieICT:3",
+    "ForumStd:Lijst",
+    "ForumStd:Beslisboom"
+   ],
+   "opmerkingen": [
+    "Voor het Rijk volgt dit uit de Instructie rijksdienst; zbo's volgen die volgens een bestuurlijke afspraak. Voor medeoverheden is het een bestuurlijke afspraak en geen wet. Pas toe of leg uit geldt bij ICT-inkoop vanaf 50.000 euro. BIO2 5.14.01 (beveiligingsstandaarden voor internet en e-mail) kent geen ondergrens."
    ],
    "status": "concept"
   },
@@ -41966,6 +44426,10 @@
     {
      "als": "nationale_veiligheid",
      "tekst": "Een nieuwe onderaannemer of toeleverancier die toegang krijgt tot gegevens, systemen of locaties van de opdrachtgever, wordt alleen ingezet na voorafgaande schriftelijke toestemming van de opdrachtgever. De opdrachtgever motiveert een weigering schriftelijk op basis van de risicoanalyse nationale veiligheid."
+    },
+    {
+     "als": "dora_kritiek",
+     "tekst": "Het contract noemt welke onderdelen van de kritieke of belangrijke functie mogen worden uitbesteed en onder welke voorwaarden. De leverancier blijft verantwoordelijk voor zijn onderaannemers, houdt toezicht op hen, beoordeelt de risico's van hun locatie en zorgt dat de dienst doorgaat als een onderaannemer uitvalt. Een belangrijke wijziging in de onderaanneming gaat pas in als de opdrachtgever die heeft goedgekeurd of binnen de afgesproken termijn geen bezwaar heeft gemaakt."
     }
    ],
    "niveau": "verplicht",
@@ -41987,9 +44451,17 @@
     "AVG:28-lid-2",
     "AVG:28-lid-4",
     "BIO2:5.22.01",
-    "NCTV-TVI:Handvatten"
+    "NCTV-TVI:Handvatten",
+    "DORA:30-lid-2-sub-a",
+    "GV2025-532:4-lid-1",
+    "GV2025-532:5-lid-1",
+    "GV2025-532:5-lid-2",
+    "GV2025-532:5-lid-3"
    ],
    "grondslag_oorspronkelijk": "BIO2 5.21.02–5.21.04 | Cbw art. 21 lid 4 | UV 2024/2690 Bijlage 5.1.4 sub g | ISO 27002:2022 §5.21",
+   "opmerkingen": [
+    "De aanvulling voor DORA is van 23 december 2026 en is nog niet beoordeeld."
+   ],
    "status": "beoordeeld"
   },
   {
@@ -42019,7 +44491,12 @@
     "Cbb:10-lid-2",
     "BIO2:5.20.01",
     "ISO27002:5.20",
-    "Cbw:21-lid-3-sub-c"
+    "Cbw:21-lid-3-sub-c",
+    "RegIenW:11-lid-2",
+    "RegKGG:43-lid-2",
+    "RegEZK:4-lid-2",
+    "RegLVVN:4-lid-2",
+    "DORA:30-lid-3-sub-c"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 10 lid 2 | BIO2 5.20.01 | ISO 27002:2022 §5.20",
    "status": "concept"
@@ -42107,6 +44584,12 @@
    "categorie": "d2-leverancier",
    "eis": "Personeel van de leverancier, inclusief ingehuurd personeel en dat van onderaannemers, dat toegang heeft tot gegevens of systemen van de opdrachtgever is gebonden aan geheimhouding, ook na afloop van het werk, en is aantoonbaar getraind in informatiebeveiliging. Verwerkt dit personeel persoonsgegevens, dan omvat de training ook de omgang daarmee.",
    "pve_tekst": "Opdrachtnemer zorgt dat al het personeel met toegang tot gegevens of systemen van opdrachtgever, ook bij onderaannemers, schriftelijk aan geheimhouding is gebonden en jaarlijks training volgt over informatiebeveiliging en, waar van toepassing, persoonsgegevens. De geheimhouding blijft na afloop van het werk gelden. Deelname wordt geregistreerd.",
+   "aanvullingen": [
+    {
+     "als": "dora",
+     "tekst": "Het contract regelt wanneer personeel van de leverancier deelneemt aan de bewustwordingsprogramma's en trainingen over digitale weerbaarheid van de opdrachtgever."
+    }
+   ],
    "niveau": "normatief",
    "moscow": "must",
    "activatie": "always",
@@ -42125,9 +44608,101 @@
     "AVG:28-lid-3-sub-b",
     "AVG:32-lid-4",
     "ISO27002:6.3",
-    "ISO27002:6.6"
+    "ISO27002:6.6",
+    "DORA:30-lid-2-sub-i"
+   ],
+   "opmerkingen": [
+    "De aanvulling voor DORA is van 23 december 2026 en is nog niet beoordeeld."
    ],
    "status": "beoordeeld"
+  },
+  {
+   "id": "D2.14",
+   "titel": "Beveiliging van informatie met rubricering Dep. VERTROUWELIJK",
+   "domein": "D2",
+   "categorie": "d2-leverancier",
+   "eis": "Informatie met de rubricering Departementaal VERTROUWELIJK beveiligt de leverancier volgens de maatregelen die het VIRBI 2025 voor dat niveau vraagt. De opdrachtgever geeft die maatregelen in een bijlage bij het contract. Zij gelden ook voor onderaannemers die de informatie krijgen. De leverancier meldt onmiddellijk aan de opdrachtgever dat onbevoegden de informatie hebben gezien of hadden kunnen zien. De opdrachtgever mag toezicht en controle uitoefenen op de beveiliging van deze informatie, naast het gewone auditrecht. Bij het einde van het contract wordt de informatie teruggegeven of vernietigd volgens de aanwijzingen van de opdrachtgever.",
+   "pve_tekst": "Informatie met de rubricering Departementaal VERTROUWELIJK beveiligt opdrachtnemer volgens de maatregelen die het VIRBI 2025 voor dat niveau vraagt. Opdrachtgever geeft die maatregelen in een bijlage bij het contract. Zij gelden ook voor onderaannemers die de informatie krijgen. Opdrachtnemer meldt onmiddellijk aan opdrachtgever dat onbevoegden de informatie hebben gezien of hadden kunnen zien. Opdrachtgever mag toezicht en controle uitoefenen op de beveiliging van deze informatie, naast het gewone auditrecht. Bij het einde van het contract wordt de informatie teruggegeven of vernietigd volgens de aanwijzingen van opdrachtgever.",
+   "niveau": "verplicht",
+   "moscow": "must",
+   "activatie": "virbi_depv",
+   "verificatie": {
+    "n1": "Maatregelen voor Dep. VERTROUWELIJK staan als bijlage bij het contract; leverancier bevestigt de invoering.",
+    "n2": "Invoering van de maatregelen aangetoond; toezicht en meldlijn afgesproken.",
+    "n3": "Invoering van de maatregelen door de opdrachtgever gecontroleerd; meldlijn getest."
+   },
+   "bronnen": [
+    "VIRBI2025:6",
+    "VIRBI2025:7",
+    "VIRBI2025:8",
+    "VIRBI2025:bijlage-7-F"
+   ],
+   "opmerkingen": [
+    "Geldt alleen als de ABRO niet van toepassing is. Geldt de ABRO wel, dan staan de eisen aan de leverancier daarin.",
+    "Het VIRBI heeft geen directe werking buiten de Rijksdienst; daarom moeten de maatregelen in het contract staan. De wizard neemt de maatregelen uit de bijlage van het VIRBI niet over."
+   ],
+   "status": "concept"
+  },
+  {
+   "id": "D2.15",
+   "titel": "Beëindiging van het contract volgens DORA",
+   "domein": "D2",
+   "categorie": "d2-leverancier",
+   "eis": "De opdrachtgever mag de overeenkomst beëindigen, met de opzegtermijn uit het contract, als de leverancier wetten, regels of contractvoorwaarden ernstig overtreedt; als veranderingen, ook bij de leverancier zelf, de levering kunnen schaden; als de leverancier aantoonbaar tekortschiet in de beheersing van ICT-risico's of de bescherming van gegevens; of als de toezichthouder door de overeenkomst geen goed toezicht op de opdrachtgever meer kan houden. De opzegtermijn past bij wat de toezichthouders verwachten.",
+   "pve_tekst": "Opdrachtgever mag de overeenkomst beëindigen, met de opzegtermijn uit het contract, als opdrachtnemer wetten, regels of contractvoorwaarden ernstig overtreedt; als veranderingen, ook bij opdrachtnemer zelf, de levering kunnen schaden; als opdrachtnemer aantoonbaar tekortschiet in de beheersing van ICT-risico's of de bescherming van gegevens; of als de toezichthouder door de overeenkomst geen goed toezicht op opdrachtgever meer kan houden. De opzegtermijn past bij wat de toezichthouders verwachten.",
+   "aanvullingen": [
+    {
+     "als": "dora_kritiek",
+     "tekst": "Opzeggen mag ook als de leverancier een onderdeel van de kritieke of belangrijke functie uitbesteedt zonder dat het contract dat toestaat, of een belangrijke wijziging in de onderaanneming doorvoert vóór het einde van de termijn of ondanks bezwaar van de opdrachtgever."
+    }
+   ],
+   "niveau": "verplicht",
+   "moscow": "must",
+   "activatie": "dora",
+   "verificatie": {
+    "n1": "Opzeggronden en opzegtermijn staan in het contract.",
+    "n2": "Opzeggronden en opzegtermijn staan in het contract.",
+    "n3": "Opzeggronden en opzegtermijn staan in het contract."
+   },
+   "bronnen": [
+    "DORA:28-lid-7",
+    "DORA:30-lid-2-sub-h",
+    "GV2025-532:4-lid-1-sub-l",
+    "GV2025-532:6"
+   ],
+   "opmerkingen": [
+    "Alleen voor financiële entiteiten in de zin van DORA art. 2. DORA vraagt opzeggronden in het contract; de termijn kiest de opdrachtgever zelf."
+   ],
+   "status": "concept"
+  },
+  {
+   "id": "D2.16",
+   "titel": "Rapportage en medewerking bij een kritieke of belangrijke functie (DORA)",
+   "domein": "D2",
+   "categorie": "d2-leverancier",
+   "eis": "Omdat de ICT-dienst een kritieke of belangrijke functie ondersteunt, rapporteert de leverancier periodiek over de prestaties, incidenten, beveiliging en tests van de continuïteit. De leverancier meldt binnen de termijn uit het contract elke ontwikkeling die de levering ernstig kan raken, zoals financiële problemen of een ingrijpende reorganisatie. De leverancier heeft noodplannen voor de dienst en test die. Haalt de leverancier een afgesproken dienstenniveau niet, dan stelt hij direct een herstelplan op. Voert de opdrachtgever een dreigingsgestuurde penetratietest (TLPT) uit, dan werkt de leverancier daar volledig aan mee.",
+   "pve_tekst": "Omdat de ICT-dienst een kritieke of belangrijke functie ondersteunt, rapporteert opdrachtnemer periodiek over de prestaties, incidenten, beveiliging en tests van de continuïteit. Opdrachtnemer meldt binnen de termijn uit het contract elke ontwikkeling die de levering ernstig kan raken, zoals financiële problemen of een ingrijpende reorganisatie. Opdrachtnemer heeft noodplannen voor de dienst en test die. Haalt opdrachtnemer een afgesproken dienstenniveau niet, dan stelt hij direct een herstelplan op. Voert opdrachtgever een dreigingsgestuurde penetratietest (TLPT) uit, dan werkt opdrachtnemer daar volledig aan mee.",
+   "niveau": "verplicht",
+   "moscow": "must",
+   "activatie": "dora_kritiek",
+   "verificatie": {
+    "n1": "Rapportages en meldtermijnen staan in het contract; eerste rapportage ontvangen.",
+    "n2": "Rapportages en meldtermijnen staan in het contract; rapportages worden per periode beoordeeld.",
+    "n3": "Rapportages en meldtermijnen staan in het contract; rapportages worden beoordeeld en medewerking aan een TLPT is afgesproken."
+   },
+   "bronnen": [
+    "DORA:30-lid-3-sub-a",
+    "DORA:30-lid-3-sub-b",
+    "DORA:30-lid-3-sub-c",
+    "DORA:30-lid-3-sub-d",
+    "DORA:30-lid-3-sub-e",
+    "GV2024-1773:9-lid-1",
+    "GV2024-1773:9-lid-2"
+   ],
+   "opmerkingen": [
+    "Een TLPT is alleen verplicht voor financiële entiteiten die de toezichthouder daarvoor aanwijst (DORA art. 26). DORA vraagt wel van elk contract voor een kritieke of belangrijke functie dat de leverancier eraan meewerkt."
+   ],
+   "status": "concept"
   },
   {
    "id": "D3.S.01",
@@ -42162,7 +44737,10 @@
     "ISO27002:5.30",
     "ISO27002:8.14",
     "Cbw:21-lid-3-sub-c",
-    "ISO27002:8.6"
+    "ISO27002:8.6",
+    "DORA:30-lid-2-sub-e",
+    "DORA:30-lid-3-sub-a",
+    "GV2024-1773:9-lid-1"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | UV 2024/2690 Bijlage 5.1.4 | ISO 27002:2022 §5.14",
    "status": "beoordeeld"
@@ -42253,7 +44831,9 @@
     "AVG:48",
     "AVG:49",
     "Cbb:11-lid-1",
-    "ISO27002:5.23"
+    "ISO27002:5.23",
+    "DORA:30-lid-2-sub-b",
+    "GV2025-532:4-lid-1-sub-e"
    ],
    "opmerkingen": [
     "Tot 21 december 2026 eiste deze eis opslag binnen de EU/EER, ook zonder onderbouwing. Die eis geldt nu alleen nog via D2.CADA.01 en D3.CADA.01, als de BIA of de baselinetoets een locatierisico toont."
@@ -42357,7 +44937,11 @@
     "AVG:32-lid-4",
     "Wkkgz:7",
     "NEN7510-2:5.15",
-    "NEN7510-2:5.18"
+    "NEN7510-2:5.18",
+    "RegIenW:13-lid-2",
+    "RegKGG:45-lid-2",
+    "RegEZK:6-lid-2",
+    "RegLVVN:6-lid-2"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
    "status": "beoordeeld"
@@ -42377,7 +44961,15 @@
    "aanvullingen": [
     {
      "als": "internet_overheid",
-     "tekst": "De dienst voldoet aan de verplichte beveiligingsstandaarden van Forum Standaardisatie voor internet en e-mail, aan te tonen met een meting van internet.nl."
+     "tekst": "De dienst voldoet aan de verplichte beveiligingsstandaarden van Forum Standaardisatie voor internet, in elk geval HTTPS en HSTS, TLS, DNSSEC, RPKI en security.txt."
+    },
+    {
+     "als": "email_overheid",
+     "tekst": "E-mail die de dienst namens de opdrachtgever verstuurt, voldoet aan de verplichte beveiligingsstandaarden van Forum Standaardisatie voor e-mail, in elk geval SPF, DKIM, DMARC, DNSSEC, en STARTTLS en DANE."
+    },
+    {
+     "als": "forum_beveiliging",
+     "tekst": "De dienst blijft hieraan voldoen zolang de overeenkomst loopt. De leverancier toont dat bij oplevering en daarna minstens elk halfjaar aan met een meting van internet.nl, of op een gelijkwaardige manier als internet.nl niet kan meten. Afwijkingen herstelt hij binnen de termijn uit het contract. Wordt een nieuwe beveiligingsstandaard verplicht, dan voert hij die in binnen een termijn die hij met de opdrachtgever afspreekt."
     }
    ],
    "niveau": "verplicht",
@@ -42404,9 +44996,12 @@
     "BIO2:8.21.04",
     "AVG:32-lid-1-sub-a",
     "BIO2:5.14.01",
-    "BIO2:8.24.04"
+    "BesluitHTTPS:2",
+    "BIO2:8.24.04",
+    "DORA:30-lid-2-sub-c"
    ],
    "opmerkingen": [
+    "De aanvullingen over Forum Standaardisatie zijn van 23 december 2026 en zijn nog niet beoordeeld. De BIO2 vraagt dat systemen blijven voldoen, maar noemt geen meetfrequentie; elk halfjaar is een eigen keuze. De genoemde standaarden volgen de lijst van het Forum op die datum.",
     "Stand 22 december 2026: TLS-richtlijnen 2026-12 van het NCSC (9 december 2026). Alleen TLS 1.3 is goed, TLS 1.3 met TLS 1.2 ernaast voldoende, alleen TLS 1.2 uit te faseren. De eis noemt geen versie van de richtlijnen, zodat hij meebeweegt. Eind 2030 komt uit het Europese stappenplan voor toepassingen met een hoog risico; de verdeling over N1, N2 en N3 is een eigen keuze."
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
@@ -42445,7 +45040,8 @@
     "ISO27002:8.24",
     "Cbw:21-lid-3-sub-h",
     "BIO2:8.24.01",
-    "AVG:32-lid-1-sub-a"
+    "AVG:32-lid-1-sub-a",
+    "DORA:30-lid-2-sub-c"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
    "status": "beoordeeld"
@@ -42507,7 +45103,11 @@
     "Cbb:15-lid-1",
     "Cbb:8-lid-6",
     "ISO27002:8.2",
-    "ISO27002:8.15"
+    "ISO27002:8.15",
+    "RegIenW:13-lid-2",
+    "RegKGG:45-lid-2",
+    "RegEZK:6-lid-2",
+    "RegLVVN:6-lid-2"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
    "status": "concept"
@@ -42612,7 +45212,12 @@
     "BIO2:8.13.03",
     "BIO2:8.13.04",
     "AVG:32-lid-1-sub-c",
-    "ISO27002:8.13"
+    "ISO27002:8.13",
+    "RegIenW:11-lid-1",
+    "RegKGG:43-lid-1",
+    "RegEZK:4-lid-1",
+    "RegLVVN:4-lid-1",
+    "DORA:30-lid-2-sub-c"
    ],
    "status": "beoordeeld"
   },
@@ -42765,7 +45370,11 @@
     "AVG:32-lid-4",
     "Wkkgz:7",
     "NEN7510-2:5.15",
-    "NEN7510-2:5.18"
+    "NEN7510-2:5.18",
+    "RegIenW:13-lid-2",
+    "RegKGG:45-lid-2",
+    "RegEZK:6-lid-2",
+    "RegLVVN:6-lid-2"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
    "status": "beoordeeld"
@@ -42785,7 +45394,15 @@
    "aanvullingen": [
     {
      "als": "internet_overheid",
-     "tekst": "Het product voldoet aan de verplichte beveiligingsstandaarden van Forum Standaardisatie voor internet en e-mail, aan te tonen met een meting van internet.nl."
+     "tekst": "Het product voldoet aan de verplichte beveiligingsstandaarden van Forum Standaardisatie voor internet, in elk geval HTTPS en HSTS, TLS, DNSSEC, RPKI en security.txt."
+    },
+    {
+     "als": "email_overheid",
+     "tekst": "E-mail die het product namens de opdrachtgever verstuurt, voldoet aan de verplichte beveiligingsstandaarden van Forum Standaardisatie voor e-mail, in elk geval SPF, DKIM, DMARC, DNSSEC, en STARTTLS en DANE."
+    },
+    {
+     "als": "forum_beveiliging",
+     "tekst": "Het product blijft hieraan voldoen zolang de overeenkomst loopt. De leverancier toont dat bij oplevering en daarna minstens elk halfjaar aan met een meting van internet.nl, of op een gelijkwaardige manier als internet.nl niet kan meten. Afwijkingen herstelt hij binnen de termijn uit het contract. Wordt een nieuwe beveiligingsstandaard verplicht, dan voert hij die in binnen een termijn die hij met de opdrachtgever afspreekt."
     }
    ],
    "niveau": "verplicht",
@@ -42812,9 +45429,12 @@
     "BIO2:8.21.04",
     "AVG:32-lid-1-sub-a",
     "BIO2:5.14.01",
-    "BIO2:8.24.04"
+    "BesluitHTTPS:2",
+    "BIO2:8.24.04",
+    "DORA:30-lid-2-sub-c"
    ],
    "opmerkingen": [
+    "De aanvullingen over Forum Standaardisatie zijn van 23 december 2026 en zijn nog niet beoordeeld. De BIO2 vraagt dat systemen blijven voldoen, maar noemt geen meetfrequentie; elk halfjaar is een eigen keuze. De genoemde standaarden volgen de lijst van het Forum op die datum.",
     "Stand 22 december 2026: TLS-richtlijnen 2026-12 van het NCSC (9 december 2026). Alleen TLS 1.3 is goed, TLS 1.3 met TLS 1.2 ernaast voldoende, alleen TLS 1.2 uit te faseren. De eis noemt geen versie van de richtlijnen, zodat hij meebeweegt. Eind 2030 komt uit het Europese stappenplan voor toepassingen met een hoog risico; de verdeling over N1, N2 en N3 is een eigen keuze."
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
@@ -42853,7 +45473,8 @@
     "ISO27002:8.24",
     "Cbw:21-lid-3-sub-h",
     "BIO2:8.24.01",
-    "AVG:32-lid-1-sub-a"
+    "AVG:32-lid-1-sub-a",
+    "DORA:30-lid-2-sub-c"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
    "status": "concept"
@@ -42991,7 +45612,12 @@
     "BIO2:8.13.02",
     "BIO2:8.13.04",
     "AVG:32-lid-1-sub-c",
-    "ISO27002:8.13"
+    "ISO27002:8.13",
+    "RegIenW:11-lid-1",
+    "RegKGG:43-lid-1",
+    "RegEZK:4-lid-1",
+    "RegLVVN:4-lid-1",
+    "DORA:30-lid-2-sub-c"
    ],
    "status": "beoordeeld"
   },
@@ -43002,6 +45628,12 @@
    "categorie": "minimum",
    "eis": "De overeenkomst bevat schriftelijke afspraken over informatiebeveiliging, in het contract zelf of in een bijlage die er deel van uitmaakt. Algemene voorwaarden van de leverancier gelden niet. Zijn ze bij uitzondering toch van toepassing, dan gaan bij strijdigheid de beveiligingsafspraken voor.",
    "pve_tekst": "De overeenkomst bevat schriftelijke afspraken over informatiebeveiliging, in het contract zelf of in een bijlage die er deel van uitmaakt. Algemene voorwaarden van opdrachtnemer gelden niet. Zijn ze bij uitzondering toch van toepassing, dan gaan bij strijdigheid de beveiligingsafspraken voor.",
+   "aanvullingen": [
+    {
+     "als": "dora",
+     "tekst": "De overeenkomst staat in één schriftelijk document en beschrijft duidelijk en volledig welke functies en ICT-diensten de leverancier levert, op welk dienstenniveau, en in welke landen of regio's hij levert en gegevens verwerkt en opslaat. Een wijziging van locatie meldt de leverancier vooraf."
+    }
+   ],
    "niveau": "verplicht",
    "moscow": "must",
    "activatie": "always",
@@ -43014,9 +45646,17 @@
     "Cbb:10-lid-2",
     "BIO2:5.20.01",
     "ISO27002:5.20",
-    "BIO2:5.20.02"
+    "BIO2:5.20.02",
+    "DORA:30-lid-1",
+    "DORA:30-lid-2-sub-a",
+    "DORA:30-lid-2-sub-b",
+    "DORA:30-lid-2-sub-c",
+    "DORA:30-lid-2-sub-e"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 10 lid 2 | BIO2 5.20.01 | ISO 27002:2022 §5.20",
+   "opmerkingen": [
+    "De aanvulling voor DORA is van 23 december 2026 en is nog niet beoordeeld."
+   ],
    "status": "concept"
   },
   {
@@ -43057,6 +45697,10 @@
     {
      "als": "nen7510",
      "tekst": "De meldafspraken sluiten aan op de meldplichten van de zorginstelling aan de IGJ."
+    },
+    {
+     "als": "dora",
+     "tekst": "Bij een incident dat met de ICT-dienst samenhangt, helpt de leverancier de opdrachtgever zonder extra kosten, of tegen een vooraf vastgelegde prijs."
     }
    ],
    "niveau": "verplicht",
@@ -43074,9 +45718,11 @@
     "UV2024-2690:Bijlage-5.1.4-sub-d",
     "AVG:33-lid-2",
     "AVG:28-lid-3-sub-f",
-    "BIO2:5.24.07"
+    "BIO2:5.24.07",
+    "DORA:30-lid-2-sub-f"
    ],
    "opmerkingen": [
+    "De aanvulling voor DORA is van 23 december 2026 en is nog niet beoordeeld.",
     "Cbw art. 25 is de meldplicht van de opdrachtgever zelf. Die begint pas als hij het incident kent; daarom moet de leverancier snel melden."
    ],
    "grondslag_oorspronkelijk": "Cbw art. 25 | Cbw art. 21.3.b | Cbb art. 8 | BIO2 5.20.05 | UV 2024/2690 Bijlage 5.1.4 sub d",
@@ -43119,7 +45765,10 @@
     "NEN7510-1:9.3",
     "NCS7510:algemeen",
     "Wkkgz:4",
-    "Begz:3"
+    "Begz:3",
+    "RegZorg:2.1",
+    "DORA:28-lid-5",
+    "GV2024-1773:8-lid-3"
    ],
    "opmerkingen": [
     "Een ISO 27001-audit beoordeelt ook de werking van het managementsysteem en de maatregelen. Een certificaat telt daarom ook op N3, mits scope en auditrapport de levering dekken (oordeel Kees Hintzbergen, 22 december 2026)."
@@ -43142,6 +45791,14 @@
     {
      "als": "ai",
      "tekst": "Het auditrecht omvat ook het AI-systeem: de documentatie, de testresultaten en de manier waarop risico's worden beheerst."
+    },
+    {
+     "als": "dora",
+     "tekst": "De leverancier werkt volledig mee met de bevoegde autoriteiten en de afwikkelingsautoriteiten van de opdrachtgever en met personen die zij aanwijzen."
+    },
+    {
+     "als": "dora_kritiek",
+     "tekst": "In afwijking van het bovenstaande gelden het maximum van een audit per jaar en de aankondigingstermijn niet. De opdrachtgever, een door hem aangewezen derde en de toezichthouder hebben onbeperkt recht op toegang, inspectie en audit, ook ter plaatse, en mogen kopieën maken van relevante documenten. Omvang, werkwijze en frequentie worden vooraf besproken. Raakt een audit de rechten van andere klanten, dan spreken partijen een andere manier af om dezelfde zekerheid te krijgen."
     }
    ],
    "niveau": "verplicht",
@@ -43159,9 +45816,15 @@
     "Cbw:21-lid-3-sub-f",
     "AVG:28-lid-3-sub-h",
     "Wkkgz:24",
-    "NEN7510-2:5.35"
+    "NEN7510-2:5.35",
+    "DORA:28-lid-6",
+    "DORA:30-lid-2-sub-g",
+    "DORA:30-lid-3-sub-e"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 10 lid 2 | BIO2 5.20.04 | ISO 27002:2022 §5.22",
+   "opmerkingen": [
+    "De aanvulling voor DORA is van 23 december 2026 en is nog niet beoordeeld."
+   ],
    "status": "beoordeeld"
   },
   {
@@ -43180,6 +45843,14 @@
     {
      "als": "privacy",
      "tekst": "Persoonsgegevens worden, naar keuze van de opdrachtgever, teruggegeven of gewist, tenzij een wet bewaring verplicht."
+    },
+    {
+     "als": "dora",
+     "tekst": "Dit geldt ook bij insolventie, afwikkeling of het stoppen van de bedrijfsactiviteiten van de leverancier. De opdrachtgever houdt ook dan toegang tot zijn gegevens."
+    },
+    {
+     "als": "dora_kritiek",
+     "tekst": "Bij het einde van het contract levert de leverancier door gedurende een overgangsperiode die in het contract staat, zodat de opdrachtgever kan overstappen naar een andere leverancier of naar een eigen oplossing."
     }
    ],
    "niveau": "verplicht",
@@ -43196,9 +45867,15 @@
     "UV2024-2690:Bijlage-5.1.4-sub-h",
     "AVG:28-lid-3-sub-g",
     "ISO27002:5.23",
-    "ISO27002:8.10"
+    "ISO27002:8.10",
+    "DORA:28-lid-8",
+    "DORA:30-lid-2-sub-d",
+    "DORA:30-lid-3-sub-f"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 10 lid 2 | BIO2 5.20.06 | UV 2024/2690 Bijlage 5.1.4 sub h",
+   "opmerkingen": [
+    "De aanvulling voor DORA is van 23 december 2026 en is nog niet beoordeeld."
+   ],
    "status": "concept"
   },
   {
@@ -43208,6 +45885,12 @@
    "categorie": "minimum",
    "eis": "De leverancier legt de beveiligingseisen uit de overeenkomst ook op aan toeleveranciers die nodig zijn voor de levering of toegang hebben tot gegevens of systemen van de opdrachtgever. Is een eis voor een toeleverancier niet relevant, dan legt de leverancier dat uit. Hij bevestigt jaarlijks dat deze toeleveranciers aan de eisen voldoen en onderbouwt dat, bijvoorbeeld met certificaten of auditresultaten.",
    "pve_tekst": "Opdrachtnemer legt de beveiligingseisen uit de overeenkomst ook op aan toeleveranciers die nodig zijn voor de levering of toegang hebben tot gegevens of systemen van opdrachtgever. Is een eis voor een toeleverancier niet relevant, dan legt opdrachtnemer dat uit. Hij bevestigt jaarlijks dat deze toeleveranciers aan de eisen voldoen en onderbouwt dat, bijvoorbeeld met certificaten of auditresultaten.",
+   "aanvullingen": [
+    {
+     "als": "dora_kritiek",
+     "tekst": "Een onderaannemer die de kritieke of belangrijke functie ondersteunt, geeft de opdrachtgever en de toezichthouders dezelfde rechten op toegang, inspectie en audit als de leverancier. Het contract met de onderaannemer regelt ook de beveiligingseisen, de noodplannen met bijbehorende dienstenniveaus, en het toezicht en de rapportage."
+    }
+   ],
    "niveau": "verplicht",
    "moscow": "must",
    "activatie": "always",
@@ -43223,9 +45906,17 @@
     "BIO2:5.21.03",
     "BIO2:5.21.04",
     "UV2024-2690:Bijlage-5.1.4-sub-g",
-    "Cbw:21-lid-3-sub-d"
+    "Cbw:21-lid-3-sub-d",
+    "DORA:30-lid-2-sub-a",
+    "GV2025-532:4-lid-1-sub-f",
+    "GV2025-532:4-lid-1-sub-h",
+    "GV2025-532:4-lid-1-sub-i",
+    "GV2025-532:4-lid-1-sub-j"
    ],
    "grondslag_oorspronkelijk": "Cbw art. 21(4) | Cbb art. 10 lid 2 | BIO2 5.21.02–5.21.04 | UV 2024/2690 Bijlage 5.1.4 sub g",
+   "opmerkingen": [
+    "De aanvulling voor DORA is van 23 december 2026 en is nog niet beoordeeld."
+   ],
    "status": "concept"
   },
   {
@@ -43267,7 +45958,8 @@
    "bronnen": [
     "Cbb:10-lid-2",
     "Cbw:21-lid-3-sub-f",
-    "ISO27002:5.22"
+    "ISO27002:5.22",
+    "DORA:28-lid-5"
    ],
    "opmerkingen": [
     "Alleen bij N1 en buiten de BIO2. Voor BIO2-organisaties vraagt overheidsmaatregel 5.20.03 altijd onderzoek door onafhankelijke derden."
@@ -43331,7 +46023,15 @@
     "BIO2:8.08.02",
     "Cbb:10-lid-2",
     "UV2024-2690:Bijlage-5.1.4-sub-f",
-    "AVG:32-lid-1"
+    "AVG:32-lid-1",
+    "RegIenW:12-lid-2",
+    "RegIenW:12-lid-3",
+    "RegKGG:44-lid-2",
+    "RegKGG:44-lid-3",
+    "RegEZK:5-lid-2",
+    "RegEZK:5-lid-3",
+    "RegLVVN:5-lid-2",
+    "RegLVVN:5-lid-3"
    ],
    "grondslag_oorspronkelijk": "CRA Bijlage I | Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
    "status": "beoordeeld"
@@ -43369,7 +46069,11 @@
     "BIO2:8.08.05",
     "AVG:32-lid-1-sub-d",
     "ISO27002:8.8",
-    "ISO27002:8.29"
+    "ISO27002:8.29",
+    "RegIenW:12-lid-1",
+    "RegKGG:44-lid-1",
+    "RegEZK:5-lid-1",
+    "RegLVVN:5-lid-1"
    ],
    "status": "beoordeeld"
   },
@@ -43548,6 +46252,38 @@
    "status": "concept"
   },
   {
+   "id": "D3.OS.01",
+   "titel": "Verplichte open standaarden ondersteunen",
+   "domein": "D3",
+   "categorie": "open-standaarden",
+   "eis": "De levering ondersteunt en gebruikt deze open standaarden: {standaarden}. De leverancier beschrijft in de inschrijving per standaard hoe dat gebeurt en in welke versie, en toont het bij oplevering aan. De levering blijft de standaarden ondersteunen zolang de overeenkomst loopt.",
+   "pve_tekst": "De levering ondersteunt en gebruikt deze open standaarden: {standaarden}. Opdrachtnemer beschrijft in de inschrijving per standaard hoe dat gebeurt en in welke versie, en toont het bij oplevering aan. De levering blijft de standaarden ondersteunen zolang de overeenkomst loopt.",
+   "aanvullingen": [
+    {
+     "als": "handtekening_overheid",
+     "tekst": "Geavanceerde en gekwalificeerde elektronische handtekeningen voldoen aan de AdES Baseline Profiles, zoals opgenomen in de lijst van Forum Standaardisatie."
+    }
+   ],
+   "niveau": "verplicht",
+   "moscow": "must",
+   "activatie": "overheid",
+   "verificatie": {
+    "n1": "Beschrijving per standaard ontvangen; werking gecontroleerd bij oplevering.",
+    "n2": "Beschrijving per standaard ontvangen; werking getest bij oplevering.",
+    "n3": "Beschrijving per standaard ontvangen; werking getest bij oplevering en na elke grote wijziging."
+   },
+   "bronnen": [
+    "InstructieICT:3-lid-1",
+    "ForumStd:Lijst",
+    "BIO2:5.14.03"
+   ],
+   "opmerkingen": [
+    "Noem de standaarden bij naam. Een verwijzing naar alle relevante standaarden is voor een inschrijver niet te toetsen. De beveiligingsstandaarden voor internet en e-mail staan in D3.S.08 en D3.P.05.",
+    "Is geen enkele andere standaard van de lijst relevant, zet deze eis dan op wont."
+   ],
+   "status": "concept"
+  },
+  {
    "id": "D2.P.09",
    "titel": "Rechten van betrokkenen: inzage, rectificatie, wissen, beperking en overdracht",
    "domein": "D2",
@@ -43717,6 +46453,15 @@
    "D1.01",
    "D1.02"
   ],
+  "DORA:28-lid-2": [
+   "D1.01"
+  ],
+  "GV2024-1773:8-lid-1": [
+   "D1.01"
+  ],
+  "DORA:28-lid-4-sub-a": [
+   "D1.02"
+  ],
   "BIO2:5.20.01": [
    "D1.03",
    "D2.01",
@@ -43751,6 +46496,16 @@
    "D3.P.07",
    "D3.P.08"
   ],
+  "DORA:30-lid-1": [
+   "D1.03",
+   "D2.MIN.01"
+  ],
+  "DORA:30-lid-2": [
+   "D1.03"
+  ],
+  "DORA:30-lid-3": [
+   "D1.03"
+  ],
   "BIO2:5.20.03": [
    "D1.04",
    "D2.MIN.04"
@@ -43758,6 +46513,30 @@
   "BIO2:5.20.04": [
    "D1.05",
    "D2.MIN.05"
+  ],
+  "DORA:28-lid-6": [
+   "D1.05",
+   "D2.MIN.05"
+  ],
+  "GV2024-1773:8-lid-2": [
+   "D1.05"
+  ],
+  "GV2024-1773:8-lid-3": [
+   "D1.05",
+   "D2.MIN.04"
+  ],
+  "DORA:28-lid-4-sub-c": [
+   "D1.07"
+  ],
+  "DORA:28-lid-8": [
+   "D1.07",
+   "D2.MIN.06"
+  ],
+  "DORA:29-lid-1": [
+   "D1.07"
+  ],
+  "GV2024-1773:10": [
+   "D1.07"
   ],
   "BIO2:5.21.02": [
    "D1.08",
@@ -43769,11 +46548,33 @@
    "D2.08",
    "D2.MIN.07"
   ],
+  "DORA:29-lid-2": [
+   "D1.08"
+  ],
+  "GV2025-532:3-lid-1": [
+   "D1.08"
+  ],
+  "GV2025-532:3-lid-2": [
+   "D1.08"
+  ],
   "BIO2:5.22.01": [
    "D1.10",
    "D2.08"
   ],
+  "DORA:28-lid-1": [
+   "D1.10"
+  ],
+  "GV2024-1773:9-lid-2": [
+   "D1.10",
+   "D2.16"
+  ],
+  "GV2024-1773:9-lid-4": [
+   "D1.10"
+  ],
   "BIO2:5.22.02": [
+   "D1.11"
+  ],
+  "DORA:28-lid-3": [
    "D1.11"
   ],
   "BIO2:5.23.01": [
@@ -43825,6 +46626,9 @@
   "AIAct:27-lid-4": [
    "D1.17"
   ],
+  "KaderABRO:3-lid-1": [
+   "D1.18"
+  ],
   "NCTV-TVI:Quickscan": [
    "D1.18"
   ],
@@ -43839,6 +46643,23 @@
   ],
   "AIAct:26-lid-6": [
    "D1.19"
+  ],
+  "VIRBI2025:7": [
+   "D1.20",
+   "D2.14"
+  ],
+  "VIRBI2025:bijlage-7-H": [
+   "D1.20"
+  ],
+  "InstructieICT:3": [
+   "D1.21"
+  ],
+  "ForumStd:Lijst": [
+   "D1.21",
+   "D3.OS.01"
+  ],
+  "ForumStd:Beslisboom": [
+   "D1.21"
   ],
   "Cbb:10-lid-2": [
    "D2.01",
@@ -43887,12 +46708,45 @@
   "AVG:28-lid-4": [
    "D2.08"
   ],
+  "DORA:30-lid-2-sub-a": [
+   "D2.08",
+   "D2.MIN.01",
+   "D2.MIN.07"
+  ],
+  "GV2025-532:4-lid-1": [
+   "D2.08"
+  ],
+  "GV2025-532:5-lid-1": [
+   "D2.08"
+  ],
+  "GV2025-532:5-lid-2": [
+   "D2.08"
+  ],
+  "GV2025-532:5-lid-3": [
+   "D2.08"
+  ],
   "Cbw:21-lid-3-sub-c": [
    "D2.09",
    "D3.S.01",
    "D3.S.15",
    "D3.P.16",
    "D3.NEN.04"
+  ],
+  "RegIenW:11-lid-2": [
+   "D2.09"
+  ],
+  "RegKGG:43-lid-2": [
+   "D2.09"
+  ],
+  "RegEZK:4-lid-2": [
+   "D2.09"
+  ],
+  "RegLVVN:4-lid-2": [
+   "D2.09"
+  ],
+  "DORA:30-lid-3-sub-c": [
+   "D2.09",
+   "D2.16"
   ],
   "Cbb:11-lid-2": [
    "D2.12",
@@ -43949,6 +46803,48 @@
   "ISO27002:6.6": [
    "D2.13"
   ],
+  "DORA:30-lid-2-sub-i": [
+   "D2.13"
+  ],
+  "VIRBI2025:6": [
+   "D2.14"
+  ],
+  "VIRBI2025:8": [
+   "D2.14"
+  ],
+  "VIRBI2025:bijlage-7-F": [
+   "D2.14"
+  ],
+  "DORA:28-lid-7": [
+   "D2.15"
+  ],
+  "DORA:30-lid-2-sub-h": [
+   "D2.15"
+  ],
+  "GV2025-532:4-lid-1-sub-l": [
+   "D2.15"
+  ],
+  "GV2025-532:6": [
+   "D2.15"
+  ],
+  "DORA:30-lid-3-sub-a": [
+   "D2.16",
+   "D3.S.01"
+  ],
+  "DORA:30-lid-3-sub-b": [
+   "D2.16"
+  ],
+  "DORA:30-lid-3-sub-d": [
+   "D2.16"
+  ],
+  "DORA:30-lid-3-sub-e": [
+   "D2.16",
+   "D2.MIN.05"
+  ],
+  "GV2024-1773:9-lid-1": [
+   "D2.16",
+   "D3.S.01"
+  ],
   "Cbb:9-lid-2": [
    "D3.S.01",
    "D3.S.15",
@@ -43967,6 +46863,10 @@
   ],
   "ISO27002:8.6": [
    "D3.S.01"
+  ],
+  "DORA:30-lid-2-sub-e": [
+   "D3.S.01",
+   "D2.MIN.01"
   ],
   "Cbb:8-lid-6": [
    "D3.S.02",
@@ -44045,6 +46945,13 @@
   "AVG:49": [
    "D3.S.04"
   ],
+  "DORA:30-lid-2-sub-b": [
+   "D3.S.04",
+   "D2.MIN.01"
+  ],
+  "GV2025-532:4-lid-1-sub-e": [
+   "D3.S.04"
+  ],
   "Cbb:15-lid-1": [
    "D3.S.06",
    "D3.S.12",
@@ -44103,6 +47010,26 @@
    "D3.S.07",
    "D3.P.04"
   ],
+  "RegIenW:13-lid-2": [
+   "D3.S.07",
+   "D3.S.12",
+   "D3.P.04"
+  ],
+  "RegKGG:45-lid-2": [
+   "D3.S.07",
+   "D3.S.12",
+   "D3.P.04"
+  ],
+  "RegEZK:6-lid-2": [
+   "D3.S.07",
+   "D3.S.12",
+   "D3.P.04"
+  ],
+  "RegLVVN:6-lid-2": [
+   "D3.S.07",
+   "D3.S.12",
+   "D3.P.04"
+  ],
   "Cbb:13-lid-1": [
    "D3.S.08",
    "D3.S.09",
@@ -44135,9 +47062,22 @@
    "D3.S.08",
    "D3.P.05"
   ],
+  "BesluitHTTPS:2": [
+   "D3.S.08",
+   "D3.P.05"
+  ],
   "BIO2:8.24.04": [
    "D3.S.08",
    "D3.P.05"
+  ],
+  "DORA:30-lid-2-sub-c": [
+   "D3.S.08",
+   "D3.S.09",
+   "D3.S.15",
+   "D3.P.05",
+   "D3.P.06",
+   "D3.P.16",
+   "D2.MIN.01"
   ],
   "BIO2:8.24.01": [
    "D3.S.09",
@@ -44187,6 +47127,22 @@
    "D3.S.15",
    "D3.P.16"
   ],
+  "RegIenW:11-lid-1": [
+   "D3.S.15",
+   "D3.P.16"
+  ],
+  "RegKGG:43-lid-1": [
+   "D3.S.15",
+   "D3.P.16"
+  ],
+  "RegEZK:4-lid-1": [
+   "D3.S.15",
+   "D3.P.16"
+  ],
+  "RegLVVN:4-lid-1": [
+   "D3.S.15",
+   "D3.P.16"
+  ],
   "Cbb:10-lid-1": [
    "D3.P.07",
    "D2.MIN.03"
@@ -44202,6 +47158,9 @@
    "D2.P.12"
   ],
   "BIO2:5.24.07": [
+   "D2.MIN.03"
+  ],
+  "DORA:30-lid-2-sub-f": [
    "D2.MIN.03"
   ],
   "Cbw:21-lid-3-sub-f": [
@@ -44222,10 +47181,20 @@
   "Wkkgz:4": [
    "D2.MIN.04"
   ],
+  "RegZorg:2.1": [
+   "D2.MIN.04"
+  ],
+  "DORA:28-lid-5": [
+   "D2.MIN.04",
+   "D2.MIN.09"
+  ],
   "Wkkgz:24": [
    "D2.MIN.05"
   ],
   "NEN7510-2:5.35": [
+   "D2.MIN.05"
+  ],
+  "DORA:30-lid-2-sub-g": [
    "D2.MIN.05"
   ],
   "UV2024-2690:Bijlage-5.1.4-sub-h": [
@@ -44236,6 +47205,24 @@
   ],
   "ISO27002:8.10": [
    "D2.MIN.06"
+  ],
+  "DORA:30-lid-2-sub-d": [
+   "D2.MIN.06"
+  ],
+  "DORA:30-lid-3-sub-f": [
+   "D2.MIN.06"
+  ],
+  "GV2025-532:4-lid-1-sub-f": [
+   "D2.MIN.07"
+  ],
+  "GV2025-532:4-lid-1-sub-h": [
+   "D2.MIN.07"
+  ],
+  "GV2025-532:4-lid-1-sub-i": [
+   "D2.MIN.07"
+  ],
+  "GV2025-532:4-lid-1-sub-j": [
+   "D2.MIN.07"
   ],
   "Cbw:21a": [
    "D2.MIN.08"
@@ -44262,6 +47249,30 @@
   "AVG:32-lid-1": [
    "D3.MIN.02"
   ],
+  "RegIenW:12-lid-2": [
+   "D3.MIN.02"
+  ],
+  "RegIenW:12-lid-3": [
+   "D3.MIN.02"
+  ],
+  "RegKGG:44-lid-2": [
+   "D3.MIN.02"
+  ],
+  "RegKGG:44-lid-3": [
+   "D3.MIN.02"
+  ],
+  "RegEZK:5-lid-2": [
+   "D3.MIN.02"
+  ],
+  "RegEZK:5-lid-3": [
+   "D3.MIN.02"
+  ],
+  "RegLVVN:5-lid-2": [
+   "D3.MIN.02"
+  ],
+  "RegLVVN:5-lid-3": [
+   "D3.MIN.02"
+  ],
   "BIO2:8.08.04": [
    "D3.MIN.04"
   ],
@@ -44269,6 +47280,18 @@
    "D3.MIN.04"
   ],
   "ISO27002:8.29": [
+   "D3.MIN.04"
+  ],
+  "RegIenW:12-lid-1": [
+   "D3.MIN.04"
+  ],
+  "RegKGG:44-lid-1": [
+   "D3.MIN.04"
+  ],
+  "RegEZK:5-lid-1": [
+   "D3.MIN.04"
+  ],
+  "RegLVVN:5-lid-1": [
    "D3.MIN.04"
   ],
   "NEN7510-2:5.38": [
@@ -44299,6 +47322,12 @@
   "NEN7510-2:5.34": [
    "D3.SN.03",
    "D2.P.09"
+  ],
+  "InstructieICT:3-lid-1": [
+   "D3.OS.01"
+  ],
+  "BIO2:5.14.03": [
+   "D3.OS.01"
   ],
   "AVG:15": [
    "D2.P.09"

@@ -10,15 +10,18 @@ Open set eisen voor veilig inkopen door de overheid, met een wizard die per inko
 
 De wizard ondersteunt stap 1 (initiatief en behoefte) en stap 2 (voorbereiden en selecteren) van een inkoop. Na contractering gebruiken organisaties hun eigen tooling voor contract- en leveranciersmanagement.
 
-1. **Organisatiecontext**: BIO2, bestuurslaag, Cbw, persoonsgegevens, zorg, Quickscan nationale veiligheid, ABRO, soort product of dienst, inkoopvoorwaarden, AI.
+1. **Organisatiecontext**: soort organisatie (Rijk of zbo, decentraal, waterschap, andere BIO2-organisatie, of een bedrijf of instelling buiten de overheid), Cbw, sector, persoonsgegevens, zorg, soort product of dienst, inkoopvoorwaarden, AI. Hieruit volgt welke grondslag bij de eisen staat: de BIO2 alleen bij overheden, een sectorregeling alleen bij de eigen sector, de UV 2024/2690 alleen bij digitale dienstverleners (Cbb art. 4). Is een bedrijf een financiële entiteit, dan vraagt de wizard naar DORA (Verordening (EU) 2022/2554, die voorgaat op de zorgplicht van de Cbw: Cbw art. 22) en toont hij per contractelement uit DORA art. 30 welke eis dat dekt.
+2. **Te beschermen belang van het eigen systeem**: alleen voor het Rijk en zbo's (bijlage 1 Cbr, letterlijke tekst). De uitkomst bepaalt of het systeem cruciaal is en zegt niets over de leverancier.
+3. **Wat krijgt de leverancier in handen?**: quickscan, gerubriceerde informatie en andere belangen die de nationale veiligheid raken. Hieruit volgt of het VIRBI 2025, de ABRO 2026, allebei of geen van beide geldt, en op welk TBB-niveau. Een bedrijf ziet deze stap alleen als het zelf een ABRO-opdracht uitvoert en het belang bij deze leverancier komt.
 
-   De Quickscan nationale veiligheid hoort bij de Toolbox veilig inkopen van de NCTV en gaat aan de wizard vooraf: de toolbox signaleert of er een risico voor de nationale veiligheid is, de wizard bepaalt welke eisen in het programma van eisen komen. De wizard verwijst naar de toolbox en neemt de vragen niet over. De uitkomst komt in de onderbouwing en geeft meldingen bij vraag E (ABRO) en vraag B99 (locatie en jurisdictie), maar zet zelf geen eisen aan. Alleen D2.08 krijgt bij een risico een aanvulling: toestemming vooraf voor nieuwe onderaannemers met toegang.
-2. **TBB-classificatie**: voor het Rijk (bijlage 1 Cbr) en als de ABRO van toepassing is, in een tabel met de letterlijke tekst van bijlage 1.
-3. **Reikwijdte ABRO**: alleen als de ABRO van toepassing is.
-4. **Belang voor de organisatie (BIA of impacttabel)**: kies de uitkomst van een eigen BIA (zeer laag t/m zeer hoog, met verplichte verwijzing) of schat de business impact in met de impacttabel. De tabel heeft de 21 aspecten van bijlage 2 van de Cyberbeveiligingsregeling sector overheid (Cbr); per cel is de letterlijke tekst te tonen. Het hoogste aspect geeft het belang. Of het systeem cruciaal is, hangt af van de bestuurslaag: decentraal bij hoog of zeer hoog (art. 4, derde lid, Cbr), Rijk bij TBB3 of hoger (tweede lid), waterschap bij hoog of zeer hoog (art. 7, tweede lid, Cyberbeveiligingsregeling IenW). Zeer laag of laag geeft borgingsniveau N1, middel N2, hoog of zeer hoog N3. De tabel geeft ook een indicatief BIV-profiel en de hersteldoelen RPO en RTO. De soevereiniteitseisen gelden alleen als een BIA of risicoanalyse (ook die voor nationale veiligheid) een risico door locatie of jurisdictie toont; de opdrachtgever vult dan verplicht in welk document dat risico toont en welk risico het is.
+   Het VIRBI 2025 hoort bij de informatie, de ABRO bij de opdracht. Geldt de ABRO, dan staan de eisen aan de leverancier daarin. Krijgt een leverancier van het Rijk alleen informatie met rubricering Dep. VERTROUWELIJK zonder risico voor de nationale veiligheid, dan geldt D2.14. De maatregelen uit de bijlage van het VIRBI staan niet in de wizard, want die richten zich tot de Rijksdienst.
+
+   De Quickscan nationale veiligheid hoort bij de Toolbox veilig inkopen van de NCTV en gaat aan de wizard vooraf: de toolbox signaleert of er een risico voor de nationale veiligheid is, de wizard bepaalt welke eisen in het programma van eisen komen. De wizard verwijst naar de toolbox en neemt de vragen niet over. De uitkomst komt in de onderbouwing en geeft meldingen in deze stap en bij vraag B99 (locatie en jurisdictie), maar zet zelf geen eisen aan. Alleen D2.08 krijgt bij een risico een aanvulling: toestemming vooraf voor nieuwe onderaannemers met toegang.
+4. **Reikwijdte ABRO**: alleen als de ABRO geldt of vrijwillig wordt toegepast.
+5. **Belang voor de organisatie (BIA of impacttabel)**: kies de uitkomst van een eigen BIA (zeer laag t/m zeer hoog, met verplichte verwijzing) of schat de business impact in met de impacttabel. Voor bedrijven is de tabel alleen een hulpmiddel. De tabel heeft de 21 aspecten van bijlage 2 van de Cyberbeveiligingsregeling sector overheid (Cbr); per cel is de letterlijke tekst te tonen. Het hoogste aspect geeft het belang. Of het systeem cruciaal is, hangt af van de bestuurslaag: decentraal bij hoog of zeer hoog (art. 4, derde lid, Cbr), Rijk bij TBB3 of hoger (tweede lid), waterschap bij hoog of zeer hoog (art. 7, tweede lid, Cyberbeveiligingsregeling IenW). Zeer laag of laag geeft borgingsniveau N1, middel N2, hoog of zeer hoog N3. De tabel geeft ook een indicatief BIV-profiel en de hersteldoelen RPO en RTO. De soevereiniteitseisen gelden alleen als een BIA of risicoanalyse (ook die voor nationale veiligheid) een risico door locatie of jurisdictie toont; de opdrachtgever vult dan verplicht in welk document dat risico toont en welk risico het is.
 
    De impacttabel is geen baselinetoets. De Generieke Baselinetoets BIO2 bepaalt of een aanvullende risicoanalyse nodig is; de wizard bepaalt welke eisen in het programma van eisen komen. Daarom telt aspect 21 (privacy) in de wizard mee en in de toets niet. De korte celteksten zijn wel uit de toets overgenomen.
-5. **Eisen en export**: de eisen die van toepassing zijn, per domein, met MoSCoW, toepassingsafweging, verificatie per borgingsniveau en bronnen. Export als Excel, CSV of PDF; antwoorden opslaan en later weer laden.
+6. **Eisen en export**: de eisen die van toepassing zijn, per domein, met MoSCoW, toepassingsafweging, verificatie per borgingsniveau en bronnen. Export als Excel, CSV of PDF; antwoorden opslaan en later weer laden. De eisen staan per norm in een uitklapbare lijst, met een keuze voor leverancier, eigen organisatie of beide. Een eis die op meer normen steunt, staat onder elk van die normen; in de PDF en de volledige download staat hij één keer. Per norm is er ook een eigen download.
 
 | Domein | Betekenis | Waar de eis terechtkomt |
 |---|---|---|
@@ -51,6 +54,8 @@ bronnen/<kader>.yaml           artikelen en maatregelen per kader (BIO2, Cbw, AV
                                BIO2.yaml bevat alle overheidsmaatregelen uit deel 2 van BIO2 v1.3, Staatscourant 2026, 7416 (alleen de Staatscourant-versie is officieel)
 vragen/<n>-<stap>.yaml         de vragen per stap, met berekeningen voor TBB en borgingsniveau
 regels/activatie.yaml          wanneer een eis geldt
+model/bronlinks.yaml           adres van elke norm op internet
+model/versie.yaml              versienummer en online adres
 model/categorieen.yaml         indeling van de eisen
 model/beheersmaatregelen.yaml  doel van de 93 beheersmaatregelen uit ISO 27002, in eigen woorden (geen normtekst)
 model/dreigingen.yaml          dreigingencatalogus: IBD-dreigingenlijst met ISO/IEC 27005-codes als index, plus TX- en AVG-dreigingen
@@ -60,6 +65,9 @@ schema/                        JSON-schema per soort bestand
 scripts/build.py               controleert alles en bouwt docs/data/model.json
 scripts/import_abro.py         leest de ABRO 2026 opnieuw in uit de pdf van de Staatscourant
 scripts/import_bio2.py         leest deel 2 van de BIO2 opnieuw in uit de Staatscourant-pdf (Stcrt. 2026, 7416)
+scripts/import_eu_publicatieblad.py  leest gekozen artikelen uit DORA en de gedelegeerde verordeningen 2024/1773 en 2025/532
+scripts/import_openstandaarden.py  leest de Instructie rijksdienst (open standaarden) en het Besluit over HTTPS en HSTS
+scripts/import_sectorregelingen.py  leest de zorgplichtartikelen uit de vijf sectorregelingen bij de Cbw (Staatscourant, html)
 scripts/import_wet.py          leest Cbw (Stb. 2026, 187), Cbb (Stb. 2026, 189) en Cbr (Stcrt. 2026, 27679) volledig in uit de officiële pdf
 scripts/import_avg.py          leest de AVG (PB L 119, 4.5.2016) in en past de rectificaties van 2018 en 2021 toe
 scripts/import_eu.py           leest een EU-verordening uit het Publicatieblad (L-serie) in: UV 2024/2690 en CRA (Verordening (EU) 2024/2847, met rectificaties)
@@ -68,6 +76,8 @@ scripts/import_cbr_bijlage1.py leest bijlage 1 (te beschermen belangen centrale 
 scripts/import_cbr_bijlage2.py leest bijlage 2 (impactniveaus decentrale overheden) van de Cbr letterlijk in naar model/impacttabel.yaml
 scripts/import_baselinetoets.py leest de impactaspecten uit de Generieke Baselinetoets BIO2 3.3 (xlsx) naar model/baselinetoets.yaml
 docs/index.html                de wizard (GitHub Pages)
+docs/versie.json               versie en controlecode; elke kopie vergelijkt zich hiermee
+docs/inkoop-wizard.html        de hele wizard in een enkel bestand (gemaakt door build.py, niet in git)
 docs/xlsx.js                   schrijft het Excel-bestand in de browser, zonder externe bibliotheek
 ```
 

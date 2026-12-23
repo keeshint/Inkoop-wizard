@@ -19,6 +19,17 @@ aanvullingen:
   tekst: >-
     Het auditrecht omvat ook het AI-systeem: de documentatie, de testresultaten en de manier waarop risico's
     worden beheerst.
+- als: dora
+  tekst: >-
+    De leverancier werkt volledig mee met de bevoegde autoriteiten en de afwikkelingsautoriteiten van de
+    opdrachtgever en met personen die zij aanwijzen.
+- als: dora_kritiek
+  tekst: >-
+    In afwijking van het bovenstaande gelden het maximum van een audit per jaar en de aankondigingstermijn niet. De
+    opdrachtgever, een door hem aangewezen derde en de toezichthouder hebben onbeperkt recht op toegang, inspectie
+    en audit, ook ter plaatse, en mogen kopieën maken van relevante documenten. Omvang, werkwijze en frequentie
+    worden vooraf besproken. Raakt een audit de rechten van andere klanten, dan spreken partijen een andere manier
+    af om dezelfde zekerheid te krijgen.
 niveau: verplicht
 moscow: must
 activatie: always
@@ -35,5 +46,11 @@ bronnen:
 - AVG:28-lid-3-sub-h
 - Wkkgz:24
 - NEN7510-2:5.35
+- DORA:28-lid-6
+- DORA:30-lid-2-sub-g
+- DORA:30-lid-3-sub-e
 grondslag_oorspronkelijk: Cbb art. 10 lid 2 | BIO2 5.20.04 | ISO 27002:2022 §5.22
+opmerkingen:
+- >-
+  De aanvulling voor DORA is van 23 december 2026 en is nog niet beoordeeld.
 status: beoordeeld

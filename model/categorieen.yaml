@@ -1,11 +1,13 @@
 # Categorieën van eisen. De map onder eisen/ heeft dezelfde naam als het id.
 categorieen:
 - id: d1-eigen-organisatie
-  label: 'D1: eigen organisatie (inkoopspecifieke BIO2-verplichtingen)'
+  label: 'D1: eigen organisatie (voorwaarden voor een verantwoorde inkoop)'
 - id: minimum
   label: Wettelijk minimum
 - id: d2-leverancier
   label: 'D2: leverancierseisen'
+- id: open-standaarden
+  label: Open standaarden (Forum Standaardisatie)
 - id: nen7510
   label: Zorg (NEN 7510)
 - id: ai

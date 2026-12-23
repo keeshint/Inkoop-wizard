@@ -4,7 +4,7 @@
    'kop' is het rijnummer (vanaf 1) van de tabelkop: die rij wordt vastgezet, krijgt een filter en komt op elke afgedrukte pagina. */
 (function () {
   "use strict";
-  const STIJL = { gewoon: 0, titel: 1, tussenkop: 2, kop: 3, cel: 4, vet: 5, grijs: 6, grijsvet: 7, label: 8, letop: 9 };
+  const STIJL = { gewoon: 0, titel: 1, tussenkop: 2, kop: 3, cel: 4, vet: 5, grijs: 6, grijsvet: 7, label: 8, letop: 9, kopeigen: 10 };
   const NS = "http://schemas.openxmlformats.org/spreadsheetml/2006/main";
   const KOP = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n';
   const x = (s) => String(s ?? "").replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\uFFFE\uFFFF]/g, "").replace(/\r\n?/g, "\n")
@@ -44,10 +44,10 @@
   const xf = (font, fill, border, wrap) => `<xf numFmtId="0" fontId="${font}" fillId="${fill}" borderId="${border}" xfId="0" applyFont="1" applyFill="1" applyBorder="1" applyAlignment="1">${uitl(wrap)}</xf>`;
   const STIJLEN = `${KOP}<styleSheet xmlns="${NS}">
 <fonts count="5"><font><sz val="10"/><name val="Arial"/></font><font><b/><sz val="16"/><color rgb="FF162F65"/><name val="Arial"/></font><font><b/><sz val="12"/><color rgb="FF162F65"/><name val="Arial"/></font><font><b/><sz val="10"/><color rgb="FFFFFFFF"/><name val="Arial"/></font><font><b/><sz val="10"/><name val="Arial"/></font></fonts>
-<fills count="5"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill><fill><patternFill patternType="solid"><fgColor rgb="FF162F65"/></patternFill></fill><fill><patternFill patternType="solid"><fgColor rgb="FFEEF1F8"/></patternFill></fill><fill><patternFill patternType="solid"><fgColor rgb="FFFFF6E0"/></patternFill></fill></fills>
+<fills count="6"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill><fill><patternFill patternType="solid"><fgColor rgb="FF162F65"/></patternFill></fill><fill><patternFill patternType="solid"><fgColor rgb="FFEEF1F8"/></patternFill></fill><fill><patternFill patternType="solid"><fgColor rgb="FFFFF6E0"/></patternFill></fill><fill><patternFill patternType="solid"><fgColor rgb="FF8A4B08"/></patternFill></fill></fills>
 <borders count="2"><border><left/><right/><top/><bottom/><diagonal/></border><border>${lijn}</border></borders>
 <cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs>
-<cellXfs count="10">${xf(0, 0, 0, true)}${xf(1, 0, 0, false)}${xf(2, 0, 0, false)}${xf(3, 2, 1, true)}${xf(0, 0, 1, true)}${xf(4, 0, 1, true)}${xf(0, 3, 1, true)}${xf(4, 3, 1, true)}${xf(4, 0, 0, true)}${xf(0, 4, 1, true)}</cellXfs>
+<cellXfs count="11">${xf(0, 0, 0, true)}${xf(1, 0, 0, false)}${xf(2, 0, 0, false)}${xf(3, 2, 1, true)}${xf(0, 0, 1, true)}${xf(4, 0, 1, true)}${xf(0, 3, 1, true)}${xf(4, 3, 1, true)}${xf(4, 0, 0, true)}${xf(0, 4, 1, true)}${xf(3, 5, 1, true)}</cellXfs>
 <cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles></styleSheet>`;
 
   // ---------- zip zonder compressie ----------

@@ -1,0 +1,35 @@
+id: D3.OS.01
+titel: Verplichte open standaarden ondersteunen
+domein: D3
+categorie: open-standaarden
+eis: >-
+  De levering ondersteunt en gebruikt deze open standaarden: {standaarden}. De leverancier beschrijft in de
+  inschrijving per standaard hoe dat gebeurt en in welke versie, en toont het bij oplevering aan. De levering
+  blijft de standaarden ondersteunen zolang de overeenkomst loopt.
+pve_tekst: >-
+  De levering ondersteunt en gebruikt deze open standaarden: {standaarden}. Opdrachtnemer beschrijft in de
+  inschrijving per standaard hoe dat gebeurt en in welke versie, en toont het bij oplevering aan. De levering
+  blijft de standaarden ondersteunen zolang de overeenkomst loopt.
+aanvullingen:
+- als: handtekening_overheid
+  tekst: >-
+    Geavanceerde en gekwalificeerde elektronische handtekeningen voldoen aan de AdES Baseline Profiles, zoals
+    opgenomen in de lijst van Forum Standaardisatie.
+niveau: verplicht
+moscow: must
+activatie: overheid
+verificatie:
+  n1: Beschrijving per standaard ontvangen; werking gecontroleerd bij oplevering.
+  n2: Beschrijving per standaard ontvangen; werking getest bij oplevering.
+  n3: Beschrijving per standaard ontvangen; werking getest bij oplevering en na elke grote wijziging.
+bronnen:
+- InstructieICT:3-lid-1
+- ForumStd:Lijst
+- BIO2:5.14.03
+opmerkingen:
+- >-
+  Noem de standaarden bij naam. Een verwijzing naar alle relevante standaarden is voor een inschrijver niet te
+  toetsen. De beveiligingsstandaarden voor internet en e-mail staan in D3.S.08 en D3.P.05.
+- >-
+  Is geen enkele andere standaard van de lijst relevant, zet deze eis dan op wont.
+status: concept

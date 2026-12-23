@@ -1,0 +1,265 @@
+# Gedelegeerde Verordening (EU) 2025/532 (DORA, uitbesteding door ICT-leveranciers): alleen de artikelen over onderaannemers en beëindiging (3 t/m 6), gemaakt met scripts/import_eu_publicatieblad.py.
+# Normtekst: niet met de hand wijzigen (zie CONTRIBUTING.md).
+kader:
+  code: GV2025-532
+  naam: Gedelegeerde Verordening (EU) 2025/532 (DORA, uitbesteding door ICT-leveranciers)
+  soort: verordening
+  publicatie: Publicatieblad van de Europese Unie, L-serie, 2025/532 van 2 juli 2025 (celex 32025R0532)
+  selectie: de artikelen over onderaannemers en beëindiging (3 t/m 6)
+items:
+- id: GV2025-532:3
+  vindplaats: art. 3
+  titel: Due diligence en risicobeoordeling wat betreft het gebruik van kritieke of belangrijke functies
+    ondersteunende onderaannemers
+- id: GV2025-532:3-lid-1
+  vindplaats: art. 3 lid 1
+  ouder: GV2025-532:3
+  tekst: 'Een financiële entiteit beslist, voordat zij een contractuele regeling met een derde aanbieder
+    van ICT-diensten aangaat, of die derde aanbieder van ICT-diensten een ICT-dienst die kritieke of belangrijke
+    functies, of materiële onderdelen daarvan, ondersteunt, mag uitbesteden. De financiële entiteit gaat
+    dit soort contractuele regeling alleen aan wanneer zij zich ervan vergewist heeft dat alle volgende
+    voorwaarden zijn nageleefd:'
+- id: GV2025-532:3-lid-1-sub-a
+  vindplaats: art. 3 lid 1 sub a
+  ouder: GV2025-532:3-lid-1
+  tekst: de due diligence-processen voor de derde aanbieder van ICT-diensten borgen dat deze in staat
+    is tot het selecteren en beoordelen van de operationele en financiële mogelijkheden van potentiële
+    ICT-onderaannemers om de ICT-diensten aan te bieden die kritieke of belangrijke functies, of materiële
+    onderdelen daarvan, ondersteunen, onder meer door, wanneer daartoe door de financiële entiteit verzocht,
+    deel te nemen aan tests op digitale operationele weerbaarheid als bedoeld in hoofdstuk IV van Verordening
+    (EU) 2022/2554;
+- id: GV2025-532:3-lid-1-sub-b
+  vindplaats: art. 3 lid 1 sub b
+  ouder: GV2025-532:3-lid-1
+  tekst: de derde aanbieder van ICT-diensten is in staat om alle onderaannemers te identificeren die ICT-diensten
+    leveren die kritieke of belangrijke functies, of materiële onderdelen daarvan, ondersteunen, om de
+    financiële entiteit van die onderaannemers kennis te geven en haar over hen te informeren, en is in
+    staat de financiële entiteit alle informatie te verstrekken die nodig mocht zijn om de voorwaarden
+    uit hoofde van dit artikel te toetsen;
+- id: GV2025-532:3-lid-1-sub-c
+  vindplaats: art. 3 lid 1 sub c
+  ouder: GV2025-532:3-lid-1
+  tekst: de derde aanbieder van ICT-diensten zorgt ervoor dat de contractuele regelingen met de ondernemers
+    die ICT-diensten leveren die kritieke of belangrijke functies, of materiële onderdelen daarvan, ondersteunen,
+    de financiële entiteit in staat stellen haar eigen verplichtingen uit hoofde van Verordening (EU)
+    2022/2554 en toepasselijke Uniewetgeving en nationale wetgeving na te komen;
+- id: GV2025-532:3-lid-1-sub-d
+  vindplaats: art. 3 lid 1 sub d
+  ouder: GV2025-532:3-lid-1
+  tekst: de onderaannemer verleent de financiële entiteit en bevoegde autoriteiten en afwikkelingsautoriteiten
+    dezelfde contractuele rechten van toegang en inspectie als die welke door de derde aanbieder van ICT-diensten
+    zijn verleend;
+- id: GV2025-532:3-lid-1-sub-e
+  vindplaats: art. 3 lid 1 sub e
+  ouder: GV2025-532:3-lid-1
+  tekst: onverminderd de eindverantwoordelijkheid van de financiële entiteit om haar verplichtingen uit
+    hoofde van wet- en regelgeving na te komen, beschikt de derde aanbieder van ICT-diensten zelf over
+    voldoende mogelijkheden, deskundigheid en adequate financiële, personele en technische middelen om
+    de ICT-risico’s op het niveau van de onderaannemers te monitoren, onder meer door het toepassen van
+    passende standaarden inzake informatiebeveiliging en door het beschikken over een passende organisatiestructuur,
+    risicomanagement en interne controles, en rapportage van en respons op incidenten;
+- id: GV2025-532:3-lid-1-sub-f
+  vindplaats: art. 3 lid 1 sub f
+  ouder: GV2025-532:3-lid-1
+  tekst: de financiële entiteit beschikt over voldoende mogelijkheden, deskundigheid en adequate financiële,
+    personele en technische middelen om de ICT-risico’s te monitoren met betrekking tot de uitbestede
+    dienst die kritieke of belangrijke functies, of materiële onderdelen daarvan, ondersteunt, onder meer
+    door het toepassen van passende standaarden inzake informatiebeveiliging en door te beschikken over
+    een passende organisatiestructuur en risicomanagement, incidentrespons, bedrijfscontinuïteit en interne
+    controles;
+- id: GV2025-532:3-lid-1-sub-g
+  vindplaats: art. 3 lid 1 sub g
+  ouder: GV2025-532:3-lid-1
+  tekst: de financiële entiteit heeft een beoordeling gemaakt van de impact die een mogelijk falen van
+    een onderaannemer die ICT-diensten aanbiedt die kritieke of belangrijke functies, of een materieel
+    onderdeel daarvan, ondersteunen, heeft op de digitale operationele weerbaarheid en financiële robuustheid
+    van de financiële entiteit;
+- id: GV2025-532:3-lid-1-sub-h
+  vindplaats: art. 3 lid 1 sub h
+  ouder: GV2025-532:3-lid-1
+  tekst: de financiële entiteit heeft de risico’s beoordeeld die aan de locatie van de potentiële onderaannemers
+    verbonden zijn ten aanzien van de door de derde aanbieder van ICT-diensten aangeboden ICT-diensten
+    die kritieke of belangrijke functies, of een materieel onderdeel daarvan, ondersteunen;
+- id: GV2025-532:3-lid-1-sub-i
+  vindplaats: art. 3 lid 1 sub i
+  ouder: GV2025-532:3-lid-1
+  tekst: de financiële entiteit heeft de ICT-concentratierisico’s op entiteitsniveau beoordeeld overeenkomstig
+    artikel 29 van Verordening (EU) 2022/2554;
+- id: GV2025-532:3-lid-1-sub-j
+  vindplaats: art. 3 lid 1 sub j
+  ouder: GV2025-532:3-lid-1
+  tekst: de financiële entiteit heeft beoordeeld of er belemmeringen zijn voor het uitoefenen van rechten
+    inzake audit, inspectie en toegang door de bevoegde autoriteiten, afwikkelingsautoriteiten of de financiële
+    entiteit, daaronder begrepen door hen aangestelde personen.
+- id: GV2025-532:3-lid-2
+  vindplaats: art. 3 lid 2
+  ouder: GV2025-532:3
+  tekst: Financiële entiteiten die gebruikmaken van derde aanbieders van ICT-diensten die ICT-diensten
+    die kritieke of belangrijke functies, of materiële onderdelen daarvan, ondersteunen, voeren periodiek
+    de in lid 1, punten f) tot en met j), bedoelde risicobeoordeling uit voor mogelijke veranderingen
+    in hun zakelijke omgeving, onder meer voor veranderingen in de ondersteunde bedrijfsfuncties, in risicobeoordelingen
+    die ICT-dreigingen, ICT-concentratierisico’s en geopolitieke risico’s omvatten.
+- id: GV2025-532:3-lid-3
+  vindplaats: art. 3 lid 3
+  ouder: GV2025-532:3
+  tekst: Vertrouwen op de uitkomsten van de door hun derde aanbieders van ICT-diensten uitgevoerde risicobeoordelingen
+    van hun ondernemers wat betreft het nakomen van de in dit artikel bepaalde verplichtingen, houdt geen
+    beperking in van de eindverantwoordelijkheid van financiële entiteiten om hun verplichtingen uit hoofde
+    van wet- en regelgeving na te leven op grond van Verordening (EU) 2022/2554.
+- id: GV2025-532:4
+  vindplaats: art. 4
+  titel: Voorwaarden waarop ICT-diensten die kritieke of belangrijke functies, of een materieel onderdeel
+    daarvan, ondersteunen, mogen worden uitbesteed
+- id: GV2025-532:4-lid-1
+  vindplaats: art. 4 lid 1
+  ouder: GV2025-532:4
+  tekst: 'De contractuele regelingen die de financiële entiteit en de derde aanbieder van ICT-diensten
+    aangaan, identificeren welke ICT-diensten die kritieke of belangrijke functies, of materiële onderdelen
+    daarvan, ondersteunen, in aanmerking komen voor uitbesteding en op welke voorwaarden. Dat contract
+    specificeert:'
+- id: GV2025-532:4-lid-1-sub-a
+  vindplaats: art. 4 lid 1 sub a
+  ouder: GV2025-532:4-lid-1
+  tekst: dat de derde aanbieder van ICT-diensten verantwoordelijk is voor het leveren van de door de onderaannemers
+    aangeboden diensten;
+- id: GV2025-532:4-lid-1-sub-b
+  vindplaats: art. 4 lid 1 sub b
+  ouder: GV2025-532:4-lid-1
+  tekst: dat de derde aanbieder van ICT-diensten verplicht is alle uitbestede ICT-diensten die kritieke
+    of belangrijke functies, of materiële onderdelen daarvan, ondersteunen, te monitoren zodat zijn contractuele
+    verplichtingen ten aanzien van de financiële entiteit doorlopend worden vervuld;
+- id: GV2025-532:4-lid-1-sub-c
+  vindplaats: art. 4 lid 1 sub c
+  ouder: GV2025-532:4-lid-1
+  tekst: de monitoring- en rapportageverplichtingen van de derde aanbieder van ICT-diensten ten aanzien
+    van de financiële entiteit wat betreft onderaannemers die ICT-diensten leveren die kritieke of belangrijke
+    functies, of materiële onderdelen daarvan, ondersteunen;
+- id: GV2025-532:4-lid-1-sub-d
+  vindplaats: art. 4 lid 1 sub d
+  ouder: GV2025-532:4-lid-1
+  tekst: dat de derde aanbieder van ICT-diensten alle risico’s moet beoordelen die verbonden zijn aan
+    de locatie van de actuele of potentiële onderaannemers die ICT-diensten leveren die kritieke of belangrijke
+    functies, of materiële onderdelen daarvan, ondersteunen, en van hun moederonderneming, en aan de locatie
+    van waaruit de betrokken ICT-diensten worden aangeboden;
+- id: GV2025-532:4-lid-1-sub-e
+  vindplaats: art. 4 lid 1 sub e
+  ouder: GV2025-532:4-lid-1
+  tekst: de locatie van data die worden verwerkt of opgeslagen door de onderaannemer (in voorkomend geval);
+- id: GV2025-532:4-lid-1-sub-f
+  vindplaats: art. 4 lid 1 sub f
+  ouder: GV2025-532:4-lid-1
+  tekst: dat de derde aanbieder van ICT-diensten in zijn contract met zijn onderaannemers de monitoring-
+    en rapportageverplichtingen van de onderaannemer moet specificeren ten aanzien van de derde aanbieder
+    van ICT-diensten en, wanneer overeengekomen, ten aanzien van de financiële entiteit;
+- id: GV2025-532:4-lid-1-sub-g
+  vindplaats: art. 4 lid 1 sub g
+  ouder: GV2025-532:4-lid-1
+  tekst: dat de derde aanbieder van ICT-diensten de continuïteit borgt van de ICT-diensten die kritieke
+    of belangrijke functies, of materiële onderdelen daarvan, ondersteunen, doorheen de hele keten van
+    onderaannemers wanneer een ICT-onderaannemer zijn contractuele verplichtingen niet nakomt;
+- id: GV2025-532:4-lid-1-sub-h
+  vindplaats: art. 4 lid 1 sub h
+  ouder: GV2025-532:4-lid-1
+  tekst: dat de contractuele regeling tussen de ICT-diensten en zijn onderaannemers de vereisten bevat
+    wat betreft de bedrijfsnoodplannen als bedoeld in artikel 30, lid 3, punt c), van Verordening (EU)
+    2022/2554 en de met betrekking tot die plannen door de ICT-onderaannemers te leveren dienstenniveaus;
+- id: GV2025-532:4-lid-1-sub-i
+  vindplaats: art. 4 lid 1 sub i
+  ouder: GV2025-532:4-lid-1
+  tekst: dat de contractuele regelingen tussen de derde aanbieder van ICT-diensten en zijn onderaannemers
+    de ICT-beveiligingsstandaarden en eventuele aanvullende beveiligingseisen specificeert als bedoeld
+    in artikel 30, lid 3, punt c), van Verordening (EU) 2022/2554;
+- id: GV2025-532:4-lid-1-sub-j
+  vindplaats: art. 4 lid 1 sub j
+  ouder: GV2025-532:4-lid-1
+  tekst: dat de onderaannemer de financiële entiteit en de betrokken bevoegde autoriteiten en afwikkelingsautoriteiten
+    dezelfde rechten van toegang, inspectie en audit moet verlenen als bedoeld in artikel 30, lid 3, punt
+    e), van Verordening (EU) 2022/2554;
+- id: GV2025-532:4-lid-1-sub-k
+  vindplaats: art. 4 lid 1 sub k
+  ouder: GV2025-532:4-lid-1
+  tekst: dat de derde aanbieder van ICT-diensten de financiële entiteit in kennis moet stellen van materiële
+    veranderingen in uitbestedingsregelingen;
+- id: GV2025-532:4-lid-1-sub-l
+  vindplaats: art. 4 lid 1 sub l
+  ouder: GV2025-532:4-lid-1
+  tekst: dat de financiële entiteit het recht heeft het contract met de derde aanbieder van ICT-diensten
+    op te zeggen wanneer de voorwaarden van hetzij artikel 6 van deze verordening, hetzij artikel 28,
+    lid 7, van Verordening (EU) 2022/2554 zijn vervuld.
+- id: GV2025-532:4-lid-2
+  vindplaats: art. 4 lid 2
+  ouder: GV2025-532:4
+  tekst: Wanneer veranderingen met betrekking tot contractuele overeenkomsten tussen de financiële entiteit
+    en derde aanbieders van ICT-diensten die een ICT-dienst leveren die kritieke of belangrijke functies,
+    of materiële onderdelen daarvan, ondersteunt, noodzakelijk zijn geworden om aan deze verordening te
+    voldoen, worden deze tijdig en zo spoedig mogelijk geïmplementeerd. De financiële entiteit documenteert
+    het voor de implementatie geplande tijdschema.
+- id: GV2025-532:5
+  vindplaats: art. 5
+  titel: Materiële veranderingen in uitbestedingsregelingen van ICT-diensten die kritieke of belangrijke
+    functies, of materiële onderdelen daarvan, ondersteunen
+- id: GV2025-532:5-lid-1
+  vindplaats: art. 5 lid 1
+  ouder: GV2025-532:5
+  tekst: 'De contractuele regeling bepaalt dat de derde aanbieder van ICT-diensten de financiële entiteit
+    ruim vooraf informeert over beoogde materiële veranderingen van zijn uitbestedingsregelingen, zodat
+    de financiële entiteit een beoordeling kan maken van:'
+- id: GV2025-532:5-lid-1-sub-a
+  vindplaats: art. 5 lid 1 sub a
+  ouder: GV2025-532:5-lid-1
+  tekst: de impact op de risico’s waaraan zij is blootgesteld of kan worden blootgesteld;
+- id: GV2025-532:5-lid-1-sub-b
+  vindplaats: art. 5 lid 1 sub b
+  ouder: GV2025-532:5-lid-1
+  tekst: de vraag of die materiële veranderingen van invloed kunnen zijn op het vermogen van de derde
+    aanbieder van ICT-diensten om zijn contractuele verplichtingen ten aanzien van de financiële entiteit
+    na te komen.
+- id: GV2025-532:5-lid-2
+  vindplaats: art. 5 lid 2
+  ouder: GV2025-532:5
+  tekst: De contractuele regeling bevat een redelijke opzegtermijn voor de financiële entiteit om de veranderingen
+    goed te keuren of daartegen bezwaar te maken.
+- id: GV2025-532:5-lid-3
+  vindplaats: art. 5 lid 3
+  ouder: GV2025-532:5
+  tekst: De derde aanbieder van ICT-diensten implementeert de materiële veranderingen van zijn aanbestedingsregelingen
+    pas nadat de financiële entiteit tegen het eind van de opzegtermijn de veranderingen ofwel heeft goedgekeurd
+    of daartegen geen bezwaar heeft gemaakt.
+- id: GV2025-532:5-lid-4
+  vindplaats: art. 5 lid 4
+  ouder: GV2025-532:5
+  tekst: 'Wanneer de financiële entiteit van oordeel is dat de in lid 1 bedoelde materiële veranderingen
+    de risicotolerantie van de financiële entiteit te boven gaan, doet de financiële entiteit vóór het
+    eind van de opzegtermijn het volgende:'
+- id: GV2025-532:5-lid-4-sub-a
+  vindplaats: art. 5 lid 4 sub a
+  ouder: GV2025-532:5-lid-4
+  tekst: zij informeert de derde aanbieder van ICT-diensten in die zin;
+- id: GV2025-532:5-lid-4-sub-b
+  vindplaats: art. 5 lid 4 sub b
+  ouder: GV2025-532:5-lid-4
+  tekst: zij maakt bezwaar tegen de veranderingen en eist aanpassingen aan die veranderingen voordat deze
+    worden geïmplementeerd.
+- id: GV2025-532:6
+  vindplaats: art. 6
+  titel: Beëindiging van het contract tussen de financiële entiteit en de derde aanbieder van ICT-diensten
+  tekst: 'De financiële entiteit heeft het recht om in de contractuele regeling met de derde aanbieder
+    van ICT-diensten te bepalen dat de contractuele regeling wordt beëindigd in elk van de volgende gevallen:'
+- id: GV2025-532:6-sub-a
+  vindplaats: art. 6 sub a
+  ouder: GV2025-532:6
+  tekst: de financiële entiteit heeft bezwaar gemaakt tegen materiële veranderingen in de uitbestedingsregelingen
+    die kritieke of belangrijke functies ondersteunen, en heeft om aanpassingen van die regelingen verzocht,
+    maar de derde aanbieder van ICT-diensten heeft die materiële veranderingen niettemin geïmplementeerd;
+- id: GV2025-532:6-sub-b
+  vindplaats: art. 6 sub b
+  ouder: GV2025-532:6
+  tekst: de derde aanbieder van ICT-diensten heeft zonder toestemming van de financiële entiteit materiële
+    veranderingen van uitbestedingsregelingen die kritieke of belangrijke functies, of materiële onderdelen
+    daarvan, ondersteunen, geïmplementeerd vóór het eind van de opzegtermijn;
+- id: GV2025-532:6-sub-c
+  vindplaats: art. 6 sub c
+  ouder: GV2025-532:6
+  tekst: de derde aanbieder van ICT-diensten heeft een ICT-dienst die een kritieke of belangrijke functie,
+    of materiële onderdelen daarvan, ondersteunt, uitbesteed waarvoor er in het contract tussen de financiële
+    entiteit en de derde aanbieder van ICT-diensten geen expliciete toestemming was om deze uit te besteden.

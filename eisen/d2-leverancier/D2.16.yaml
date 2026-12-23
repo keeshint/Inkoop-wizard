@@ -1,0 +1,38 @@
+id: D2.16
+titel: Rapportage en medewerking bij een kritieke of belangrijke functie (DORA)
+domein: D2
+categorie: d2-leverancier
+eis: >-
+  Omdat de ICT-dienst een kritieke of belangrijke functie ondersteunt, rapporteert de leverancier periodiek over
+  de prestaties, incidenten, beveiliging en tests van de continuïteit. De leverancier meldt binnen de termijn uit
+  het contract elke ontwikkeling die de levering ernstig kan raken, zoals financiële problemen of een ingrijpende
+  reorganisatie. De leverancier heeft noodplannen voor de dienst en test die. Haalt de leverancier een afgesproken
+  dienstenniveau niet, dan stelt hij direct een herstelplan op. Voert de opdrachtgever een dreigingsgestuurde
+  penetratietest (TLPT) uit, dan werkt de leverancier daar volledig aan mee.
+pve_tekst: >-
+  Omdat de ICT-dienst een kritieke of belangrijke functie ondersteunt, rapporteert opdrachtnemer periodiek over de
+  prestaties, incidenten, beveiliging en tests van de continuïteit. Opdrachtnemer meldt binnen de termijn uit het
+  contract elke ontwikkeling die de levering ernstig kan raken, zoals financiële problemen of een ingrijpende
+  reorganisatie. Opdrachtnemer heeft noodplannen voor de dienst en test die. Haalt opdrachtnemer een afgesproken
+  dienstenniveau niet, dan stelt hij direct een herstelplan op. Voert opdrachtgever een dreigingsgestuurde
+  penetratietest (TLPT) uit, dan werkt opdrachtnemer daar volledig aan mee.
+niveau: verplicht
+moscow: must
+activatie: dora_kritiek
+verificatie:
+  n1: Rapportages en meldtermijnen staan in het contract; eerste rapportage ontvangen.
+  n2: Rapportages en meldtermijnen staan in het contract; rapportages worden per periode beoordeeld.
+  n3: Rapportages en meldtermijnen staan in het contract; rapportages worden beoordeeld en medewerking aan een TLPT is afgesproken.
+bronnen:
+- DORA:30-lid-3-sub-a
+- DORA:30-lid-3-sub-b
+- DORA:30-lid-3-sub-c
+- DORA:30-lid-3-sub-d
+- DORA:30-lid-3-sub-e
+- GV2024-1773:9-lid-1
+- GV2024-1773:9-lid-2
+opmerkingen:
+- >-
+  Een TLPT is alleen verplicht voor financiële entiteiten die de toezichthouder daarvoor aanwijst (DORA art. 26).
+  DORA vraagt wel van elk contract voor een kritieke of belangrijke functie dat de leverancier eraan meewerkt.
+status: concept

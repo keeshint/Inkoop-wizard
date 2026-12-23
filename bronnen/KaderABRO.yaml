@@ -1,0 +1,52 @@
+# Kaderbesluit ABRO Rijksdienst: alleen artikel 3, gemaakt met scripts/import_openstandaarden.py.
+# Normtekst: niet met de hand wijzigen (zie CONTRIBUTING.md).
+kader:
+  code: KaderABRO
+  naam: Kaderbesluit ABRO Rijksdienst
+  soort: regeling
+  publicatie: Staatscourant 2025, 39538 (Besluit van 1 december 2025, in werking sinds 1 januari 2026;
+    toepassing uiterlijk 2 jaar later)
+  selectie: artikel 3
+items:
+- id: KaderABRO:3
+  vindplaats: art. 3
+  titel: Risicomitigatie inkopen en nationale veiligheid
+- id: KaderABRO:3-lid-1
+  vindplaats: art. 3 lid 1
+  ouder: KaderABRO:3
+  tekst: De ministers dragen er zorg voor dat bij de voorbereiding van een inkoopopdracht, indien het
+    vermoeden bestaat dat sprake kan zijn van risico’s voor de nationale veiligheid, een quick-scan wordt
+    verricht, en indien de quick-scan laat zien dat dergelijke risico’s aan de orde kunnen zijn, in een
+    risicoanalyse wordt nagegaan of sprake is van een Bijzondere opdracht, en zo ja, dan dragen zij er
+    zorg voor dat de risico’s voor de nationale veiligheid schriftelijk worden vastgelegd en tevens of
+    deze risico’s voldoende beheerst kunnen worden met mitigerende maatregelen.
+- id: KaderABRO:3-lid-2
+  vindplaats: art. 3 lid 2
+  ouder: KaderABRO:3
+  tekst: Een minister die constateert dat de risico’s voor de nationale veiligheid, bedoeld in het vorige
+    lid, niet of onvoldoende beheerst kunnen worden met mitigerende maatregelen, past het ABRO-voorschrift
+    toe op die voorgenomen Bijzondere opdracht.
+- id: KaderABRO:3-lid-3
+  vindplaats: art. 3 lid 3
+  ouder: KaderABRO:3
+  tekst: Een minister die het ABRO-voorschrift heeft toegepast op een voorgenomen Bijzondere opdracht,
+    dient een aanvraag in bij het NBIV om te onderzoeken of de desbetreffende opdrachtnemer aan het ABRO-voorschrift
+    voldoet.
+- id: KaderABRO:3-lid-4
+  vindplaats: art. 3 lid 4
+  ouder: KaderABRO:3
+  tekst: Indien het NBIV constateert dat toepassing van het ABRO-voorschrift leidt tot een disproportionele
+    of onuitvoerbare situatie, dan vindt overleg plaats tussen de desbetreffende minister en NBIV hoe
+    in een dergelijke uitzonderlijke situatie de proportionaliteit en uitvoerbaarheid met maatwerk het
+    beste zijn gediend, waarbij de risico’s voor de nationale veiligheid voldoende worden beheerst of,
+    bij uitblijven hiervan, de minister beperkte risicoacceptatie toepast.
+- id: KaderABRO:3-lid-5
+  vindplaats: art. 3 lid 5
+  ouder: KaderABRO:3
+  tekst: Een minister geeft een voorgenomen Bijzondere opdracht niet aan een desbetreffende opdrachtnemer
+    van wie uit het onderzoek van het NBIV, bedoeld in het derde lid, is gebleken dat die opdrachtnemer
+    niet voldoet aan het ABRO-voorschrift.
+- id: KaderABRO:3-lid-6
+  vindplaats: art. 3 lid 6
+  ouder: KaderABRO:3
+  tekst: Een minister kan gemotiveerd afwijken van het bepaalde in het vijfde lid. § 3 Slotbepalingen

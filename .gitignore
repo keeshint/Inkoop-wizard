@@ -5,3 +5,6 @@ __pycache__/
 # lokale werkbestanden
 _werk/
 scripts/__pycache__/
+
+# los html-bestand, gemaakt door scripts/build.py (ook bij publicatie)
+docs/inkoop-wizard.html

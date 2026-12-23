@@ -1,4 +1,4 @@
-stap: 4
+stap: 5
 titel: Belang voor de organisatie (BIA of impacttabel)
 toelichting: >-
   Bepaal hoe belangrijk het proces of de applicatie is voor de organisatie. Dat kan met de uitkomst van een eigen
@@ -20,7 +20,7 @@ berekening:
 baselinetoets: model/baselinetoets.yaml
 afwijkingen:
   '5':
-    vraag: Welk TBB-niveau is van toepassing? Vul de uitkomst van de stap TBB in; is die stap er niet, kies dan zeer laag.
+    vraag: Welk TBB-niveau is van toepassing? Vul de uitkomst van de stap Te beschermen belang van het eigen systeem in; is die stap er niet, kies dan zeer laag.
   '21':
     telt_mee: true
     biv:

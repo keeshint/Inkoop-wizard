@@ -1,0 +1,30 @@
+# Besluit beveiligde verbinding met overheidswebsites en -webapplicaties: alleen artikel 2, gemaakt met scripts/import_openstandaarden.py.
+# Normtekst: niet met de hand wijzigen (zie CONTRIBUTING.md).
+kader:
+  code: BesluitHTTPS
+  naam: Besluit beveiligde verbinding met overheidswebsites en -webapplicaties
+  soort: amvb
+  publicatie: Staatsblad 2023, 179 (Besluit van 11 mei 2023, in werking sinds 1 juli 2023)
+  selectie: artikel 2
+items:
+- id: BesluitHTTPS:2
+  vindplaats: art. 2
+  titel: Aanwijzing
+  tekst: 'Bestuursorganen als bedoeld in artikel 1:1, eerste lid, onderdeel a, van de Algemene wet bestuursrecht,
+    beveiligen hun publiek toegankelijke websites en webapplicaties door toepassing van HTTPS en HSTS,
+    met dien verstande dat:'
+- id: BesluitHTTPS:2-sub-a
+  vindplaats: art. 2 sub a
+  ouder: BesluitHTTPS:2
+  tekst: de standaarden worden geconfigureerd overeenkomstig de instellingen die de status voldoende of
+    goed krijgen in de TLS-richtlijnen;
+- id: BesluitHTTPS:2-sub-b
+  vindplaats: art. 2 sub b
+  ouder: BesluitHTTPS:2
+  tekst: een bezoeker wordt doorverwezen naar de HTTPS-versie op de bezochte domeinnaam voordat naar andere
+    domeinnamen wordt doorverwezen overeenkomstig maatregel 5 bij beveiligingsrichtlijn U/WA.05 van de
+    Webapplicatie-richtlijnen; en
+- id: BesluitHTTPS:2-sub-c
+  vindplaats: art. 2 sub c
+  ouder: BesluitHTTPS:2
+  tekst: een HSTS-geldigheidsduur van tenminste twaalf maanden (max-age=31536000) wordt gehanteerd.

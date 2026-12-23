@@ -15,5 +15,7 @@ verificatie:
 bronnen:
 - BIO2:5.19.01
 - ISO27002:5.19
+- DORA:28-lid-2
+- GV2024-1773:8-lid-1
 grondslag_oorspronkelijk: BIO2 5.19.01 OVM | ISO 27002:2022 §5.19
 status: beoordeeld

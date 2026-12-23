@@ -1,0 +1,96 @@
+# Regeling cyberbeveiliging EZK: alleen de zorgplichtartikelen, uit Staatscourant 2026, 25627, gemaakt met scripts/import_sectorregelingen.py.
+# Normtekst: niet met de hand wijzigen (zie CONTRIBUTING.md).
+kader:
+  code: RegEZK
+  naam: Regeling cyberbeveiliging EZK
+  soort: regeling
+  publicatie: Staatscourant 2026, 25627
+  selectie: de artikelen over de zorgplicht
+items:
+- id: RegEZK:3
+  vindplaats: art. 3
+  titel: Beleid over beveiliging van netwerk- en informatiesystemen
+  tekst: 'Ter uitvoering van artikel 6 van het besluit legt de essentiële entiteit of belangrijke entiteit
+    als onderdeel van haar managementsystematiek, bedoeld in artikel 6, vierde lid, van het besluit, vast:
+    a. welke maatregelen voor het beheer van cyberbeveiligingsrisico’s, met inbegrip van processen en
+    controles, moeten worden gemonitord, gemeten, geanalyseerd en geëvalueerd; b. de methoden voor het
+    monitoren, meten, analyseren en evalueren om valide resultaten te waarborgen; c. wanneer de monitoring
+    en de meting moeten worden uitgevoerd; d. wie is belast met het monitoren en meten van de doeltreffendheid
+    van de maatregelen voor het beheer van cyberbeveiligingsrisico’s; e. wanneer de resultaten van de
+    monitoring en meting moeten worden geanalyseerd en geëvalueerd; f. wie is belast met het analyseren
+    en evalueren van deze resultaten.'
+- id: RegEZK:4
+  vindplaats: art. 4
+  titel: Bedrijfscontinuïteit
+- id: RegEZK:4-lid-1
+  vindplaats: art. 4 lid 1
+  ouder: RegEZK:4
+  tekst: 'De processen en procedures voor het maken en periodiek verifiëren van de betrouwbaarheid van
+    back-ups van software en gegevens, bedoeld in artikel 9, tweede lid, van het besluit, omschrijven
+    van welke software en gegevens een back-up wordt gemaakt en bevatten ten aanzien van die software
+    en gegevens: a. hersteltijden; b. herstelpunten; c. waarborgen voor de volledigheid en nauwkeurigheid
+    van back-ups; d. waarborgen voor integriteit, vertrouwelijkheid en beschikbaarheid van back-ups; e.
+    waarborgen voor herstel van software en gegevens uit back-ups; f. bewaartermijnen.'
+- id: RegEZK:4-lid-2
+  vindplaats: art. 4 lid 2
+  ouder: RegEZK:4
+  tekst: 'Het bedrijfscontinuïteitsplan, bedoeld in artikel 9, derde lid, van het besluit, houdt rekening
+    met de uitgevoerde beoordeling van risico’s, bedoeld in artikel 7 van het besluit, en omvat in ieder
+    geval: a. doel en reikwijdte; b. taken en verantwoordelijkheden; c. belangrijkste contacten en interne
+    en externe communicatiekanalen; d. voorwaarden voor activering en de-activering van het bedrijfscontinuïteitsplan;
+    e. vereiste middelen, met inbegrip van back-ups en redundanties; f. voorwaarden voor herstel en hervatting
+    van activiteiten na afloop van tijdelijke maatregelen.'
+- id: RegEZK:5
+  vindplaats: art. 5
+  titel: Beveiliging bij het verwerven, ontwikkelen en onderhouden van netwerk- en informatiesystemen
+- id: RegEZK:5-lid-1
+  vindplaats: art. 5 lid 1
+  ouder: RegEZK:5
+  tekst: 'De processen en procedures, bedoeld in artikel 11, derde lid, van het besluit, hebben tevens
+    betrekking op de processen en procedures inzake: a. beveiligingstesten; b. beveiligingspatchbeheer.'
+- id: RegEZK:5-lid-2
+  vindplaats: art. 5 lid 2
+  ouder: RegEZK:5
+  tekst: 'De processen en procedures inzake beveiligingspatchbeheer zorgen ervoor dat beveiligingspatches:
+    a. waar passend, afkomstig zijn van betrouwbare bronnen en op integriteit worden gecontroleerd; b.
+    waar passend, worden getest voordat zij in productiesystemen worden toegepast; c. worden toegepast
+    binnen een redelijke termijn nadat zij beschikbaar zijn, tenzij de nadelen van de toepassing van de
+    beveiligingspatches zwaarder wegen dan de voordelen, in welk geval de essentiële entiteit of belangrijke
+    entiteit motiveert waarom de beveiligingspatches niet of op een later moment worden toegepast en dit
+    documenteert.'
+- id: RegEZK:5-lid-3
+  vindplaats: art. 5 lid 3
+  ouder: RegEZK:5
+  tekst: 'Ter uitvoering van artikel 21, derde lid, onderdeel e, van de wet: a. implementeert de essentiële
+    entiteit of belangrijke entiteit maatregelen om het gebruik van kwaadaardige en ongeoorloofde software
+    in haar netwerk- en informatiesystemen te detecteren en te voorkomen; b. voert de essentiële entiteit
+    of belangrijke entiteit, waar passend, periodiek kwetsbaarheidsscans uit op haar netwerk- en informatiesystemen
+    en legt zij de resultaten van deze scans vast; c. evalueert de essentiële entiteit of belangrijke
+    entiteit structureel haar blootstelling aan relevante kwetsbaarheden en dreigingen waar zij kennis
+    van heeft ten aanzien van haar netwerk- en informatiesystemen, voor zover artikel 17 van het besluit
+    daar niet reeds toe verplicht; d. verhelpt de essentiële entiteit of belangrijke entiteit onverwijld
+    kwetsbaarheden die een risico vormen voor de beveiliging van haar netwerk- en informatiesystemen,
+    of motiveert waarom de kwetsbaarheid niet of op een later moment wordt verholpen en dit documenteert.'
+- id: RegEZK:5-lid-4
+  vindplaats: art. 5 lid 4
+  ouder: RegEZK:5
+  tekst: 'Ter uitvoering van artikel 21, derde lid, onderdeel g, van de wet segmenteert de essentiële
+    entiteit of belangrijke entiteit: a. haar netwerk- en informatiesystemen in netwerken of zones overeenkomstig
+    de resultaten van de in artikel 7, vijfde lid, van het besluit bedoelde risicoanalyse; b. waar passend,
+    haar netwerk- en informatiesystemen van de netwerk- en informatiesystemen van derden.'
+- id: RegEZK:6
+  vindplaats: art. 6
+  titel: Beveiligingsaspecten ten aanzien van toegangsbeleid
+- id: RegEZK:6-lid-1
+  vindplaats: art. 6 lid 1
+  ouder: RegEZK:6
+  tekst: Het beleid, bedoeld in artikel 15, eerste lid, van het besluit, omvat het beleid over bevoorrechte
+    accounts en systeembeheeraccounts.
+- id: RegEZK:6-lid-2
+  vindplaats: art. 6 lid 2
+  ouder: RegEZK:6
+  tekst: 'Het beleid, bedoeld in artikel 15, eerste lid, van het besluit, zorgt ervoor dat: a. sterke
+    identificatie-, authenticatie- en autorisatieprocedures voor bevoorrechte accounts en systeembeheeraccounts
+    worden toegepast; b. voorrechten op het gebied van systeembeheer zoveel mogelijk geïndividualiseerd
+    en beperkt worden toegekend; c. voorrechten op het gebied van systeembeheer uitsluitend voor systeembeheer
+    worden gebruikt.'

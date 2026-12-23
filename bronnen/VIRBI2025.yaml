@@ -1,0 +1,23 @@
+# Bronnen uit het VIRBI 2025. Id = KADER:vindplaats; eisen verwijzen hiernaar.
+# Alleen de onderdelen waar een eis naar verwijst, met een korte aanduiding; de tekst zelf staat in de Staatscourant.
+kader:
+  code: VIRBI2025
+  naam: Besluit voorschrift informatiebeveiliging rijksdienst bijzondere informatie 2025
+  soort: regeling
+  publicatie: Stcrt. 2025, 30222 (8 september 2025), in werking sinds 9 september 2025
+items:
+- id: VIRBI2025:6
+  vindplaats: art. 6
+  titel: Eisen aan de beveiliging
+- id: VIRBI2025:7
+  vindplaats: art. 7
+  titel: Buiten de Rijksdienst brengen van bijzondere informatie
+- id: VIRBI2025:8
+  vindplaats: art. 8
+  titel: Compromittering van bijzondere informatie
+- id: VIRBI2025:bijlage-7-F
+  vindplaats: bijlage, tabel 7, F
+  titel: Zelfde beveiligingsniveau bij uitbesteding
+- id: VIRBI2025:bijlage-7-H
+  vindplaats: bijlage, tabel 7, H
+  titel: Contact met de BVA voorafgaand aan inkoop

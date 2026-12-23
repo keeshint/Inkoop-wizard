@@ -5,6 +5,11 @@ categorie: d1-eigen-organisatie
 eis: >-
   Maak vóór contractsluiting een risicoafweging: is de afhankelijkheid van deze leverancier beheersbaar, en
   kan de organisatie overstappen als dat nodig is? Leg de uitkomst en het besluit vast.
+aanvullingen:
+- als: dora_kritiek
+  tekst: >-
+    Weeg ook mee of meer kritieke of belangrijke functies van dezelfde leverancier afhangen en wat alternatieven
+    kosten en opleveren. Maak een exitplan met een overgangsperiode, test het en beoordeel het regelmatig opnieuw.
 niveau: verplicht
 moscow: must
 activatie: always
@@ -15,7 +20,13 @@ verificatie:
 bronnen:
 - BIO2:5.20.06
 - ISO27002:5.20
+- DORA:28-lid-4-sub-c
+- DORA:28-lid-8
+- DORA:29-lid-1
+- GV2024-1773:10
 opmerkingen:
+- >-
+  De aanvulling voor DORA is van 23 december 2026 en is nog niet beoordeeld.
 - De exitafspraken zelf staan in het contract (D1.03 en D2.MIN.06).
 grondslag_oorspronkelijk: BIO2 5.20.06 OVM | ISO 27002:2022 §5.20
 status: concept
