@@ -406,3 +406,20 @@ regels:
       in:
       - n2
       - n3
+- id: ot
+  omschrijving: Operationele technologie (OT)
+  voorwaarde:
+    vraag: type
+    in:
+    - ot
+- id: ot_lokaal
+  omschrijving: OT op belangniveau laag of midden (CSIR LT12; bij hoog geldt LT13)
+  voorwaarde:
+    alle:
+    - vraag: type
+      in:
+      - ot
+    - vraag: belangniveau
+      in:
+      - n1
+      - n2

@@ -153,6 +153,16 @@ for i, e in EISEN.items():
     tekst = " ".join([e["eis"], e.get("pve_tekst", "")] + list(e.get("per_niveau", {}).values()) + [a["tekst"] for a in e.get("aanvullingen", [])])
     for m in re.findall(r"\b(?:\d+|een|elke \d+) (?:uur|dagen|werkdagen|kalenderdagen|week|weken|maand|maanden|jaar)\b|\d+(?:,\d+)?%|elk halfjaar|CVSS", tekst):
         eis(m in TOEGESTAAN.get(i, ""), f"{i}: '{m}' staat in de tekst zonder bron of invulveld")
+# 5f2. OT: vijf eigen eisen, alleen bij OT; de CSIR is een richtlijn en nooit de enige bron (besluit 24 december 2026)
+OT = {f"D3.OT.0{i}" for i in range(1, 6)}
+for t, n in product(TYPEN, ORDE):
+    eis(selectie(**BASIS, type=t, belangniveau=n) & OT == (OT if t == "ot" else set()), f"{t} {n}: OT-eisen op de verkeerde plek")
+eis({i for i, e in EISEN.items() if any(a["als"] == "ot" for a in e.get("aanvullingen", []))} == {"D1.02", "D3.MIN.02", "D3.P.02", "D3.P.03", "D3.P.16"}, "aanvulling OT staat bij de verkeerde eisen")
+eis(not voldoet(REGELS["ot_lokaal"], {"type": "ot", "belangniveau": "n3"}), "lokale bediening met alleen een wachtwoord mag niet bij belangniveau hoog")
+for i, e in EISEN.items():
+    csir = [b for b in e["bronnen"] if b.startswith("CSIR:")]
+    eis(not csir or len(csir) < len(e["bronnen"]), f"{i}: steunt alleen op de CSIR")
+eis(sum(b["kader"] == "CSIR" for b in M["bronnen"].values()) == 203, "de CSIR hoort 203 maatregelen te hebben")
 # 5g. geen vrijwillige toepassing van de ABRO meer; elke D1-eis over leveranciers steunt ook buiten de BIO2 op het Cbb waar dat kan
 eis("abro_vrijwillig" not in {q["sleutel"] for s in M["stappen"] for q in s["vragen"]}, "vraag E5 (ABRO vrijwillig) hoort te zijn vervallen")
 for i in ("D1.01", "D1.02", "D1.03", "D1.04", "D1.05", "D1.07", "D1.08", "D1.10"):

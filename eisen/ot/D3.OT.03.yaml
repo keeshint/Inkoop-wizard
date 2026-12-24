@@ -1,0 +1,37 @@
+id: D3.OT.03
+titel: Onderhoudsapparatuur en gegevensdragers
+domein: D3
+categorie: ot
+eis: >-
+  De leverancier sluit eigen laptops, meetapparatuur en gegevensdragers alleen aan na toestemming van de
+  opdrachtgever. Hij controleert ze vooraf op malware en kan dat aantonen.
+pve_tekst: >-
+  Opdrachtnemer sluit eigen laptops, meetapparatuur en gegevensdragers alleen aan na toestemming van
+  opdrachtgever. Hij controleert ze vooraf op malware en kan dat aantonen.
+niveau: normatief
+moscow: must
+activatie: always
+van_toepassing:
+  type:
+  - ot
+verificatie:
+  n1: >-
+    Werkwijze beschreven.
+  n2: >-
+    Registratie van toestemming en controle op verzoek ingezien.
+  n3: >-
+    Registratie van toestemming en controle beoordeeld.
+bronnen:
+- BIO2:8.07.04
+- ISO27002:7.10
+- ISO27002:8.7
+- CSIR:NP7
+- CSIR:AP5
+- CSIR:TMe18
+- CSIR:OP12
+- CSIR:OT5
+opmerkingen:
+- >-
+  Beoordeeld in het OT-voorstel (besluit Kees Hintzbergen, 24 december 2026). De CSIR is een richtlijn en geen
+  wettelijke eis.
+status: beoordeeld

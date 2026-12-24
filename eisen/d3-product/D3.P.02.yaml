@@ -36,6 +36,9 @@ aanvullingen:
     gegevens wordt gelogd, zonder medische inhoud in de logregel. Loggegevens blijven minimaal 5 jaar
     beschikbaar vanaf het moment van vastleggen, ook na het einde van de overeenkomst. De opdrachtgever kan
     een patiënt een leesbaar overzicht geven van wie zijn gegevens heeft ingezien.
+- als: ot
+  tekst: >-
+    Het systeem heeft een aansluiting waarmee het netwerkverkeer permanent of incidenteel te analyseren is.
 niveau: normatief
 moscow: must
 activatie: always
@@ -63,8 +66,13 @@ bronnen:
 - NEN7513:6
 - NEN7513:8.3
 - NEN7513:9.2
+- CSIR:MP9
+- CSIR:MT17
+- CSIR:MT19
 grondslag_oorspronkelijk: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
 opmerkingen:
+- >-
+  De aanvulling voor OT is beoordeeld in het OT-voorstel (besluit Kees Hintzbergen, 24 december 2026).
 - >-
   Het Cbb vraagt een vooraf bepaalde bewaarperiode en noemt geen termijn (art. 8, zesde lid). Bij
   persoonsgegevens is langer bewaren niet vanzelf beter. De ABRO en NEN 7513 hebben eigen termijnen.
