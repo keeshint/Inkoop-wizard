@@ -19,6 +19,11 @@ aanvullingen:
   tekst: >-
     Fiscale gegevens mogen alleen naar de leverancier voor zover dat nodig is voor de uitvoering van de
     belastingwet of voor de invordering (art. 67 AWR en art. 67 Invorderingswet 1990).
+- als: privacy
+  tekst: >-
+    Stel bij persoonsgegevens vast of het verwerken is toegestaan. Het BSN mag alleen worden gebruikt als
+    dat bij wet is bepaald (UAVG art. 46). Voor bijzondere en strafrechtelijke persoonsgegevens is een
+    wettelijke uitzondering nodig (UAVG art. 22 tot en met 33).
 niveau: verplicht
 moscow: must
 activatie: always
@@ -33,8 +38,14 @@ bronnen:
 - NEN7510-2:5.38
 - AWR:67-lid-1
 - IW1990:67-lid-1
+- UAVG:22
+- UAVG:31
+- UAVG:46
 grondslag_oorspronkelijk: BIO2 5.19.01 OVM | ISO 27002:2022 §5.19
 opmerkingen:
+- >-
+  De aanvulling voor persoonsgegevens is van 24 december 2026 en is nog niet beoordeeld. De UAVG richt zich
+  tot de opdrachtgever; er volgt geen leverancierseis uit.
 - >-
   De aanvulling voor fiscale gegevens is van 23 december 2026 en is nog niet beoordeeld.
 - >-

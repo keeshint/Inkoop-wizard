@@ -35,7 +35,7 @@ De eisen op N1 zijn gelijk voor elke organisatie. Alleen de grondslag verschilt:
 
 ### Normen worden samengevoegd, niet gestapeld
 
-De basis is de Cbw, met voor overheden de BIO2. Zorg (NEN 7510), fiscale gegevens, ABRO en VIRBI komen daar alleen bij als ze van toepassing zijn. Ze kunnen de basis verzwaren, niet verlichten: is een aanvullende norm op een punt lichter, dan blijft de basis gelden (vergelijk Cbr art. 5, tweede lid: een ander normenkader mag alleen als het minstens gelijkwaardig is). Uitzondering: soms zegt de wet zelf dat een andere regeling in de plaats komt, zoals DORA (Cbw art. 22) en de UV 2024/2690 (Cbb art. 4).
+De basis is de Cbw, met voor overheden de BIO2. Zorg (NEN 7510), fiscale gegevens, ABRO en VIRBI komen daar alleen bij als ze van toepassing zijn. Ze kunnen de basis verzwaren, niet verlichten: is een aanvullende norm op een punt lichter, dan blijft de basis gelden (vergelijk Cbr art. 5, tweede lid: een ander normenkader mag alleen als het minstens gelijkwaardig is). Uitzondering: soms zegt de wet zelf dat een andere regeling in de plaats komt, zoals DORA (Cbw art. 22) en de NIS2-uitvoeringsverordening (EU) 2024/2690 (Cbb art. 4).
 
 Elk onderwerp heeft één eis, met alle normen die hetzelfde vragen als bron. Zo werkt een ISMS ook: één maatregel dekt meer normen af. Vraagt een norm echt meer, dan staat dat als `aanvullingen` bij dezelfde eis en verschijnt het alleen als die norm geldt (bijvoorbeeld bij persoonsgegevens of zorggegevens). Bij verschillende termijnen geldt de strengste termijn die uit een norm volgt. De ABRO 2026 blijft als letterlijke set apart, omdat die tekst niet wordt herschreven.
 

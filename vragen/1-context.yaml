@@ -39,7 +39,7 @@ vragen:
   vraag: In welke sector valt uw organisatie volgens de Cbw?
   toelichting: >-
     Kies alle sectoren die gelden. De sector bepaalt de grondslag: per sector is er een ministeriële regeling. Voor
-    digitale dienstverleners geldt de UV 2024/2690 in plaats van Cbb art. 6 tot en met 18 (Cbb art. 4). Voor financiële
+    digitale dienstverleners geldt de NIS2-uitvoeringsverordening (EU) 2024/2690 in plaats van Cbb art. 6 tot en met 18 (Cbb art. 4). Voor financiële
     instellingen gaat DORA voor op de zorgplicht van de Cbw (Cbw art. 22).
   meerkeuze: true
   tonen_als:
@@ -136,7 +136,9 @@ vragen:
 - sleutel: privacy
   code: C
   vraag: Worden persoonsgegevens verwerkt (AVG art. 28)?
-  toelichting: 'Let op: BSN valt onder UAVG art. 46, niet onder AVG art. 9 (bijzonder persoonsgegevens).'
+  toelichting: >-
+    Bijzondere persoonsgegevens zijn bijvoorbeeld gegevens over gezondheid, geloof of etnische afkomst (AVG art. 9). Het BSN
+    en strafrechtelijke gegevens horen daar niet bij, maar hebben eigen regels: UAVG art. 46 en art. 31 tot en met 33.
   opties:
   - waarde: nee
     label: Nee

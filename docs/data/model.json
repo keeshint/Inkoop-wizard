@@ -81,13 +81,13 @@
    "D2.P.10",
    "D2.P.11"
   ],
-  "aantal_bronnen": 5302,
+  "aantal_bronnen": 5305,
   "versie": "0.10",
-  "code": "484ff321",
-  "gebouwd_op": "2026-12-23T15:51:01Z",
+  "code": "da039041",
+  "gebouwd_op": "2026-12-24T15:08:16Z",
   "adres": "https://keeshint.github.io/Inkoop-wizard/",
   "verhuisd_naar": "",
-  "gebouwd": "2026-12-23"
+  "gebouwd": "2026-12-24"
  },
  "categorieen": [
   {
@@ -928,7 +928,7 @@
      "sleutel": "sector",
      "code": "Ba",
      "vraag": "In welke sector valt uw organisatie volgens de Cbw?",
-     "toelichting": "Kies alle sectoren die gelden. De sector bepaalt de grondslag: per sector is er een ministeriële regeling. Voor digitale dienstverleners geldt de UV 2024/2690 in plaats van Cbb art. 6 tot en met 18 (Cbb art. 4). Voor financiële instellingen gaat DORA voor op de zorgplicht van de Cbw (Cbw art. 22).",
+     "toelichting": "Kies alle sectoren die gelden. De sector bepaalt de grondslag: per sector is er een ministeriële regeling. Voor digitale dienstverleners geldt de NIS2-uitvoeringsverordening (EU) 2024/2690 in plaats van Cbb art. 6 tot en met 18 (Cbb art. 4). Voor financiële instellingen gaat DORA voor op de zorgplicht van de Cbw (Cbw art. 22).",
      "meerkeuze": true,
      "tonen_als": {
       "alle": [
@@ -1078,7 +1078,7 @@
      "sleutel": "privacy",
      "code": "C",
      "vraag": "Worden persoonsgegevens verwerkt (AVG art. 28)?",
-     "toelichting": "Let op: BSN valt onder UAVG art. 46, niet onder AVG art. 9 (bijzonder persoonsgegevens).",
+     "toelichting": "Bijzondere persoonsgegevens zijn bijvoorbeeld gegevens over gezondheid, geloof of etnische afkomst (AVG art. 9). Het BSN en strafrechtelijke gegevens horen daar niet bij, maar hebben eigen regels: UAVG art. 46 en art. 31 tot en met 33.",
      "opties": [
       {
        "waarde": "nee",
@@ -3538,7 +3538,7 @@
   },
   "UV2024-2690": {
    "code": "UV2024-2690",
-   "naam": "Uitvoeringsverordening (EU) 2024/2690",
+   "naam": "NIS2-uitvoeringsverordening (EU) 2024/2690",
    "soort": "verordening",
    "publicatie": "Publicatieblad van de Europese Unie, L-serie, 2024/2690 van 18 oktober 2024 (Uitvoeringsverordening (EU) 2024/2690 van de Commissie van 17 oktober 2024)",
    "volledig": true,
@@ -3551,6 +3551,13 @@
    "publicatie": "Publicatieblad van de Europese Unie L 119 van 4 mei 2016 (Verordening (EU) 2016/679), met rectificaties PB L 127 van 23 mei 2018 en PB L 74 van 4 maart 2021",
    "volledig": true,
    "link": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:32016R0679"
+  },
+  "UAVG": {
+   "code": "UAVG",
+   "naam": "Uitvoeringswet AVG (UAVG)",
+   "soort": "wet",
+   "publicatie": "Staatsblad 2018, 144; gewijzigd per 1 september 2026 (Staatsblad 2026, 154 en 196)",
+   "link": "https://wetten.overheid.nl/BWBR0040940/"
   },
   "IBD-BP-AVG": {
    "code": "IBD-BP-AVG",
@@ -40161,6 +40168,24 @@
    "tekst": "De maatregelen, bedoeld in artikel 21, eerste lid, van de wet en hoofdstuk 4 van het besluit: a. voldoen aantoonbaar aan het bepaalde in NEN 7510; b. voldoen aantoonbaar aan het bepaalde de NEN-ISO-IEC 27001 en NEN-ISO-IEC-27002; of c. hebben aantoonbaar een gelijkwaardig beschermingsniveau.",
    "kader": "RegZorg"
   },
+  "UAVG:22": {
+   "id": "UAVG:22",
+   "vindplaats": "art. 22",
+   "titel": "Verwerkingsverbod bijzondere categorieën persoonsgegevens",
+   "kader": "UAVG"
+  },
+  "UAVG:31": {
+   "id": "UAVG:31",
+   "vindplaats": "art. 31",
+   "titel": "Persoonsgegevens van strafrechtelijke aard",
+   "kader": "UAVG"
+  },
+  "UAVG:46": {
+   "id": "UAVG:46",
+   "vindplaats": "art. 46",
+   "titel": "Verwerking nationaal identificatienummer",
+   "kader": "UAVG"
+  },
   "UV2024-2690:1": {
    "id": "UV2024-2690:1",
    "vindplaats": "art. 1",
@@ -44030,6 +44055,10 @@
     {
      "als": "fiscaal",
      "tekst": "Fiscale gegevens mogen alleen naar de leverancier voor zover dat nodig is voor de uitvoering van de belastingwet of voor de invordering (art. 67 AWR en art. 67 Invorderingswet 1990)."
+    },
+    {
+     "als": "privacy",
+     "tekst": "Stel bij persoonsgegevens vast of het verwerken is toegestaan. Het BSN mag alleen worden gebruikt als dat bij wet is bepaald (UAVG art. 46). Voor bijzondere en strafrechtelijke persoonsgegevens is een wettelijke uitzondering nodig (UAVG art. 22 tot en met 33)."
     }
    ],
    "niveau": "verplicht",
@@ -44046,10 +44075,14 @@
     "DORA:28-lid-4-sub-a",
     "NEN7510-2:5.38",
     "AWR:67-lid-1",
-    "IW1990:67-lid-1"
+    "IW1990:67-lid-1",
+    "UAVG:22",
+    "UAVG:31",
+    "UAVG:46"
    ],
    "grondslag_oorspronkelijk": "BIO2 5.19.01 OVM | ISO 27002:2022 §5.19",
    "opmerkingen": [
+    "De aanvulling voor persoonsgegevens is van 24 december 2026 en is nog niet beoordeeld. De UAVG richt zich tot de opdrachtgever; er volgt geen leverancierseis uit.",
     "De aanvulling voor fiscale gegevens is van 23 december 2026 en is nog niet beoordeeld.",
     "De aanvulling voor zorggegevens is van 23 december 2026 en is nog niet beoordeeld.",
     "De aanvulling voor DORA is van 23 december 2026 en is nog niet beoordeeld."
@@ -46718,6 +46751,15 @@
   "IW1990:67-lid-1": [
    "D1.02",
    "D2.13"
+  ],
+  "UAVG:22": [
+   "D1.02"
+  ],
+  "UAVG:31": [
+   "D1.02"
+  ],
+  "UAVG:46": [
+   "D1.02"
   ],
   "BIO2:5.20.01": [
    "D1.03",
