@@ -1,0 +1,38 @@
+id: D2.17
+titel: Ingrijpende veranderingen bij de leverancier melden
+domein: D2
+categorie: d2-leverancier
+eis: >-
+  De leverancier meldt direct als een verandering in zijn organisatie de levering kan raken, zoals surseance
+  van betaling, faillissement, een fusie of overname, of het besluit om met het product of de dienst te
+  stoppen.
+pve_tekst: >-
+  Opdrachtnemer meldt direct als een verandering in zijn organisatie de levering kan raken, zoals surseance
+  van betaling, faillissement, een fusie of overname, of het besluit om met het product of de dienst te
+  stoppen.
+niveau: aanbevolen
+moscow: should
+activatie: always
+van_toepassing:
+  belang_min: n2
+verificatie:
+  n1: >-
+    N.v.t.
+  n2: >-
+    Meldplicht staat in het contract; contactpersoon bekend.
+  n3: >-
+    Meldplicht staat in het contract en komt aan bod in de jaarlijkse beoordeling.
+bronnen:
+- BIO2:5.23.01
+- ISO27002:5.22
+opmerkingen:
+- >-
+  Nieuw op 24 december 2026 en nog niet beoordeeld.
+- >-
+  Should, want geen norm verplicht dit buiten DORA en de ABRO (besluit Kees Hintzbergen, 24 december 2026).
+  BIO2 5.23.01 vraagt bij clouddiensten wel dat de organisatie de risico's van belangrijke wijzigingen bij de
+  leverancier beoordeelt; daarvoor moet zij die kennen.
+- >-
+  Onder de ABRO meldt de leverancier dit al aan het NBIV (ABRO 2026, 1.3.4). Voor een kritieke of belangrijke
+  functie onder DORA staat het in D2.16.
+status: concept

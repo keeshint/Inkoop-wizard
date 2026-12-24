@@ -1,0 +1,40 @@
+id: D2.18
+titel: Doorwerken als de leverancier wegvalt
+domein: D2
+categorie: d2-leverancier
+eis: >-
+  De leverancier beschrijft hoe de opdrachtgever het product of de dienst kan blijven gebruiken, of veilig kan
+  afbouwen, als de leverancier failliet gaat of stopt. Dat kan bijvoorbeeld door broncode en documentatie bij
+  een onafhankelijke partij in bewaring te geven (escrow). De opdrachtgever houdt in elk geval toegang tot
+  zijn gegevens.
+pve_tekst: >-
+  Opdrachtnemer beschrijft hoe opdrachtgever het product of de dienst kan blijven gebruiken, of veilig kan
+  afbouwen, als opdrachtnemer failliet gaat of stopt. Dat kan bijvoorbeeld door broncode en documentatie bij
+  een onafhankelijke partij in bewaring te geven (escrow). Opdrachtgever houdt in elk geval toegang tot zijn
+  gegevens.
+eigen_keuze: true
+niveau: aanbevolen
+moscow: should
+activatie: always
+van_toepassing:
+  belang_min: n3
+verificatie:
+  n1: >-
+    N.v.t.
+  n2: >-
+    N.v.t.
+  n3: >-
+    Beschrijving ontvangen en op haalbaarheid beoordeeld; bij escrow is de overeenkomst gezien.
+bronnen:
+- BIO2:5.20.06
+- ISO27002:5.30
+opmerkingen:
+- >-
+  Nieuw op 24 december 2026 en nog niet beoordeeld.
+- >-
+  Should en alleen bij belangniveau hoog. Geen norm vraagt escrow; BIO2 5.20.06 vraagt wel een uitgewerkte
+  exit-strategie en een afweging of de afhankelijkheid beheersbaar is.
+- >-
+  Voor financiële entiteiten staat de toegang tot gegevens bij insolventie als plicht in D2.MIN.06 (DORA art.
+  30).
+status: concept
