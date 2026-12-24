@@ -1,6 +1,6 @@
 {
  "meta": {
-  "aantal_eisen": 85,
+  "aantal_eisen": 87,
   "vervallen_eisen": [
    "D2.ABRO.01",
    "D2.ABRO.02",
@@ -82,9 +82,9 @@
    "D2.P.11"
   ],
   "aantal_bronnen": 5508,
-  "versie": "0.15",
-  "code": "e75be52f",
-  "gebouwd_op": "2026-12-24T21:51:19Z",
+  "versie": "0.16",
+  "code": "9788a527",
+  "gebouwd_op": "2026-12-24T22:15:12Z",
   "adres": "https://keeshint.github.io/Inkoop-wizard/",
   "verhuisd_naar": "",
   "gebouwd": "2026-12-24"
@@ -46139,7 +46139,7 @@
    "titel": "Clouddiensten inventariseren en classificeren",
    "domein": "D1",
    "categorie": "d1-eigen-organisatie",
-   "eis": "Leg vast welke clouddiensten de organisatie gebruikt en hoe belangrijk ze zijn, en beschrijf kort hoe ze worden gekozen, beoordeeld en beëindigd. Dit kan een onderdeel zijn van het leveranciersbeleid; een apart document is niet nodig. Het beleid wordt minimaal eens per drie jaar herzien. Het beleid wordt minimaal eens per drie jaar herzien. Bij het sluiten van het contract en daarna in de jaarlijkse beoordeling (D1.10) wordt gecontroleerd of de afspraken nog passen. Het contract noemt de situaties waarin het mag worden ontbonden.",
+   "eis": "Leg vast welke clouddiensten de organisatie gebruikt en hoe belangrijk ze zijn, en beschrijf kort hoe ze worden gekozen, beoordeeld en beëindigd. Dit kan een onderdeel zijn van het leveranciersbeleid; een apart document is niet nodig. Het beleid wordt minimaal eens per drie jaar herzien. Bij het sluiten van het contract en daarna in de jaarlijkse beoordeling (D1.10) wordt gecontroleerd of de afspraken nog passen. Het contract noemt de situaties waarin het mag worden ontbonden.",
    "niveau": "verplicht",
    "moscow": "should",
    "moscow_als": [
@@ -46212,7 +46212,7 @@
    "titel": "Opname in het algoritmeregister",
    "domein": "D1",
    "categorie": "d1-eigen-organisatie",
-   "eis": "De organisatie neemt het systeem op in het Nederlandse algoritmeregister, met een actuele beschrijving van doel, werking en risico. Dit is een afspraak en geen wettelijke plicht. Dit is een afspraak en geen wettelijke plicht.",
+   "eis": "De organisatie neemt het systeem op in het Nederlandse algoritmeregister, met een actuele beschrijving van doel, werking en risico. Dit is een afspraak en geen wettelijke plicht.",
    "niveau": "aanbevolen",
    "moscow": "should",
    "moscow_als": [
@@ -46795,6 +46795,65 @@
    ],
    "opmerkingen": [
     "Een TLPT is alleen verplicht voor financiële entiteiten die de toezichthouder daarvoor aanwijst (DORA art. 26). DORA vraagt wel van elk contract voor een kritieke of belangrijke functie dat de leverancier eraan meewerkt."
+   ],
+   "status": "beoordeeld"
+  },
+  {
+   "id": "D2.17",
+   "titel": "Ingrijpende veranderingen bij de leverancier melden",
+   "domein": "D2",
+   "categorie": "d2-leverancier",
+   "eis": "De leverancier meldt direct als een verandering in zijn organisatie de levering kan raken, zoals surseance van betaling, faillissement, een fusie of overname, of het besluit om met het product of de dienst te stoppen.",
+   "pve_tekst": "Opdrachtnemer meldt direct als een verandering in zijn organisatie de levering kan raken, zoals surseance van betaling, faillissement, een fusie of overname, of het besluit om met het product of de dienst te stoppen.",
+   "niveau": "aanbevolen",
+   "moscow": "should",
+   "activatie": "always",
+   "van_toepassing": {
+    "belang_min": "n2"
+   },
+   "verificatie": {
+    "n1": "N.v.t.",
+    "n2": "Meldplicht staat in het contract; contactpersoon bekend.",
+    "n3": "Meldplicht staat in het contract en komt aan bod in de jaarlijkse beoordeling."
+   },
+   "bronnen": [
+    "BIO2:5.23.01",
+    "ISO27002:5.22"
+   ],
+   "opmerkingen": [
+    "Nieuw op 24 december 2026, beoordeeld door Kees Hintzbergen op 24 december 2026.",
+    "Should, want geen norm verplicht dit buiten DORA en de ABRO (besluit Kees Hintzbergen, 24 december 2026). BIO2 5.23.01 vraagt bij clouddiensten wel dat de organisatie de risico's van belangrijke wijzigingen bij de leverancier beoordeelt; daarvoor moet zij die kennen.",
+    "Onder de ABRO meldt de leverancier dit al aan het NBIV (ABRO 2026, 1.3.4). Voor een kritieke of belangrijke functie onder DORA staat het in D2.16."
+   ],
+   "status": "beoordeeld"
+  },
+  {
+   "id": "D2.18",
+   "titel": "Doorwerken als de leverancier wegvalt",
+   "domein": "D2",
+   "categorie": "d2-leverancier",
+   "eis": "De leverancier beschrijft hoe de opdrachtgever het product of de dienst kan blijven gebruiken, of veilig kan afbouwen, als de leverancier failliet gaat of stopt. Dat kan bijvoorbeeld door broncode en documentatie bij een onafhankelijke partij in bewaring te geven (escrow). De opdrachtgever houdt in elk geval toegang tot zijn gegevens.",
+   "pve_tekst": "Opdrachtnemer beschrijft hoe opdrachtgever het product of de dienst kan blijven gebruiken, of veilig kan afbouwen, als opdrachtnemer failliet gaat of stopt. Dat kan bijvoorbeeld door broncode en documentatie bij een onafhankelijke partij in bewaring te geven (escrow). Opdrachtgever houdt in elk geval toegang tot zijn gegevens.",
+   "eigen_keuze": true,
+   "niveau": "aanbevolen",
+   "moscow": "should",
+   "activatie": "always",
+   "van_toepassing": {
+    "belang_min": "n3"
+   },
+   "verificatie": {
+    "n1": "N.v.t.",
+    "n2": "N.v.t.",
+    "n3": "Beschrijving ontvangen en op haalbaarheid beoordeeld; bij escrow is de overeenkomst gezien."
+   },
+   "bronnen": [
+    "BIO2:5.20.06",
+    "ISO27002:5.30"
+   ],
+   "opmerkingen": [
+    "Nieuw op 24 december 2026, beoordeeld door Kees Hintzbergen op 24 december 2026.",
+    "Should en alleen bij belangniveau hoog. Geen norm vraagt escrow; BIO2 5.20.06 vraagt wel een uitgewerkte exit-strategie en een afweging of de afhankelijkheid beheersbaar is.",
+    "Voor financiële entiteiten staat de toegang tot gegevens bij insolventie als plicht in D2.MIN.06 (DORA art. 30)."
    ],
    "status": "beoordeeld"
   },
@@ -47434,10 +47493,10 @@
     "UV2024-2690:Bijlage-13.3.1"
    ],
    "opmerkingen": [
-    "Nieuw op 24 december 2026 en nog niet beoordeeld.",
+    "Nieuw op 24 december 2026, beoordeeld door Kees Hintzbergen op 24 december 2026.",
     "De BIO2 heeft over fysieke beveiliging bijna geen overheidsmaatregelen; daar is ISO 27002 de basis. De zin over één beveiligde zone komt uit BIO2 7.01.02. De Cbw noemt de fysieke omgeving van systemen in art. 21, derde lid."
    ],
-   "status": "concept"
+   "status": "beoordeeld"
   },
   {
    "id": "D3.S.17",
@@ -47474,10 +47533,10 @@
     "RegLVVN:5-lid-3"
    ],
    "opmerkingen": [
-    "Nieuw op 24 december 2026 en nog niet beoordeeld.",
+    "Nieuw op 24 december 2026, beoordeeld door Kees Hintzbergen op 24 december 2026.",
     "De eis geldt voor wat de leverancier zelf beheert. Bij IaaS beheert de opdrachtgever de eigen servers en regelt hij daar zelf de bescherming."
    ],
-   "status": "concept"
+   "status": "beoordeeld"
   },
   {
    "id": "D3.S.18",
@@ -47515,10 +47574,10 @@
     "NEN7510-2:7.10"
    ],
    "opmerkingen": [
-    "Nieuw op 24 december 2026 en nog niet beoordeeld.",
+    "Nieuw op 24 december 2026, beoordeeld door Kees Hintzbergen op 24 december 2026.",
     "Het vernietigen van gegevens bij het einde van het contract staat in D2.MIN.06. Deze eis gaat over media en apparatuur tijdens de looptijd."
    ],
-   "status": "concept"
+   "status": "beoordeeld"
   },
   {
    "id": "D3.P.02",
@@ -49015,6 +49074,7 @@
    "D1.05",
    "D1.10",
    "D1.11",
+   "D2.17",
    "D2.MIN.04",
    "D2.MIN.05",
    "D2.MIN.09"
@@ -49134,6 +49194,7 @@
   "BIO2:5.20.06": [
    "D1.03",
    "D1.07",
+   "D2.18",
    "D2.MIN.06"
   ],
   "BIO2:5.21.03": [
@@ -49265,7 +49326,8 @@
    "D1.11"
   ],
   "BIO2:5.23.01": [
-   "D1.12"
+   "D1.12",
+   "D2.17"
   ],
   "ISO27002:5.23": [
    "D1.12",
@@ -49499,6 +49561,10 @@
    "D2.16",
    "D3.S.01"
   ],
+  "ISO27002:5.30": [
+   "D2.18",
+   "D3.S.01"
+  ],
   "Cbb:9-lid-2": [
    "D3.S.01",
    "D3.S.15",
@@ -49507,9 +49573,6 @@
   "UV2024-2690:Bijlage-5.1.4": [
    "D3.S.01",
    "D3.S.14"
-  ],
-  "ISO27002:5.30": [
-   "D3.S.01"
   ],
   "ISO27002:8.14": [
    "D3.S.01"

@@ -163,6 +163,14 @@ for i, e in EISEN.items():
     csir = [b for b in e["bronnen"] if b.startswith("CSIR:")]
     eis(not csir or len(csir) < len(e["bronnen"]), f"{i}: steunt alleen op de CSIR")
 eis(sum(b["kader"] == "CSIR" for b in M["bronnen"].values()) == 203, "de CSIR hoort 203 maatregelen te hebben")
+# 5f3. continuïteit van de leverancier: geen norm, dus should en nooit bij belangniveau laag (besluit 24 december 2026)
+eis(EISEN["D2.17"]["moscow"] == EISEN["D2.18"]["moscow"] == "should", "D2.17 en D2.18 horen should te zijn")
+eis(not {"D2.17", "D2.18"} & selectie(**BASIS, type="saas", belangniveau="n1"), "D2.17 en D2.18 horen niet bij belangniveau laag")
+# 5f4. geen dubbele zinnen
+for i, e in EISEN.items():
+    for k in ("eis", "pve_tekst"):
+        z = re.split(r"(?<=\.)\s", e.get(k) or "")
+        eis(len(z) == len(set(z)), f"{i}: dubbele zin in {k}")
 # 5g. geen vrijwillige toepassing van de ABRO meer; elke D1-eis over leveranciers steunt ook buiten de BIO2 op het Cbb waar dat kan
 eis("abro_vrijwillig" not in {q["sleutel"] for s in M["stappen"] for q in s["vragen"]}, "vraag E5 (ABRO vrijwillig) hoort te zijn vervallen")
 for i in ("D1.01", "D1.02", "D1.03", "D1.04", "D1.05", "D1.07", "D1.08", "D1.10"):
