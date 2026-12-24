@@ -41,6 +41,11 @@
         "link": { "type": "object", "additionalProperties": false, "required": ["label", "url"], "description": "Verwijzing naar een extern hulpmiddel",
           "properties": { "label": { "type": "string" }, "url": { "type": "string", "pattern": "^https://" } } },
         "verplicht": { "type": "boolean" },
+        "popup_bij": { "type": "string", "description": "Vraag verschijnt als pop-up zodra dit antwoord op de vorige vraag wordt gekozen" },
+        "vooraf": { "type": "array", "minItems": 1, "description": "Antwoord dat volgt uit een eerder antwoord; de gebruiker kan het wijzigen", "items": {
+          "type": "object", "additionalProperties": false, "required": ["als", "waarde", "reden"],
+          "properties": { "als": { "$ref": "#/$defs/voorwaarde" }, "waarde": { "type": "string" }, "reden": { "type": "string" },
+            "wet": { "type": "boolean", "description": "Het antwoord volgt uit een wet: afwijken geeft een melding" } } } },
         "tonen_als": { "$ref": "#/$defs/voorwaarde" },
         "opties": { "type": "array", "minItems": 2, "items": { "$ref": "#/$defs/optie" } }
       } } }

@@ -16,6 +16,15 @@ afgeleid:
     - ja
     - nee
     berekend_in: leidAf
+  organisatie:
+    label: Soort organisatie (hoofdgroep)
+    waarden:
+    - rijk
+    - decentraal
+    - waterschap
+    - anders
+    - privaat
+    berekend_in: leidAf
   bestuurslaag:
     label: Bestuurslaag
     waarden:

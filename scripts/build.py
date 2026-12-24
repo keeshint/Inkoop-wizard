@@ -184,6 +184,10 @@ def main():
         for q in st["vragen"]:
             if "tonen_als" in q:
                 check_voorwaarde(q["tonen_als"], f"vragen/{st['_bestand']}: {q['sleutel']}")
+            for v in q.get("vooraf", []):
+                check_voorwaarde(v["als"], f"vragen/{st['_bestand']}: {q['sleutel']} (vooraf)")
+                if v["waarde"] not in (sleutels[q["sleutel"]] or []):
+                    fouten.append(f"vragen/{st['_bestand']}: {q['sleutel']}: '{v['waarde']}' (vooraf) is geen geldig antwoord")
 
     # --- bronnen
     bronnen, kaders = {}, {}
