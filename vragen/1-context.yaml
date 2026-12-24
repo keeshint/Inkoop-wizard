@@ -156,57 +156,6 @@ vragen:
     label: Ja
   - waarde: nee
     label: Nee
-- sleutel: privacy
-  code: C
-  vraag: Worden persoonsgegevens verwerkt (AVG art. 28)?
-  toelichting: >-
-    Bijzondere persoonsgegevens zijn bijvoorbeeld gegevens over gezondheid, geloof of etnische afkomst (AVG art. 9). Het BSN
-    en strafrechtelijke gegevens horen daar niet bij, maar hebben eigen regels: UAVG art. 46 en art. 31 tot en met 33.
-  opties:
-  - waarde: nee
-    label: Nee
-  - waarde: basis
-    label: Gewone persoonsgegevens
-  - waarde: bijzonder
-    label: Bijzondere persoonsgegevens
-- sleutel: fiscaal
-  code: C1
-  vraag: Krijgt de leverancier toegang tot fiscale gegevens?
-  toelichting: >-
-    Gegevens over personen of bedrijven die uw organisatie heeft door het heffen of invorderen van belastingen, zoals
-    aangiften, aanslagen en betalingen. Dit geldt voor de Belastingdienst, en ook voor de belastingen van gemeenten, provincies
-    en waterschappen. Gegevens over bedrijven zijn geen persoonsgegevens, maar vallen wel onder de fiscale geheimhouding.
-  tonen_als:
-    vraag: organisatie
-    in:
-    - rijk
-    - decentraal
-    - waterschap
-    - anders
-  opties:
-  - waarde: ja
-    label: Ja
-  - waarde: nee
-    label: Nee
-- sleutel: nen7510
-  code: D
-  vraag: Betreft het zorggegevens waarop NEN 7510 van toepassing is?
-  toelichting: >-
-    Bijvoorbeeld een patiëntdossier, een zorgportaal of een medisch apparaat dat gegevens van patiënten vastlegt. Zorgaanbieders
-    zijn verplicht NEN 7510, NEN 7512 en NEN 7513 te volgen (Besluit elektronische gegevensverwerking door
-    zorgaanbieders).
-  vooraf:
-  - als:
-      vraag: privacy
-      in:
-      - nee
-    waarde: nee
-    reden: Zonder persoonsgegevens zijn er ook geen zorggegevens van patiënten.
-  opties:
-  - waarde: ja
-    label: Ja
-  - waarde: nee
-    label: Nee
 - sleutel: type
   code: F
   vraag: Type in te kopen product of dienst?
@@ -259,16 +208,16 @@ vragen:
     toelichting: "Bodycams, drones, ANPR-handhelds, scanauto's"
   - waarde: verlichting
     label: Verlichting en IoT
-    toelichting: Openbare verlichting, slimme lichtmasten, sensoren buiten
+    toelichting: Openbare verlichting, slimme lichtmasten, sensoren buiten. Draait vaak deels op een platform van de leverancier; zie eis D3.OT.02
   - waarde: parkeren
     label: Parkeervoorzieningen
     toelichting: Parkeergarages, slagbomen, bollards, betaalautomaten
   - waarde: laden
     label: Laadinfrastructuur
-    toelichting: Laadpalen en het beheerplatform
+    toelichting: Laadpalen en het beheerplatform. Draait vaak deels op een platform van de leverancier; zie eis D3.OT.02
   - waarde: energie
     label: Energiebeheer
-    toelichting: Zonnepanelen, omvormers, batterijopslag, energiebeheer
+    toelichting: Zonnepanelen, omvormers, batterijopslag, energiebeheer. Draait vaak deels op een platform van de leverancier; zie eis D3.OT.02
   - waarde: gebouw
     label: Gebouwbeheer
     toelichting: Klimaatbeheer, elektronisch toegangsbeheer, gebouwbeheersysteem
@@ -277,10 +226,10 @@ vragen:
     toelichting: Zwembaden, ijsbanen, sporthallen, fonteinen, irrigatie
   - waarde: afval
     label: Afval en milieu
-    toelichting: Sensoren in afvalcontainers, milieumonitoring
+    toelichting: Sensoren in afvalcontainers, milieumonitoring. Draait vaak deels op een platform van de leverancier; zie eis D3.OT.02
   - waarde: grondwater
     label: Grondwater en sensoren
-    toelichting: Peilbuizen, grondwatermonitoring, drainagesensoren
+    toelichting: Peilbuizen, grondwatermonitoring, drainagesensoren. Draait vaak deels op een platform van de leverancier; zie eis D3.OT.02
   - waarde: ander
     label: Ander OT-systeem
     toelichting: Staat het er niet bij, kies dan deze
@@ -371,6 +320,65 @@ vragen:
     - decentraal
     - waterschap
     - anders
+- sleutel: privacy
+  code: C
+  vraag: Worden persoonsgegevens verwerkt (AVG art. 28)?
+  toelichting: >-
+    Bijzondere persoonsgegevens zijn bijvoorbeeld gegevens over gezondheid, geloof of etnische afkomst (AVG art. 9). Het BSN
+    en strafrechtelijke gegevens horen daar niet bij, maar hebben eigen regels: UAVG art. 46 en art. 31 tot en met 33.
+  vooraf:
+  - als:
+      vraag: ot_object
+      in:
+      - cameras
+      - handhaving
+    waarde: basis
+    reden: Beelden van herkenbare personen en kentekens zijn persoonsgegevens.
+  opties:
+  - waarde: nee
+    label: Nee
+  - waarde: basis
+    label: Gewone persoonsgegevens
+  - waarde: bijzonder
+    label: Bijzondere persoonsgegevens
+- sleutel: fiscaal
+  code: C1
+  vraag: Krijgt de leverancier toegang tot fiscale gegevens?
+  toelichting: >-
+    Gegevens over personen of bedrijven die uw organisatie heeft door het heffen of invorderen van belastingen, zoals
+    aangiften, aanslagen en betalingen. Dit geldt voor de Belastingdienst, en ook voor de belastingen van gemeenten, provincies
+    en waterschappen. Gegevens over bedrijven zijn geen persoonsgegevens, maar vallen wel onder de fiscale geheimhouding.
+  tonen_als:
+    vraag: organisatie
+    in:
+    - rijk
+    - decentraal
+    - waterschap
+    - anders
+  opties:
+  - waarde: ja
+    label: Ja
+  - waarde: nee
+    label: Nee
+- sleutel: nen7510
+  code: D
+  vraag: Betreft het zorggegevens waarop NEN 7510 van toepassing is?
+  toelichting: >-
+    Bijvoorbeeld een patiëntdossier, een zorgportaal of een medisch apparaat dat gegevens van patiënten vastlegt. Zorgaanbieders
+    zijn verplicht NEN 7510, NEN 7512 en NEN 7513 te volgen (Besluit elektronische gegevensverwerking door
+    zorgaanbieders).
+  vooraf:
+  - als:
+      vraag: privacy
+      in:
+      - nee
+    waarde: nee
+    reden: Zonder persoonsgegevens zijn er ook geen zorggegevens van patiënten.
+  opties:
+  - waarde: ja
+    label: Ja
+  - waarde: nee
+    label: Nee
 - sleutel: inkoopvw
   code: H
   vraag: Welke inkoopvoorwaarden hanteert uw organisatie?

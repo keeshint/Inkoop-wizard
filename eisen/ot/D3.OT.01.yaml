@@ -1,0 +1,40 @@
+id: D3.OT.01
+titel: Beheer op afstand alleen tijdelijk
+domein: D3
+categorie: ot
+eis: >-
+  Toegang op afstand voor beheer en onderhoud staat alleen open voor de duur van het werk, na een
+  wijzigingsverzoek of een storingsmelding. De toegang loopt via de voorziening van de opdrachtgever, is
+  beveiligd en wordt bewaakt en gelogd. Een permanent openstaande verbinding is niet toegestaan.
+pve_tekst: >-
+  Toegang op afstand voor beheer en onderhoud staat alleen open voor de duur van het werk, na een
+  wijzigingsverzoek of een storingsmelding. De toegang loopt via de voorziening van opdrachtgever, is
+  beveiligd en wordt bewaakt en gelogd. Een permanent openstaande verbinding is niet toegestaan.
+niveau: normatief
+moscow: must
+activatie: always
+van_toepassing:
+  type:
+  - ot
+verificatie:
+  n1: >-
+    Werkwijze beschreven.
+  n2: >-
+    Werkwijze gedemonstreerd bij oplevering.
+  n3: >-
+    Overzicht van sessies periodiek beoordeeld.
+bronnen:
+- Cbb:15-lid-1
+- BIO2:8.05.01
+- ISO27002:8.20
+- CSIR:LP6
+- CSIR:LP12
+- CSIR:CT2
+opmerkingen:
+- >-
+  Beoordeeld in het OT-voorstel (besluit Kees Hintzbergen, 24 december 2026). De CSIR is een richtlijn en geen
+  wettelijke eis.
+- >-
+  BIO2 8.05.01 vraagt een risicoafweging die bepaalt onder welke voorwaarden en hoe lang een leverancier
+  toegang krijgt.
+status: beoordeeld

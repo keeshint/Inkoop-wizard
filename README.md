@@ -39,6 +39,10 @@ Het belangniveau is een eigen indeling van de tool; de BIO2 en de Cbw kennen haa
 
 Volgt een antwoord uit een eerder antwoord, dan vult de tool het vast in, met de reden erbij. In `vragen/` staat dat onder `vooraf`. De gebruiker kan het wijzigen; bij een antwoord dat uit een wet volgt (`wet: true`) geeft de tool dan een melding. Een vervolgvraag die maar bij een antwoord hoort, kan als pop-up verschijnen (`popup_bij`).
 
+### Operationele technologie (OT)
+
+Bij OT komen er vijf eisen bij (`eisen/ot/`) en krijgen vier bestaande eisen een aanvulling. De CSIR van Rijkswaterstaat en Het Waterschapshuis staat als bron bij die eisen. De BIO2 vraagt om OT mee te nemen, maar schrijft de CSIR niet voor; de CSIR maakt een eis dus niet verplicht. De tool vraagt niet naar het weerstandsniveau van de CSIR: van de 203 maatregelen in paragraaf 2.2 tot en met 2.10 gelden er 174 op alle vier de niveaus.
+
 ### Eigen keuzes zijn invulvelden
 
 Een getal of termijn die in geen norm staat, komt niet als eis van de tool in het programma van eisen. De tekst krijgt dan een invulveld (`{veld:id}`, beschreven onder `invulvelden`), met een voorbeeld en de tekst "keuze van de opdrachtgever, geen norm". Vult de opdrachtgever niets in, dan blijft er een open plek. Is een hele eis een eigen keuze, dan staat `eigen_keuze: true` in de eis.
@@ -80,6 +84,7 @@ scripts/import_bio2.py         leest deel 2 van de BIO2 opnieuw in uit de Staats
 scripts/import_eu_publicatieblad.py  leest gekozen artikelen uit DORA en de gedelegeerde verordeningen 2024/1773 en 2025/532
 scripts/import_openstandaarden.py  leest de Instructie rijksdienst (open standaarden) en het Besluit over HTTPS en HSTS
 scripts/import_sectorregelingen.py  leest de zorgplichtartikelen uit de vijf sectorregelingen bij de Cbw (Staatscourant, html)
+scripts/import_csir.py         leest de maatregelen uit hoofdstuk 2 van de CSIR 3.4 (Rijkswaterstaat en Het Waterschapshuis) letterlijk in
 scripts/import_wet.py          leest Cbw (Stb. 2026, 187), Cbb (Stb. 2026, 189) en Cbr (Stcrt. 2026, 27679) volledig in uit de officiële pdf
 scripts/import_avg.py          leest de AVG (PB L 119, 4.5.2016) in en past de rectificaties van 2018 en 2021 toe
 scripts/import_eu.py           leest een EU-verordening uit het Publicatieblad (L-serie) in: UV 2024/2690 en CRA (Verordening (EU) 2024/2847, met rectificaties)
@@ -155,7 +160,7 @@ Bij elke wijziging op `main` controleert GitHub Actions alle bestanden en public
 
 Bij hergebruik van de inhoud: vermeld de bron en geef aan of je iets hebt gewijzigd.
 
-De licentie geldt niet voor materiaal van derden, zoals de titels van ISO- en NEN-normen. Daarvoor blijven de voorwaarden van de rechthebbende gelden.
+De licentie geldt niet voor materiaal van derden, zoals de titels van ISO- en NEN-normen en de tekst van de CSIR (Rijkswaterstaat en Het Waterschapshuis). Daarvoor blijven de voorwaarden van de rechthebbende gelden.
 
 ## Normteksten worden niet gewijzigd
 

@@ -1,0 +1,32 @@
+id: D3.OT.05
+titel: Beveiliging aantonen bij oplevering en onderhoud
+domein: D3
+categorie: ot
+eis: >-
+  De leverancier toont bij de fabriekstest (FAT), de test op locatie (SAT) en na onderhoud aan dat de
+  beveiligingsfuncties werken, en levert het testverslag.
+pve_tekst: >-
+  Opdrachtnemer toont bij de fabriekstest (FAT), de test op locatie (SAT) en na onderhoud aan dat de
+  beveiligingsfuncties werken, en levert het testverslag.
+niveau: normatief
+moscow: must
+activatie: always
+van_toepassing:
+  type:
+  - ot
+verificatie:
+  n1: >-
+    Testverslag ontvangen.
+  n2: >-
+    Testverslag beoordeeld.
+  n3: >-
+    Opdrachtgever woont de test bij.
+bronnen:
+- BIO2:8.29.01
+- ISO27002:8.29
+- CSIR:OT3
+opmerkingen:
+- >-
+  Beoordeeld in het OT-voorstel (besluit Kees Hintzbergen, 24 december 2026). De CSIR is een richtlijn en geen
+  wettelijke eis.
+status: beoordeeld

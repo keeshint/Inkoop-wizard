@@ -28,6 +28,11 @@ per_niveau:
     Minder ernstige kwetsbaarheden zijn binnen {veld:minder_ernstig} verholpen.
   n3: >-
     Minder ernstige kwetsbaarheden zijn binnen {veld:minder_ernstig} verholpen.
+aanvullingen:
+- als: ot
+  tekst: >-
+    Kan een beveiligingsupdate niet worden geïnstalleerd, dan legt de leverancier de reden en de
+    risicoafweging schriftelijk vast en stelt hij een vervangende maatregel voor. De opdrachtgever beslist.
 niveau: verplicht
 moscow: must
 activatie: always
@@ -56,8 +61,13 @@ bronnen:
 - RegEZK:5-lid-3
 - RegLVVN:5-lid-2
 - RegLVVN:5-lid-3
+- CSIR:PP3
+- CSIR:PP4
+- CSIR:PP6
 grondslag_oorspronkelijk: CRA Bijlage I | Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
 opmerkingen:
+- >-
+  De aanvulling voor OT is beoordeeld in het OT-voorstel (besluit Kees Hintzbergen, 24 december 2026).
 - >-
   De week komt uit BIO2 8.08.01 en blijft ook onder de ABRO gelden. De andere termijnen staan in geen norm en
   zijn invulvelden (besluit Kees Hintzbergen, 24 december 2026).

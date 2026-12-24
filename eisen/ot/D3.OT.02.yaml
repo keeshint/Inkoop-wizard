@@ -1,0 +1,50 @@
+id: D3.OT.02
+titel: Gescheiden netwerk en beperkte koppelingen
+domein: D3
+categorie: ot
+eis: >-
+  Het OT-systeem is gescheiden van het kantoornetwerk en van internet. Verbindingen lopen alleen via de
+  beveiligde koppelpunten van de opdrachtgever en zijn beperkt tot wat nodig is. Veiligheidssystemen (safety)
+  zijn afgeschermd van ander verkeer. De leverancier levert een actueel overzicht van alle koppelingen. Draait
+  een deel op een platform van de leverancier, dan beschrijft hij die verbinding en de beveiliging ervan; de
+  opdrachtgever keurt haar vooraf goed.
+pve_tekst: >-
+  Het OT-systeem is gescheiden van het kantoornetwerk en van internet. Verbindingen lopen alleen via de
+  beveiligde koppelpunten van opdrachtgever en zijn beperkt tot wat nodig is. Veiligheidssystemen (safety)
+  zijn afgeschermd van ander verkeer. Opdrachtnemer levert een actueel overzicht van alle koppelingen. Draait
+  een deel op een platform van opdrachtnemer, dan beschrijft hij die verbinding en de beveiliging ervan;
+  opdrachtgever keurt haar vooraf goed.
+niveau: normatief
+moscow: must
+activatie: always
+van_toepassing:
+  type:
+  - ot
+verificatie:
+  n1: >-
+    Overzicht van koppelingen ontvangen.
+  n2: >-
+    Overzicht gecontroleerd bij oplevering.
+  n3: >-
+    Scheiding getest.
+bronnen:
+- BIO2:8.22.01
+- ISO27002:8.20
+- ISO27002:8.22
+- RegIenW:12-lid-4
+- RegKGG:44-lid-4
+- CSIR:NT1
+- CSIR:NT2
+- CSIR:NP1
+- CSIR:NP4
+- CSIR:NP5
+- CSIR:NP8
+opmerkingen:
+- >-
+  Beoordeeld in het OT-voorstel (besluit Kees Hintzbergen, 24 december 2026). De CSIR is een richtlijn en geen
+  wettelijke eis.
+- >-
+  De laatste zin over een platform van de leverancier is een eigen keuze en komt niet uit de CSIR. De CSIR
+  verbiedt rechtstreekse toegang vanuit andere netwerken (NP1); bij bijvoorbeeld laadpalen met een
+  beheerplatform is dat niet uitvoerbaar.
+status: beoordeeld

@@ -901,6 +901,7 @@
     if (k === "BesluitHTTPS") return voldoet(regels.internet_overheid.voorwaarde);
     if (["BIO2", "Awb", "Grondwet", "Algoritmeregister"].includes(k)) return T.a.bio2 === "ja";
     if (k === "AVG" || k === "UAVG" || k === "IBD-BP-AVG") return T.a.privacy !== "nee" || T.a.nen7510 === "ja";
+    if (k === "CSIR") return voldoet(regels.ot.voorwaarde);
     if (k === "AWR" || k === "IW1990") return voldoet(regels.fiscaal.voorwaarde);
     if (["NEN7510-1", "NEN7510-2", "NEN7512", "NEN7513", "NCS7510", "Wkkgz", "Begz", "BesluitLogging"].includes(k)) return T.a.nen7510 === "ja";
     return true;
@@ -909,8 +910,8 @@
   const plichtOpdrachtgever = (e, b) => e.domein !== "D1" && ["Cbw", "Cbb"].includes(D.bronnen[b].kader);
   const bronMetPlicht = (e) => (b) => bronLabel(b) + (plichtOpdrachtgever(e, b) ? " (grondslag: plicht van de opdrachtgever)" : "");
   const bronnenVan = (e) => e.bronnen.filter(bronGeldt);
-  // ISO 27002, de CRA (geldt pas volledig vanaf 11-12-2027) en CADA (voorstel) maken een eis voor de opdrachtgever niet verplicht
-  const NIET_BINDEND = ["ISO27002", "IBD-BP-AVG", "CRA", "CADA", "Besluit", "NCTV-TVI", "ForumStd"];
+  // ISO 27002, de CSIR (richtlijn voor OT), de CRA (geldt pas volledig vanaf 11-12-2027) en CADA (voorstel) maken een eis voor de opdrachtgever niet verplicht
+  const NIET_BINDEND = ["ISO27002", "IBD-BP-AVG", "CRA", "CADA", "Besluit", "NCTV-TVI", "ForumStd", "CSIR"];
   // Uitzondering bij de overheid: heeft de BIO2 geen overheidsmaatregel, dan bepaalt de organisatie zelf maatregelen op basis van ISO 27002
   const ZONDER_OM = new Set(Object.values(D.bronnen).filter(b => b.kader === "BIO2" && !b.ouder).filter(b => !Object.values(D.bronnen).some(x => x.ouder === b.id && x.status === "actief")).map(b => "ISO27002:" + b.id.split(":")[1]));
   const isoBindend = (b) => T.a.bio2 === "ja" && ZONDER_OM.has(b);
@@ -1050,7 +1051,7 @@
     return h;
   }
 
-  const EXTRA = { overheid: "een overheidsorganisatie", rijk: "het Rijk", abro: "de ABRO", virbi_depv: "het VIRBI, Dep. VERTROUWELIJK", internet: "een systeem op internet", internet_overheid: "een systeem op internet bij de overheid", email_overheid: "e-mail namens de overheid", forum_beveiliging: "standaarden van Forum Standaardisatie", handtekening_overheid: "elektronische handtekeningen", ai: "AI", ai_overheid: "AI in de overheid", ai_personen: "besluiten over personen", ai_bijlage3: "AI met een hoog risico", privacy: "persoonsgegevens", privacy_bijzonder: "bijzondere persoonsgegevens", nen7510: "zorggegevens", fiscaal: "fiscale gegevens", nationale_veiligheid: "een risico voor de nationale veiligheid", dora: "DORA", dora_kritiek: "DORA, kritieke of belangrijke functie" };
+  const EXTRA = { overheid: "een overheidsorganisatie", rijk: "het Rijk", abro: "de ABRO", virbi_depv: "het VIRBI, Dep. VERTROUWELIJK", internet: "een systeem op internet", internet_overheid: "een systeem op internet bij de overheid", email_overheid: "e-mail namens de overheid", forum_beveiliging: "standaarden van Forum Standaardisatie", handtekening_overheid: "elektronische handtekeningen", ai: "AI", ai_overheid: "AI in de overheid", ai_personen: "besluiten over personen", ai_bijlage3: "AI met een hoog risico", privacy: "persoonsgegevens", privacy_bijzonder: "bijzondere persoonsgegevens", nen7510: "zorggegevens", ot: "OT", ot_lokaal: "OT, lokale bediening", fiscaal: "fiscale gegevens", nationale_veiligheid: "een risico voor de nationale veiligheid", dora: "DORA", dora_kritiek: "DORA, kritieke of belangrijke functie" };
   // verificatie voor het gekozen niveau; is het niveau nog niet bepaald, dan alle niveaus waarop de eis geldt
   function verificatieTekst(e) {
     const niv = waarden().belangniveau;

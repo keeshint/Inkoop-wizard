@@ -14,6 +14,12 @@ per_niveau:
   n3: >-
     De herstelprocedure is vóór ingebruikname met succes getest; de leverancier ondersteunt daarna minimaal
     jaarlijks een hersteltest.
+aanvullingen:
+- als: ot
+  tekst: >-
+    De leverancier maakt vóór en na elke wijziging een back-up van besturing, programmatuur en
+    besturingssysteem, waarmee de vorige werkende situatie volledig terug te zetten is. De laatste drie
+    versies blijven beschikbaar.
 niveau: normatief
 moscow: must
 activatie: always
@@ -40,4 +46,11 @@ bronnen:
 - RegEZK:4-lid-1
 - RegLVVN:4-lid-1
 - DORA:30-lid-2-sub-c
+- CSIR:BP1
+- CSIR:BP2
+- CSIR:BP4
+opmerkingen:
+- >-
+  De aanvulling voor OT is beoordeeld in het OT-voorstel (besluit Kees Hintzbergen, 24 december 2026). Het
+  aantal van drie versies komt uit de CSIR (BP2).
 status: beoordeeld

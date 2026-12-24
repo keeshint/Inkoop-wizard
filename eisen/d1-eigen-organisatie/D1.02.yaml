@@ -9,8 +9,8 @@ eis: >-
 aanvullingen:
 - als: dora
   tekst: >-
-    Stel vast of de ICT-dienst een kritieke of belangrijke functie ondersteunt en leg dat vast. Daarvan hangt af
-    welke eisen uit DORA gelden.
+    Stel vast of de ICT-dienst een kritieke of belangrijke functie ondersteunt en leg dat vast. Daarvan hangt
+    af welke eisen uit DORA gelden.
 - als: nen7510
   tekst: >-
     Weeg bij zorggegevens ook de gevolgen voor de veiligheid van patiënten mee, en leg vast welke
@@ -21,9 +21,13 @@ aanvullingen:
     belastingwet of voor de invordering (art. 67 AWR en art. 67 Invorderingswet 1990).
 - als: privacy
   tekst: >-
-    Stel bij persoonsgegevens vast of het verwerken is toegestaan. Het BSN mag alleen worden gebruikt als
-    dat bij wet is bepaald (UAVG art. 46). Voor bijzondere en strafrechtelijke persoonsgegevens is een
-    wettelijke uitzondering nodig (UAVG art. 22 tot en met 33).
+    Stel bij persoonsgegevens vast of het verwerken is toegestaan. Het BSN mag alleen worden gebruikt als dat
+    bij wet is bepaald (UAVG art. 46). Voor bijzondere en strafrechtelijke persoonsgegevens is een wettelijke
+    uitzondering nodig (UAVG art. 22 tot en met 33).
+- als: ot
+  tekst: >-
+    Kies bij OT ook de maatregelen die de eigen organisatie neemt, zoals fysieke toegang, beheer en oefenen.
+    De OT-maatregelenmatrix voor gemeenten (IBD) en de CSIR zijn daarvoor hulpmiddelen, geen norm.
 niveau: verplicht
 moscow: must
 activatie: always

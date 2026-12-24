@@ -1,0 +1,39 @@
+id: D3.OT.04
+titel: Actuele technische documentatie
+domein: D3
+categorie: ot
+eis: >-
+  De leverancier levert bij oplevering en na elke wijziging actuele technische documentatie:
+  netwerktekeningen, verbindingen, configuratie, programmatuur van besturingen, en een lijst van apparatuur en
+  software met versienummers. De documentatie is bruikbaar zonder hulp van de leverancier.
+pve_tekst: >-
+  Opdrachtnemer levert bij oplevering en na elke wijziging actuele technische documentatie: netwerktekeningen,
+  verbindingen, configuratie, programmatuur van besturingen, en een lijst van apparatuur en software met
+  versienummers. De documentatie is bruikbaar zonder hulp van opdrachtnemer.
+niveau: normatief
+moscow: must
+activatie: always
+van_toepassing:
+  type:
+  - ot
+verificatie:
+  n1: >-
+    Documentatie ontvangen bij oplevering.
+  n2: >-
+    Volledigheid gecontroleerd.
+  n3: >-
+    Steekproef vergeleken met de werkelijke situatie.
+bronnen:
+- Cbb:11-lid-3
+- BIO2:5.09.01
+- ISO27002:5.9
+- ISO27002:5.37
+- CSIR:OP4
+opmerkingen:
+- >-
+  Beoordeeld in het OT-voorstel (besluit Kees Hintzbergen, 24 december 2026). De CSIR is een richtlijn en geen
+  wettelijke eis.
+- >-
+  De laatste zin komt uit de OT-maatregelenmatrix voor gemeenten (IBD, SC3) en staat niet in de CSIR. De lijst
+  van softwarecomponenten in het product zelf staat in D3.P.07.
+status: beoordeeld

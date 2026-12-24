@@ -1,6 +1,6 @@
 {
  "meta": {
-  "aantal_eisen": 80,
+  "aantal_eisen": 85,
   "vervallen_eisen": [
    "D2.ABRO.01",
    "D2.ABRO.02",
@@ -81,10 +81,10 @@
    "D2.P.10",
    "D2.P.11"
   ],
-  "aantal_bronnen": 5305,
-  "versie": "0.14",
-  "code": "c6f2dbeb",
-  "gebouwd_op": "2026-12-24T20:47:57Z",
+  "aantal_bronnen": 5508,
+  "versie": "0.15",
+  "code": "e75be52f",
+  "gebouwd_op": "2026-12-24T21:51:19Z",
   "adres": "https://keeshint.github.io/Inkoop-wizard/",
   "verhuisd_naar": "",
   "gebouwd": "2026-12-24"
@@ -121,6 +121,10 @@
   {
    "id": "d3-dienst",
    "label": "D3: diensteisen"
+  },
+  {
+   "id": "ot",
+   "label": "Operationele technologie (OT)"
   },
   {
    "id": "abro",
@@ -871,6 +875,37 @@
       }
      ]
     }
+   },
+   {
+    "id": "ot",
+    "omschrijving": "Operationele technologie (OT)",
+    "voorwaarde": {
+     "vraag": "type",
+     "in": [
+      "ot"
+     ]
+    }
+   },
+   {
+    "id": "ot_lokaal",
+    "omschrijving": "OT op belangniveau laag of midden (CSIR LT12; bij hoog geldt LT13)",
+    "voorwaarde": {
+     "alle": [
+      {
+       "vraag": "type",
+       "in": [
+        "ot"
+       ]
+      },
+      {
+       "vraag": "belangniveau",
+       "in": [
+        "n1",
+        "n2"
+       ]
+      }
+     ]
+    }
    }
   ]
  },
@@ -1121,79 +1156,6 @@
      ]
     },
     {
-     "sleutel": "privacy",
-     "code": "C",
-     "vraag": "Worden persoonsgegevens verwerkt (AVG art. 28)?",
-     "toelichting": "Bijzondere persoonsgegevens zijn bijvoorbeeld gegevens over gezondheid, geloof of etnische afkomst (AVG art. 9). Het BSN en strafrechtelijke gegevens horen daar niet bij, maar hebben eigen regels: UAVG art. 46 en art. 31 tot en met 33.",
-     "opties": [
-      {
-       "waarde": "nee",
-       "label": "Nee"
-      },
-      {
-       "waarde": "basis",
-       "label": "Gewone persoonsgegevens"
-      },
-      {
-       "waarde": "bijzonder",
-       "label": "Bijzondere persoonsgegevens"
-      }
-     ]
-    },
-    {
-     "sleutel": "fiscaal",
-     "code": "C1",
-     "vraag": "Krijgt de leverancier toegang tot fiscale gegevens?",
-     "toelichting": "Gegevens over personen of bedrijven die uw organisatie heeft door het heffen of invorderen van belastingen, zoals aangiften, aanslagen en betalingen. Dit geldt voor de Belastingdienst, en ook voor de belastingen van gemeenten, provincies en waterschappen. Gegevens over bedrijven zijn geen persoonsgegevens, maar vallen wel onder de fiscale geheimhouding.",
-     "tonen_als": {
-      "vraag": "organisatie",
-      "in": [
-       "rijk",
-       "decentraal",
-       "waterschap",
-       "anders"
-      ]
-     },
-     "opties": [
-      {
-       "waarde": "ja",
-       "label": "Ja"
-      },
-      {
-       "waarde": "nee",
-       "label": "Nee"
-      }
-     ]
-    },
-    {
-     "sleutel": "nen7510",
-     "code": "D",
-     "vraag": "Betreft het zorggegevens waarop NEN 7510 van toepassing is?",
-     "toelichting": "Bijvoorbeeld een patiëntdossier, een zorgportaal of een medisch apparaat dat gegevens van patiënten vastlegt. Zorgaanbieders zijn verplicht NEN 7510, NEN 7512 en NEN 7513 te volgen (Besluit elektronische gegevensverwerking door zorgaanbieders).",
-     "vooraf": [
-      {
-       "als": {
-        "vraag": "privacy",
-        "in": [
-         "nee"
-        ]
-       },
-       "waarde": "nee",
-       "reden": "Zonder persoonsgegevens zijn er ook geen zorggegevens van patiënten."
-      }
-     ],
-     "opties": [
-      {
-       "waarde": "ja",
-       "label": "Ja"
-      },
-      {
-       "waarde": "nee",
-       "label": "Nee"
-      }
-     ]
-    },
-    {
      "sleutel": "type",
      "code": "F",
      "vraag": "Type in te kopen product of dienst?",
@@ -1280,7 +1242,7 @@
       {
        "waarde": "verlichting",
        "label": "Verlichting en IoT",
-       "toelichting": "Openbare verlichting, slimme lichtmasten, sensoren buiten"
+       "toelichting": "Openbare verlichting, slimme lichtmasten, sensoren buiten. Draait vaak deels op een platform van de leverancier; zie eis D3.OT.02"
       },
       {
        "waarde": "parkeren",
@@ -1290,12 +1252,12 @@
       {
        "waarde": "laden",
        "label": "Laadinfrastructuur",
-       "toelichting": "Laadpalen en het beheerplatform"
+       "toelichting": "Laadpalen en het beheerplatform. Draait vaak deels op een platform van de leverancier; zie eis D3.OT.02"
       },
       {
        "waarde": "energie",
        "label": "Energiebeheer",
-       "toelichting": "Zonnepanelen, omvormers, batterijopslag, energiebeheer"
+       "toelichting": "Zonnepanelen, omvormers, batterijopslag, energiebeheer. Draait vaak deels op een platform van de leverancier; zie eis D3.OT.02"
       },
       {
        "waarde": "gebouw",
@@ -1310,12 +1272,12 @@
       {
        "waarde": "afval",
        "label": "Afval en milieu",
-       "toelichting": "Sensoren in afvalcontainers, milieumonitoring"
+       "toelichting": "Sensoren in afvalcontainers, milieumonitoring. Draait vaak deels op een platform van de leverancier; zie eis D3.OT.02"
       },
       {
        "waarde": "grondwater",
        "label": "Grondwater en sensoren",
-       "toelichting": "Peilbuizen, grondwatermonitoring, drainagesensoren"
+       "toelichting": "Peilbuizen, grondwatermonitoring, drainagesensoren. Draait vaak deels op een platform van de leverancier; zie eis D3.OT.02"
       },
       {
        "waarde": "ander",
@@ -1439,6 +1401,92 @@
        "anders"
       ]
      }
+    },
+    {
+     "sleutel": "privacy",
+     "code": "C",
+     "vraag": "Worden persoonsgegevens verwerkt (AVG art. 28)?",
+     "toelichting": "Bijzondere persoonsgegevens zijn bijvoorbeeld gegevens over gezondheid, geloof of etnische afkomst (AVG art. 9). Het BSN en strafrechtelijke gegevens horen daar niet bij, maar hebben eigen regels: UAVG art. 46 en art. 31 tot en met 33.",
+     "vooraf": [
+      {
+       "als": {
+        "vraag": "ot_object",
+        "in": [
+         "cameras",
+         "handhaving"
+        ]
+       },
+       "waarde": "basis",
+       "reden": "Beelden van herkenbare personen en kentekens zijn persoonsgegevens."
+      }
+     ],
+     "opties": [
+      {
+       "waarde": "nee",
+       "label": "Nee"
+      },
+      {
+       "waarde": "basis",
+       "label": "Gewone persoonsgegevens"
+      },
+      {
+       "waarde": "bijzonder",
+       "label": "Bijzondere persoonsgegevens"
+      }
+     ]
+    },
+    {
+     "sleutel": "fiscaal",
+     "code": "C1",
+     "vraag": "Krijgt de leverancier toegang tot fiscale gegevens?",
+     "toelichting": "Gegevens over personen of bedrijven die uw organisatie heeft door het heffen of invorderen van belastingen, zoals aangiften, aanslagen en betalingen. Dit geldt voor de Belastingdienst, en ook voor de belastingen van gemeenten, provincies en waterschappen. Gegevens over bedrijven zijn geen persoonsgegevens, maar vallen wel onder de fiscale geheimhouding.",
+     "tonen_als": {
+      "vraag": "organisatie",
+      "in": [
+       "rijk",
+       "decentraal",
+       "waterschap",
+       "anders"
+      ]
+     },
+     "opties": [
+      {
+       "waarde": "ja",
+       "label": "Ja"
+      },
+      {
+       "waarde": "nee",
+       "label": "Nee"
+      }
+     ]
+    },
+    {
+     "sleutel": "nen7510",
+     "code": "D",
+     "vraag": "Betreft het zorggegevens waarop NEN 7510 van toepassing is?",
+     "toelichting": "Bijvoorbeeld een patiëntdossier, een zorgportaal of een medisch apparaat dat gegevens van patiënten vastlegt. Zorgaanbieders zijn verplicht NEN 7510, NEN 7512 en NEN 7513 te volgen (Besluit elektronische gegevensverwerking door zorgaanbieders).",
+     "vooraf": [
+      {
+       "als": {
+        "vraag": "privacy",
+        "in": [
+         "nee"
+        ]
+       },
+       "waarde": "nee",
+       "reden": "Zonder persoonsgegevens zijn er ook geen zorggegevens van patiënten."
+      }
+     ],
+     "opties": [
+      {
+       "waarde": "ja",
+       "label": "Ja"
+      },
+      {
+       "waarde": "nee",
+       "label": "Nee"
+      }
+     ]
     },
     {
      "sleutel": "inkoopvw",
@@ -3795,6 +3843,15 @@
    "soort": "beleid",
    "publicatie": "algoritmes.overheid.nl",
    "link": "https://algoritmes.overheid.nl/"
+  },
+  "CSIR": {
+   "code": "CSIR",
+   "naam": "Cybersecurity Implementatierichtlijn Objecten (CSIR)",
+   "soort": "beleid",
+   "publicatie": "Rijkswaterstaat en Het Waterschapshuis, versie 3.4, 14 september 2021 (op het voorblad: definitief concept). Richtlijn voor operationele technologie (OT); geen wettelijke eis.",
+   "selectie": "paragraaf 2.2 tot en met 2.10",
+   "volledig": true,
+   "link": "https://www.cert-wm.nl/csir"
   },
   "NCTV-TVI": {
    "code": "NCTV-TVI",
@@ -32336,6 +32393,1630 @@
    "tekst": "Gemachtigde vertegenwoordiger De in de punten 3.1, 3.5, 5 en 6 vervatte verplichtingen van de fabrikant kunnen namens en onder de verantwoordelijkheid van de fabrikant worden vervuld door de gemachtigde vertegenwoordiger van de fabrikant, op voorwaarde dat de relevante verplichtingen in het mandaat gespecificeerd zijn. Met betrekking tot deze verordening werd een verklaring afgelegd; die verklaring kan geraadpleegd worden in PB C, 2024/ 6786, 20.11.2024 en via de volgende link: ELI: http://data.europa.eu/eli/C/2024/6786/oj.",
    "kader": "CRA"
   },
+  "CSIR:LM11": {
+   "id": "CSIR:LM11",
+   "vindplaats": "LM11",
+   "hoofdstuk": "2.2 Maatregelen logische toegang",
+   "tekst": "Voor bewustwording, gedragsregels en training van bedienaars, beheerders en overig ondersteunend personeel wordt verwezen naar paragraaf 2.7 de maatregelen-set “bewustwording en training” van de Cybersecurity Implementatierichtlijn Objecten.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:LP1": {
+   "id": "CSIR:LP1",
+   "vindplaats": "LP1",
+   "hoofdstuk": "2.2 Maatregelen logische toegang",
+   "tekst": "Er kunnen controles worden uitgevoerd op de naleving van het logische toegangsproces.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:LP2": {
+   "id": "CSIR:LP2",
+   "vindplaats": "LP2",
+   "hoofdstuk": "2.2 Maatregelen logische toegang",
+   "tekst": "Er dient door het management erop toe te worden gezien dat: a. de toegang voor de bedienaars en beheerders tot ICS/SCADA en overige ondersteunende ICT-systemen uitsluitend plaatsvindt, rol gebaseerd en op basis van het ‘need to have’ en 'segregation of duties' principe; b. de toewijzing en het gebruik van privileges van administrators en systeembeheerders beperkt dienen te blijven tot het strikt noodzakelijke; c. fysieke toegang tot objecten en ruimten waar zich informatie, software en andere bedrijfsmiddelen (o.a. apparatuur) bevinden, alsmede de logische toegang tot systemen, uitsluitend wordt toegestaan voor personen die hiertoe geautoriseerd zijn; d. disciplinaire maatregelen worden genomen bij misbruik van accounts en autorisaties.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:LP3": {
+   "id": "CSIR:LP3",
+   "vindplaats": "LP3",
+   "hoofdstuk": "2.2 Maatregelen logische toegang",
+   "tekst": "Er dient door het management erop toe te worden gezien dat: a. de toewijzing en het gebruik van privileges van software en apparatuur beperkt dienen te blijven tot het noodzakelijke, zodat alleen geauthentiseerde apparatuur toegang kan krijgen tot een vertrouwde zone; b. het voor een daartoe geautoriseerde gebruiker mogelijk is om privileges te koppelen aan rollen voor alle menselijke gebruikers; c. gebruikersaccounts door een procuratiehouder tijdelijk kunnen worden opgeschort.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:LP4": {
+   "id": "CSIR:LP4",
+   "vindplaats": "LP4",
+   "hoofdstuk": "2.2 Maatregelen logische toegang",
+   "tekst": "De toegangsrechten van alle gebruikers dienen minimaal eenmaal per halfjaar te worden beoordeeld en geactualiseerd in een formeel proces. Opvolging van de bevindingen is gedocumenteerd en wordt behandeld als een beveiligingsincident.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:LP5": {
+   "id": "CSIR:LP5",
+   "vindplaats": "LP5",
+   "hoofdstuk": "2.2 Maatregelen logische toegang",
+   "tekst": "De lokale logische toegang voor medewerkers (op basis van functieprofiel) tot de infrastructuur, ICT, ICS/SCADA systemen en de centrale en lokale objectnetwerken dient bij de hiertoe verantwoordelijk gestelde en gemandateerde lijnmanager te worden aangevraagd en goedgekeurd. Hierbij dient ten minste het volgende te worden gedocumenteerd: details van de accounthouder, autoriserend manager, permissies behorende bij het account, geautoriseerde apparatuur.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:LP6": {
+   "id": "CSIR:LP6",
+   "vindplaats": "LP6",
+   "hoofdstuk": "2.2 Maatregelen logische toegang",
+   "tekst": "Bij remote toegang om beheeractiviteiten uit te voeren dient gebruik te worden gemaakt van de door de objecteigenaar beschikbaar gestelde diensten die speciaal hiervoor zijn ingericht.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:LP7": {
+   "id": "CSIR:LP7",
+   "vindplaats": "LP7",
+   "hoofdstuk": "2.2 Maatregelen logische toegang",
+   "tekst": "Het gebruik van systeemhulpmiddelen die in staat zijn om beheersmaatregelen voor systemen en toepassingen te omzeilen behoort te worden beperkt en nauwkeurig te worden gecontroleerd.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:LP8": {
+   "id": "CSIR:LP8",
+   "vindplaats": "LP8",
+   "hoofdstuk": "2.2 Maatregelen logische toegang",
+   "tekst": "Beheerders, bedienaars en overig ondersteunend personeel wordt ondersteund in het beheren van hun wachtwoorden en krijgen hiertoe de beschikking over een wachtwoordkluis.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:LP9": {
+   "id": "CSIR:LP9",
+   "vindplaats": "LP9",
+   "hoofdstuk": "2.2 Maatregelen logische toegang",
+   "tekst": "Toepassingen, functionaliteit of apparatuur om de toegangseisen te passeren mogen niet worden gebruikt.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:LP10": {
+   "id": "CSIR:LP10",
+   "vindplaats": "LP10",
+   "hoofdstuk": "2.2 Maatregelen logische toegang",
+   "tekst": "Er dient een geborgde procedure te bestaan die de toewijzing en verspreiding van authenticatiemiddelen aan bedienaars, beheerders en overig ondersteunend personeel regelt alsmede het innemen daarvan bij functiewisseling of vertrek (in-, door- en uitstroming). In deze procedure dienen ook de voorgeschreven handelingen bij verlies, diefstal dan wel beschadiging te worden opgenomen.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:LP11": {
+   "id": "CSIR:LP11",
+   "vindplaats": "LP11",
+   "hoofdstuk": "2.2 Maatregelen logische toegang",
+   "tekst": "Accounts dienen op uniforme wijze te worden beheerd.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:LP12": {
+   "id": "CSIR:LP12",
+   "vindplaats": "LP12",
+   "hoofdstuk": "2.2 Maatregelen logische toegang",
+   "tekst": "De toegang voor beheer en onderhoud op afstand door een leverancier wordt alleen voor de geschatte duur van het beheer en onderhoud opengesteld op basis van een wijzigingsverzoek of storingsmelding. De toegang wordt bewaakt en afgesloten bij afmelding van het onderhoud, dan wel automatisch beëindigd na de vooraf ingestelde periode van openstelling.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:LP13": {
+   "id": "CSIR:LP13",
+   "vindplaats": "LP13",
+   "hoofdstuk": "2.2 Maatregelen logische toegang",
+   "tekst": "Systeemhulpmiddelen waarmee beheersmaatregelen kunnen worden omzeild dienen nauwkeurig te worden gecontroleerd en geminimaliseerd, waarbij uitsluitend bevoegd personeel toegang heeft tot deze hulpmiddelen en gebruik wordt gelogd en bewaard voor tenminste 6 maanden.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:LP14": {
+   "id": "CSIR:LP14",
+   "vindplaats": "LP14",
+   "hoofdstuk": "2.2 Maatregelen logische toegang",
+   "tekst": "Het overnemen van sessies op remote werkplekken vanuit een andere werkplek is alleen mogelijk via dezelfde beveiligde loginprocedure als waarmee de sessie is gecreëerd. Uitsluitend mag hiervan worden afgeweken na een expliciete risicoafweging op dit punt.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:LT1": {
+   "id": "CSIR:LT1",
+   "vindplaats": "LT1",
+   "hoofdstuk": "2.2 Maatregelen logische toegang",
+   "tekst": "De logische toegang tot informatiesystemen en netwerk dient plaats te vinden na het succesvol doorlopen van het identificatie, authenticatie en autorisatieproces (IAA), waarbij de IAA-gegevens in principe in versleutelde vorm worden uitgewisseld en opgeslagen.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:LT2": {
+   "id": "CSIR:LT2",
+   "vindplaats": "LT2",
+   "hoofdstuk": "2.2 Maatregelen logische toegang",
+   "tekst": "De toegang tot ICS/SCADA en overige ondersteunende ICT-systemen is geblokkeerd, tenzij het expliciet is toegestaan.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:LT3": {
+   "id": "CSIR:LT3",
+   "vindplaats": "LT3",
+   "hoofdstuk": "2.2 Maatregelen logische toegang",
+   "tekst": "Voor bedienaars, beheerders en systemen worden unieke ID’s gehanteerd zodat uitgevoerde handelingen terug te leiden zijn tot een persoon of systeem.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:LT4": {
+   "id": "CSIR:LT4",
+   "vindplaats": "LT4",
+   "hoofdstuk": "2.2 Maatregelen logische toegang",
+   "tekst": "Voor bedienaars, beheerders, software processen en systemen worden unieke ID’s gehanteerd zodat uitgevoerde handelingen terug te leiden zijn tot een persoon, software proces of systeem.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:LT5": {
+   "id": "CSIR:LT5",
+   "vindplaats": "LT5",
+   "hoofdstuk": "2.2 Maatregelen logische toegang",
+   "tekst": "Het aantal gelijktijdige sessies dat kan worden opgezet door enige gebruiker (mens, software-proces of apparaat) dient te worden beperkt en instelbaar te zijn.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:LT6": {
+   "id": "CSIR:LT6",
+   "vindplaats": "LT6",
+   "hoofdstuk": "2.2 Maatregelen logische toegang",
+   "tekst": "Toegang tot de programmabroncode behoort te worden beperkt.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:LT7": {
+   "id": "CSIR:LT7",
+   "vindplaats": "LT7",
+   "hoofdstuk": "2.2 Maatregelen logische toegang",
+   "tekst": "(Standaard) wachtwoorden moeten door gebruikers bij het in gebruik nemen van de systemen gewijzigd kunnen worden.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:LT8": {
+   "id": "CSIR:LT8",
+   "vindplaats": "LT8",
+   "hoofdstuk": "2.2 Maatregelen logische toegang",
+   "tekst": "Wanneer systemen alleen met generieke accounts kunnen werken, moet dit worden gemotiveerd, vastgelegd en de risico’s in beeld gebracht en voorgelegd worden aan Opdrachtgever voor acceptatie van de afwijking om met generieke accounts te mogen werken.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:LT9": {
+   "id": "CSIR:LT9",
+   "vindplaats": "LT9",
+   "hoofdstuk": "2.2 Maatregelen logische toegang",
+   "tekst": "Gedurende het gehele authenticatieproces dient er geen feedback te worden geven over de authenticatie-informatie.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:LT10": {
+   "id": "CSIR:LT10",
+   "vindplaats": "LT10",
+   "hoofdstuk": "2.2 Maatregelen logische toegang",
+   "tekst": "Alvorens aan te melden dient een systeemnotificatie op het scherm te worden weergegeven. Hierin worden restricties omtrent (on)geautoriseerd systeemgebruik aangegeven, evenals logging en monitoring van het systeemgebruik.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:LT11": {
+   "id": "CSIR:LT11",
+   "vindplaats": "LT11",
+   "hoofdstuk": "2.2 Maatregelen logische toegang",
+   "tekst": "Broncode van ontwikkelde programma’s dient te worden beschermd en toegang tot de code beperkt.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:LT12": {
+   "id": "CSIR:LT12",
+   "vindplaats": "LT12",
+   "hoofdstuk": "2.2 Maatregelen logische toegang",
+   "tekst": "De logische toegang dient als volgt te worden ingevuld: a. Lokaal bediening – minimaal een user-ID en wachtwoord combinatie; b. Lokaal beheer en administrator accounts – ‘two-factor’ authenticatie (‘bezit’ plus ‘kennis’); c. Remote toegang voor beheer en onderhoud - ‘two-factor’ authenticatie en uitsluitend via de centrale beveiligde voorzieningen.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2.",
+   "kader": "CSIR"
+  },
+  "CSIR:LT13": {
+   "id": "CSIR:LT13",
+   "vindplaats": "LT13",
+   "hoofdstuk": "2.2 Maatregelen logische toegang",
+   "tekst": "De logische toegang dient als volgt te worden ingevuld: a. Lokaal bediening, beheer en administrator accounts – elektronisch toegangsbeheersysteem (‘bezit’ plus ‘kennis’), bijvoorbeeld Rijkspas; b. Remote toegang voor beheer en onderhoud - ‘two-factor’ authenticatie en uitsluitend via de centrale beveiligde voorzieningen. c. Apparatuur en applicaties dienen bij onderlinge task-to-task communicatie uniek geauthentiseerd te worden middels Mac-adres, en/of IP-adres, device naam, elektronische sleutel, etc.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:LT14": {
+   "id": "CSIR:LT14",
+   "vindplaats": "LT14",
+   "hoofdstuk": "2.2 Maatregelen logische toegang",
+   "tekst": "Het gebruik van sterke wachtwoorden en vervangingsfrequentie dient instelbaar te zijn en te worden afgedwongen.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:LT15": {
+   "id": "CSIR:LT15",
+   "vindplaats": "LT15",
+   "hoofdstuk": "2.2 Maatregelen logische toegang",
+   "tekst": "Indien 10 keer achter elkaar een foutieve inlogpoging plaatsvindt, dient het account voor een minimale periode van 24 uur te worden geblokkeerd.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:LT16": {
+   "id": "CSIR:LT16",
+   "vindplaats": "LT16",
+   "hoofdstuk": "2.2 Maatregelen logische toegang",
+   "tekst": "Bij het gebruik van een chipcardtoken of NFC-tokens voor toegang tot systemen wordt bij het verwijderen van het token de toegangsbeveiligingslock automatisch geactiveerd.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:IM1": {
+   "id": "CSIR:IM1",
+   "vindplaats": "IM1",
+   "hoofdstuk": "2.3 Maatregelen beveiligingsincidenten en incident response plan",
+   "tekst": "Voor bewustwording, gedragsregels en training van bedienaars, beheerders en overig ondersteunend personeel wordt verwezen naar paragraaf 2.7 de maatregelen-set “bewustwording en training” van de Cybersecurity Implementatierichtlijn Objecten.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:IP1": {
+   "id": "CSIR:IP1",
+   "vindplaats": "IP1",
+   "hoofdstuk": "2.3 Maatregelen beveiligingsincidenten en incident response plan",
+   "tekst": "Er dient een geborgde procedure te bestaan die regelt dat bedienaars, beheerders en overig ondersteunend personeel (zowel intern als extern) beveiligingsincidenten en zwakke plekken in de beveiliging zo snel mogelijk melden bij de daartoe ingerichte meldpunten. Van bedienaars, beheerders en overig ondersteunend personeel (zowel intern als extern) wordt geëist dat zij alle beveiligingsincidenten, verdachte of zwakke plekken in systemen of diensten registreren en rapporteren aan de Objectverantwoordelijke/-beheerder.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:IP2": {
+   "id": "CSIR:IP2",
+   "vindplaats": "IP2",
+   "hoofdstuk": "2.3 Maatregelen beveiligingsincidenten en incident response plan",
+   "tekst": "Er is een Incident Manager benoemd en bijbehorende verantwoordelijkheden voor Cybersecurity zijn vastgesteld.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:IP3": {
+   "id": "CSIR:IP3",
+   "vindplaats": "IP3",
+   "hoofdstuk": "2.3 Maatregelen beveiligingsincidenten en incident response plan",
+   "tekst": "Er bestaat een geborgde procedure voor de reactie op en eventuele escalatie van security incidenten. De security incidenten worden vastgelegd, gerapporteerd, gerouteerd, geanalyseerd, gekwantificeerd en afgewikkeld in relatie tot het betrouwbaarheidsniveau en de ernst van het incident. Bepaald wordt welke rolhouders aanspreekbaar zijn inzake storingen, security incidenten en zwakke plekken. De verantwoordelijkheden en incidentenprocedure moeten worden gecommuniceerd naar en worden besproken met de bedienaars, beheerders en overig ondersteunend personeel (zowel intern als extern).",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:IP4": {
+   "id": "CSIR:IP4",
+   "vindplaats": "IP4",
+   "hoofdstuk": "2.3 Maatregelen beveiligingsincidenten en incident response plan",
+   "tekst": "De verschillende incidentmanagementprocessen dienen op elkaar aan te sluiten.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:IP5": {
+   "id": "CSIR:IP5",
+   "vindplaats": "IP5",
+   "hoofdstuk": "2.3 Maatregelen beveiligingsincidenten en incident response plan",
+   "tekst": "Voor het afhandelen van urgente en niet-standaard security incidenten (bijv. bij computervirusinfecties en aanvallen via publieke netwerken zoals internet) wordt de Incident Manager van de objecteigenaar ingeschakeld.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:IP6": {
+   "id": "CSIR:IP6",
+   "vindplaats": "IP6",
+   "hoofdstuk": "2.3 Maatregelen beveiligingsincidenten en incident response plan",
+   "tekst": "Er dient een operationeel incident response plan te bestaan voor reactie op en afhandeling van incidenten en calamiteiten.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:IP7": {
+   "id": "CSIR:IP7",
+   "vindplaats": "IP7",
+   "hoofdstuk": "2.3 Maatregelen beveiligingsincidenten en incident response plan",
+   "tekst": "Er dient een operationeel recovery plan te bestaan voor recovery na incidenten of calamiteiten.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:IP8": {
+   "id": "CSIR:IP8",
+   "vindplaats": "IP8",
+   "hoofdstuk": "2.3 Maatregelen beveiligingsincidenten en incident response plan",
+   "tekst": "Jaarlijks dienen de incident response en recovery te worden beproefd aan de hand van een actueel oefenplan om te bewerkstelligen dat ze doeltreffend blijven. Onderdeel van de jaarlijkse oefening is het testen van de noodbediening.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:IP9": {
+   "id": "CSIR:IP9",
+   "vindplaats": "IP9",
+   "hoofdstuk": "2.3 Maatregelen beveiligingsincidenten en incident response plan",
+   "tekst": "Tijdens een calamiteit kan het noodzakelijk zijn om het object te evacueren of deuren die toegang bieden tot IA-systemen, te openen voor hulpdiensten. Hierdoor hebben ook kwaadwillenden op dat moment toegang tot de IA-systemen. De bescherming van de vitale delen van het IA-systeem dient gedurende calamiteiten te zijn geborgd middels een procedure.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:IT1": {
+   "id": "CSIR:IT1",
+   "vindplaats": "IT1",
+   "hoofdstuk": "2.3 Maatregelen beveiligingsincidenten en incident response plan",
+   "tekst": "De ingebouwde beveiligingsfuncties, controlemechanismen en waarschuwingen die systemen genereren dienen te worden geactiveerd en benut voor registratie en rapportage van beveiligingsincidenten.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:IT2": {
+   "id": "CSIR:IT2",
+   "vindplaats": "IT2",
+   "hoofdstuk": "2.3 Maatregelen beveiligingsincidenten en incident response plan",
+   "tekst": "Indien het control systeem niet meer normaal kan functioneren als gevolg van een aanval, dient het control system naar een vooraf gedefinieerde veilige situatie te schakelen (bijvoorbeeld: unpowered, hold of fixed).",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:IT3": {
+   "id": "CSIR:IT3",
+   "vindplaats": "IT3",
+   "hoofdstuk": "2.3 Maatregelen beveiligingsincidenten en incident response plan",
+   "tekst": "Het ICS/SCADA systeem dient na onderbreking of falen terug te kunnen keren naar een bekende veilige staat.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:IT4": {
+   "id": "CSIR:IT4",
+   "vindplaats": "IT4",
+   "hoofdstuk": "2.3 Maatregelen beveiligingsincidenten en incident response plan",
+   "tekst": "Het ICS/SCADA systeem en de bediening dienen te kunnen schakelen naar en van de geïnstalleerde noodstroomvoorziening zonder dat dit invloed heeft op de beveiligingsstatus van het object.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:IT5": {
+   "id": "CSIR:IT5",
+   "vindplaats": "IT5",
+   "hoofdstuk": "2.3 Maatregelen beveiligingsincidenten en incident response plan",
+   "tekst": "In geval van een DOS-aanval dient het ICS/SCADA systeem in een beperkte modus te kunnen functioneren om ten minste de toegang tot de safety systemen te waarborgen.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:NM1": {
+   "id": "CSIR:NM1",
+   "vindplaats": "NM1",
+   "hoofdstuk": "2.4 Maatregelen netwerkkoppelingen en cryptografie",
+   "tekst": "Voor bewustwording, gedragsregels en training van bedienaars, beheerders en overig ondersteunend wordt verwezen naar paragraaf 2.7 de maatregelen-set “bewustwording en training” van de Cybersecurity Implementatierichtlijn Objecten.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:NP1": {
+   "id": "CSIR:NP1",
+   "vindplaats": "NP1",
+   "hoofdstuk": "2.4 Maatregelen netwerkkoppelingen en cryptografie",
+   "tekst": "Objectbeheerder draagt zorg voor en ziet erop toe dat alle datanetwerkverbindingen van het lokale objectnetwerk met het overkoepelende netwerk van de objecteigenaar strikt en uitsluitend plaatsvinden via de beveiligde centrale netwerkvoorzieningen en koppelpunten conform de aansluitvoorwaarden van de objecteigenaar. Rechtstreekse (vaste of draadloze) toegang tot het Systeem vanuit andere netwerken dan die van de objecteigenaar, of vice versa, is strikt verboden.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:NP2": {
+   "id": "CSIR:NP2",
+   "vindplaats": "NP2",
+   "hoofdstuk": "2.4 Maatregelen netwerkkoppelingen en cryptografie",
+   "tekst": "Objectbeheerder draagt zorg voor en ziet erop toe dat bij netwerkkoppelingen tussen het object en de centrale netwerken van de objecteigenaar de aansluitvoorwaarden van de objecteigenaar in acht worden genomen. Remote logische toegang van derden tot de aan het object gekoppelde systemen moet worden aangevraagd bij de objecteigenaar volgens de daartoe geldende procedures.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:NP3": {
+   "id": "CSIR:NP3",
+   "vindplaats": "NP3",
+   "hoofdstuk": "2.4 Maatregelen netwerkkoppelingen en cryptografie",
+   "tekst": "Objectbeheerder draagt zorg voor en ziet erop toe dat bij renovatie en nieuwbouw van lokale objectdatanetwerken afstemming plaatsvindt met objecteigenaar voor beoordeling en aansluiting van de lokale objectdatanetwerken aan de centrale netwerken, netwerkvoorzieningen, de netwerkarchitectuur inclusief security.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:NP4": {
+   "id": "CSIR:NP4",
+   "vindplaats": "NP4",
+   "hoofdstuk": "2.4 Maatregelen netwerkkoppelingen en cryptografie",
+   "tekst": "Objectbeheerder dient zorg te dragen dat het aantal data netwerkkoppelingen tussen ICS/SCADA systemen en andere datanetwerken beperkt blijft tot alleen de functioneel noodzakelijke, waarbij de koppeling een passende vorm van beveiliging kent en geen onacceptabele risico’s oplevert voor het object en de centrale netwerkdienstverlening. Voor elke koppeling is een risicoanalyse en afweging gemaakt. Streef naar maximale beveiliging en continue monitoring van deze netwerkkoppelingen.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:NP5": {
+   "id": "CSIR:NP5",
+   "vindplaats": "NP5",
+   "hoofdstuk": "2.4 Maatregelen netwerkkoppelingen en cryptografie",
+   "tekst": "Objectbeheerder draagt zorg voor en ziet erop toe dat het lokale objectdatanetwerk gehardend is door niet noodzakelijke netwerkservices uit te zetten (voor hardening zie ‘Maatregelen bescherming tegen kwetsbaarheden).",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:NP6": {
+   "id": "CSIR:NP6",
+   "vindplaats": "NP6",
+   "hoofdstuk": "2.4 Maatregelen netwerkkoppelingen en cryptografie",
+   "tekst": "Bij afname van netwerkdiensten via providers, of in het geval van samenwerkingsverbanden, dient geëist te worden dat maximale hardening is doorgevoerd op de ingezette netwerk componenten en of apparatuur.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:NP7": {
+   "id": "CSIR:NP7",
+   "vindplaats": "NP7",
+   "hoofdstuk": "2.4 Maatregelen netwerkkoppelingen en cryptografie",
+   "tekst": "Het koppelen van mobiele apparatuur van derden of removable media aan lokale ICS/SCADA systemen, lokale objectdatanetwerken of het overkoepelende datanetwerk van de objecteigenaar dient uitsluitend plaats te vinden na autorisatie van de hiertoe aangewezen en gemandateerde functionaris aan de kant van objectbeheerder.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:NP8": {
+   "id": "CSIR:NP8",
+   "vindplaats": "NP8",
+   "hoofdstuk": "2.4 Maatregelen netwerkkoppelingen en cryptografie",
+   "tekst": "Gestreefd moet worden naar maximale inzichtelijkheid van de datanetwerkkoppelingen van de objecten. Alle datanetwerkkoppelingen dienen in kaart te worden gebracht, zodat altijd duidelijk is via welk datanetwerkpad een actor (uiteindelijk) een object zou kunnen binnendringen, beginnend vanuit het internet.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:NP9": {
+   "id": "CSIR:NP9",
+   "vindplaats": "NP9",
+   "hoofdstuk": "2.4 Maatregelen netwerkkoppelingen en cryptografie",
+   "tekst": "Objectbeheerder draagt zorg voor de beschikbaarheid van de actuele configuratiegegevens van de lokale objectdatanetwerken door middel van een Configuration Management Database (CMDB).",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:NP10": {
+   "id": "CSIR:NP10",
+   "vindplaats": "NP10",
+   "hoofdstuk": "2.4 Maatregelen netwerkkoppelingen en cryptografie",
+   "tekst": "Objectbeheerder draagt zorg voor een geborgde procedure die aanhaakt op en opvolging geeft aan geregistreerde datanetwerk incidentmeldingen vanuit de objecteigenaar.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:NT1": {
+   "id": "CSIR:NT1",
+   "vindplaats": "NT1",
+   "hoofdstuk": "2.4 Maatregelen netwerkkoppelingen en cryptografie",
+   "tekst": "ICS/SCADA en safety systemen, de ondersteunende systemen en besloten lokale objectnetwerken mogen alleen verbindingen hebben met kantoornetwerken indien deze verlopen via de beveiligde centrale voorzieningen van de objecteigenaar.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:NT2": {
+   "id": "CSIR:NT2",
+   "vindplaats": "NT2",
+   "hoofdstuk": "2.4 Maatregelen netwerkkoppelingen en cryptografie",
+   "tekst": "Communicatie en functies van safety systemen zijn afgeschermd van overige communicatie.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:NT3": {
+   "id": "CSIR:NT3",
+   "vindplaats": "NT3",
+   "hoofdstuk": "2.4 Maatregelen netwerkkoppelingen en cryptografie",
+   "tekst": "De gebruikte communicatiemethoden dienen de integriteit van de gegevensoverdracht te borgen, inclusief fysieke en omgevingsinvloeden op de integriteit van de gegevensoverdracht.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:NT4": {
+   "id": "CSIR:NT4",
+   "vindplaats": "NT4",
+   "hoofdstuk": "2.4 Maatregelen netwerkkoppelingen en cryptografie",
+   "tekst": "De klokken van alle relevante informatie verwerkende systemen binnen een object behoren te worden gesynchroniseerd met één hiertoe aangewezen centrale referentietijdbron binnen het netwerk van de objecteigenaar.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:NT5": {
+   "id": "CSIR:NT5",
+   "vindplaats": "NT5",
+   "hoofdstuk": "2.4 Maatregelen netwerkkoppelingen en cryptografie",
+   "tekst": "Een back-up voor de referentietijdbron lokaal dient te zijn ingericht, opdat tijdsynchronisatie kan plaatsvinden in geval dat de centrale referentietijdbron van objecteigenaar niet beschikbaar is.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:CM1": {
+   "id": "CSIR:CM1",
+   "vindplaats": "CM1",
+   "hoofdstuk": "2.4 Maatregelen netwerkkoppelingen en cryptografie",
+   "tekst": "Voor bewustwording, gedragsregels en training van bedienaars, beheerders en overig ondersteunend personeel wordt verwezen naar paragraaf 2.7 de maatregelen-set “bewustwording en training” van de Cybersecurity Implementatierichtlijn Objecten.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:CP1": {
+   "id": "CSIR:CP1",
+   "vindplaats": "CP1",
+   "hoofdstuk": "2.4 Maatregelen netwerkkoppelingen en cryptografie",
+   "tekst": "Bij gebruik van cryptografie dienen uitsluitend PKI-Overheid certificaten te worden ingezet voor communicatie met (externe) netwerken buiten de eigen infrastructuur.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:CP2": {
+   "id": "CSIR:CP2",
+   "vindplaats": "CP2",
+   "hoofdstuk": "2.4 Maatregelen netwerkkoppelingen en cryptografie",
+   "tekst": "Bij gebruik van cryptografie dienen uitsluitend eigen (interne) PKI certificaten te worden ingezet voor communicatie binnen de interne infrastructuur.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:CP3": {
+   "id": "CSIR:CP3",
+   "vindplaats": "CP3",
+   "hoofdstuk": "2.4 Maatregelen netwerkkoppelingen en cryptografie",
+   "tekst": "Ten minste de volgende onderwerpen dienen te zijn uitgewerkt in het cryptografiebeleid: a. Wanneer wordt cryptografie ingezet; b. Wie is verantwoordelijk voor de implementatie; c. Wie is verantwoordelijk voor het sleutelbeheer; d. Welke normen dienen als basis voor cryptografie en de op welke wijze worden de normen van het Forum Standaardisatie toegepast; e. Op welke wijze wordt het beschermingsniveau vastgesteld; f. Welke procedures gevolg worden voor de communicatie tussen organisaties onderling; g. Het gebruik, bescherming en levensduur van de cryptografische sleutels.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:CP4": {
+   "id": "CSIR:CP4",
+   "vindplaats": "CP4",
+   "hoofdstuk": "2.4 Maatregelen netwerkkoppelingen en cryptografie",
+   "tekst": "Bij gebruik van cryptografie dient te worden gekozen voor cryptografische toepassingen die voldoen aan passende standaarden en is dit gedocumenteerd.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:CT1": {
+   "id": "CSIR:CT1",
+   "vindplaats": "CT1",
+   "hoofdstuk": "2.4 Maatregelen netwerkkoppelingen en cryptografie",
+   "tekst": "Bij inzet van versleuteling (cryptografie) dient de gekozen versleuteling en de onderliggende algoritmes en instellingen uitsluitend de duiding “goed” te hebben zoals aangegeven in de meest actuele versie van het NCSC document “Richtlijnen voor Transport Layer Security”.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:CT2": {
+   "id": "CSIR:CT2",
+   "vindplaats": "CT2",
+   "hoofdstuk": "2.4 Maatregelen netwerkkoppelingen en cryptografie",
+   "tekst": "Indien het configureren van de IA/PA/OT systemen op afstand plaatsvindt, dan dient dit over beveiligde verbindingen plaats te vinden. Inzet van onveilige communicatieprotocollen (FTP, Telnet, VNC en RDP) dient daarbij vermeden te worden. Indien het Systeem geen veilig communicatieprotocol ondersteunt dan mag enkel gemotiveerd en na goedkeuring het onveilige communicatieprotocol worden ingezet, mits er een additioneel versleuteld kanaal wordt toegepast (SSL, TLS, IPSEC etc.). De gekozen versleuteling en de onderliggende algoritmes en instellingen dienen dan uitsluitend de duiding “goed” te hebben zoals aangegeven in de meest actuele versie van het NCSC document “Richtlijnen voor Transport Layer Security”.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:AM1": {
+   "id": "CSIR:AM1",
+   "vindplaats": "AM1",
+   "hoofdstuk": "2.5 Maatregelen bescherming tegen kwetsbaarheden",
+   "tekst": "Voor bewustwording, gedragsregels en training van bedienaars, beheerders en overig ondersteunend personeel wordt verwezen naar paragraaf 2.7 de maatregelen-set “bewustwording en training” van de Cybersecurity Implementatierichtlijn Objecten.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:AP1": {
+   "id": "CSIR:AP1",
+   "vindplaats": "AP1",
+   "hoofdstuk": "2.5 Maatregelen bescherming tegen kwetsbaarheden",
+   "tekst": "Er dienen een geborgde procedures en voorzieningen te zijn voor detectie van en preventie tegen malware.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:AP2": {
+   "id": "CSIR:AP2",
+   "vindplaats": "AP2",
+   "hoofdstuk": "2.5 Maatregelen bescherming tegen kwetsbaarheden",
+   "tekst": "Bij anti-virusupdates die vanaf Internet worden gedownload, wordt gecontroleerd dat met de juiste Internetsite contact is gelegd en/of wordt het gebruik van digitale handtekeningen geverifieerd met gebruik van een betrouwbare certificate authority.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:AP3": {
+   "id": "CSIR:AP3",
+   "vindplaats": "AP3",
+   "hoofdstuk": "2.5 Maatregelen bescherming tegen kwetsbaarheden",
+   "tekst": "Er dient een recoveryplan te zijn, waarin zijn opgenomen: alle nodige voorzieningen voor back-up en herstel, kopieën van gegevens en programmatuur, evenals benodigde herstelmaatregelen na een incident zoals b.v. een besmetting met malware.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:AP4": {
+   "id": "CSIR:AP4",
+   "vindplaats": "AP4",
+   "hoofdstuk": "2.5 Maatregelen bescherming tegen kwetsbaarheden",
+   "tekst": "Wanneer dagelijkse malware scanning niet mogelijk is dienen zowel intern ontworpen, als ingekochte systemen en applicaties ten minste jaarlijks te worden gescand op malware, alsook op fouten in code en generieke beveiligingskwetsbaarheden.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:AP5": {
+   "id": "CSIR:AP5",
+   "vindplaats": "AP5",
+   "hoofdstuk": "2.5 Maatregelen bescherming tegen kwetsbaarheden",
+   "tekst": "Er wordt aantoonbaar zorg voor gedragen (en op toegezien) dat gegevensdragers, beheer- en onderhoudsapparatuur gecontroleerd zijn op en vrij zijn van malware voordat deze worden gekoppeld aan ICS/SCADA of overige ICT-systemen en lokale objectdatanetwerken.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:AT1": {
+   "id": "CSIR:AT1",
+   "vindplaats": "AT1",
+   "hoofdstuk": "2.5 Maatregelen bescherming tegen kwetsbaarheden",
+   "tekst": "Antimalware voorzieningen moeten worden ingezet, waarbij aantoonbaar kan worden gemaakt dat de antimalware software correct is geïnstalleerd en geconfigureerd. De juiste werking dient hierbij te kunnen worden aangetoond.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:AT2": {
+   "id": "CSIR:AT2",
+   "vindplaats": "AT2",
+   "hoofdstuk": "2.5 Maatregelen bescherming tegen kwetsbaarheden",
+   "tekst": "Antimalware voorzieningen moeten worden ingezet voor de in- en uitgangen tot de systeemzones. Zoals removable media, firewalls, unidirectional gateways, web servers, proxy servers en remote-access servers.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:AT3": {
+   "id": "CSIR:AT3",
+   "vindplaats": "AT3",
+   "hoofdstuk": "2.5 Maatregelen bescherming tegen kwetsbaarheden",
+   "tekst": "Updates van de signatures, anti-malwaresoftware en bijbehorende herstelsoftware dienen dagelijks plaats te vinden.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:AT4": {
+   "id": "CSIR:AT4",
+   "vindplaats": "AT4",
+   "hoofdstuk": "2.5 Maatregelen bescherming tegen kwetsbaarheden",
+   "tekst": "De anti-malware voorzieningen mogen geen invloed hebben op de werking en functionaliteit van in gebruik zijnde ICS/SCADA en ICT-systemen.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:HM1": {
+   "id": "CSIR:HM1",
+   "vindplaats": "HM1",
+   "hoofdstuk": "2.5 Maatregelen bescherming tegen kwetsbaarheden",
+   "tekst": "Voor bewustwording, gedragsregels en training van bedienaars, beheerders en overig ondersteunend personeel wordt verwezen naar paragraaf 2.7 de maatregelen-set “bewustwording en training” van de Cybersecurity Implementatierichtlijn Objecten.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:HP1": {
+   "id": "CSIR:HP1",
+   "vindplaats": "HP1",
+   "hoofdstuk": "2.5 Maatregelen bescherming tegen kwetsbaarheden",
+   "tekst": "Er dient een geborgde procedure te zijn voor het hardenen van ICS/SCADA en overige ondersteunde ICT-systemen en datanetwerkelementen.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:HP2": {
+   "id": "CSIR:HP2",
+   "vindplaats": "HP2",
+   "hoofdstuk": "2.5 Maatregelen bescherming tegen kwetsbaarheden",
+   "tekst": "Hardware, software en netwerkapparatuur dienen veilig geconfigureerd te worden waarbij gebruik wordt gemaakt “good practice security baselines”.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:HP3": {
+   "id": "CSIR:HP3",
+   "vindplaats": "HP3",
+   "hoofdstuk": "2.5 Maatregelen bescherming tegen kwetsbaarheden",
+   "tekst": "Het dient aantoonbaar te zijn welke hardening-methoden zijn gebruikt en hoe deze zijn toegepast. Hierbij wordt een vooraf opgesteld protocol gevolgd en is er een registratie van de uitgevoerde hardening activiteiten.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:HP4": {
+   "id": "CSIR:HP4",
+   "vindplaats": "HP4",
+   "hoofdstuk": "2.5 Maatregelen bescherming tegen kwetsbaarheden",
+   "tekst": "Het inschakelen van uitgezette services en/of protocollen mag alleen door geautoriseerd personeel worden uitgevoerd en dient gedocumenteerd te worden.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:HT1": {
+   "id": "CSIR:HT1",
+   "vindplaats": "HT1",
+   "hoofdstuk": "2.5 Maatregelen bescherming tegen kwetsbaarheden",
+   "tekst": "Indien mogelijk dienen ICS/SCADA-systemen zodanig te worden (her)geconfigureerd dat auto-run van USB-tokens, USB harde schijven, mounted network shares of andere removable media niet is toegestaan. Ook dient het gebruik van mobiele code beperkt te worden, waarbij het uitvoeren van mobiele code niet is toegestaan, tenzij: a. de afkomst van de mobiele code op voldoende wijze is geauthentiseerd en geautoriseerd; b. het versturen van mobiele code naar/van de ICS/SCADA systemen is geblokkeerd.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2.",
+   "kader": "CSIR"
+  },
+  "CSIR:HT2": {
+   "id": "CSIR:HT2",
+   "vindplaats": "HT2",
+   "hoofdstuk": "2.5 Maatregelen bescherming tegen kwetsbaarheden",
+   "tekst": "Indien mogelijk dienen ICS/SCADA-systemen zodanig (her)geconfigureerd te worden dat auto-run van USB-tokens, USB harde schijven, mounted network shares of andere removable media niet wordt toegestaan. Ook dient het gebruik van mobiele code beperkt te worden, waarbij het uitvoeren van mobiele code niet is toegestaan, tenzij: a. de afkomst van de mobiele code op voldoende wijze is geauthentiseerd en geautoriseerd; b. het versturen van mobiele code naar/van de ICS/SCADA systemen is geblokkeerd; c. het gebruik van mobiele code wordt gemonitord; d. voor gebruik een integriteitscheck op de mobiele code wordt uitgevoerd.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:HT3": {
+   "id": "CSIR:HT3",
+   "vindplaats": "HT3",
+   "hoofdstuk": "2.5 Maatregelen bescherming tegen kwetsbaarheden",
+   "tekst": "Bij maatwerkoplossingen dient nagestreefd te worden dat gedeeld geheugen (b.v. RAM) wordt gewist voordat het gedeeld geheugen wordt vrijgegeven voor andere gebruikers of sessies.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:HT4": {
+   "id": "CSIR:HT4",
+   "vindplaats": "HT4",
+   "hoofdstuk": "2.5 Maatregelen bescherming tegen kwetsbaarheden",
+   "tekst": "Minimale hardening maatregelen zijn: a. niet noodzakelijke datanetwerkservices uit te zetten; b. het verwijderen (patchen) van bekende kwetsbaarheden; c. alle poorten die niet nodig zijn te deactiveren/blokkeren; d. alle default “access points” te verwijderen; e. de default accounts uit te schakelen conform het wachtwoord beleid Indien uitschakelen niet mogelijk is dient het wachtwoord te worden aangepast; f. indien beschikbaar gebruik te maken van de security opties van leveranciers.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:HT5": {
+   "id": "CSIR:HT5",
+   "vindplaats": "HT5",
+   "hoofdstuk": "2.5 Maatregelen bescherming tegen kwetsbaarheden",
+   "tekst": "Het aanzetten van uitgeschakelde services en/of protocollen moet mogelijk blijven.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:PM1": {
+   "id": "CSIR:PM1",
+   "vindplaats": "PM1",
+   "hoofdstuk": "2.5 Maatregelen bescherming tegen kwetsbaarheden",
+   "tekst": "Voor bewustwording, gedragsregels en training van bedienaars, beheerders en overig ondersteunend personeel wordt verwezen naar paragraaf 2.7 de maatregelen-set “bewustwording en training” van de Cybersecurity Implementatierichtlijn Objecten.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:PP1": {
+   "id": "CSIR:PP1",
+   "vindplaats": "PP1",
+   "hoofdstuk": "2.5 Maatregelen bescherming tegen kwetsbaarheden",
+   "tekst": "Alle externe ICT-systemen die gekoppeld worden aan de interne ICT en IA systemen dienen voorzien te zijn van alle recente beveiligingsupdates en patches.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:PP2": {
+   "id": "CSIR:PP2",
+   "vindplaats": "PP2",
+   "hoofdstuk": "2.5 Maatregelen bescherming tegen kwetsbaarheden",
+   "tekst": "Patches worden alleen van betrouwbare bron afgenomen en voorafgaand aan installatie gecontroleerd op authenticiteit en herkomst.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:PP3": {
+   "id": "CSIR:PP3",
+   "vindplaats": "PP3",
+   "hoofdstuk": "2.5 Maatregelen bescherming tegen kwetsbaarheden",
+   "tekst": "Indien patches niet kunnen worden uitgevoerd, dient de afweging hiertoe schriftelijk te worden vastgelegd voorzien van een risicoafweging, inclusief een mitigatievoorstel.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:PP4": {
+   "id": "CSIR:PP4",
+   "vindplaats": "PP4",
+   "hoofdstuk": "2.5 Maatregelen bescherming tegen kwetsbaarheden",
+   "tekst": "Er is een geborgde procedure waarmee tijdig gereageerd kan worden op technische kwetsbaarheden van de in gebruik zijnde ICS/SCADA en ondersteunende ICT-systemen en netwerken.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:PP5": {
+   "id": "CSIR:PP5",
+   "vindplaats": "PP5",
+   "hoofdstuk": "2.5 Maatregelen bescherming tegen kwetsbaarheden",
+   "tekst": "Er is een geborgde procedure voor patching waarin taken, bevoegdheden en verantwoordelijkheden van de betrokken functionarissen zijn beschreven inclusief de van toepassing zijnde doorlooptijden en procuratiehouders.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:PP6": {
+   "id": "CSIR:PP6",
+   "vindplaats": "PP6",
+   "hoofdstuk": "2.5 Maatregelen bescherming tegen kwetsbaarheden",
+   "tekst": "Indien zowel de kans op misbruik als de verwachte schade hoog zijn (volgens de NCSC-classificatie voor kwetsbaarheidswaarschuwingen), wordt de betreffende patch ingepland voor implementatie. In de tussentijd worden op basis van een expliciete risicoafweging tijdelijke mitigerende maatregelen getroffen.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:PT1": {
+   "id": "CSIR:PT1",
+   "vindplaats": "PT1",
+   "hoofdstuk": "2.5 Maatregelen bescherming tegen kwetsbaarheden",
+   "tekst": "Het uitvoeren van securityfuncties (b.v. netwerkscans, antimalware, patching) mag de beschikbare systeemresources niet zodanig beperken dat de normale softwareprocessen op de ICS/SCADA systemen hiervan zichtbaar structureel hinder ondervinden.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:MM1": {
+   "id": "CSIR:MM1",
+   "vindplaats": "MM1",
+   "hoofdstuk": "2.6 Maatregelen logging en monitoring",
+   "tekst": "Voor bewustwording, gedragsregels en training van bedienaars, beheerders en overig ondersteunend personeel wordt verwezen naar paragraaf 2.7 de maatregelen-set “bewustwording en training” van de Cybersecurity Implementatierichtlijn Objecten.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:MM1-procedures": {
+   "id": "CSIR:MM1-procedures",
+   "vindplaats": "MM1 (procedures en organisatie)",
+   "hoofdstuk": "2.6 Maatregelen logging en monitoring",
+   "tekst": "Er wordt zorg gedragen voor en op toegezien dat: a. de loggegevens worden weggeschreven en opgeslagen in een apart bestand, dat alleen toegankelijk is voor speciaal hiertoe geautoriseerd personeel; b. de logbestanden van ICS/SCADA, beveiliging en ondersteunende ICT-systemen en –netwerkelementen worden beschermd tegen verlies of wijziging; c. op basis van een expliciete risicoafweging de bewaarperiode van de logbestanden (van alle systemen met logvoorziening) wordt bepaald. Deze bewaartermijn is altijd tenminste drie maanden; d. loggegevens die zijn gebruikt voor incidentonderzoeken, op aparte media buiten de IA veilig te worden gesteld welke langer worden bewaard conform de bewaartermijnen die de (feiten)onderzoekers aangeven; e. er een overzicht is van alle logbestanden die worden gegenereerd; f. een (onafhankelijke) interne audit procedure ten minste elke 6 maanden toetst op het ongewijzigd bestaan van de logbestanden; g. het oneigenlijk wijzigen, verwijderen of pogingen daartoe van loggegevens, zo snel mogelijk wordt gemeld als beveiligingsincident via de procedure voor beveiligingsincidenten.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:MP2": {
+   "id": "CSIR:MP2",
+   "vindplaats": "MP2",
+   "hoofdstuk": "2.6 Maatregelen logging en monitoring",
+   "tekst": "De objecteigenaar dient expliciet toestemming te verlenen voor de levering van logbestanden aan derden.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:MP3": {
+   "id": "CSIR:MP3",
+   "vindplaats": "MP3",
+   "hoofdstuk": "2.6 Maatregelen logging en monitoring",
+   "tekst": "De afhankelijkheid van de geautomatiseerde gegevensoverdrachten tussen het ICS/SCADA en de gekoppelde ICT-componenten is in kaart gebracht. Een geborgde procedure is aanwezig om te bewaken dat alle benodigde gegevens op tijd worden overgedragen en dat hierin geen fouten ontstaan.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:MP4": {
+   "id": "CSIR:MP4",
+   "vindplaats": "MP4",
+   "hoofdstuk": "2.6 Maatregelen logging en monitoring",
+   "tekst": "Camerabeelden van verkeersregistratiesystemen dienen gelogd en gemonitord te worden.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:MP5": {
+   "id": "CSIR:MP5",
+   "vindplaats": "MP5",
+   "hoofdstuk": "2.6 Maatregelen logging en monitoring",
+   "tekst": "Medewerking dient te worden verleend voor het kunnen analyseren van het netwerkverkeer van en naar het object en binnen het lokale object netwerk door een Security Operations Centre (SOC).",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:MP6": {
+   "id": "CSIR:MP6",
+   "vindplaats": "MP6",
+   "hoofdstuk": "2.6 Maatregelen logging en monitoring",
+   "tekst": "Een analyse poort binnen de netwerkinfrastructuur van het object dient te worden ingericht en beschikbaar gehouden voor monitoringsensoren die gekoppeld moeten kunnen worden aan deze analyse poort.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:MP7": {
+   "id": "CSIR:MP7",
+   "vindplaats": "MP7",
+   "hoofdstuk": "2.6 Maatregelen logging en monitoring",
+   "tekst": "Het ontwerp voor de inrichting van de analyse poort en de fysieke plaatsing van de monitoringsensor dient voor afstemming en acceptatie voor te worden gelegd aan het SOC.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:MP8": {
+   "id": "CSIR:MP8",
+   "vindplaats": "MP8",
+   "hoofdstuk": "2.6 Maatregelen logging en monitoring",
+   "tekst": "Voor de goede werking van de analyse poort dient (beheer- )documentatie te worden opgesteld en te onderhouden.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:MP9": {
+   "id": "CSIR:MP9",
+   "vindplaats": "MP9",
+   "hoofdstuk": "2.6 Maatregelen logging en monitoring",
+   "tekst": "Indien het object niet permanent op een Security Operations Centre is aangesloten dient medewerking te worden verleend voor het incidenteel kunnen uitlezen van het lokale object netwerkverkeer of een specifiek deelnetwerk van het object middels de analyse poorten.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:MP10": {
+   "id": "CSIR:MP10",
+   "vindplaats": "MP10",
+   "hoofdstuk": "2.6 Maatregelen logging en monitoring",
+   "tekst": "Er dient een operationeel proces te zijn als onderdeel van het incidentmanagementproces voor het melden van incidenten aan, en de response op meldingen van, het SOC.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:MP11": {
+   "id": "CSIR:MP11",
+   "vindplaats": "MP11",
+   "hoofdstuk": "2.6 Maatregelen logging en monitoring",
+   "tekst": "Er dient een operationeel proces te zijn voor de registratie en rapportage van netwerk storingen binnen het lokale objectnetwerk.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:MP12": {
+   "id": "CSIR:MP12",
+   "vindplaats": "MP12",
+   "hoofdstuk": "2.6 Maatregelen logging en monitoring",
+   "tekst": "Voor het ontwerp en inrichting van de analysepoort en de fysieke plaatsing van de monitoringsensor binnen (bestaande) lokale objectnetwerken dient gebruik te worden gemaakt van de voorgeschreven netwerkproducten en -diensten.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:MP13": {
+   "id": "CSIR:MP13",
+   "vindplaats": "MP13",
+   "hoofdstuk": "2.6 Maatregelen logging en monitoring",
+   "tekst": "Ontdekte nieuwe dreigingen worden gedeeld met de objecteigenaar.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:MT1": {
+   "id": "CSIR:MT1",
+   "vindplaats": "MT1",
+   "hoofdstuk": "2.6 Maatregelen logging en monitoring",
+   "tekst": "De handelingen van medewerkers, beheerders, operators, meldingen vanuit systemen en eventlogs dienen te worden vastgelegd in audit-logbestanden.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:MT2": {
+   "id": "CSIR:MT2",
+   "vindplaats": "MT2",
+   "hoofdstuk": "2.6 Maatregelen logging en monitoring",
+   "tekst": "Ongeautoriseerde pogingen tot wijzigingen in software en opgeslagen gegevens dienen te worden gedetecteerd, gerapporteerd en voorkomen.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2.",
+   "kader": "CSIR"
+  },
+  "CSIR:MT3": {
+   "id": "CSIR:MT3",
+   "vindplaats": "MT3",
+   "hoofdstuk": "2.6 Maatregelen logging en monitoring",
+   "tekst": "Ongeautoriseerde pogingen tot wijzigingen in software en opgeslagen gegevens dienen automatisch te worden gedetecteerd, gerapporteerd en voorkomen.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:MT4": {
+   "id": "CSIR:MT4",
+   "vindplaats": "MT4",
+   "hoofdstuk": "2.6 Maatregelen logging en monitoring",
+   "tekst": "Logregels bevatten minimaal de volgende gegevens: a. de gebeurtenis zelf; b. Benodigde informatie om de actie te kunnen herleiden tot een natuurlijk persoon, b.v. gebruikersnaam of een (systeem)-ID; c. component waarop de handeling werd uitgevoerd; d. het resultaat van de handeling; e. de datum en het tijdstip van de gebeurtenis; f. een doorlopende en unieke nummering per logregel.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:MT5": {
+   "id": "CSIR:MT5",
+   "vindplaats": "MT5",
+   "hoofdstuk": "2.6 Maatregelen logging en monitoring",
+   "tekst": "Logfiles van ICS/SCADA, beveiliging en ondersteunende ICT-systemen en ICT-netwerkelementen dienen in CSV-formaat of als syslog opgeleverd te worden.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:MT6": {
+   "id": "CSIR:MT6",
+   "vindplaats": "MT6",
+   "hoofdstuk": "2.6 Maatregelen logging en monitoring",
+   "tekst": "In een logregel worden in geen geval gevoelige gegevens opgenomen. Dit betreft onder meer gegevens waarmee de beveiliging doorbroken kan worden zoals wachtwoorden, inbelnummers, e.d.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:MT7": {
+   "id": "CSIR:MT7",
+   "vindplaats": "MT7",
+   "hoofdstuk": "2.6 Maatregelen logging en monitoring",
+   "tekst": "Het overschrijven of verwijderen van logregels en logbestanden wordt gelogd in een nieuw aangelegde log.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:MT8": {
+   "id": "CSIR:MT8",
+   "vindplaats": "MT8",
+   "hoofdstuk": "2.6 Maatregelen logging en monitoring",
+   "tekst": "De loginstellingen en logbestanden worden zodanig beschermd dat deze niet benaderd, gewijzigd of gewist kunnen worden door ongeautoriseerden.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:MT9": {
+   "id": "CSIR:MT9",
+   "vindplaats": "MT9",
+   "hoofdstuk": "2.6 Maatregelen logging en monitoring",
+   "tekst": "Voor kritieke ICS/SCADA en overige ondersteunende ICT-systemen moeten beveiligingsspecifieke logsystemen worden ingezet, in afstemming met (en op verzoek van) de objecteigenaar.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:MT10": {
+   "id": "CSIR:MT10",
+   "vindplaats": "MT10",
+   "hoofdstuk": "2.6 Maatregelen logging en monitoring",
+   "tekst": "Indien er fouten optreden tijdens het verwerken van de loggegevens, dient er een waarschuwing te worden gegeven.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:MT11": {
+   "id": "CSIR:MT11",
+   "vindplaats": "MT11",
+   "hoofdstuk": "2.6 Maatregelen logging en monitoring",
+   "tekst": "Werking van de logging van security-gerelateerde events dient aantoonbaar te worden gemaakt door middel van een goedgekeurd gesimuleerd security-gerelateerd event.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:MT12": {
+   "id": "CSIR:MT12",
+   "vindplaats": "MT12",
+   "hoofdstuk": "2.6 Maatregelen logging en monitoring",
+   "tekst": "De robuustheid van de logging (bij grote aantallen gelijktijdig optredende gebeurtenissen) dient te worden aangetoond en beschreven.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:MT13": {
+   "id": "CSIR:MT13",
+   "vindplaats": "MT13",
+   "hoofdstuk": "2.6 Maatregelen logging en monitoring",
+   "tekst": "Er dient voldoende ruimte te zijn voor audit opslag (logging), en maatregelen zijn genomen die de kans beperken dat de beschikbare ruimte overschreden wordt. Er dient tijdig een waarschuwing te worden gegeven indien de opslagcapaciteit op dreigt te raken.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:MT14": {
+   "id": "CSIR:MT14",
+   "vindplaats": "MT14",
+   "hoofdstuk": "2.6 Maatregelen logging en monitoring",
+   "tekst": "Het object datanetwerk dient uitgevoerd te zijn met analysepoorten waarbij datanetwerk ontwerp van het object met eventuele onderkende deeldatanetwerken leidend is voor het aantal in te richten analysepoorten op de datanetwerken. Eén poort op het datanetwerk dient dan geconfigureerd te zijn als analysepoort.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:MT15": {
+   "id": "CSIR:MT15",
+   "vindplaats": "MT15",
+   "hoofdstuk": "2.6 Maatregelen logging en monitoring",
+   "tekst": "Het object datanetwerk dient uitgevoerd te zijn met een datanetwerk ontwerp en inrichting, zodanig dat een volledige kopie via de analysepoorten van al het bedien en besturingslaag netwerkverkeer (bijvoorbeeld de SCADA en PLC systemen) uitgelezen en opgebouwd kan worden, dat over het objectdatanetwerk met eventuele onderkende deeldatanetwerken gaat en kan worden aangeleverd voor analyse doeleinden.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:MT16": {
+   "id": "CSIR:MT16",
+   "vindplaats": "MT16",
+   "hoofdstuk": "2.6 Maatregelen logging en monitoring",
+   "tekst": "Het object dient zodanig uitgevoerd te zijn dat de monitoringsensor van het SOC fysiek geplaatst kan worden binnen het lokale datanetwerk en de hiertoe voorziene technische ruimte en/of kast. Voor de specificaties van de monitoringsensor dient afstemming te worden gezocht.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:MT17": {
+   "id": "CSIR:MT17",
+   "vindplaats": "MT17",
+   "hoofdstuk": "2.6 Maatregelen logging en monitoring",
+   "tekst": "Het object dient zodanig ingericht en beschikbaar te zijn dat de permanente of incidentele analyse van het lokale datanetwerk verkeer of een specifiek deeldatanetwerk van het object via de analyse poorten moet kunnen plaatsvinden.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:MT18": {
+   "id": "CSIR:MT18",
+   "vindplaats": "MT18",
+   "hoofdstuk": "2.6 Maatregelen logging en monitoring",
+   "tekst": "De inrichting van de analyse poort en de fysieke plaatsing van de monitoringsensor binnen bestaande lokale objectdatanetwerken dient uitgevoerd te worden met de voorgeschreven datanetwerkproducten en -diensten.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:MT19": {
+   "id": "CSIR:MT19",
+   "vindplaats": "MT19",
+   "hoofdstuk": "2.6 Maatregelen logging en monitoring",
+   "tekst": "Alle relevante informatie-verwerkende systemen en de daarbij behorende logging systemen dienen te worden gesynchroniseerd met één referentietijdbron, waarvan de integriteit is gevalideerd.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:TMe1": {
+   "id": "CSIR:TMe1",
+   "vindplaats": "TMe1",
+   "hoofdstuk": "2.7 Maatregelen bewustwording en training",
+   "tekst": "Bedienaars, beheerders en overig ondersteunend personeel zijn verplicht om de door het management aangegeven en beschikbaar gestelde periodieke Cybersecurity bewustwording en awareness cursussen, trainingen, E-Learning modulen te volgen en hiernaar te handelen. De bewustwording en awareness trainingen besteden ook aandacht aan Sociaal Engineering.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:TMe2": {
+   "id": "CSIR:TMe2",
+   "vindplaats": "TMe2",
+   "hoofdstuk": "2.7 Maatregelen bewustwording en training",
+   "tekst": "Iedere bedienaar, beheerder, opdrachtnemer en overig ondersteunend personeel is zich bewust van de voor hem/haar van toepassing zijnde taken, bevoegdheden en verantwoordelijkheden voor beveiliging en weet dat gebruikers- en systeemactiviteiten worden gelogd.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:TMe3": {
+   "id": "CSIR:TMe3",
+   "vindplaats": "TMe3",
+   "hoofdstuk": "2.7 Maatregelen bewustwording en training",
+   "tekst": "Bedienaars, beheerders, opdrachtnemers en overig ondersteunend personeel nemen de Cybersecurity beveiligingsinstructies strikt in acht en zijn verantwoordelijk voor hun aandeel in de beveiliging van het object.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:TMe4": {
+   "id": "CSIR:TMe4",
+   "vindplaats": "TMe4",
+   "hoofdstuk": "2.7 Maatregelen bewustwording en training",
+   "tekst": "Bedienaars, beheerders, opdrachtnemers en overig ondersteunend personeel doen aan sociale controle, spreken elkaar aan op ontoelaatbaar en risicovol gedrag en bespreken geconstateerde onregelmatigheden in het periodieke werkoverleg met het eigen management/Objectbeheerder.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:TMe5": {
+   "id": "CSIR:TMe5",
+   "vindplaats": "TMe5",
+   "hoofdstuk": "2.7 Maatregelen bewustwording en training",
+   "tekst": "Bij het constateren van een security incident dienen bedienaar, beheerder, opdrachtnemer en overig ondersteunend personeel dit direct als een security incident te melden bij de verantwoordelijke objecteigenaar/ -beheerder. Er is sprake van een security incident bij het manifest worden van een (dreigend of reeds opgetreden) security risico als gevolg van een (mogelijke) overtreding van het Cybersecurity beleid of onregelmatigheid. Voorbeelden van security incidenten zijn: a. Uitval van diensten, apparatuur of voorzieningen, systeemstoringen of overbelasting als gevolg van cybersecurity inbreuken; b. menselijke fouten die leiden tot functionele verstoring of uitval van systemen; c. inbreuk op fysieke en logische beveiligingsvoorzieningen van het object; d. Cybersecurity incidenten geïnitieerd vanuit de infrastructuur van opdrachtnemer en/of zijn netwerkproviders tot het netwerkdomein van opdrachtgever; e. inbreuk op de bediening en beheer; f. ongeautoriseerde systeemwijzingen; g. niet-naleving van beleid of gedragsregels; h. detectie van malware; i. detectie van virus activiteit; j. verlies of diefstal van ICT en IA bedrijfsmiddelen; k. oneigenlijk gebruik van bevoegdheden; l. vandalisme, moedwillige beschadiging.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:TMe6": {
+   "id": "CSIR:TMe6",
+   "vindplaats": "TMe6",
+   "hoofdstuk": "2.7 Maatregelen bewustwording en training",
+   "tekst": "Afwijkend systeemgedrag kan een aanwijzing zijn voor een aanval op de beveiliging of voor een daadwerkelijk beveiligingslek en behoort daarom altijd direct te worden gerapporteerd als een beveiligingsincident en gemeld aan de Objectverantwoordelijke/-beheerder.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:TMe7": {
+   "id": "CSIR:TMe7",
+   "vindplaats": "TMe7",
+   "hoofdstuk": "2.7 Maatregelen bewustwording en training",
+   "tekst": "Bedienaars, beheerders, opdrachtnemers en overig ondersteunend personeel moeten bij het constateren van eventuele onregelmatigheden of onveilige situaties als gevolg van cybersecurity inbreuken, die handelingen verrichten of maatregelen treffen die verdere uitbreiding van het incident kunnen voorkomen, dan wel de schade beperken.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:TMe8": {
+   "id": "CSIR:TMe8",
+   "vindplaats": "TMe8",
+   "hoofdstuk": "2.7 Maatregelen bewustwording en training",
+   "tekst": "Bedienaars, beheerders, opdrachtnemers en overig ondersteunend personeel gaan zorgvuldig om met de verstrekte persoonsgebonden fysieke toegangsmiddelen voor het object en de (systeem, bedien, technische) ruimten hierbinnen en delen deze niet met collega’s.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:TMe9": {
+   "id": "CSIR:TMe9",
+   "vindplaats": "TMe9",
+   "hoofdstuk": "2.7 Maatregelen bewustwording en training",
+   "tekst": "Bedienaars, beheerders, opdrachtnemers en overig ondersteunend personeel creëren geen eigen netwerkkoppelingen op het object en melden dit als een beveiligingsincident als er een zelf aangelegde netwerkkoppeling wordt geconstateerd.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:TMe10": {
+   "id": "CSIR:TMe10",
+   "vindplaats": "TMe10",
+   "hoofdstuk": "2.7 Maatregelen bewustwording en training",
+   "tekst": "Bedienaars, beheerders, opdrachtnemers en overig ondersteunend personeel nemen de regels in acht voor de logische toegang tot ICS/SCADA en overige ondersteunende ICT-systemen.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:TMe11": {
+   "id": "CSIR:TMe11",
+   "vindplaats": "TMe11",
+   "hoofdstuk": "2.7 Maatregelen bewustwording en training",
+   "tekst": "Bedienaars, beheerders, opdrachtnemers en overig ondersteunend personeel koppelen geen mobiele apparatuur of removable media aan de ICS/SCADA omgeving, overige ondersteunende ICT-systemen en object netwerken. Uitgezonderd hiervan zijn de beheerders die dit alleen na autorisatie van de hiertoe gemandateerde functionaris en uitgevoerde actuele malwarecontrole van apparatuur/media mogen doen.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:TMe12": {
+   "id": "CSIR:TMe12",
+   "vindplaats": "TMe12",
+   "hoofdstuk": "2.7 Maatregelen bewustwording en training",
+   "tekst": "Voor bedienaars, beheerders, opdrachtnemers en overig ondersteunend personeel is toegang tot internet en het gebruik van email vanaf ICS/SCADA en overige daaraan ondersteunende ICT-systemen strikt verboden.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:TMe13": {
+   "id": "CSIR:TMe13",
+   "vindplaats": "TMe13",
+   "hoofdstuk": "2.7 Maatregelen bewustwording en training",
+   "tekst": "Bedienaars, beheerders, opdrachtnemers en overig ondersteunend personeel mogen de beschikbaar gestelde toegangsmiddelen (tokens, pasjes) tot ICS/SCADA en ondersteunende systemen en netwerken alleen gebruiken voor het doel waarvoor ze ontworpen zijn. Hierbij mogen de getroffen beveiligingsmaatregelen niet omzeild worden.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:TMe14": {
+   "id": "CSIR:TMe14",
+   "vindplaats": "TMe14",
+   "hoofdstuk": "2.7 Maatregelen bewustwording en training",
+   "tekst": "Bedienaars, beheerders, opdrachtnemers en overig ondersteunend personeel houden hun voor het object(en) relevante accountgegevens strikt geheim; zij gebruiken hun account en toegekende autorisaties alleen zelf en staan niet toe dat anderen onder hun account kunnen inloggen of werken. Handelingen zijn altijd te herleiden naar de voor dat account geautoriseerde persoon.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:TMe15": {
+   "id": "CSIR:TMe15",
+   "vindplaats": "TMe15",
+   "hoofdstuk": "2.7 Maatregelen bewustwording en training",
+   "tekst": "Bedienaars, beheerders, opdrachtnemers en overig ondersteunend personeel dienen op ICS/SCADA en de overige ondersteunende ICT-systemen en netwerken de standaard/default/fabrieks-accounts en/of wachtwoorden bij ingebruikname te verwijderen, uit te schakelen of ten minste te wijzigen.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:TMe16": {
+   "id": "CSIR:TMe16",
+   "vindplaats": "TMe16",
+   "hoofdstuk": "2.7 Maatregelen bewustwording en training",
+   "tekst": "Bij het constateren van onregelmatigheden in de logische toegang tot ICS/SCADA en overige ondersteunende ICT-systemen dient iedere medewerker dit onverwijld als een beveiligingsincident te melden bij de Objectverantwoordelijke/-beheerder.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:TMe17": {
+   "id": "CSIR:TMe17",
+   "vindplaats": "TMe17",
+   "hoofdstuk": "2.7 Maatregelen bewustwording en training",
+   "tekst": "Alleen geautoriseerde medewerkers/beheerders mogen systemen koppelen aan objectdatanetwerken of ICS/SCADA systemen. Deze systemen dienen voorzien te zijn van de laatste security updates, patches en actuele viruscontroleprogrammatuur.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:TMe18": {
+   "id": "CSIR:TMe18",
+   "vindplaats": "TMe18",
+   "hoofdstuk": "2.7 Maatregelen bewustwording en training",
+   "tekst": "Gegevensdragers worden altijd vooraf op malware gecontroleerd, voordat deze worden gekoppeld aan ICS/SCADA of overige ondersteunende ICT-systemen en netwerken.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:TMe19": {
+   "id": "CSIR:TMe19",
+   "vindplaats": "TMe19",
+   "hoofdstuk": "2.7 Maatregelen bewustwording en training",
+   "tekst": "Mobiele apparatuur en gegevensdragers mogen niet onbeheerd achtergelaten worden in openbare, vergader-, en conferentieruimten, in auto’s of andere vervoermiddelen.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:TMe20": {
+   "id": "CSIR:TMe20",
+   "vindplaats": "TMe20",
+   "hoofdstuk": "2.7 Maatregelen bewustwording en training",
+   "tekst": "Verlies of diefstal van mobiele apparatuur en gegevensdragers dienen zo spoedig mogelijk te worden gemeld als een security incident.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:TMe21": {
+   "id": "CSIR:TMe21",
+   "vindplaats": "TMe21",
+   "hoofdstuk": "2.7 Maatregelen bewustwording en training",
+   "tekst": "Incidenten die zich voordoen binnen het wijzigingsproces en afwijkingen van het wijzigingsproces moeten worden gemeld bij de Objectverantwoordelijke/ -beheerder.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:TMe22": {
+   "id": "CSIR:TMe22",
+   "vindplaats": "TMe22",
+   "hoofdstuk": "2.7 Maatregelen bewustwording en training",
+   "tekst": "Onregelmatigheden, incidenten en storingen binnen het back-up en recovery proces moeten worden gemeld bij de Objectverantwoordelijke/ -beheerder.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:TMe23": {
+   "id": "CSIR:TMe23",
+   "vindplaats": "TMe23",
+   "hoofdstuk": "2.7 Maatregelen bewustwording en training",
+   "tekst": "Beheerders, bedienaars, opdrachtnemers en overig ondersteunend personeel zorgen ervoor dat onbeheerde ICS/SCADA-systemen en overige ICT-apparatuur worden vergrendeld, ondersteund door een automatische vergrendeling na een vooraf in te stellen periode van inactiviteit.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:TMe24": {
+   "id": "CSIR:TMe24",
+   "vindplaats": "TMe24",
+   "hoofdstuk": "2.7 Maatregelen bewustwording en training",
+   "tekst": "Bedienaars, beheerders, opdrachtnemers en overig personeel zijn zich bewust van de wijze waarop zij met vertrouwelijke informatie om te dienen te gaan, van het aanmaken en gebruiken van informatie tot vernietiging ervan.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:TMe25": {
+   "id": "CSIR:TMe25",
+   "vindplaats": "TMe25",
+   "hoofdstuk": "2.7 Maatregelen bewustwording en training",
+   "tekst": "Medewerkers van opdrachtnemers die beheer- en onderhoudswerkzaamheden uitvoeren aan ICT en IA systemen van de objecteigenaar hebben een bewustwordingstraining voor cybersecurity gevolgd waarbinnen ook aandacht is besteed aan het vertrouwelijk omgaan met persoonsgegevens. Voor deze medewerkers geldt verder dat zij strikte geheimhouding in acht nemen en over een Verklaring Omtrent het Gedrag (VOG) beschikken zoals contractueel overeengekomen. De bewustwording en awareness trainingen besteden ook aandacht aan Sociaal Engineering.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:TMe26": {
+   "id": "CSIR:TMe26",
+   "vindplaats": "TMe26",
+   "hoofdstuk": "2.7 Maatregelen bewustwording en training",
+   "tekst": "Medewerkers mogen zonder voorafgaande goedkeuring geen apparatuur, informatie of software van de locatie meenemen.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:TMe27": {
+   "id": "CSIR:TMe27",
+   "vindplaats": "TMe27",
+   "hoofdstuk": "2.7 Maatregelen bewustwording en training",
+   "tekst": "Het is voor gebruikers niet toegestaan zelf software te installeren.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:TMa1": {
+   "id": "CSIR:TMa1",
+   "vindplaats": "TMa1",
+   "hoofdstuk": "2.7 Maatregelen bewustwording en training",
+   "tekst": "Er dient bewerkstelligd te worden dat een ieder continu (dus ook bij aanstelling en functiewisseling) bewust wordt gemaakt door objectbeheerder en (valideerbaar) geschikte training, regelmatige bijscholing krijgt (en ook begrijpt) en geïnformeerd wordt met betrekking tot het (cybersecurity) beveiligingsbeleid, procedures, en verantwoordelijkheden ten aanzien van cybersecurity, voor zover relevant voor hun functie. De voor hen geldende regelingen en instructies ten aanzien van informatiebeveiliging zijn toegankelijk. Een ieder die zich bezig houdt met risicomanagement dient hier kennis van te hebben, dan wel hiervoor specifieke aanvullende training te ontvangen.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:TMa2": {
+   "id": "CSIR:TMa2",
+   "vindplaats": "TMa2",
+   "hoofdstuk": "2.7 Maatregelen bewustwording en training",
+   "tekst": "Objectbeheerder draagt zorg voor en ziet erop toe dat: a. bedienaars, beheerders en overig ondersteunend personeel aantoonbaar kennis hebben van cybersecurity; b. bedienaars, beheerders en overig ondersteunend personeel de periodieke Cybersecurity cursussen, trainingen en E-Learningmodulen volgen en een actuele administratie hiervan aanwezig is. Daarbij dient bijgehouden te worden wanneer aanvullende training wenselijk dan wel noodzakelijk is; c. bedienaars, beheerders en overig ondersteunend personeel de beschikking hebben over actuele (technische) beheerdocumentatie, gebruikers- en/of installatiehandleidingen voor de ICS/SCADA en overige ondersteunende ICT-systemen en bedrijfsmiddelen; d. werkzaamheden door gescreend personeel uitgevoerd worden en dat geheimhouding is overeengekomen voor ingehuurd personeel; Objectverantwoordelijke/-beheerder bepaalt in welke situaties dit aan de orde is en de vorm waarin; e. ingehuurd personeel een geheimhoudingsverklaring heeft ondertekend; f. bedienaars, beheerders en overig intern en extern ondersteunend personeel alle bedrijfsmiddelen, ICS/SCADA en overige ondersteunende ICT-systeemdocumentatie van objecten die ze in hun bezit hebben, retourneren bij beëindiging van hun dienstverband, contract of overeenkomst; g. de toegangsrechten van alle bedienaars, beheerders en overig intern en extern ondersteunend personeel de verstrekte toegangsmiddelen direct worden geblokkeerd bij beëindiging van het dienstverband, het contract of na wijziging van de overeenkomst worden aangepast. Objectbeheerder dient veranderingen van personeel of subcontractors die toegang hebben tot de besturingssystemen van objecten ook direct kenbaar te maken aan objecteigenaar; h. dat calamiteitenplannen worden betrokken in de bewustwordingstrainingen, trainingen en testactiviteiten; i. gebruik van de centraal beschikbaar gestelde technische middelen voor fysieke en logische toegang op medewerkers niveau.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:TMa3": {
+   "id": "CSIR:TMa3",
+   "vindplaats": "TMa3",
+   "hoofdstuk": "2.7 Maatregelen bewustwording en training",
+   "tekst": "De Opdrachtnemer/objectverantwoordelijke/-beheerder/verantwoordelijk management bespreken en evalueren in de periodieke werkoverleggen de beveiligingsincidenten van de afgelopen periode, hoe op dergelijke incidenten is geacteerd, hoe het beter kan en hoe deze in de toekomst kunnen worden vermeden alsmede de feedback van de bewustwordingsactiviteiten en specifieke trainingen. Feedback van medewerkers dient actief te worden opgevolgd teneinde cybersecurity te verbeteren.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:TMa4": {
+   "id": "CSIR:TMa4",
+   "vindplaats": "TMa4",
+   "hoofdstuk": "2.7 Maatregelen bewustwording en training",
+   "tekst": "Er wordt op toe gezien (en contractueel vastgelegd) dat werknemers en ingehuurd personeel zich houden aan de gedragsregels voor beveiliging, zoals fysieke en logische toegang, melding van beveiligingsincidenten en gebruik van bedrijfsmiddelen. Voor zover controle op naleving van gedragsregels mogelijk is, wordt hiervoor een controleprogramma met steekproefsgewijze controles vastgesteld en uitgevoerd.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:TMa5": {
+   "id": "CSIR:TMa5",
+   "vindplaats": "TMa5",
+   "hoofdstuk": "2.7 Maatregelen bewustwording en training",
+   "tekst": "Cybersecurity wordt in de functioneringsgesprekken besproken met medewerkers en beheerders en maakt hiertoe opleidingsplannen waarbij wordt toegezien op uitvoering.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:TMa6": {
+   "id": "CSIR:TMa6",
+   "vindplaats": "TMa6",
+   "hoofdstuk": "2.7 Maatregelen bewustwording en training",
+   "tekst": "Objectbeheerder dient bij het constateren van onregelmatigheden in de logische toegang tot ICS/SCADA en overige ondersteunende ICT-systemen uit voorzorg altijd het betreffende account en wachtwoord te blokkeren en, na controle, eventueel zowel het account als het wachtwoord te laten wijzigen.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:WM1": {
+   "id": "CSIR:WM1",
+   "vindplaats": "WM1",
+   "hoofdstuk": "2.8 Maatregelen gecontroleerd wijzigen",
+   "tekst": "Voor bewustwording, gedragsregels en training van bedienaars, beheerders en overig ondersteunend personeel wordt verwezen naar paragraaf 2.7 de maatregelen-set “bewustwording en training” van de Cybersecurity Implementatierichtlijn Objecten.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:WP1": {
+   "id": "CSIR:WP1",
+   "vindplaats": "WP1",
+   "hoofdstuk": "2.8 Maatregelen gecontroleerd wijzigen",
+   "tekst": "Er is een geborgde procedure voor het (laten) inventariseren en registreren van alle Configuration Items (CI’s) met bijbehorende settings/configuraties in een Configuration Management Database (CMDB). Deze CMDB dient actueel te worden gehouden.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:WP2": {
+   "id": "CSIR:WP2",
+   "vindplaats": "WP2",
+   "hoofdstuk": "2.8 Maatregelen gecontroleerd wijzigen",
+   "tekst": "Er is een geborgde wijzigingsprocedure voor het doorvoeren van wijzigingen aan ICS/SCADA, ondersteunende ICT-systemen, beveiligings- en netwerkomgeving. Alle wijzigingen worden conform de wijzigingsprocedure geregistreerd. Updates en patches dienen via de reguliere wijzigingsprocedure te verlopen.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:WP3": {
+   "id": "CSIR:WP3",
+   "vindplaats": "WP3",
+   "hoofdstuk": "2.8 Maatregelen gecontroleerd wijzigen",
+   "tekst": "Wijzigingen mogen alleen worden aangevraagd en uitgevoerd door geautoriseerden.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:WP4": {
+   "id": "CSIR:WP4",
+   "vindplaats": "WP4",
+   "hoofdstuk": "2.8 Maatregelen gecontroleerd wijzigen",
+   "tekst": "Voor wijzigingen aan ICS/SCADA en overige ondersteunende ICT-systemen dient altijd een risicoafweging te worden gemaakt. De risicoafweging en de hieruit voortvloeiende maatregelen moeten zijn goedgekeurd door de Objectverantwoordelijke voordat uitvoering van werkzaamheden plaatsvindt.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:WP5": {
+   "id": "CSIR:WP5",
+   "vindplaats": "WP5",
+   "hoofdstuk": "2.8 Maatregelen gecontroleerd wijzigen",
+   "tekst": "De wijzigingen worden bijgewerkt in de CMDB en jaarlijks worden de settings/configuraties van ICS/SCADA en overige ondersteunende ICT-systemen in de CMDB vergeleken met de daadwerkelijke situatie en afwijkingen in de CMDB worden gecorrigeerd.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:WP6": {
+   "id": "CSIR:WP6",
+   "vindplaats": "WP6",
+   "hoofdstuk": "2.8 Maatregelen gecontroleerd wijzigen",
+   "tekst": "Wijzigingen in ICS/SCADA en overige ondersteunende ICT-systemen moeten vooraf aan de implementatie in productie worden getest in een testomgeving (inclusief verslaglegging) om te bewerkstelligen dat er geen nadelige gevolgen zijn voor de functionaliteit van het systeem of de beveiliging van de organisatie. Afwijken hiervan is uitsluitend mogelijk indien hiervoor toestemming gegeven en schriftelijk vastgelegd is. Testen in de productieomgeving mag uitsluitend na voorafgaande goedkeuring en vastlegging hiervan. Alle testgegevens dienen zorgvuldig te worden gecontroleerd en beschermd.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:WP7": {
+   "id": "CSIR:WP7",
+   "vindplaats": "WP7",
+   "hoofdstuk": "2.8 Maatregelen gecontroleerd wijzigen",
+   "tekst": "Gegevensdragers en updates van software en firmware van technische systemen dienen eerst gescand te worden op malware voordat zij aan ICT of IA systemen worden gekoppeld en/of geïnstalleerd.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:WP8": {
+   "id": "CSIR:WP8",
+   "vindplaats": "WP8",
+   "hoofdstuk": "2.8 Maatregelen gecontroleerd wijzigen",
+   "tekst": "De authenticiteit/integriteit van de software voor ICS/SCADA en overige ondersteunende ICT-systemen moet worden gecontroleerd voorafgaand aan de implementatie op operationele systemen.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:WP9": {
+   "id": "CSIR:WP9",
+   "vindplaats": "WP9",
+   "hoofdstuk": "2.8 Maatregelen gecontroleerd wijzigen",
+   "tekst": "Bij noodwijzigingen die buiten het reguliere wijzigingsproces om zijn doorgevoerd als gevolg van incidenten met een bijzonder (urgent) karakter worden achteraf alsnog de gebruikelijke procedures gevolgd en de CMDB administratie bijgewerkt.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:WP10": {
+   "id": "CSIR:WP10",
+   "vindplaats": "WP10",
+   "hoofdstuk": "2.8 Maatregelen gecontroleerd wijzigen",
+   "tekst": "Voor elke wijziging is een terugval scenario opgesteld waarin is vastgelegd waaruit de terugval bestaat, onder welke condities tot een terugval wordt overgegaan en wie daartoe kan besluiten. Direct na de implementatie van een wijziging dient een test plaats te vinden om te verifiëren dat de wijziging is gelukt of dat op het terugval scenario moet worden overgegaan.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:WP11": {
+   "id": "CSIR:WP11",
+   "vindplaats": "WP11",
+   "hoofdstuk": "2.8 Maatregelen gecontroleerd wijzigen",
+   "tekst": "Naar aanleiding van een wijziging uitgeschakelde beveiligingsmaatregelen worden weer geactiveerd alvorens de wijziging te sluiten.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:WP12": {
+   "id": "CSIR:WP12",
+   "vindplaats": "WP12",
+   "hoofdstuk": "2.8 Maatregelen gecontroleerd wijzigen",
+   "tekst": "Er wordt gebruik gemaakt van testvoorzieningen, om de door te voeren wijzigingen en/of security patches vooraf te testen.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:WT1": {
+   "id": "CSIR:WT1",
+   "vindplaats": "WT1",
+   "hoofdstuk": "2.8 Maatregelen gecontroleerd wijzigen",
+   "tekst": "Ontwikkel-, test-, acceptatie, productie en Leeromgeving (OTAPL) behoren te worden gescheiden om het risico van onbevoegde toegang tot of veranderingen aan de productieomgeving te verlagen door minimaal de volgende maatregelen: a. Functionele scheiding van de ontwikkel, test, acceptatie, productie en leeromgeving; b. De omgevingen zijn qua systemen en netwerk logisch of fysiek van elkaar gescheiden; c. Gebruikers dienen voor elke omgeving met andere gebruikersprofielen te kunnen werken; d. Voor de gebruikers is het helder in welke omgeving er wordt gewerkt; e. Elke omgeving dient conform de logrichtlijnen handelingen in logfiles vast te leggen die alleen toegankelijk is voor geautoriseerden; f. Er is een geborgd proces voor versiebeheer van de OTAPL.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:WT2": {
+   "id": "CSIR:WT2",
+   "vindplaats": "WT2",
+   "hoofdstuk": "2.8 Maatregelen gecontroleerd wijzigen",
+   "tekst": "Indien leverbaar dient het ICS/SCADA systeem en bijbehorende ICT-systemen de mogelijkheid te ondersteunen om de geïnstalleerde componenten en hun kenmerken te kunnen rapporteren.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:OM1": {
+   "id": "CSIR:OM1",
+   "vindplaats": "OM1",
+   "hoofdstuk": "2.9 Maatregelen beheer en onderhoud",
+   "tekst": "Voor bewustwording, gedragsregels en training van bedienaars, beheerders en overig ondersteunend personeel wordt verwezen naar paragraaf 2.7 de maatregelen-set “bewustwording en training” van de Cybersecurity Implementatierichtlijn Objecten.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:OP1": {
+   "id": "CSIR:OP1",
+   "vindplaats": "OP1",
+   "hoofdstuk": "2.9 Maatregelen beheer en onderhoud",
+   "tekst": "Objectbeheerder draagt zorg voor het evalueren van risico’s en effectieve werking van de getroffen beheersmaatregelen voor beveiliging in het kader van life-cycle management.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:OP2": {
+   "id": "CSIR:OP2",
+   "vindplaats": "OP2",
+   "hoofdstuk": "2.9 Maatregelen beheer en onderhoud",
+   "tekst": "Objectbeheerder draagt zorg voor en ziet erop toe dat waar nodig in de beheer en onderhoudscontracten met onderaannemers: a. geheimhouding is opgenomen; b. training- en opleidingsvereisten alsmede overige benodigde certificeringen zijn beschreven; c. screening van personeel is geregeld (bijv. VOG); d. beschreven is dat de beveiligingshuisregels van Opdrachtgever strikt in acht moeten worden genomen; e. een concrete procedure is vastgelegd met betrekking tot incidentresponse en voor escalatieprocedures met de leverancier (24*7) en dat deze bij alle betrokkenen bekend is; f. de procedures voor fysieke toegang tot objecten en ruimten, alsook de logische toegang tot systemen zijn vastgelegd; g. de registratie en rapportage van beveiligingsincidenten is geregeld; h. beschreven is dat handelingen van medewerkers en systemen worden gelogd en gemonitord; i. de procedure “Toegang Derden” van de objecteigenaar voor de logische toegang tot netwerken en systemen moet worden gevolgd. De tijdelijke toegang tot de systemen ten behoeve van ondersteuning dient geautoriseerd te zijn en handelingen dienen te worden gelogd. j. beschreven is dat onderhoud en wijzigingen op ICS/SCADA systemen alleen uitgevoerd mogen worden vanaf systemen die zijn voorzien van de laatste security updates, patches en actuele viruscontroleprogrammatuur; k. beschreven is dat netwerkkoppelingen op objectnetwerken altijd en strikt via de beveiligde centrale voorzieningen van de objecteigenaar verlopen; l. beschreven is dat wijzigingen conform het wijzigingsproces van de objecteigenaar mogen worden uitgevoerd; m. beschreven is dat patchen strikt conform de Patchrichtlijnen en doorlooptijden van de objecteigenaar moeten worden uitgevoerd; n. beschreven is hoe omgegaan moet worden met alarmvoorzieningen van het object en de alarmopvolging; o. beschreven is dat het ongeautoriseerd koppelen van removable media en usb sticks aan het objectnetwerk van de objecteigenaar strikt verboden is.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:OP4": {
+   "id": "CSIR:OP4",
+   "vindplaats": "OP4",
+   "hoofdstuk": "2.9 Maatregelen beheer en onderhoud",
+   "tekst": "Objectbeheerder draagt zorg voor de beschikbaarheid, onderhoud en accuraat houden van (technische) beheerdocumentatie (waaronder fysieke en logische netwerktekeningen, verbindingen en configuratie documenten en een inventaris van alle apparatuur en software, inclusief versie- en serienummers), gebruikers- en/of installatiehandleidingen voor de ICT- en IA-systemen alsmede procedures voor het opnieuw opstarten en herstellen van het systeem in geval van systeemstoringen.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:OP5": {
+   "id": "CSIR:OP5",
+   "vindplaats": "OP5",
+   "hoofdstuk": "2.9 Maatregelen beheer en onderhoud",
+   "tekst": "Objectbeheerder draagt zorg voor een geborgde procedure die de personele toegang van al het vaste onderhoudspersoneel regelt voorafgaand aan de uitvoering van werkzaamheden.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:OP6": {
+   "id": "CSIR:OP6",
+   "vindplaats": "OP6",
+   "hoofdstuk": "2.9 Maatregelen beheer en onderhoud",
+   "tekst": "Objectbeheerder houdt toezicht op de operationele uitvoering en naleving van: a. het doorvoeren van wijzigingen conform de wijzigingen procedure; b. de procedure voor fysieke toegang; c. de procedure voor logische toegang; d. patching, back-up procedure en bewaartermijnen; e. incidentmanagement, log- en incidentrapportages en de analyse daarvan.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:OP7": {
+   "id": "CSIR:OP7",
+   "vindplaats": "OP7",
+   "hoofdstuk": "2.9 Maatregelen beheer en onderhoud",
+   "tekst": "Objectbeheerder dient jaarlijks de opzet, het bestaan en de werking van de getroffen maatregelen te (laten) onderzoeken, evalueren en bij te stellen. De resultaten dienen te worden gerapporteerd aan de objecteigenaar en het Cybersecurity Beveiligingsplan bijgewerkt en voorgelegd te worden aan de objecteigenaar.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:OP8": {
+   "id": "CSIR:OP8",
+   "vindplaats": "OP8",
+   "hoofdstuk": "2.9 Maatregelen beheer en onderhoud",
+   "tekst": "Bedrijfsvertrouwelijke informatie is alleen op basis van het ‘need-to-know’ principe toegankelijk.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:OP9": {
+   "id": "CSIR:OP9",
+   "vindplaats": "OP9",
+   "hoofdstuk": "2.9 Maatregelen beheer en onderhoud",
+   "tekst": "Objecteigenaar en objectbeheerder zijn vanaf het moment van ontvangst van informatie verantwoordelijk om binnen de eigen organisatie de ontsluiting en verwerking van de informatie op de afgesproken werkwijze van ‘need-to-know’ te verzorgen.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:OP10": {
+   "id": "CSIR:OP10",
+   "vindplaats": "OP10",
+   "hoofdstuk": "2.9 Maatregelen beheer en onderhoud",
+   "tekst": "Geprinte exemplaren van documenten met classificatie Bedrijfsinformatie dienen in afgesloten kasten bewaard te worden. Bij digitale opslag in de eigen kantooromgeving is versleuteling niet verplicht.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:OP11": {
+   "id": "CSIR:OP11",
+   "vindplaats": "OP11",
+   "hoofdstuk": "2.9 Maatregelen beheer en onderhoud",
+   "tekst": "Objectbeheerder dient erop toe te zien dat zowel actieve als passieve apparaten worden gecontroleerd op malware voordat deze worden verbonden met, of gebruikt in, de IA-omgeving.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:OP12": {
+   "id": "CSIR:OP12",
+   "vindplaats": "OP12",
+   "hoofdstuk": "2.9 Maatregelen beheer en onderhoud",
+   "tekst": "Het koppelen van beheer- en onderhoudsapparatuur aan ICT- en IA-systemen bij een object, dient op veilige wijze te gebeuren.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:OP13": {
+   "id": "CSIR:OP13",
+   "vindplaats": "OP13",
+   "hoofdstuk": "2.9 Maatregelen beheer en onderhoud",
+   "tekst": "Apparatuur dient correct te worden onderhouden om de continue beschikbaarheid en integriteit ervan te waarborgen",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:OT1": {
+   "id": "CSIR:OT1",
+   "vindplaats": "OT1",
+   "hoofdstuk": "2.9 Maatregelen beheer en onderhoud",
+   "tekst": "Voor de fysieke toegang (ICT-deel) van bedienaars, beheerders en overig ondersteunend personeel tot objecten en de ruimten hierbinnen, wordt gebruikt gemaakt van de PDC (Product en Diensten Catalogus) producten en diensten van de objecteigenaar.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:OT2": {
+   "id": "CSIR:OT2",
+   "vindplaats": "OT2",
+   "hoofdstuk": "2.9 Maatregelen beheer en onderhoud",
+   "tekst": "Voor (remote) logische toegang van bedienaars en beheerders tot het netwerk en ICS/SCADA systemen wordt gebruikt gemaakt van de PDC producten en diensten van de objecteigenaar.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:OT3": {
+   "id": "CSIR:OT3",
+   "vindplaats": "OT3",
+   "hoofdstuk": "2.9 Maatregelen beheer en onderhoud",
+   "tekst": "Gedurende FAT, SAT en onderhoud dient de werking van de cybersecurityfuncties in de systemen te kunnen worden aangetoond.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:OT4": {
+   "id": "CSIR:OT4",
+   "vindplaats": "OT4",
+   "hoofdstuk": "2.9 Maatregelen beheer en onderhoud",
+   "tekst": "Gedurende FAT, SAT en onderhoud dient de werking van de cybersecurityfuncties in de systemen geautomatiseerd te kunnen worden aangetoond, waar mogelijk middels tooling.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:OT5": {
+   "id": "CSIR:OT5",
+   "vindplaats": "OT5",
+   "hoofdstuk": "2.9 Maatregelen beheer en onderhoud",
+   "tekst": "Het koppelen van beheer- en onderhoudsapparatuur aan ICT- en IA-systemen bij een object, dient op veilige wijze te gebeuren.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:BM1": {
+   "id": "CSIR:BM1",
+   "vindplaats": "BM1",
+   "hoofdstuk": "2.10 Maatregelen back-ups",
+   "tekst": "Voor bewustwording, gedragsregels en training van bedienaars, beheerders en overig ondersteunend personeel wordt verwezen naar paragraaf 2.7 de maatregelen-set “bewustwording en training” van de Cybersecurity Implementatierichtlijn Objecten.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:BP1": {
+   "id": "CSIR:BP1",
+   "vindplaats": "BP1",
+   "hoofdstuk": "2.10 Maatregelen back-ups",
+   "tekst": "Systeemimages/back-ups worden gemaakt vooraf en na iedere (functionele) systeemwijziging. Wanneer wijzigingen uitblijven wordt de systeemimage/back-up van de laatste versie op jaarbasis vernieuwd. Met deze back-up moet men in staat zijn middels een volledige roll-back naar de werkende situatie terug te kunnen gaan. Indien back-ups gedurende de operationele fase van een object gemaakt moeten worden, dan mag dit het operationele proces niet verstoren.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:BP2": {
+   "id": "CSIR:BP2",
+   "vindplaats": "BP2",
+   "hoofdstuk": "2.10 Maatregelen back-ups",
+   "tekst": "De integriteit en beschikbaarheid van de laatste drie versies van de ICS/SCADA systemen, programmatuur en besturingssystemen dient gewaarborgd te worden door het maken en testen van systeemimages/back-ups, conform een geborgde procedure: a. Deze back-ups worden opgeslagen op een locatie die zich op zodanige afstand bevindt dat geen schade aan de back-up kan worden aangericht als een calamiteit zich voordoet op de locatie waar het systeem zich bevindt; b. Back-ups en de ruimte waarin ze zijn opgeslagen behoren fysiek goed te worden beschermd volgens dezelfde normen die gelden voor de hoofdlocatie en zijn alleen toegankelijk voor bevoegden; c. Back-ups worden bewaard tot het moment van uitdienstname van het betreffend systeem; d. In geval de back-up terug wordt gezet, dient eventueel ook rekening te worden gehouden met ook het terugzetten van de dynamische gegevens over de systeemstatus.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:BP3": {
+   "id": "CSIR:BP3",
+   "vindplaats": "BP3",
+   "hoofdstuk": "2.10 Maatregelen back-ups",
+   "tekst": "Er zijn gedocumenteerde herstelprocedures en volledige en actuele registers van back-up kopieën.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:BP4": {
+   "id": "CSIR:BP4",
+   "vindplaats": "BP4",
+   "hoofdstuk": "2.10 Maatregelen back-ups",
+   "tekst": "Jaarlijks worden de herstelprocedures gecontroleerd en getest om te waarborgen dat ze doeltreffend zijn, dat ze werken en dat ze kunnen worden uitgevoerd binnen de daarvoor overeengekomen tijd. Jaarlijks wordt een recovery test gedaan om te zien of de media nog leesbaar is.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:BP5": {
+   "id": "CSIR:BP5",
+   "vindplaats": "BP5",
+   "hoofdstuk": "2.10 Maatregelen back-ups",
+   "tekst": "De gemelde incidenten en storingsmeldingen inzake back-up worden maandelijks geëvalueerd en waar nodig worden maatregelen getroffen.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 2, 3, 4.",
+   "kader": "CSIR"
+  },
+  "CSIR:BT1": {
+   "id": "CSIR:BT1",
+   "vindplaats": "BT1",
+   "hoofdstuk": "2.10 Maatregelen back-ups",
+   "tekst": "De benodigde voorzieningen voor het back-up en restoreproces worden in overleg ingericht.",
+   "toelichting": "Weerstandsniveau volgens de CSIR: 1, 2, 3, 4.",
+   "kader": "CSIR"
+  },
   "Cbb:1": {
    "id": "Cbb:1",
    "vindplaats": "art. 1",
@@ -44181,6 +45862,10 @@
     {
      "als": "privacy",
      "tekst": "Stel bij persoonsgegevens vast of het verwerken is toegestaan. Het BSN mag alleen worden gebruikt als dat bij wet is bepaald (UAVG art. 46). Voor bijzondere en strafrechtelijke persoonsgegevens is een wettelijke uitzondering nodig (UAVG art. 22 tot en met 33)."
+    },
+    {
+     "als": "ot",
+     "tekst": "Kies bij OT ook de maatregelen die de eigen organisatie neemt, zoals fysieke toegang, beheer en oefenen. De OT-maatregelenmatrix voor gemeenten (IBD) en de CSIR zijn daarvoor hulpmiddelen, geen norm."
     }
    ],
    "niveau": "verplicht",
@@ -45862,6 +47547,10 @@
     {
      "als": "nen7510",
      "tekst": "Voor patiëntgegevens voldoet de logging aan NEN 7513: het inzien, wijzigen, zoeken en uitwisselen van gegevens wordt gelogd, zonder medische inhoud in de logregel. Loggegevens blijven minimaal 5 jaar beschikbaar vanaf het moment van vastleggen, ook na het einde van de overeenkomst. De opdrachtgever kan een patiënt een leesbaar overzicht geven van wie zijn gegevens heeft ingezien."
+    },
+    {
+     "als": "ot",
+     "tekst": "Het systeem heeft een aansluiting waarmee het netwerkverkeer permanent of incidenteel te analyseren is."
     }
    ],
    "niveau": "normatief",
@@ -45893,10 +47582,14 @@
     "BesluitLogging:algemeen",
     "NEN7513:6",
     "NEN7513:8.3",
-    "NEN7513:9.2"
+    "NEN7513:9.2",
+    "CSIR:MP9",
+    "CSIR:MT17",
+    "CSIR:MT19"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
    "opmerkingen": [
+    "De aanvulling voor OT is beoordeeld in het OT-voorstel (besluit Kees Hintzbergen, 24 december 2026).",
     "Het Cbb vraagt een vooraf bepaalde bewaarperiode en noemt geen termijn (art. 8, zesde lid). Bij persoonsgegevens is langer bewaren niet vanzelf beter. De ABRO en NEN 7513 hebben eigen termijnen.",
     "De aanvulling voor zorggegevens is van 23 december 2026, beoordeeld door Kees Hintzbergen op 24 december 2026. Het Begz regelt logging in art. 5, niet in art. 3; Wkkgz art. 7 gaat over kwaliteitsbewaking en is als bron verwijderd."
    ],
@@ -45918,6 +47611,14 @@
     {
      "als": "nen7510",
      "tekst": "Bij gezondheidsgegevens geldt MFA op elk belangniveau voor alle gebruikers."
+    },
+    {
+     "als": "ot_lokaal",
+     "tekst": "Voor lokale bediening door een operator volstaat een persoonlijke gebruikersnaam met wachtwoord, als het systeem alleen ter plaatse bereikbaar is."
+    },
+    {
+     "als": "ot",
+     "tekst": "Kan een systeem alleen met een algemeen account werken, dan legt de leverancier dat met de risico's voor aan de opdrachtgever."
     }
    ],
    "niveau": "normatief",
@@ -45942,9 +47643,14 @@
     "Cbw:21-lid-3-sub-j",
     "BIO2:5.17.01",
     "AVG:32-lid-1-sub-b",
-    "NEN7510-2:8.5"
+    "NEN7510-2:8.5",
+    "CSIR:LT1",
+    "CSIR:LT8",
+    "CSIR:LT12",
+    "CSIR:LT13"
    ],
    "opmerkingen": [
+    "De aanvullingen voor OT zijn beoordeeld in het OT-voorstel (besluit Kees Hintzbergen, 24 december 2026). Lokale bediening met alleen een wachtwoord staat de CSIR toe op weerstandsniveau 1 en 2 (LT12) en niet op 3 en 4 (LT13); daarom vervalt die uitzondering bij belangniveau hoog.",
     "De aanvulling voor zorggegevens is van 23 december 2026, beoordeeld door Kees Hintzbergen op 24 december 2026.",
     "Volgorde volgens BIO2 5.17.01: MFA waar mogelijk via SSO, eerst wachtwoordloos (passkey), daarna wachtwoord met een tweede factor. Bij vervangende maatregelen keurt de proceseigenaar goed en is de CISO betrokken."
    ],
@@ -46254,6 +47960,12 @@
     "n2": "De herstelprocedure is vóór ingebruikname met succes getest.",
     "n3": "De herstelprocedure is vóór ingebruikname met succes getest; de leverancier ondersteunt daarna minimaal jaarlijks een hersteltest."
    },
+   "aanvullingen": [
+    {
+     "als": "ot",
+     "tekst": "De leverancier maakt vóór en na elke wijziging een back-up van besturing, programmatuur en besturingssysteem, waarmee de vorige werkende situatie volledig terug te zetten is. De laatste drie versies blijven beschikbaar."
+    }
+   ],
    "niveau": "normatief",
    "moscow": "must",
    "activatie": "always",
@@ -46282,7 +47994,13 @@
     "RegKGG:43-lid-1",
     "RegEZK:4-lid-1",
     "RegLVVN:4-lid-1",
-    "DORA:30-lid-2-sub-c"
+    "DORA:30-lid-2-sub-c",
+    "CSIR:BP1",
+    "CSIR:BP2",
+    "CSIR:BP4"
+   ],
+   "opmerkingen": [
+    "De aanvulling voor OT is beoordeeld in het OT-voorstel (besluit Kees Hintzbergen, 24 december 2026). Het aantal van drie versies komt uit de CSIR (BP2)."
    ],
    "status": "beoordeeld"
   },
@@ -46400,9 +48118,12 @@
     "BIO2:5.24.07",
     "DORA:30-lid-2-sub-f",
     "Wkkgz:11",
-    "NEN7510-2:5.43"
+    "NEN7510-2:5.43",
+    "CSIR:IP6",
+    "CSIR:TMe5"
    ],
    "opmerkingen": [
+    "De CSIR als extra bron voor OT is beoordeeld in het OT-voorstel (besluit Kees Hintzbergen, 24 december 2026).",
     "24 uur staat in geen norm voor de leverancier en is daarom een voorbeeld bij een invulveld (besluit Kees Hintzbergen, 24 december 2026). De opdrachtgever moet zelf een significant incident uiterlijk binnen 24 uur melden (Cbw art. 26).",
     "De aanvulling voor DORA is van 23 december 2026, beoordeeld door Kees Hintzbergen op 24 december 2026.",
     "Cbw art. 25 is de meldplicht van de opdrachtgever zelf. Die begint pas als hij het incident kent; daarom moet de leverancier snel melden."
@@ -46708,9 +48429,15 @@
    "bronnen": [
     "Cbb:11-lid-3",
     "ISO27002:8.9",
-    "Cbw:21-lid-3-sub-e"
+    "Cbw:21-lid-3-sub-e",
+    "CSIR:LT7",
+    "CSIR:HP2",
+    "CSIR:HT1"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
+   "opmerkingen": [
+    "De CSIR als extra bron voor OT is beoordeeld in het OT-voorstel (besluit Kees Hintzbergen, 24 december 2026)."
+   ],
    "status": "beoordeeld"
   },
   {
@@ -46737,6 +48464,12 @@
     "n2": "Minder ernstige kwetsbaarheden zijn binnen {veld:minder_ernstig} verholpen.",
     "n3": "Minder ernstige kwetsbaarheden zijn binnen {veld:minder_ernstig} verholpen."
    },
+   "aanvullingen": [
+    {
+     "als": "ot",
+     "tekst": "Kan een beveiligingsupdate niet worden geïnstalleerd, dan legt de leverancier de reden en de risicoafweging schriftelijk vast en stelt hij een vervangende maatregel voor. De opdrachtgever beslist."
+    }
+   ],
    "niveau": "verplicht",
    "moscow": "must",
    "activatie": "always",
@@ -46762,10 +48495,14 @@
     "RegEZK:5-lid-2",
     "RegEZK:5-lid-3",
     "RegLVVN:5-lid-2",
-    "RegLVVN:5-lid-3"
+    "RegLVVN:5-lid-3",
+    "CSIR:PP3",
+    "CSIR:PP4",
+    "CSIR:PP6"
    ],
    "grondslag_oorspronkelijk": "CRA Bijlage I | Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
    "opmerkingen": [
+    "De aanvulling voor OT is beoordeeld in het OT-voorstel (besluit Kees Hintzbergen, 24 december 2026).",
     "De week komt uit BIO2 8.08.01 en blijft ook onder de ABRO gelden. De andere termijnen staan in geen norm en zijn invulvelden (besluit Kees Hintzbergen, 24 december 2026)."
    ],
    "status": "beoordeeld"
@@ -46974,6 +48711,177 @@
    "opmerkingen": [
     "Noem de standaarden bij naam. Een verwijzing naar alle relevante standaarden is voor een inschrijver niet te toetsen. De beveiligingsstandaarden voor internet en e-mail staan in D3.S.08 en D3.P.05.",
     "Is geen enkele andere standaard van de lijst relevant, zet deze eis dan op wont."
+   ],
+   "status": "beoordeeld"
+  },
+  {
+   "id": "D3.OT.01",
+   "titel": "Beheer op afstand alleen tijdelijk",
+   "domein": "D3",
+   "categorie": "ot",
+   "eis": "Toegang op afstand voor beheer en onderhoud staat alleen open voor de duur van het werk, na een wijzigingsverzoek of een storingsmelding. De toegang loopt via de voorziening van de opdrachtgever, is beveiligd en wordt bewaakt en gelogd. Een permanent openstaande verbinding is niet toegestaan.",
+   "pve_tekst": "Toegang op afstand voor beheer en onderhoud staat alleen open voor de duur van het werk, na een wijzigingsverzoek of een storingsmelding. De toegang loopt via de voorziening van opdrachtgever, is beveiligd en wordt bewaakt en gelogd. Een permanent openstaande verbinding is niet toegestaan.",
+   "niveau": "normatief",
+   "moscow": "must",
+   "activatie": "always",
+   "van_toepassing": {
+    "type": [
+     "ot"
+    ]
+   },
+   "verificatie": {
+    "n1": "Werkwijze beschreven.",
+    "n2": "Werkwijze gedemonstreerd bij oplevering.",
+    "n3": "Overzicht van sessies periodiek beoordeeld."
+   },
+   "bronnen": [
+    "Cbb:15-lid-1",
+    "BIO2:8.05.01",
+    "ISO27002:8.20",
+    "CSIR:LP6",
+    "CSIR:LP12",
+    "CSIR:CT2"
+   ],
+   "opmerkingen": [
+    "Beoordeeld in het OT-voorstel (besluit Kees Hintzbergen, 24 december 2026). De CSIR is een richtlijn en geen wettelijke eis.",
+    "BIO2 8.05.01 vraagt een risicoafweging die bepaalt onder welke voorwaarden en hoe lang een leverancier toegang krijgt."
+   ],
+   "status": "beoordeeld"
+  },
+  {
+   "id": "D3.OT.02",
+   "titel": "Gescheiden netwerk en beperkte koppelingen",
+   "domein": "D3",
+   "categorie": "ot",
+   "eis": "Het OT-systeem is gescheiden van het kantoornetwerk en van internet. Verbindingen lopen alleen via de beveiligde koppelpunten van de opdrachtgever en zijn beperkt tot wat nodig is. Veiligheidssystemen (safety) zijn afgeschermd van ander verkeer. De leverancier levert een actueel overzicht van alle koppelingen. Draait een deel op een platform van de leverancier, dan beschrijft hij die verbinding en de beveiliging ervan; de opdrachtgever keurt haar vooraf goed.",
+   "pve_tekst": "Het OT-systeem is gescheiden van het kantoornetwerk en van internet. Verbindingen lopen alleen via de beveiligde koppelpunten van opdrachtgever en zijn beperkt tot wat nodig is. Veiligheidssystemen (safety) zijn afgeschermd van ander verkeer. Opdrachtnemer levert een actueel overzicht van alle koppelingen. Draait een deel op een platform van opdrachtnemer, dan beschrijft hij die verbinding en de beveiliging ervan; opdrachtgever keurt haar vooraf goed.",
+   "niveau": "normatief",
+   "moscow": "must",
+   "activatie": "always",
+   "van_toepassing": {
+    "type": [
+     "ot"
+    ]
+   },
+   "verificatie": {
+    "n1": "Overzicht van koppelingen ontvangen.",
+    "n2": "Overzicht gecontroleerd bij oplevering.",
+    "n3": "Scheiding getest."
+   },
+   "bronnen": [
+    "BIO2:8.22.01",
+    "ISO27002:8.20",
+    "ISO27002:8.22",
+    "RegIenW:12-lid-4",
+    "RegKGG:44-lid-4",
+    "CSIR:NT1",
+    "CSIR:NT2",
+    "CSIR:NP1",
+    "CSIR:NP4",
+    "CSIR:NP5",
+    "CSIR:NP8"
+   ],
+   "opmerkingen": [
+    "Beoordeeld in het OT-voorstel (besluit Kees Hintzbergen, 24 december 2026). De CSIR is een richtlijn en geen wettelijke eis.",
+    "De laatste zin over een platform van de leverancier is een eigen keuze en komt niet uit de CSIR. De CSIR verbiedt rechtstreekse toegang vanuit andere netwerken (NP1); bij bijvoorbeeld laadpalen met een beheerplatform is dat niet uitvoerbaar."
+   ],
+   "status": "beoordeeld"
+  },
+  {
+   "id": "D3.OT.03",
+   "titel": "Onderhoudsapparatuur en gegevensdragers",
+   "domein": "D3",
+   "categorie": "ot",
+   "eis": "De leverancier sluit eigen laptops, meetapparatuur en gegevensdragers alleen aan na toestemming van de opdrachtgever. Hij controleert ze vooraf op malware en kan dat aantonen.",
+   "pve_tekst": "Opdrachtnemer sluit eigen laptops, meetapparatuur en gegevensdragers alleen aan na toestemming van opdrachtgever. Hij controleert ze vooraf op malware en kan dat aantonen.",
+   "niveau": "normatief",
+   "moscow": "must",
+   "activatie": "always",
+   "van_toepassing": {
+    "type": [
+     "ot"
+    ]
+   },
+   "verificatie": {
+    "n1": "Werkwijze beschreven.",
+    "n2": "Registratie van toestemming en controle op verzoek ingezien.",
+    "n3": "Registratie van toestemming en controle beoordeeld."
+   },
+   "bronnen": [
+    "BIO2:8.07.04",
+    "ISO27002:7.10",
+    "ISO27002:8.7",
+    "CSIR:NP7",
+    "CSIR:AP5",
+    "CSIR:TMe18",
+    "CSIR:OP12",
+    "CSIR:OT5"
+   ],
+   "opmerkingen": [
+    "Beoordeeld in het OT-voorstel (besluit Kees Hintzbergen, 24 december 2026). De CSIR is een richtlijn en geen wettelijke eis."
+   ],
+   "status": "beoordeeld"
+  },
+  {
+   "id": "D3.OT.04",
+   "titel": "Actuele technische documentatie",
+   "domein": "D3",
+   "categorie": "ot",
+   "eis": "De leverancier levert bij oplevering en na elke wijziging actuele technische documentatie: netwerktekeningen, verbindingen, configuratie, programmatuur van besturingen, en een lijst van apparatuur en software met versienummers. De documentatie is bruikbaar zonder hulp van de leverancier.",
+   "pve_tekst": "Opdrachtnemer levert bij oplevering en na elke wijziging actuele technische documentatie: netwerktekeningen, verbindingen, configuratie, programmatuur van besturingen, en een lijst van apparatuur en software met versienummers. De documentatie is bruikbaar zonder hulp van opdrachtnemer.",
+   "niveau": "normatief",
+   "moscow": "must",
+   "activatie": "always",
+   "van_toepassing": {
+    "type": [
+     "ot"
+    ]
+   },
+   "verificatie": {
+    "n1": "Documentatie ontvangen bij oplevering.",
+    "n2": "Volledigheid gecontroleerd.",
+    "n3": "Steekproef vergeleken met de werkelijke situatie."
+   },
+   "bronnen": [
+    "Cbb:11-lid-3",
+    "BIO2:5.09.01",
+    "ISO27002:5.9",
+    "ISO27002:5.37",
+    "CSIR:OP4"
+   ],
+   "opmerkingen": [
+    "Beoordeeld in het OT-voorstel (besluit Kees Hintzbergen, 24 december 2026). De CSIR is een richtlijn en geen wettelijke eis.",
+    "De laatste zin komt uit de OT-maatregelenmatrix voor gemeenten (IBD, SC3) en staat niet in de CSIR. De lijst van softwarecomponenten in het product zelf staat in D3.P.07."
+   ],
+   "status": "beoordeeld"
+  },
+  {
+   "id": "D3.OT.05",
+   "titel": "Beveiliging aantonen bij oplevering en onderhoud",
+   "domein": "D3",
+   "categorie": "ot",
+   "eis": "De leverancier toont bij de fabriekstest (FAT), de test op locatie (SAT) en na onderhoud aan dat de beveiligingsfuncties werken, en levert het testverslag.",
+   "pve_tekst": "Opdrachtnemer toont bij de fabriekstest (FAT), de test op locatie (SAT) en na onderhoud aan dat de beveiligingsfuncties werken, en levert het testverslag.",
+   "niveau": "normatief",
+   "moscow": "must",
+   "activatie": "always",
+   "van_toepassing": {
+    "type": [
+     "ot"
+    ]
+   },
+   "verificatie": {
+    "n1": "Testverslag ontvangen.",
+    "n2": "Testverslag beoordeeld.",
+    "n3": "Opdrachtgever woont de test bij."
+   },
+   "bronnen": [
+    "BIO2:8.29.01",
+    "ISO27002:8.29",
+    "CSIR:OT3"
+   ],
+   "opmerkingen": [
+    "Beoordeeld in het OT-voorstel (besluit Kees Hintzbergen, 24 december 2026). De CSIR is een richtlijn en geen wettelijke eis."
    ],
    "status": "beoordeeld"
   },
@@ -47712,7 +49620,8 @@
    "D3.S.06",
    "D3.S.12",
    "D3.S.16",
-   "D3.P.03"
+   "D3.P.03",
+   "D3.OT.01"
   ],
   "ISO27002:8.5": [
    "D3.S.06",
@@ -47874,7 +49783,8 @@
   ],
   "ISO27002:8.22": [
    "D3.S.11",
-   "D3.NEN.05"
+   "D3.NEN.05",
+   "D3.OT.02"
   ],
   "Cbb:8-lid-4": [
    "D3.S.13"
@@ -47892,7 +49802,8 @@
   "Cbb:11-lid-3": [
    "D3.S.14",
    "D3.MIN.01",
-   "D3.MIN.02"
+   "D3.MIN.02",
+   "D3.OT.04"
   ],
   "BIO2:8.13.01": [
    "D3.S.15",
@@ -47970,10 +49881,12 @@
    "D3.S.17"
   ],
   "BIO2:8.07.04": [
-   "D3.S.17"
+   "D3.S.17",
+   "D3.OT.03"
   ],
   "ISO27002:8.7": [
-   "D3.S.17"
+   "D3.S.17",
+   "D3.OT.03"
   ],
   "UV2024-2690:Bijlage-6.9.1": [
    "D3.S.17"
@@ -48004,10 +49917,32 @@
    "D3.S.18"
   ],
   "ISO27002:7.10": [
-   "D3.S.18"
+   "D3.S.18",
+   "D3.OT.03"
   ],
   "ISO27002:7.14": [
    "D3.S.18"
+  ],
+  "CSIR:MP9": [
+   "D3.P.02"
+  ],
+  "CSIR:MT17": [
+   "D3.P.02"
+  ],
+  "CSIR:MT19": [
+   "D3.P.02"
+  ],
+  "CSIR:LT1": [
+   "D3.P.03"
+  ],
+  "CSIR:LT8": [
+   "D3.P.03"
+  ],
+  "CSIR:LT12": [
+   "D3.P.03"
+  ],
+  "CSIR:LT13": [
+   "D3.P.03"
   ],
   "NEN7510-2:5.21": [
    "D3.P.07"
@@ -48017,6 +49952,15 @@
   ],
   "ISO27002:8.31": [
    "D3.P.13"
+  ],
+  "CSIR:BP1": [
+   "D3.P.16"
+  ],
+  "CSIR:BP2": [
+   "D3.P.16"
+  ],
+  "CSIR:BP4": [
+   "D3.P.16"
   ],
   "AVG:33-lid-2": [
    "D2.MIN.03"
@@ -48035,6 +49979,12 @@
    "D2.MIN.03"
   ],
   "NEN7510-2:5.43": [
+   "D2.MIN.03"
+  ],
+  "CSIR:IP6": [
+   "D2.MIN.03"
+  ],
+  "CSIR:TMe5": [
    "D2.MIN.03"
   ],
   "Cbw:21-lid-3-sub-f": [
@@ -48104,6 +50054,15 @@
   "ISO27002:8.9": [
    "D3.MIN.01"
   ],
+  "CSIR:LT7": [
+   "D3.MIN.01"
+  ],
+  "CSIR:HP2": [
+   "D3.MIN.01"
+  ],
+  "CSIR:HT1": [
+   "D3.MIN.01"
+  ],
   "CRA:Bijlage-I": [
    "D3.MIN.02"
   ],
@@ -48135,6 +50094,15 @@
   "RegLVVN:5-lid-2": [
    "D3.MIN.02"
   ],
+  "CSIR:PP3": [
+   "D3.MIN.02"
+  ],
+  "CSIR:PP4": [
+   "D3.MIN.02"
+  ],
+  "CSIR:PP6": [
+   "D3.MIN.02"
+  ],
   "BIO2:8.08.04": [
    "D3.MIN.04"
   ],
@@ -48142,7 +50110,8 @@
    "D3.MIN.04"
   ],
   "ISO27002:8.29": [
-   "D3.MIN.04"
+   "D3.MIN.04",
+   "D3.OT.05"
   ],
   "RegIenW:12-lid-1": [
    "D3.MIN.04"
@@ -48180,6 +50149,82 @@
   ],
   "BIO2:5.14.03": [
    "D3.OS.01"
+  ],
+  "BIO2:8.05.01": [
+   "D3.OT.01"
+  ],
+  "ISO27002:8.20": [
+   "D3.OT.01",
+   "D3.OT.02"
+  ],
+  "CSIR:LP6": [
+   "D3.OT.01"
+  ],
+  "CSIR:LP12": [
+   "D3.OT.01"
+  ],
+  "CSIR:CT2": [
+   "D3.OT.01"
+  ],
+  "BIO2:8.22.01": [
+   "D3.OT.02"
+  ],
+  "RegIenW:12-lid-4": [
+   "D3.OT.02"
+  ],
+  "RegKGG:44-lid-4": [
+   "D3.OT.02"
+  ],
+  "CSIR:NT1": [
+   "D3.OT.02"
+  ],
+  "CSIR:NT2": [
+   "D3.OT.02"
+  ],
+  "CSIR:NP1": [
+   "D3.OT.02"
+  ],
+  "CSIR:NP4": [
+   "D3.OT.02"
+  ],
+  "CSIR:NP5": [
+   "D3.OT.02"
+  ],
+  "CSIR:NP8": [
+   "D3.OT.02"
+  ],
+  "CSIR:NP7": [
+   "D3.OT.03"
+  ],
+  "CSIR:AP5": [
+   "D3.OT.03"
+  ],
+  "CSIR:TMe18": [
+   "D3.OT.03"
+  ],
+  "CSIR:OP12": [
+   "D3.OT.03"
+  ],
+  "CSIR:OT5": [
+   "D3.OT.03"
+  ],
+  "BIO2:5.09.01": [
+   "D3.OT.04"
+  ],
+  "ISO27002:5.9": [
+   "D3.OT.04"
+  ],
+  "ISO27002:5.37": [
+   "D3.OT.04"
+  ],
+  "CSIR:OP4": [
+   "D3.OT.04"
+  ],
+  "BIO2:8.29.01": [
+   "D3.OT.05"
+  ],
+  "CSIR:OT3": [
+   "D3.OT.05"
   ],
   "AVG:15": [
    "D2.P.09"

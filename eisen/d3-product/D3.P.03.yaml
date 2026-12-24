@@ -28,6 +28,14 @@ aanvullingen:
 - als: nen7510
   tekst: >-
     Bij gezondheidsgegevens geldt MFA op elk belangniveau voor alle gebruikers.
+- als: ot_lokaal
+  tekst: >-
+    Voor lokale bediening door een operator volstaat een persoonlijke gebruikersnaam met wachtwoord, als het
+    systeem alleen ter plaatse bereikbaar is.
+- als: ot
+  tekst: >-
+    Kan een systeem alleen met een algemeen account werken, dan legt de leverancier dat met de risico's voor
+    aan de opdrachtgever.
 niveau: normatief
 moscow: must
 activatie: always
@@ -48,7 +56,15 @@ bronnen:
 - BIO2:5.17.01
 - AVG:32-lid-1-sub-b
 - NEN7510-2:8.5
+- CSIR:LT1
+- CSIR:LT8
+- CSIR:LT12
+- CSIR:LT13
 opmerkingen:
+- >-
+  De aanvullingen voor OT zijn beoordeeld in het OT-voorstel (besluit Kees Hintzbergen, 24 december 2026).
+  Lokale bediening met alleen een wachtwoord staat de CSIR toe op weerstandsniveau 1 en 2 (LT12) en niet op 3
+  en 4 (LT13); daarom vervalt die uitzondering bij belangniveau hoog.
 - >-
   De aanvulling voor zorggegevens is van 23 december 2026, beoordeeld door Kees Hintzbergen op 24 december
   2026.
