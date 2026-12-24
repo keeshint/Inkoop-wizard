@@ -16,6 +16,7 @@
   header nav button.actief { background:#fff; color:var(--navy); }
   main { max-width:1000px; margin:0 auto; padding:20px 24px 40px; }
   .melding-pve { background:#FFF6E0; border:1px solid #F0D58A; padding:10px 14px; border-radius:6px; font-size:.9rem; margin:10px 0 18px; }
+  .vw { border-left:3px solid #B8C4DC; padding-left:10px; font-size:.92rem; } .vw.lichter { border-color:#B45F06; } .vw.botst { border-color:#B3261E; }
   .let-op { background:#FFF6E0; border:1px solid #F0D58A; padding:10px 14px; border-radius:6px; font-size:.9rem; margin-bottom:18px; }
   .stappen { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:18px; }
   .stappen span { font-size:.85rem; padding:5px 10px; border-radius:14px; background:var(--licht); color:var(--grijs); }
@@ -1025,6 +1026,7 @@
       </div>
       ${filterHtml(basis)}
       ${voorrangTekst() ? `<p class="uitkomst"><strong>Hoe de normen zich verhouden.</strong> ${esc(voorrangTekst())}</p>` : ""}
+      ${vwSamenvatting() ? `<p class="uitkomst"><strong>Uw inkoopvoorwaarden${vwSet() ? ` (${esc(vwSet().naam)})` : ""}.</strong> ${esc(vwSamenvatting())}</p>` : ""}
       <h3>Eisen per norm</h3>
       <div class="rij"><span class="uitleg" style="flex:1">Een eis kan op meer normen steunen en staat dan onder elk van die normen. Wat u bij een eis kiest, geldt overal. In de PDF en de volledige download staat elke eis één keer.</span>
         ${lijsten.length ? `<button id="alles">${allesOpen ? "Alles inklappen" : "Alles uitklappen"}</button>` : ""}</div>
@@ -1058,13 +1060,29 @@
     if (niv) return e.verificatie[niv];
     return Object.entries(e.verificatie).filter(([, x]) => !/^n\.v\.t/i.test(x)).map(([n, x]) => `Belangniveau ${BELANG_LABEL[n]}: ${x}`).join(" ");
   }
+  // vraag H: wat de gekozen inkoopvoorwaarden al regelen (model/inkoopvoorwaarden.yaml)
+  const VW_OORDEEL = { regelt: "regelt dit ook", lichter: "vraagt minder", botst: "zegt iets anders" };
+  const vwSet = () => D.inkoopvoorwaarden.sets[T.a.inkoopvw];
+  const vwRegel = (e) => { const s = vwSet(); return s && s.regels.find(r => r.eisen.includes(e.id) && (!r.types || r.types.includes(T.a.type))); };
+  const vwTekst = (e) => { const r = vwRegel(e); return r ? `${vwSet().naam}, ${vwArtikel(r)} ${VW_OORDEEL[r.oordeel]}: ${r.tekst}` : ""; };
+  const vwArtikel = (r) => /^\d/.test(r.artikel) ? `artikel ${r.artikel}` : r.artikel;
+  function vwHtml(e) {
+    const r = vwRegel(e); if (!r) return "";
+    return `<p class="vw ${r.oordeel}"><span class="label">${esc(vwSet().naam)} (${esc(vwArtikel(r))}) ${VW_OORDEEL[r.oordeel]}:</span> ${esc(r.tekst)}</p>`;
+  }
+  // samenvatting boven de eisen
+  function vwSamenvatting() {
+    const s = vwSet(); if (!s) return ["awvodi", "awiv"].includes(T.a.inkoopvw) ? "Deze inkoopvoorwaarden zijn nog niet met de eisen vergeleken." : "";
+    const lijst = (o) => selectie().filter(e => (vwRegel(e) || {}).oordeel === o).map(e => e.id); const b = lijst("botst"), l = lijst("lichter");
+    return `${s.rangorde}${b.length ? ` ${s.naam} zegt iets anders bij ${b.join(", ")}: benoem die afwijking in de overeenkomst.` : ""}${l.length ? ` De voorwaarden vragen minder bij ${l.join(", ")}.` : ""} Een eis zonder opmerking is niet teruggevonden in de voorwaarden.`;
+  }
   function kaart(e, niv) {
     const k = keuze(e); const aan = toegepast(e); const nv = effNiveau(e);
     const issue = `${REPO}/issues/new?template=eis-wijzigen.yml&title=${encodeURIComponent("Wijziging " + e.id)}&eis-id=${encodeURIComponent(e.id)}`;
     return `<article class="eis ${nv} ${aan ? "" : "uit"}">
       <div class="eis-kop"><h4>${esc(e.titel)}<span class="tag ${nv}">${nv}</span></h4><span class="mono">${esc(e.id)} · ${esc(catLabel[e.categorie] || e.categorie)}</span></div>
       <p>${esc(tekstVan(e, "eis", false))}</p>${aanvullingen(e).map(a => `<p><span class="label">Extra bij ${esc(EXTRA[a.als] || a.als)}:</span> ${esc(vulVelden(e, a.tekst))}</p>`).join("")}
-      ${veldenHtml(e)}
+      ${vwHtml(e)}${veldenHtml(e)}
       ${e.pve_tekst ? `<details><summary>Tekst voor het programma van eisen</summary><p>${esc(tekstVan(e, "pve_tekst"))}</p></details>` : ""}
       <p><span class="label">Verificatie${waarden().belangniveau ? ` (belangniveau ${BELANG_LABEL[niv]})` : ""}:</span> ${esc(verificatieTekst(e))}</p>
       <div>${heeftGrondslag(e) ? "" : `<span class="label">Grondslag: eigen risicoanalyse.</span> `}${bronnenVan(e).map(b => `<button class="bron" data-bron="${esc(b)}" title="${esc(((D.kaders[D.bronnen[b].kader] || {}).naam || "") + (D.bronnen[b].tekst ? ": " + D.bronnen[b].tekst : ""))}">${esc(bronLabel(b))}</button>`).join("")}${bronnenVan(e).some(b => plichtOpdrachtgever(e, b)) ? ` <span class="uitleg">Cbw en Cbb: grondslag is de plicht van de opdrachtgever, niet van de leverancier.</span>` : ""}</div>
@@ -1151,15 +1169,15 @@
 
   // ---------- export ----------
   // de inhoud van de export, los van de vorm: CSV en Excel gebruiken dezelfde gegevens
-  const EXPORTKOLOMMEN = ["id", "domein", "categorie", "titel", "eis", "pve_tekst", "niveau", "moscow", "toepassen", "motivering", "verificatie", "bronnen", "keuze_opdrachtgever"];
+  const EXPORTKOLOMMEN = ["id", "domein", "categorie", "titel", "eis", "pve_tekst", "niveau", "moscow", "toepassen", "motivering", "verificatie", "bronnen", "keuze_opdrachtgever", "inkoopvoorwaarden"];
   function exportGegevens() {
     const w = waarden(); const doms = VOOR[voor()].domeinen;
     const kop = [["Eisenset voor", VOOR[voor()].label]].concat(filterActief() ? [["Filter", filterTekst()]] : [], PROJECTVELDEN.map(v => [v.label, T.p[v.k]]),
-      [["Onderbouwing", onderbouwingTekst()], ["Grondslag", grondslagTekst()], ...(voorrangTekst() ? [["Verhouding tussen de normen", voorrangTekst()]] : [])], meldingen().map(m => ["Let op", m]), versiecontrole.soort === "verouderd" ? [["Let op", "Gemaakt met een verouderde versie van de tool: " + versieTekst() + "."]] : []);
+      [["Onderbouwing", onderbouwingTekst()], ["Grondslag", grondslagTekst()], ...(voorrangTekst() ? [["Verhouding tussen de normen", voorrangTekst()]] : []), ...(vwSamenvatting() ? [["Inkoopvoorwaarden", vwSamenvatting()]] : [])], meldingen().map(m => ["Let op", m]), versiecontrole.soort === "verouderd" ? [["Let op", "Gemaakt met een verouderde versie van de tool: " + versieTekst() + "."]] : []);
     const eisen = selectie().filter(e => doms.includes(e.domein)).filter(filterOk).map(e => {
       const k = keuze(e);
       return [e.id, e.domein, catLabel[e.categorie], e.titel, tekstVan(e, "eis"), tekstVan(e, "pve_tekst"), effNiveau(e), effMoscow(e),
-        toegepast(e) ? "ja" : "nee", k.motivering || "", verificatieTekst(e), (heeftGrondslag(e) ? [] : ["eigen risicoanalyse"]).concat(bronnenVan(e).map(bronMetPlicht(e))).join(" | "), eigenKeuzeTekst(e)];
+        toegepast(e) ? "ja" : "nee", k.motivering || "", verificatieTekst(e), (heeftGrondslag(e) ? [] : ["eigen risicoanalyse"]).concat(bronnenVan(e).map(bronMetPlicht(e))).join(" | "), eigenKeuzeTekst(e), vwTekst(e)];
     });
     const bio2 = [], abro = [];
     if (metOpdrachtgever() && bio2Gefilterd(w)) for (const x of bio2Beheers(bio2Gefilterd(w))) {
@@ -1193,9 +1211,9 @@
       leeg, { stijl: "tussenkop", cellen: ["Gemaakte keuzes"] }, { stijl: "kop", cellen: ["Stap", "Code", "Vraag", "Antwoord"] },
       ...g.keuzes.map(r => ({ stijl: "cel", stijlen: ["cel", "cel", "cel", "vet"], cellen: r })),
       leeg, { stijl: "gewoon", cellen: ["Versie van de tool", "", `${versieTekst()}. Concept; de inhoud is nog niet vastgesteld.`] }] };
-    const EISKOP = ["Code", "Titel", "Eis", "Tekst voor het programma van eisen", "Niveau", "MoSCoW", "Toepassen", "Motivering", "Verificatie", "Keuze van de opdrachtgever, geen norm", "Bronnen", "Categorie"];
-    const eisblad = (bladnaam, rijen) => ({ naam: bladnaam, kop: 1, vast: 2, breedtes: [13, 32, 62, 62, 12, 10, 11, 28, 42, 34, 42, 26],
-      rijen: [{ stijl: "kop", cellen: EISKOP }, ...rijen.map(r => ({ stijl: "cel", stijlen: ["vet", "vet"], cellen: [r[0], r[3], r[4], r[5], r[6], r[7], r[8], r[9], r[10], String(r[12] || "").split(" | ").join("\n"), r[11].split(" | ").join("\n"), r[2]] }))] });
+    const EISKOP = ["Code", "Titel", "Eis", "Tekst voor het programma van eisen", "Niveau", "MoSCoW", "Toepassen", "Motivering", "Verificatie", "Keuze van de opdrachtgever, geen norm", "Wat de inkoopvoorwaarden regelen", "Bronnen", "Categorie"];
+    const eisblad = (bladnaam, rijen) => ({ naam: bladnaam, kop: 1, vast: 2, breedtes: [13, 32, 62, 62, 12, 10, 11, 28, 42, 34, 44, 42, 26],
+      rijen: [{ stijl: "kop", cellen: EISKOP }, ...rijen.map(r => ({ stijl: "cel", stijlen: ["vet", "vet"], cellen: [r[0], r[3], r[4], r[5], r[6], r[7], r[8], r[9], r[10], String(r[12] || "").split(" | ").join("\n"), r[13] || "", r[11].split(" | ").join("\n"), r[2]] }))] });
     const bladen = [overzicht];
     const lev = g.eisen.filter(r => r[1] !== "D1"), eigen = g.eisen.filter(r => r[1] === "D1");
     if (metOpdrachtnemer()) bladen.push(eisblad("Eisen leverancier", lev));

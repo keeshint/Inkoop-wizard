@@ -383,7 +383,8 @@ vragen:
   code: H
   vraag: Welke inkoopvoorwaarden hanteert uw organisatie?
   toelichting: >-
-    AIP 2022 = Algemene Inkoopvoorwaarden Provincies 2022, vastgesteld door alle 12 provincies (juni 2022).
+    De tool laat dan per eis zien wat deze voorwaarden al regelen, waar ze minder vragen en waar ze iets anders zeggen. Er vervalt geen
+    eis door uw antwoord.
   vooraf:
   - als:
       vraag: soort
@@ -397,19 +398,37 @@ vragen:
       - provincie
     waarde: aip2022
     reden: Dit zijn de gezamenlijke voorwaarden van de provincies.
+  - als:
+      vraag: soort
+      in:
+      - waterschap
+    waarde: awbit
+    reden: Dit zijn de gezamenlijke IT-voorwaarden van de waterschappen.
+  - als:
+      vraag: soort
+      in:
+      - ministerie
+    waarde: arbit_cbw
+    reden: De ARBIT is voor IT-overeenkomsten van het Rijk; het addendum van december 2026 regelt de afspraken voor de Cbw.
   opties:
   - waarde: gibit
     label: GIBIT 2025 (gemeenten)
+  - waarde: arbit_cbw
+    label: ARBIT-2022 met addendum Cbw en Wwke (Rijk, IT)
   - waarde: arbit
-    label: ARBIT (Rijk ICT)
+    label: ARBIT-2022 zonder addendum (Rijk, IT)
   - waarde: arvodi
-    label: ARVODI (Rijk diensten)
+    label: ARVODI-2025 (Rijk, diensten)
+  - waarde: ariv
+    label: ARIV-2026 (Rijk, producten)
   - waarde: aip2022
     label: AIP 2022 (provincies)
+  - waarde: awbit
+    label: AWBIT-2023 (waterschappen, IT)
   - waarde: awvodi
-    label: AWVODI (waterschappen)
+    label: AWVODI (waterschappen, diensten)
   - waarde: awiv
-    label: AWIV (waterschappen lever.)
+    label: AWIV (waterschappen, producten)
   - waarde: anders
     label: Anders
   - waarde: onbekend

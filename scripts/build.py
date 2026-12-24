@@ -363,7 +363,23 @@ def main():
             k["link"] = links[c]
         elif k["soort"] != "intern":
             sys.exit(f"model/bronlinks.yaml: geen adres voor kader {c}")
+    # vraag H: wat de gekozen inkoopvoorwaarden al regelen
+    iv = yaml.safe_load((ROOT / "model" / "inkoopvoorwaarden.yaml").read_text(encoding="utf-8"))
+    eis_ids, codes_h = {e["id"] for e in eisen}, {o["waarde"] for s in stappen for q in s["vragen"] if q["sleutel"] == "inkoopvw" for o in q["opties"]}
+    basis = {s["code"]: s["regels"] for s in iv["sets"]}
+    for s in iv["sets"]:
+        eigen = {i for r in s["regels"] for i in r["eisen"]}
+        s["regels"] = s["regels"] + [r for r in basis.get(s.pop("erft", None), []) if not set(r["eisen"]) & eigen]
+        if s["code"] not in codes_h:
+            sys.exit(f"model/inkoopvoorwaarden.yaml: {s['code']} is geen antwoord op vraag H")
+        alle = [i for r in s["regels"] for i in r["eisen"]]
+        for r in s["regels"]:
+            if set(r["eisen"]) - eis_ids or r["oordeel"] not in ("regelt", "lichter", "botst"):
+                sys.exit(f"model/inkoopvoorwaarden.yaml: {s['code']} art. {r['artikel']}: onbekende eis of ongeldig oordeel")
+        if len(alle) != len(set(alle)):
+            sys.exit(f"model/inkoopvoorwaarden.yaml: {s['code']}: een eis komt dubbel voor")
     model = {
+        "inkoopvoorwaarden": {"status": iv["status"], "gecontroleerd": iv["gecontroleerd"], "sets": {s["code"]: s for s in iv["sets"]}},
         "meta": {"aantal_eisen": len(eisen), "vervallen_eisen": vervallen, "aantal_bronnen": len(bronnen)},
         "categorieen": cats,
         "regels": regels,
