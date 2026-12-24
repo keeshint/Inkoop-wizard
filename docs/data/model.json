@@ -82,9 +82,9 @@
    "D2.P.11"
   ],
   "aantal_bronnen": 5305,
-  "versie": "0.13",
-  "code": "a47dc24a",
-  "gebouwd_op": "2026-12-24T20:29:05Z",
+  "versie": "0.14",
+  "code": "c6f2dbeb",
+  "gebouwd_op": "2026-12-24T20:47:57Z",
   "adres": "https://keeshint.github.io/Inkoop-wizard/",
   "verhuisd_naar": "",
   "gebouwd": "2026-12-24"
@@ -153,6 +153,17 @@
     "waarden": [
      "ja",
      "nee"
+    ],
+    "berekend_in": "leidAf"
+   },
+   "organisatie": {
+    "label": "Soort organisatie (hoofdgroep)",
+    "waarden": [
+     "rijk",
+     "decentraal",
+     "waterschap",
+     "anders",
+     "privaat"
     ],
     "berekend_in": "leidAf"
    },
@@ -870,22 +881,34 @@
    "toelichting": "Deze vragen bepalen de wettelijke context en activeren de eisenpakketten.",
    "vragen": [
     {
-     "sleutel": "organisatie",
+     "sleutel": "soort",
      "code": "A",
      "vraag": "Wat voor organisatie koopt in?",
-     "toelichting": "Bepaalt welke regels gelden. Overheidsorganisaties passen de BIO2 toe. Een bedrijf of instelling buiten de overheid kan ook onder de Cbw vallen, met de regels van de eigen sector.",
+     "toelichting": "Bepaalt welke regels gelden. Overheidsorganisaties passen de BIO2 toe. Een bedrijf of instelling buiten de overheid kan ook onder de Cbw vallen, met de regels van de eigen sector. Volgt een ander antwoord hieruit, dan vult de tool dat vast in.",
      "opties": [
       {
-       "waarde": "rijk",
-       "label": "Rijk of zbo van de centrale overheid"
+       "waarde": "gemeente",
+       "label": "Gemeente"
       },
       {
-       "waarde": "decentraal",
-       "label": "Provincie, gemeente of gemeenschappelijke regeling"
+       "waarde": "provincie",
+       "label": "Provincie"
       },
       {
        "waarde": "waterschap",
        "label": "Waterschap"
+      },
+      {
+       "waarde": "gr",
+       "label": "Gemeenschappelijke regeling"
+      },
+      {
+       "waarde": "ministerie",
+       "label": "Ministerie of onderdeel daarvan, zoals de Belastingdienst"
+      },
+      {
+       "waarde": "zbo",
+       "label": "Zbo van de centrale overheid"
       },
       {
        "waarde": "anders",
@@ -902,6 +925,32 @@
      "code": "B",
      "vraag": "Valt uw organisatie onder de Cyberbeveiligingswet (Cbw)?",
      "toelichting": "Bepaalt de grondslag van de eisen. Bij Nee tonen de eisen geen Cbw en Cbb als bron; de grondslag is dan de eigen risicoanalyse, met de BIO2 en de AVG waar die gelden. De eisen op belangniveau laag zijn voor iedereen gelijk.",
+     "vooraf": [
+      {
+       "als": {
+        "vraag": "soort",
+        "in": [
+         "gemeente",
+         "provincie",
+         "waterschap"
+        ]
+       },
+       "waarde": "ess",
+       "wet": true,
+       "reden": "Gemeenten, provincies en waterschappen zijn volgens de wet essentiële entiteit (Cbw art. 8, eerste lid, onder h)."
+      },
+      {
+       "als": {
+        "vraag": "soort",
+        "in": [
+         "ministerie"
+        ]
+       },
+       "waarde": "ess",
+       "wet": true,
+       "reden": "Ministeries en hun onderdelen zijn volgens de wet essentiële entiteit (Cbw art. 8, eerste lid, onder g). Let op de uitzonderingen in art. 5, zoals voor defensie."
+      }
+     ],
      "opties": [
       {
        "waarde": "ess",
@@ -1121,6 +1170,18 @@
      "code": "D",
      "vraag": "Betreft het zorggegevens waarop NEN 7510 van toepassing is?",
      "toelichting": "Bijvoorbeeld een patiëntdossier, een zorgportaal of een medisch apparaat dat gegevens van patiënten vastlegt. Zorgaanbieders zijn verplicht NEN 7510, NEN 7512 en NEN 7513 te volgen (Besluit elektronische gegevensverwerking door zorgaanbieders).",
+     "vooraf": [
+      {
+       "als": {
+        "vraag": "privacy",
+        "in": [
+         "nee"
+        ]
+       },
+       "waarde": "nee",
+       "reden": "Zonder persoonsgegevens zijn er ook geen zorggegevens van patiënten."
+      }
+     ],
      "opties": [
       {
        "waarde": "ja",
@@ -1164,6 +1225,106 @@
      ]
     },
     {
+     "sleutel": "ot_object",
+     "code": "Fa",
+     "vraag": "Om welk soort OT gaat het?",
+     "toelichting": "De indeling komt uit de OT-maatregelenmatrix voor gemeenten (IBD, versie 4.9). Voor elke organisatie te gebruiken.",
+     "popup_bij": "ot",
+     "tonen_als": {
+      "vraag": "type",
+      "in": [
+       "ot"
+      ]
+     },
+     "opties": [
+      {
+       "waarde": "riolering",
+       "label": "Riolering",
+       "toelichting": "Rioolgemalen, overstortputten, drukriolering, retentievijvers"
+      },
+      {
+       "waarde": "waterbeheer",
+       "label": "Waterbeheer",
+       "toelichting": "Gemalen, stuwen, sluizen, drukbemalingssystemen"
+      },
+      {
+       "waarde": "vri",
+       "label": "Verkeersregelinstallaties",
+       "toelichting": "VRI, iVRI, verkeerslichtenregelaars"
+      },
+      {
+       "waarde": "verkeer",
+       "label": "Verkeersmanagement",
+       "toelichting": "Matrixborden, parkeerroute-informatie, verkeerstellers"
+      },
+      {
+       "waarde": "bruggen",
+       "label": "Bruggen",
+       "toelichting": "Beweegbare bruggen, pontons, sluisdeuren"
+      },
+      {
+       "waarde": "havens",
+       "label": "Havens",
+       "toelichting": "Havenverkeersleiding, sluisbediening, betaalsystemen passantenhaven"
+      },
+      {
+       "waarde": "cameras",
+       "label": "Camera's",
+       "toelichting": "ANPR-camera's, toezichtcamera's, cameramasten in de openbare ruimte"
+      },
+      {
+       "waarde": "handhaving",
+       "label": "Mobiele handhaving",
+       "toelichting": "Bodycams, drones, ANPR-handhelds, scanauto's"
+      },
+      {
+       "waarde": "verlichting",
+       "label": "Verlichting en IoT",
+       "toelichting": "Openbare verlichting, slimme lichtmasten, sensoren buiten"
+      },
+      {
+       "waarde": "parkeren",
+       "label": "Parkeervoorzieningen",
+       "toelichting": "Parkeergarages, slagbomen, bollards, betaalautomaten"
+      },
+      {
+       "waarde": "laden",
+       "label": "Laadinfrastructuur",
+       "toelichting": "Laadpalen en het beheerplatform"
+      },
+      {
+       "waarde": "energie",
+       "label": "Energiebeheer",
+       "toelichting": "Zonnepanelen, omvormers, batterijopslag, energiebeheer"
+      },
+      {
+       "waarde": "gebouw",
+       "label": "Gebouwbeheer",
+       "toelichting": "Klimaatbeheer, elektronisch toegangsbeheer, gebouwbeheersysteem"
+      },
+      {
+       "waarde": "recreatie",
+       "label": "Recreatie en sport",
+       "toelichting": "Zwembaden, ijsbanen, sporthallen, fonteinen, irrigatie"
+      },
+      {
+       "waarde": "afval",
+       "label": "Afval en milieu",
+       "toelichting": "Sensoren in afvalcontainers, milieumonitoring"
+      },
+      {
+       "waarde": "grondwater",
+       "label": "Grondwater en sensoren",
+       "toelichting": "Peilbuizen, grondwatermonitoring, drainagesensoren"
+      },
+      {
+       "waarde": "ander",
+       "label": "Ander OT-systeem",
+       "toelichting": "Staat het er niet bij, kies dan deze"
+      }
+     ]
+    },
+    {
      "sleutel": "gebruiksduur",
      "code": "F1",
      "vraag": "Hoe lang verwacht u het product te gebruiken (in jaren)?",
@@ -1184,6 +1345,18 @@
      "code": "F2",
      "vraag": "Is het systeem via internet bereikbaar?",
      "toelichting": "Bijvoorbeeld een website, een klantportaal, een koppelvlak (API) of een inlogpagina die zonder besloten verbinding te openen is. Bij SaaS is het antwoord bijna altijd ja. Bij ja geldt de penetratietest op elk niveau (BIO2 8.08.05).",
+     "vooraf": [
+      {
+       "als": {
+        "vraag": "type",
+        "in": [
+         "saas"
+        ]
+       },
+       "waarde": "ja",
+       "reden": "Een SaaS-dienst is bijna altijd via internet bereikbaar."
+      }
+     ],
      "opties": [
       {
        "waarde": "ja",
@@ -1268,54 +1441,32 @@
      }
     },
     {
-     "sleutel": "ot_object",
-     "code": "G",
-     "vraag": "OT-objecttype (alleen bij GIBIT 2025 / gemeente)?",
-     "toelichting": "Gemeente met GIBIT 2025 en OT-systeem: kies het objecttype. Normenset per objecttype volgt in een latere versie.",
-     "tonen_als": {
-      "alle": [
-       {
-        "vraag": "type",
-        "in": [
-         "ot"
-        ]
-       },
-       {
-        "vraag": "inkoopvw",
-        "in": [
-         "gibit"
-        ]
-       }
-      ]
-     },
-     "opties": [
-      {
-       "waarde": "scada",
-       "label": "SCADA/DCS"
-      },
-      {
-       "waarde": "plc",
-       "label": "PLC/RTU"
-      },
-      {
-       "waarde": "hmi",
-       "label": "HMI/SCADA-interface"
-      },
-      {
-       "waarde": "netwerk",
-       "label": "OT-netwerk/gateway"
-      },
-      {
-       "waarde": "overig",
-       "label": "Overig OT-object"
-      }
-     ]
-    },
-    {
      "sleutel": "inkoopvw",
      "code": "H",
      "vraag": "Welke inkoopvoorwaarden hanteert uw organisatie?",
      "toelichting": "AIP 2022 = Algemene Inkoopvoorwaarden Provincies 2022, vastgesteld door alle 12 provincies (juni 2022).",
+     "vooraf": [
+      {
+       "als": {
+        "vraag": "soort",
+        "in": [
+         "gemeente"
+        ]
+       },
+       "waarde": "gibit",
+       "reden": "Dit zijn de gezamenlijke ICT-voorwaarden van gemeenten."
+      },
+      {
+       "als": {
+        "vraag": "soort",
+        "in": [
+         "provincie"
+        ]
+       },
+       "waarde": "aip2022",
+       "reden": "Dit zijn de gezamenlijke voorwaarden van de provincies."
+      }
+     ],
      "opties": [
       {
        "waarde": "gibit",

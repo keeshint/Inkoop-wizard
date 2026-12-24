@@ -10,7 +10,7 @@ Open set eisen voor veilig inkopen door de overheid, met een selectietool die pe
 
 De tool ondersteunt stap 1 (initiatief en behoefte) en stap 2 (voorbereiden en selecteren) van een inkoop. Na contractering gebruiken organisaties hun eigen tooling voor contract- en leveranciersmanagement.
 
-1. **Organisatiecontext**: soort organisatie (Rijk of zbo, decentraal, waterschap, andere BIO2-organisatie, of een bedrijf of instelling buiten de overheid), Cbw, sector, persoonsgegevens, zorg, soort product of dienst, inkoopvoorwaarden, AI. Hieruit volgt welke grondslag bij de eisen staat: de BIO2 alleen bij overheden, een sectorregeling alleen bij de eigen sector, de UV 2024/2690 alleen bij digitale dienstverleners (Cbb art. 4). Is een bedrijf een financiële entiteit, dan vraagt de tool naar DORA (Verordening (EU) 2022/2554, die voorgaat op de zorgplicht van de Cbw: Cbw art. 22) en toont hij per contractelement uit DORA art. 30 welke eis dat dekt.
+1. **Organisatiecontext**: soort organisatie (gemeente, provincie, waterschap, gemeenschappelijke regeling, ministerie, zbo, andere BIO2-organisatie, of een bedrijf of instelling buiten de overheid), Cbw, sector, persoonsgegevens, zorg, soort product of dienst, inkoopvoorwaarden, AI. Hieruit volgt welke grondslag bij de eisen staat: de BIO2 alleen bij overheden, een sectorregeling alleen bij de eigen sector, de UV 2024/2690 alleen bij digitale dienstverleners (Cbb art. 4). Is een bedrijf een financiële entiteit, dan vraagt de tool naar DORA (Verordening (EU) 2022/2554, die voorgaat op de zorgplicht van de Cbw: Cbw art. 22) en toont hij per contractelement uit DORA art. 30 welke eis dat dekt.
 2. **Te beschermen belang van het eigen systeem**: alleen voor het Rijk en zbo's (bijlage 1 Cbr, letterlijke tekst). De uitkomst bepaalt of het systeem cruciaal is en zegt niets over de leverancier.
 3. **Wat krijgt de leverancier in handen?**: quickscan, gerubriceerde informatie en andere belangen die de nationale veiligheid raken. Hieruit volgt of het VIRBI 2025, de ABRO 2026, allebei of geen van beide geldt, en op welk TBB-niveau. Een bedrijf ziet deze stap alleen als het zelf een ABRO-opdracht uitvoert en het belang bij deze leverancier komt.
 
@@ -34,6 +34,10 @@ De tool ondersteunt stap 1 (initiatief en behoefte) en stap 2 (voorbereiden en s
 De eisen op belangniveau laag zijn gelijk voor elke organisatie. Alleen de grondslag verschilt: de Cbw (art. 21) en het Cbb, de BIO2, de AVG of de eigen risicoanalyse. De tien zorgplichtmaatregelen zijn een plicht van de opdrachtgever; de leverancierseisen helpen om eraan te voldoen. Belangniveau laag bepaalt dat een maatregel er is, midden en hoog bepalen hoe zwaar die is en hoe die wordt bewezen (`per_niveau` in de eis). Eén uitzondering: BIO2-organisaties vragen ook op belangniveau laag bewijs van een onafhankelijke derde (5.20.03), andere organisaties een eigen verklaring.
 
 Het belangniveau is een eigen indeling van de tool; de BIO2 en de Cbw kennen haar niet. Het is ook niet het borgingsniveau uit PLC (Proportioneel Leveranciers- en Contractbeheer, IBD), waar de indeling in drie niveaus van afgeleid is. PLC beoordeelt de leverancier, de tool het proces of de applicatie. De uitkomsten kunnen dus verschillen. In de YAML-bestanden heten de niveaus `n1` (laag), `n2` (midden) en `n3` (hoog).
+
+### Zo weinig mogelijk vragen
+
+Volgt een antwoord uit een eerder antwoord, dan vult de tool het vast in, met de reden erbij. In `vragen/` staat dat onder `vooraf`. De gebruiker kan het wijzigen; bij een antwoord dat uit een wet volgt (`wet: true`) geeft de tool dan een melding. Een vervolgvraag die maar bij een antwoord hoort, kan als pop-up verschijnen (`popup_bij`).
 
 ### Eigen keuzes zijn invulvelden
 
