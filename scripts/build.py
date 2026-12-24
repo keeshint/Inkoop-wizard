@@ -376,6 +376,9 @@ def main():
         for r in s["regels"]:
             if set(r["eisen"]) - eis_ids or r["oordeel"] not in ("regelt", "lichter", "botst"):
                 sys.exit(f"model/inkoopvoorwaarden.yaml: {s['code']} art. {r['artikel']}: onbekende eis of ongeldig oordeel")
+            for i in r["eisen"]:
+                if set(r.get("voorbeelden", {})) - {v["id"] for e in eisen if e["id"] == i for v in e.get("invulvelden", [])}:
+                    sys.exit(f"model/inkoopvoorwaarden.yaml: {s['code']}: voorbeeld bij een onbekend invulveld van {i}")
         if len(alle) != len(set(alle)):
             sys.exit(f"model/inkoopvoorwaarden.yaml: {s['code']}: een eis komt dubbel voor")
     model = {

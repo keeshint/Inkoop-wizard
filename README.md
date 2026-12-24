@@ -41,7 +41,7 @@ Volgt een antwoord uit een eerder antwoord, dan vult de tool het vast in, met de
 
 ### Inkoopvoorwaarden (vraag H)
 
-`model/inkoopvoorwaarden.yaml` zegt per eis wat de GIBIT 2025, ARBIT-2022 (met of zonder addendum voor de Cbw en de Wwke), ARVODI-2025, ARIV-2026, AIP 2022, AWBIT-2023, AWVODI-2018 en AWIV-2018 al regelen: `regelt` (staat er ook in), `lichter` (de voorwaarden vragen minder) of `botst` (de voorwaarden zeggen iets anders). De tool toont dat bij de eis en in de export. Er vervalt geen eis. De teksten zijn een samenvatting in eigen woorden; de voorwaarden zelf gelden.
+`model/inkoopvoorwaarden.yaml` zegt per eis wat de GIBIT 2025, ARBIT-2022 (met of zonder addendum voor de Cbw en de Wwke), ARVODI-2025, ARIV-2026, AIP 2022, AWBIT-2023, AWVODI-2018 en AWIV-2018 al regelen: `regelt` (staat er ook in), `lichter` (de voorwaarden vragen minder) of `botst` (de voorwaarden zeggen iets anders). De tool toont dat bij de eis, in de export en op de pagina "Bronnen en relaties". Er vervalt geen eis. De teksten zijn een samenvatting in eigen woorden; de voorwaarden zelf gelden.
 
 ### Operationele technologie (OT)
 

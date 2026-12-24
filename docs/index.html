@@ -949,6 +949,8 @@
   // wat een norm in deze situatie extra vraagt, bovenop de samengevoegde eis
   const aanvullingen = (e) => (e.aanvullingen || []).filter(a => voldoet(regels[a.als].voorwaarde));
   // invulvelden: getallen die niet uit een norm komen; zonder antwoord blijft er een open plek in de tekst
+  // sommige inkoopvoorwaarden noemen zelf een waarde (bijvoorbeeld 12 uur in het addendum bij de ARBIT); dan is dat het voorbeeld
+  const veldVoorbeeld = (e, v) => ((vwRegel(e) || {}).voorbeelden || {})[v.id] || v.voorbeeld;
   const veldWaarde = (e, v) => String((keuze(e).velden || {})[v.id] || "").trim();
   function vulVelden(e, tekst) {
     return (e.invulvelden || []).reduce((t, v) => t.replaceAll(`{veld:${v.id}}`, veldWaarde(e, v) || `[in te vullen: ${v.label}]`), tekst);
@@ -963,7 +965,7 @@
   const eigenKeuzeTekst = (e) => [e.eigen_keuze ? `${EIGEN}.` : ""].concat(veldenVan(e).map(v => `${v.label}: ${veldWaarde(e, v) || "nog in te vullen"} (${EIGEN.toLowerCase()})`)).filter(Boolean).join(" | ");
   function veldenHtml(e) {
     const vs = veldenVan(e); if (!vs.length && !e.eigen_keuze) return "";
-    return `<div class="eigenkeuze"><span class="label">${EIGEN}</span>${vs.length ? `<div class="noprint">${vs.map(v => `<label>${esc(v.label)} <input type="text" data-veld="${esc(v.id)}" data-eis="${esc(e.id)}" value="${esc(veldWaarde(e, v))}" placeholder="bijvoorbeeld ${esc(v.voorbeeld)}"></label>`).join("")}</div>
+    return `<div class="eigenkeuze"><span class="label">${EIGEN}</span>${vs.length ? `<div class="noprint">${vs.map(v => `<label>${esc(v.label)} <input type="text" data-veld="${esc(v.id)}" data-eis="${esc(e.id)}" value="${esc(veldWaarde(e, v))}" placeholder="bijvoorbeeld ${esc(veldVoorbeeld(e, v))}"></label>`).join("")}</div>
       <div class="alleenprint">${vs.map(v => `${esc(v.label)}: ${esc(veldWaarde(e, v) || "nog in te vullen")}`).join("; ")}</div>` : ""}</div>`;
   }
   const openVelden = () => selectie().filter(e => VOOR[voor()].domeinen.includes(e.domein) && toegepast(e)).reduce((n, e) => n + veldenVan(e).filter(v => !veldWaarde(e, v)).length, 0);
@@ -1146,8 +1148,19 @@
     return kd.volledig ? `volledig, met tekst (${n} normregels)` : (n === 1 ? "alleen 1 verwijzing" : `alleen de ${n} verwijzingen`) + " uit de eisen, zonder tekst";
   }
 
+  // inkoopvoorwaarden zijn geen norm: er volgt geen eis uit, maar ze regelen soms hetzelfde onderwerp
+  function voorwaardenHtml() {
+    const sets = Object.entries(D.inkoopvoorwaarden.sets);
+    return `<h3 id="k-inkoopvoorwaarden">Inkoopvoorwaarden <span class="mono">(${sets.length})</span></h3>
+      <p class="uitleg">Dit zijn geen normen: er volgt geen eis uit. Per set ziet u welke artikelen over hetzelfde onderwerp gaan als een eis, en of ze dat ook regelen, minder vragen of iets anders zeggen. De teksten zijn een samenvatting in eigen woorden; de voorwaarden zelf gelden. Status: ${esc(D.inkoopvoorwaarden.status)}, bijgewerkt op ${esc(D.inkoopvoorwaarden.gecontroleerd)}.</p>
+      ${sets.map(([code, st]) => `<details data-voorwaarden="${esc(code)}" ${code === T.a.inkoopvw ? "open" : ""}><summary>${esc(st.naam)} <span class="mono">(${st.regels.length})</span>${code === T.a.inkoopvw ? " <strong>uw keuze bij vraag H</strong>" : ""}</summary>
+        <p class="uitleg">${esc(st.rangorde)}${st.link ? " " + bronLink(st) : ""}</p>
+        <div style="overflow-x:auto"><table><tr><th style="width:14%">Artikel</th><th>Wat er staat</th><th style="width:15%">Vergeleken met de eis</th><th style="width:32%">Eisen</th></tr>
+        ${st.regels.map(x => `<tr><td>${esc(x.artikel)}</td><td>${esc(x.tekst)}</td><td>${VW_OORDEEL[x.oordeel]}</td><td>${x.eisen.map(id => `<span class="mono">${esc(id)}</span> ${esc(D.eisen.find(e => e.id === id).titel)}`).join("<br>")}</td></tr>`).join("")}</table></div></details>`).join("")}`;
+  }
+
   function bronnenHtml(focus) {
-    let h = `<h2>Bronnen en relaties</h2><p class="uitleg">Elke eis verwijst naar een of meer bronnen. Hier zie je per kader welke artikelen en maatregelen erin staan, hun duiding (BIV, dreigingen, gevolg bij ontbreken en PvE-tekst) en welke eisen eraan hangen.</p>` + dreigingenHtml();
+    let h = `<h2>Bronnen en relaties</h2><p class="uitleg">Elke eis verwijst naar een of meer bronnen. Hier zie je per kader welke artikelen en maatregelen erin staan, hun duiding (BIV, dreigingen, gevolg bij ontbreken en PvE-tekst) en welke eisen eraan hangen.</p>` + voorwaardenHtml() + dreigingenHtml();
     for (const [code, kd] of Object.entries(D.kaders)) {
       const items = Object.values(D.bronnen).filter(b => b.kader === code);
       const metNiv = items.some(b => b.niveaus);
@@ -1346,7 +1359,7 @@
         <li><strong>Domeinen.</strong> D1 eigen organisatie, D2 de leverancier als organisatie, D3 het product of de dienst.</li>
       </ul>
       <h3>Bronnen</h3>
-      <p>De eisen verwijzen naar deze kaders. Alleen kaders met "volledig" staan er helemaal in; van de sectorregelingen staan alleen de zorgplichtartikelen erin en van de andere alleen de artikelen waarnaar een eis verwijst. Delen van die kaders zonder eis ziet u dus (nog) niet. Onder "Bronnen en relaties" ziet u per artikel of maatregel de duiding en welke eisen eraan hangen.</p>
+      <p>De eisen verwijzen naar deze kaders. Alleen kaders met "volledig" staan er helemaal in; van de sectorregelingen staan alleen de zorgplichtartikelen erin en van de andere alleen de artikelen waarnaar een eis verwijst. Delen van die kaders zonder eis ziet u dus (nog) niet. Onder "Bronnen en relaties" ziet u per artikel of maatregel de duiding en welke eisen eraan hangen. Daar staan ook de inkoopvoorwaarden, zoals de GIBIT en de ARBIT, met de artikelen die over hetzelfde onderwerp gaan als een eis.</p>
       <p><strong>Excel per norm.</strong> Met de knop Excel haalt u een norm op in een overzichtelijke lijst. De blauwe kolommen komen uit de norm. De bruine kolommen hebben wij toegevoegd: beschikbaarheid, integriteit en vertrouwelijkheid, dreigingen, het gevolg als de maatregel ontbreekt, en de eisen in deze tool.</p>
       <table class="normen"><tr><th>Norm en bron</th><th style="width:30%">In deze tool</th><th style="width:95px">Lijst</th></tr>${kaders}</table>
       <h3>Gebruik</h3>

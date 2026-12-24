@@ -340,6 +340,9 @@
       ],
       "artikel": "addendum 4 en 13.1",
       "oordeel": "regelt",
+      "voorbeelden": {
+       "termijn": "12 uur"
+      },
       "tekst": "Melden uiterlijk 12 uur na kennisname, een update binnen 48 uur en een eindverslag binnen een maand. Kwetsbaarheden en bijna-incidenten horen daar ook bij. Het CSIRT en de toezichthouder krijgen de melding van de opdrachtgever, niet van de leverancier."
      },
      {
@@ -945,9 +948,9 @@
    "D2.P.11"
   ],
   "aantal_bronnen": 6113,
-  "versie": "0.20",
-  "code": "19f52e39",
-  "gebouwd_op": "2026-12-24T23:07:52Z",
+  "versie": "0.21",
+  "code": "4568f305",
+  "gebouwd_op": "2026-12-24T23:20:02Z",
   "adres": "https://keeshint.github.io/Inkoop-wizard/",
   "verhuisd_naar": "",
   "gebouwd": "2026-12-24"
@@ -53507,6 +53510,7 @@
    "opmerkingen": [
     "De CSIR als extra bron voor OT is beoordeeld in het OT-voorstel (besluit Kees Hintzbergen, 24 december 2026).",
     "24 uur staat in geen norm voor de leverancier en is daarom een voorbeeld bij een invulveld (besluit Kees Hintzbergen, 24 december 2026). De opdrachtgever moet zelf een significant incident uiterlijk binnen 24 uur melden (Cbw art. 26).",
+    "Kiest de opdrachtgever bij vraag H de ARBIT-2022 met addendum, dan is het voorbeeld 12 uur, omdat het addendum die termijn noemt (besluit Kees Hintzbergen, 25 december 2026).",
     "De aanvulling voor DORA is van 23 december 2026, beoordeeld door Kees Hintzbergen op 24 december 2026.",
     "Cbw art. 25 is de meldplicht van de opdrachtgever zelf. Die begint pas als hij het incident kent; daarom moet de leverancier snel melden."
    ],

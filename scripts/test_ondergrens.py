@@ -184,6 +184,7 @@ eis(set(IV) == {"gibit", "arbit", "arbit_cbw", "awbit", "arvodi", "ariv", "aip20
 oordeel = {c: {i: r["oordeel"] for r in s["regels"] for i in r["eisen"]} for c, s in IV.items()}
 eis([oordeel[c]["D2.MIN.05"] for c in ("gibit", "arbit", "awbit", "arbit_cbw")] == ["botst"] * 3 + ["regelt"], "auditrecht: verkeerd oordeel bij de inkoopvoorwaarden")
 eis("D3.P.08" in oordeel["arbit_cbw"], "het addendum hoort de regels van de ARBIT over te nemen")
+eis([c for c, s in IV.items() for r in s["regels"] if r.get("voorbeelden")] == ["arbit_cbw"], "alleen het addendum bij de ARBIT geeft een eigen voorbeeld voor de meldtermijn")
 # 5g. geen vrijwillige toepassing van de ABRO meer; elke D1-eis over leveranciers steunt ook buiten de BIO2 op het Cbb waar dat kan
 eis("abro_vrijwillig" not in {q["sleutel"] for s in M["stappen"] for q in s["vragen"]}, "vraag E5 (ABRO vrijwillig) hoort te zijn vervallen")
 for i in ("D1.01", "D1.02", "D1.03", "D1.04", "D1.05", "D1.07", "D1.08", "D1.10"):

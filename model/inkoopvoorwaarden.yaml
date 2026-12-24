@@ -2,6 +2,7 @@
 # oordeel: regelt   = de voorwaarden regelen dit onderwerp al; de eis maakt het concreter
 #          lichter  = de voorwaarden vragen minder; zonder de eis blijft het daarbij
 #          botst    = de voorwaarden zeggen iets anders; neem de eis op in de overeenkomst zelf en benoem de afwijking
+# voorbeelden: waarde uit de voorwaarden zelf als voorbeeld bij een invulveld van die eis, in plaats van het algemene voorbeeld.
 # types: alleen tonen bij deze soorten product of dienst.
 status: concept
 gecontroleerd: 25 december 2026
@@ -65,7 +66,7 @@ sets:
   erft: arbit
   regels:
   - {eisen: [D2.MIN.02], artikel: "bijlage 4", oordeel: regelt, tekst: "De contactgegevens voor meldingen staan in de bijlage."}
-  - {eisen: [D2.MIN.03], artikel: "addendum 4 en 13.1", oordeel: regelt, tekst: "Melden uiterlijk 12 uur na kennisname, een update binnen 48 uur en een eindverslag binnen een maand. Kwetsbaarheden en bijna-incidenten horen daar ook bij. Het CSIRT en de toezichthouder krijgen de melding van de opdrachtgever, niet van de leverancier."}
+  - {eisen: [D2.MIN.03], artikel: "addendum 4 en 13.1", oordeel: regelt, voorbeelden: {termijn: "12 uur"}, tekst: "Melden uiterlijk 12 uur na kennisname, een update binnen 48 uur en een eindverslag binnen een maand. Kwetsbaarheden en bijna-incidenten horen daar ook bij. Het CSIRT en de toezichthouder krijgen de melding van de opdrachtgever, niet van de leverancier."}
   - {eisen: [D2.MIN.04], artikel: "addendum 9 en bijlage 8", oordeel: regelt, tekst: "De leverancier toont minstens jaarlijks aan dat hij voldoet, standaard met een certificaat of verklaring van een onafhankelijke auditor."}
   - {eisen: [D2.MIN.09], artikel: "bijlage 8", oordeel: regelt, tekst: "Een eigen verklaring volstaat alleen als dat gelet op het risico in de bijlage is aangekruist."}
   - {eisen: [D2.MIN.05], artikel: "addendum 10", oordeel: regelt, tekst: "Periodieke audits mogen ook zonder concrete aanleiding. Frequentie, norm en vorm vult u in de bijlage in."}
