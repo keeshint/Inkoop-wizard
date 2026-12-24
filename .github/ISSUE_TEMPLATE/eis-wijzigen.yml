@@ -21,7 +21,7 @@ body:
       options:
         - Tekst verduidelijken
         - Bron corrigeren of aanvullen
-        - Toepasbaarheid aanpassen (activatie, soort dienst, borgingsniveau)
+        - Toepasbaarheid aanpassen (activatie, soort dienst, belangniveau)
         - Eis laten vervallen
         - Anders
     validations:

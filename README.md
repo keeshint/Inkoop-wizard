@@ -18,10 +18,10 @@ De wizard ondersteunt stap 1 (initiatief en behoefte) en stap 2 (voorbereiden en
 
    De Quickscan nationale veiligheid hoort bij de Toolbox veilig inkopen van de NCTV en gaat aan de wizard vooraf: de toolbox signaleert of er een risico voor de nationale veiligheid is, de wizard bepaalt welke eisen in het programma van eisen komen. De wizard verwijst naar de toolbox en neemt de vragen niet over. De uitkomst komt in de onderbouwing en geeft meldingen in deze stap en bij vraag B99 (locatie en jurisdictie), maar zet zelf geen eisen aan. Alleen D2.08 krijgt bij een risico een aanvulling: toestemming vooraf voor nieuwe onderaannemers met toegang.
 4. **Reikwijdte ABRO**: alleen als de ABRO geldt of vrijwillig wordt toegepast.
-5. **Belang voor de organisatie (BIA of impacttabel)**: kies de uitkomst van een eigen BIA (zeer laag t/m zeer hoog, met verplichte verwijzing) of schat de business impact in met de impacttabel. Voor bedrijven is de tabel alleen een hulpmiddel. De tabel heeft de 21 aspecten van bijlage 2 van de Cyberbeveiligingsregeling sector overheid (Cbr); per cel is de letterlijke tekst te tonen. Het hoogste aspect geeft het belang. Of het systeem cruciaal is, hangt af van de bestuurslaag: decentraal bij hoog of zeer hoog (art. 4, derde lid, Cbr), Rijk bij TBB3 of hoger (tweede lid), waterschap bij hoog of zeer hoog (art. 7, tweede lid, Cyberbeveiligingsregeling IenW). Zeer laag of laag geeft borgingsniveau N1, middel N2, hoog of zeer hoog N3. De tabel geeft ook een indicatief BIV-profiel en de hersteldoelen RPO en RTO. De soevereiniteitseisen gelden alleen als een BIA of risicoanalyse (ook die voor nationale veiligheid) een risico door locatie of jurisdictie toont; de opdrachtgever vult dan verplicht in welk document dat risico toont en welk risico het is.
+5. **Belang voor de organisatie (BIA of impacttabel)**: kies de uitkomst van een eigen BIA (zeer laag t/m zeer hoog, met verplichte verwijzing) of schat de business impact in met de impacttabel. Voor bedrijven is de tabel alleen een hulpmiddel. De tabel heeft de 21 aspecten van bijlage 2 van de Cyberbeveiligingsregeling sector overheid (Cbr); per cel is de letterlijke tekst te tonen. Het hoogste aspect geeft het belang. Of het systeem cruciaal is, hangt af van de bestuurslaag: decentraal bij hoog of zeer hoog (art. 4, derde lid, Cbr), Rijk bij TBB3 of hoger (tweede lid), waterschap bij hoog of zeer hoog (art. 7, tweede lid, Cyberbeveiligingsregeling IenW). Zeer laag of laag geeft belangniveau laag, middel geeft midden, hoog of zeer hoog geeft hoog. De tabel geeft ook een indicatief BIV-profiel en de hersteldoelen RPO en RTO. De soevereiniteitseisen gelden alleen als een BIA of risicoanalyse (ook die voor nationale veiligheid) een risico door locatie of jurisdictie toont; de opdrachtgever vult dan verplicht in welk document dat risico toont en welk risico het is.
 
    De impacttabel is geen baselinetoets. De Generieke Baselinetoets BIO2 bepaalt of een aanvullende risicoanalyse nodig is; de wizard bepaalt welke eisen in het programma van eisen komen. Daarom telt aspect 21 (privacy) in de wizard mee en in de toets niet. De korte celteksten zijn wel uit de toets overgenomen.
-6. **Eisen en export**: de eisen die van toepassing zijn, per domein, met MoSCoW, toepassingsafweging, verificatie per borgingsniveau en bronnen. Export als Excel, CSV of PDF; antwoorden opslaan en later weer laden. De eisen staan per norm in een uitklapbare lijst, met een keuze voor leverancier, eigen organisatie of beide. Een eis die op meer normen steunt, staat onder elk van die normen; in de PDF en de volledige download staat hij één keer. Per norm is er ook een eigen download.
+6. **Eisen en export**: de eisen die van toepassing zijn, per domein, met MoSCoW, toepassingsafweging, verificatie per belangniveau en bronnen. Export als Excel, CSV of PDF; antwoorden opslaan en later weer laden. De eisen staan per norm in een uitklapbare lijst, met een keuze voor leverancier, eigen organisatie of beide. Een eis die op meer normen steunt, staat onder elk van die normen; in de PDF en de volledige download staat hij één keer. Per norm is er ook een eigen download.
 
 | Domein | Betekenis | Waar de eis terechtkomt |
 |---|---|---|
@@ -29,17 +29,21 @@ De wizard ondersteunt stap 1 (initiatief en behoefte) en stap 2 (voorbereiden en
 | D2 | Leverancier als organisatie | Contract of verwerkersovereenkomst |
 | D3 | Product of dienst | Programma van eisen |
 
-### N1 is de ondergrens voor iedereen
+### Belangniveau laag is de ondergrens voor iedereen
 
-De eisen op N1 zijn gelijk voor elke organisatie. Alleen de grondslag verschilt: de Cbw (art. 21) en het Cbb, de BIO2, de AVG of de eigen risicoanalyse. De tien zorgplichtmaatregelen zijn een plicht van de opdrachtgever; de leverancierseisen helpen om eraan te voldoen. N1 bepaalt dat een maatregel er is, N2 en N3 bepalen hoe zwaar die is en hoe die wordt bewezen (`per_niveau` in de eis). Eén uitzondering: BIO2-organisaties vragen ook op N1 bewijs van een onafhankelijke derde (5.20.03), andere organisaties een eigen verklaring.
+De eisen op belangniveau laag zijn gelijk voor elke organisatie. Alleen de grondslag verschilt: de Cbw (art. 21) en het Cbb, de BIO2, de AVG of de eigen risicoanalyse. De tien zorgplichtmaatregelen zijn een plicht van de opdrachtgever; de leverancierseisen helpen om eraan te voldoen. Belangniveau laag bepaalt dat een maatregel er is, midden en hoog bepalen hoe zwaar die is en hoe die wordt bewezen (`per_niveau` in de eis). Eén uitzondering: BIO2-organisaties vragen ook op belangniveau laag bewijs van een onafhankelijke derde (5.20.03), andere organisaties een eigen verklaring.
+
+Het belangniveau is een eigen indeling van de wizard; de BIO2 en de Cbw kennen haar niet. Het is ook niet het borgingsniveau uit PLC (Proportioneel Leveranciers- en Contractbeheer, IBD), waar de indeling in drie niveaus van afgeleid is. PLC beoordeelt de leverancier, de wizard het proces of de applicatie. De uitkomsten kunnen dus verschillen. In de YAML-bestanden heten de niveaus `n1` (laag), `n2` (midden) en `n3` (hoog).
 
 ### Normen worden samengevoegd, niet gestapeld
+
+De basis is de Cbw, met voor overheden de BIO2. Zorg (NEN 7510), fiscale gegevens, ABRO en VIRBI komen daar alleen bij als ze van toepassing zijn. Ze kunnen de basis verzwaren, niet verlichten: is een aanvullende norm op een punt lichter, dan blijft de basis gelden (vergelijk Cbr art. 5, tweede lid: een ander normenkader mag alleen als het minstens gelijkwaardig is). Uitzondering: soms zegt de wet zelf dat een andere regeling in de plaats komt, zoals DORA (Cbw art. 22) en de NIS2-uitvoeringsverordening (EU) 2024/2690 (Cbb art. 4).
 
 Elk onderwerp heeft één eis, met alle normen die hetzelfde vragen als bron. Zo werkt een ISMS ook: één maatregel dekt meer normen af. Vraagt een norm echt meer, dan staat dat als `aanvullingen` bij dezelfde eis en verschijnt het alleen als die norm geldt (bijvoorbeeld bij persoonsgegevens of zorggegevens). Bij verschillende termijnen geldt de strengste termijn die uit een norm volgt. De ABRO 2026 blijft als letterlijke set apart, omdat die tekst niet wordt herschreven.
 
 Een plicht die de leverancier al rechtstreeks uit de wet heeft, wordt geen eis, tenzij de opdrachtgever er iets extra's of een bewijsstuk voor nodig heeft. De opdrachtgever is geen toezichthouder. De CE-markering uit de Cyber Resilience Act staat daarom als controlepunt bij de eigen organisatie (D1.13) en niet als leverancierseis. Bij AI geldt hetzelfde, maar heeft de opdrachtgever als gebruiker ook eigen plichten uit de AI-verordening (D1.15 tot en met D1.17 en D1.19).
 
-`scripts/test_ondergrens.py` controleert dat op N1 alle tien maatregelen een leverancierseis hebben, bij elk soort product of dienst.
+`scripts/test_ondergrens.py` controleert dat op belangniveau laag alle tien maatregelen een leverancierseis hebben, bij elk soort product of dienst.
 
 De wizard vervangt de eigen risicoanalyse niet.
 
@@ -52,7 +56,7 @@ eisen/<categorie>/<id>.yaml    één bestand per eis; vervallen eisen blijven st
 bronnen/<kader>.yaml           artikelen en maatregelen per kader (BIO2, Cbw, AVG, ABRO, ...)
                                ABRO2026.yaml bevat de volledige ABRO 2026 met de TBB-niveaus per eis
                                BIO2.yaml bevat alle overheidsmaatregelen uit deel 2 van BIO2 v1.3, Staatscourant 2026, 7416 (alleen de Staatscourant-versie is officieel)
-vragen/<n>-<stap>.yaml         de vragen per stap, met berekeningen voor TBB en borgingsniveau
+vragen/<n>-<stap>.yaml         de vragen per stap, met berekeningen voor TBB en belangniveau
 regels/activatie.yaml          wanneer een eis geldt
 model/bronlinks.yaml           adres van elke norm op internet
 model/versie.yaml              versienummer en online adres
@@ -84,7 +88,7 @@ docs/xlsx.js                   schrijft het Excel-bestand in de browser, zonder 
 ### Relaties
 
 ```
-eis ──activatie──▶ regel ──voorwaarde──▶ vraag (of afgeleide waarde: tbb, borgingsniveau)
+eis ──activatie──▶ regel ──voorwaarde──▶ vraag (of afgeleide waarde: tbb, belangniveau)
 eis ──bronnen────▶ bron ──koppelingen──▶ bron in ander kader (bijv. BIO2 → ISO 27002)
 eis ──categorie──▶ categorie
 ```
@@ -103,7 +107,7 @@ niveau: normatief          # verplicht, normatief of aanbevolen
 moscow: must
 activatie: always          # regel-id uit regels/activatie.yaml
 van_toepassing:
-  borging_min: n2          # vanaf borgingsniveau N2
+  belang_min: n2          # vanaf belangniveau midden
 verificatie:
   n1: N.v.t.
   n2: Continuïteitsplan aanwezig; sluit aan op de hersteldoelen.
@@ -117,7 +121,7 @@ status: concept            # concept, beoordeeld (inhoudelijk akkoord), vastgest
 
 ## Bronteksten
 
-Teksten uit de BIO2, wetten en EU-verordeningen zijn openbaar gepubliceerd (Staatscourant, Staatsblad, EUR-Lex) en mogen in `bronnen/` worden opgenomen. Van ISO 27002 staan de nummers en titels in de repository, van NEN 7510 alleen de nummers, behalve voor zover de tekst via de BIO2 in de Staatscourant is gepubliceerd.
+Teksten uit de BIO2, wetten en EU-verordeningen zijn openbaar gepubliceerd (Staatscourant, Staatsblad, EUR-Lex) en mogen in `bronnen/` worden opgenomen. Van ISO 27002, NEN 7510, NEN 7512 en NEN 7513 staan alleen nummers en titels in de repository, behalve voor zover de tekst via de BIO2 in de Staatscourant is gepubliceerd.
 
 ## Bijdragen
 

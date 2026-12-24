@@ -20,7 +20,7 @@ van_toepassing:
   - saas
   - iaas
   - managed
-  borging_min: n1
+  belang_min: n1
 verificatie:
   n1: Meldplicht wijzigingen contractueel.
   n2: Wijzigingsregister aantoonbaar; meldproces getest.

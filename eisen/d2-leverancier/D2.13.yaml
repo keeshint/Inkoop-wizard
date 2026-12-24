@@ -17,6 +17,11 @@ aanvullingen:
   tekst: >-
     Het contract regelt wanneer personeel van de leverancier deelneemt aan de bewustwordingsprogramma's en
     trainingen over digitale weerbaarheid van de opdrachtgever.
+- als: fiscaal
+  tekst: >-
+    Fiscale gegevens vallen onder de geheimhoudingsplicht van art. 67 AWR en art. 67 Invorderingswet 1990,
+    ook als ze over een bedrijf gaan. De leverancier maakt ze niet verder bekend dan nodig is voor de
+    uitvoering van de belastingwet of voor de invordering.
 niveau: normatief
 moscow: must
 activatie: always
@@ -36,7 +41,16 @@ bronnen:
 - ISO27002:6.3
 - ISO27002:6.6
 - DORA:30-lid-2-sub-i
+- AWR:67-lid-1
+- IW1990:67-lid-1
 opmerkingen:
+- >-
+  Art. 67 AWR geldt ook voor belastingen van gemeenten (Gemeentewet art. 231), provincies (Provinciewet art.
+  227a) en waterschappen (Waterschapswet art. 123).
+- >-
+  De aanvulling voor fiscale gegevens is van 23 december 2026 en is nog niet beoordeeld. Art. 67 AWR geldt
+  voor een ieder die bij de uitvoering van de belastingwet gegevens krijgt. Of een ICT-leverancier daar altijd
+  onder valt, is niet onomstreden; daarom staat het ook in het contract.
 - >-
   De aanvulling voor DORA is van 23 december 2026 en is nog niet beoordeeld.
 status: beoordeeld

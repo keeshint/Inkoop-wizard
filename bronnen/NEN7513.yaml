@@ -1,0 +1,16 @@
+# Verwijzingen naar NEN 7513:2024. Id = KADER:vindplaats; eisen verwijzen hiernaar. Geen normtekst.
+kader:
+  code: NEN7513
+  naam: NEN 7513:2024
+  soort: norm
+  publicatie: NEN; alleen nummers en titels
+items:
+- id: NEN7513:6
+  vindplaats: §6
+  titel: Gebeurtenissen
+- id: NEN7513:8.3
+  vindplaats: §8.3
+  titel: Bewaareisen
+- id: NEN7513:9.2
+  vindplaats: §9.2
+  titel: Weergave voor de cliënt

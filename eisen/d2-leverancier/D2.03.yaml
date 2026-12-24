@@ -14,7 +14,7 @@ niveau: normatief
 moscow: should
 activatie: always
 van_toepassing:
-  borging_min: n2
+  belang_min: n2
 verificatie:
   n1: N.v.t.
   n2: Rapport ontvangen; scope en periode gecontroleerd.

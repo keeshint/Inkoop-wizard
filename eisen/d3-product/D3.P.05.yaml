@@ -41,6 +41,9 @@ aanvullingen:
     daarna minstens elk halfjaar aan met een meting van internet.nl, of op een gelijkwaardige manier als internet.nl
     niet kan meten. Afwijkingen herstelt hij binnen de termijn uit het contract. Wordt een nieuwe
     beveiligingsstandaard verplicht, dan voert hij die in binnen een termijn die hij met de opdrachtgever afspreekt.
+- als: nen7510
+  tekst: >-
+    Wisselt de levering patiëntgegevens uit met andere partijen, dan voldoet die uitwisseling aan NEN 7512.
 niveau: verplicht
 moscow: must
 activatie: always
@@ -49,7 +52,7 @@ van_toepassing:
   - cots
   - maatwerk
   - ot
-  borging_min: n1
+  belang_min: n1
 verificatie:
   n1: Configuratie gecontroleerd bij oplevering; opgave over quantumveiligheid ontvangen.
   n2: >-
@@ -68,7 +71,12 @@ bronnen:
 - BesluitHTTPS:2
 - BIO2:8.24.04
 - DORA:30-lid-2-sub-c
+- Begz:3
+- NEN7510-2:5.14
+- NEN7512:6.2.5
 opmerkingen:
+- >-
+  De aanvulling voor zorggegevens is van 23 december 2026 en is nog niet beoordeeld.
 - >-
   De aanvullingen over Forum Standaardisatie zijn van 23 december 2026 en zijn nog niet beoordeeld. De BIO2 vraagt
   dat systemen blijven voldoen, maar noemt geen meetfrequentie; elk halfjaar is een eigen keuze. De genoemde
@@ -77,6 +85,6 @@ opmerkingen:
   Stand 22 december 2026: TLS-richtlijnen 2026-12 van het NCSC (9 december 2026). Alleen TLS 1.3 is goed,
   TLS 1.3 met TLS 1.2 ernaast voldoende, alleen TLS 1.2 uit te faseren. De eis noemt geen versie van de
   richtlijnen, zodat hij meebeweegt. Eind 2030 komt uit het Europese stappenplan voor toepassingen met een
-  hoog risico; de verdeling over N1, N2 en N3 is een eigen keuze.
+  hoog risico; de verdeling over laag, midden en hoog is een eigen keuze.
 grondslag_oorspronkelijk: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
 status: beoordeeld

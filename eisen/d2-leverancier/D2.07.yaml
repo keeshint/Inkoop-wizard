@@ -14,7 +14,7 @@ niveau: normatief
 moscow: must
 activatie: always
 van_toepassing:
-  borging_min: n3
+  belang_min: n3
 verificatie:
   n1: N.v.t.
   n2: N.v.t.
@@ -24,5 +24,5 @@ bronnen:
 - ISO27002:5.20
 grondslag_oorspronkelijk: Cbb art. 10 lid 2 | ISO 27002:2022 §5.20
 opmerkingen:
-- 'Vervallen op 21 december 2026: opgegaan in D2.MIN.04, niveau N3 (rapport over de werking).'
+- 'Vervallen op 21 december 2026: opgegaan in D2.MIN.04, belangniveau hoog (rapport over de werking).'
 status: vervallen

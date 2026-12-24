@@ -4,13 +4,26 @@ domein: D1
 categorie: d1-eigen-organisatie
 eis: >-
   Bepaal vóór de offerteaanvraag per inkoopopdracht het belang voor de organisatie, met een BIA of de
-  impacttabel in deze wizard, en leg de uitkomst vast. De uitkomst bepaalt het borgingsniveau en daarmee de
+  impacttabel in deze wizard, en leg de uitkomst vast. De uitkomst bepaalt het belangniveau en daarmee de
   beveiligingseisen.
 aanvullingen:
 - als: dora
   tekst: >-
     Stel vast of de ICT-dienst een kritieke of belangrijke functie ondersteunt en leg dat vast. Daarvan hangt af
     welke eisen uit DORA gelden.
+- als: nen7510
+  tekst: >-
+    Weeg bij zorggegevens ook de gevolgen voor de veiligheid van patiënten mee, en leg vast welke
+    beveiligingseisen daaruit volgen.
+- als: fiscaal
+  tekst: >-
+    Fiscale gegevens mogen alleen naar de leverancier voor zover dat nodig is voor de uitvoering van de
+    belastingwet of voor de invordering (art. 67 AWR en art. 67 Invorderingswet 1990).
+- als: privacy
+  tekst: >-
+    Stel bij persoonsgegevens vast of het verwerken is toegestaan. Het BSN mag alleen worden gebruikt als
+    dat bij wet is bepaald (UAVG art. 46). Voor bijzondere en strafrechtelijke persoonsgegevens is een
+    wettelijke uitzondering nodig (UAVG art. 22 tot en met 33).
 niveau: verplicht
 moscow: must
 activatie: always
@@ -22,8 +35,21 @@ bronnen:
 - BIO2:5.19.01
 - ISO27002:5.19
 - DORA:28-lid-4-sub-a
+- NEN7510-2:5.38
+- AWR:67-lid-1
+- IW1990:67-lid-1
+- UAVG:22
+- UAVG:31
+- UAVG:46
 grondslag_oorspronkelijk: BIO2 5.19.01 OVM | ISO 27002:2022 §5.19
 opmerkingen:
+- >-
+  De aanvulling voor persoonsgegevens is van 24 december 2026 en is nog niet beoordeeld. De UAVG richt zich
+  tot de opdrachtgever; er volgt geen leverancierseis uit.
+- >-
+  De aanvulling voor fiscale gegevens is van 23 december 2026 en is nog niet beoordeeld.
+- >-
+  De aanvulling voor zorggegevens is van 23 december 2026 en is nog niet beoordeeld.
 - >-
   De aanvulling voor DORA is van 23 december 2026 en is nog niet beoordeeld.
 status: concept

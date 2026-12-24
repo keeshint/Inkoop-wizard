@@ -1,0 +1,9 @@
+# Verwijzingen naar Besluit vaststelling bewaartermijn logging zorg. Id = KADER:vindplaats; eisen verwijzen hiernaar. Geen normtekst.
+kader:
+  code: BesluitLogging
+  naam: Besluit vaststelling bewaartermijn logging zorg
+  soort: regeling
+  publicatie: Staatscourant 2019, 38007
+items:
+- id: BesluitLogging:algemeen
+  vindplaats: algemeen

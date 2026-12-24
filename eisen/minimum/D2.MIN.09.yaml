@@ -14,8 +14,8 @@ moscow: must
 activatie: eigen_verklaring
 verificatie:
   n1: Verklaring en onderbouwing ontvangen; steekproef op een deel van de eisen.
-  n2: N.v.t.; vanaf N2 geldt D2.MIN.04.
-  n3: N.v.t.; vanaf N2 geldt D2.MIN.04.
+  n2: N.v.t.; vanaf belangniveau midden geldt D2.MIN.04.
+  n3: N.v.t.; vanaf belangniveau midden geldt D2.MIN.04.
 bronnen:
 - Cbb:10-lid-2
 - Cbw:21-lid-3-sub-f
@@ -23,6 +23,6 @@ bronnen:
 - DORA:28-lid-5
 opmerkingen:
 - >-
-  Alleen bij N1 en buiten de BIO2. Voor BIO2-organisaties vraagt overheidsmaatregel 5.20.03 altijd onderzoek
+  Alleen bij belangniveau laag en buiten de BIO2. Voor BIO2-organisaties vraagt overheidsmaatregel 5.20.03 altijd onderzoek
   door onafhankelijke derden.
 status: beoordeeld

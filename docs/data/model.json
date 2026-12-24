@@ -1,6 +1,6 @@
 {
  "meta": {
-  "aantal_eisen": 79,
+  "aantal_eisen": 77,
   "vervallen_eisen": [
    "D2.ABRO.01",
    "D2.ABRO.02",
@@ -64,6 +64,8 @@
    "D2.NEN.04",
    "D2.NEN.05",
    "D2.NEN.06",
+   "D3.NEN.01",
+   "D3.NEN.04",
    "D3.SN.01",
    "D3.SN.02",
    "D3.SN.04",
@@ -79,13 +81,13 @@
    "D2.P.10",
    "D2.P.11"
   ],
-  "aantal_bronnen": 5287,
-  "versie": "0.9",
-  "code": "a077dfb4",
-  "gebouwd_op": "2026-12-23T12:29:04Z",
+  "aantal_bronnen": 5305,
+  "versie": "0.10",
+  "code": "3a462825",
+  "gebouwd_op": "2026-12-24T15:15:01Z",
   "adres": "https://keeshint.github.io/Inkoop-wizard/",
   "verhuisd_naar": "",
-  "gebouwd": "2026-12-23"
+  "gebouwd": "2026-12-24"
  },
  "categorieen": [
   {
@@ -173,8 +175,8 @@
     ],
     "berekend_in": "leidAf"
    },
-   "borgingsniveau": {
-    "label": "Borgingsniveau",
+   "belangniveau": {
+    "label": "Belangniveau",
     "waarden": [
      "n1",
      "n2",
@@ -260,6 +262,29 @@
      "vraag": "nen7510",
      "in": [
       "ja"
+     ]
+    }
+   },
+   {
+    "id": "fiscaal",
+    "omschrijving": "Fiscale gegevens (art. 67 AWR)",
+    "voorwaarde": {
+     "alle": [
+      {
+       "vraag": "organisatie",
+       "in": [
+        "rijk",
+        "decentraal",
+        "waterschap",
+        "anders"
+       ]
+      },
+      {
+       "vraag": "fiscaal",
+       "in": [
+        "ja"
+       ]
+      }
      ]
     }
    },
@@ -615,9 +640,9 @@
    },
    {
     "id": "n2",
-    "omschrijving": "Borgingsniveau N2 of hoger",
+    "omschrijving": "Belangniveau midden of hoger",
     "voorwaarde": {
-     "vraag": "borgingsniveau",
+     "vraag": "belangniveau",
      "in": [
       "n2",
       "n3"
@@ -626,9 +651,9 @@
    },
    {
     "id": "n3",
-    "omschrijving": "Borgingsniveau N3",
+    "omschrijving": "Belangniveau hoog",
     "voorwaarde": {
-     "vraag": "borgingsniveau",
+     "vraag": "belangniveau",
      "in": [
       "n3"
      ]
@@ -636,7 +661,7 @@
    },
    {
     "id": "onafhankelijk_bewijs",
-    "omschrijving": "BIO2-organisatie (5.20.03, elk niveau), zorggegevens of borgingsniveau N2 of hoger",
+    "omschrijving": "BIO2-organisatie (5.20.03, elk niveau), zorggegevens of belangniveau midden of hoger",
     "voorwaarde": {
      "een_van": [
       {
@@ -652,7 +677,7 @@
        ]
       },
       {
-       "vraag": "borgingsniveau",
+       "vraag": "belangniveau",
        "in": [
         "n2",
         "n3"
@@ -663,7 +688,7 @@
    },
    {
     "id": "eigen_verklaring",
-    "omschrijving": "Geen BIO2-organisatie, geen zorggegevens en borgingsniveau N1",
+    "omschrijving": "Geen BIO2-organisatie, geen zorggegevens en belangniveau laag",
     "voorwaarde": {
      "alle": [
       {
@@ -679,7 +704,7 @@
        ]
       },
       {
-       "vraag": "borgingsniveau",
+       "vraag": "belangniveau",
        "in": [
         "n1"
        ]
@@ -689,7 +714,7 @@
    },
    {
     "id": "ontwikkelproces",
-    "omschrijving": "Maatwerk, of standaardsoftware en OT op borgingsniveau N3",
+    "omschrijving": "Maatwerk, of standaardsoftware en OT op belangniveau hoog",
     "voorwaarde": {
      "een_van": [
       {
@@ -708,7 +733,7 @@
          ]
         },
         {
-         "vraag": "borgingsniveau",
+         "vraag": "belangniveau",
          "in": [
           "n3"
          ]
@@ -820,7 +845,7 @@
    },
    {
     "id": "beveiligingstest",
-    "omschrijving": "Systeem dat via internet bereikbaar is (BIO2 8.08.05, elk niveau) of borgingsniveau N2 of hoger",
+    "omschrijving": "Systeem dat via internet bereikbaar is (BIO2 8.08.05, elk niveau) of belangniveau midden of hoger",
     "voorwaarde": {
      "een_van": [
       {
@@ -830,7 +855,7 @@
        ]
       },
       {
-       "vraag": "borgingsniveau",
+       "vraag": "belangniveau",
        "in": [
         "n2",
         "n3"
@@ -879,7 +904,7 @@
      "sleutel": "cbw",
      "code": "B",
      "vraag": "Valt uw organisatie onder de Cyberbeveiligingswet (Cbw)?",
-     "toelichting": "Bepaalt de grondslag van de eisen. Bij Nee tonen de eisen geen Cbw en Cbb als bron; de grondslag is dan de eigen risicoanalyse, met de BIO2 en de AVG waar die gelden. De eisen op N1 zijn voor iedereen gelijk.",
+     "toelichting": "Bepaalt de grondslag van de eisen. Bij Nee tonen de eisen geen Cbw en Cbb als bron; de grondslag is dan de eigen risicoanalyse, met de BIO2 en de AVG waar die gelden. De eisen op belangniveau laag zijn voor iedereen gelijk.",
      "opties": [
       {
        "waarde": "ess",
@@ -903,7 +928,7 @@
      "sleutel": "sector",
      "code": "Ba",
      "vraag": "In welke sector valt uw organisatie volgens de Cbw?",
-     "toelichting": "Kies alle sectoren die gelden. De sector bepaalt de grondslag: per sector is er een ministeriële regeling. Voor digitale dienstverleners geldt de UV 2024/2690 in plaats van Cbb art. 6 tot en met 18 (Cbb art. 4). Voor financiële instellingen gaat DORA voor op de zorgplicht van de Cbw (Cbw art. 22).",
+     "toelichting": "Kies alle sectoren die gelden. De sector bepaalt de grondslag: per sector is er een ministeriële regeling. Voor digitale dienstverleners geldt de NIS2-uitvoeringsverordening (EU) 2024/2690 in plaats van Cbb art. 6 tot en met 18 (Cbb art. 4). Voor financiële instellingen gaat DORA voor op de zorgplicht van de Cbw (Cbw art. 22).",
      "meerkeuze": true,
      "tonen_als": {
       "alle": [
@@ -1053,7 +1078,7 @@
      "sleutel": "privacy",
      "code": "C",
      "vraag": "Worden persoonsgegevens verwerkt (AVG art. 28)?",
-     "toelichting": "Let op: BSN valt onder UAVG art. 46, niet onder AVG art. 9 (bijzonder persoonsgegevens).",
+     "toelichting": "Bijzondere persoonsgegevens zijn bijvoorbeeld gegevens over gezondheid, geloof of etnische afkomst (AVG art. 9). Het BSN en strafrechtelijke gegevens horen daar niet bij, maar hebben eigen regels: UAVG art. 46 en art. 31 tot en met 33.",
      "opties": [
       {
        "waarde": "nee",
@@ -1070,9 +1095,35 @@
      ]
     },
     {
+     "sleutel": "fiscaal",
+     "code": "C1",
+     "vraag": "Krijgt de leverancier toegang tot fiscale gegevens?",
+     "toelichting": "Gegevens over personen of bedrijven die uw organisatie heeft door het heffen of invorderen van belastingen, zoals aangiften, aanslagen en betalingen. Dit geldt voor de Belastingdienst, en ook voor de belastingen van gemeenten, provincies en waterschappen. Gegevens over bedrijven zijn geen persoonsgegevens, maar vallen wel onder de fiscale geheimhouding.",
+     "tonen_als": {
+      "vraag": "organisatie",
+      "in": [
+       "rijk",
+       "decentraal",
+       "waterschap",
+       "anders"
+      ]
+     },
+     "opties": [
+      {
+       "waarde": "ja",
+       "label": "Ja"
+      },
+      {
+       "waarde": "nee",
+       "label": "Nee"
+      }
+     ]
+    },
+    {
      "sleutel": "nen7510",
      "code": "D",
      "vraag": "Betreft het zorggegevens waarop NEN 7510 van toepassing is?",
+     "toelichting": "Bijvoorbeeld een patiëntdossier, een zorgportaal of een medisch apparaat dat gegevens van patiënten vastlegt. Zorgaanbieders zijn verplicht NEN 7510, NEN 7512 en NEN 7513 te volgen (Besluit elektronische gegevensverwerking door zorgaanbieders).",
      "opties": [
       {
        "waarde": "ja",
@@ -2117,10 +2168,10 @@
   {
    "stap": 5,
    "titel": "Belang voor de organisatie (BIA of impacttabel)",
-   "toelichting": "Bepaal hoe belangrijk het proces of de applicatie is voor de organisatie. Dat kan met de uitkomst van een eigen BIA, of met de impacttabel: een inschatting van de business impact op 21 aspecten. De tabel volgt bijlage 2 van de Cyberbeveiligingsregeling sector overheid (Stcrt. 2026, 27679); de letterlijke tekst van de regeling is per cel te tonen. Het hoogste aspect bepaalt het belang, en het belang bepaalt het borgingsniveau: zeer laag of laag geeft N1, middel N2, hoog of zeer hoog N3.",
+   "toelichting": "Bepaal hoe belangrijk het proces of de applicatie is voor de organisatie. Dat kan met de uitkomst van een eigen BIA, of met de impacttabel: een inschatting van de business impact op 21 aspecten. De tabel volgt bijlage 2 van de Cyberbeveiligingsregeling sector overheid (Stcrt. 2026, 27679); de letterlijke tekst van de regeling is per cel te tonen. Het hoogste aspect bepaalt het belang, en het belang bepaalt het belangniveau: zeer laag of laag geeft laag, middel geeft midden, hoog of zeer hoog geeft hoog.",
    "berekening": {
     "soort": "impact_hoogste",
-    "uitkomst": "borgingsniveau",
+    "uitkomst": "belangniveau",
     "niveau_per_waarde": {
      "zeer_laag": "n1",
      "laag": "n1",
@@ -2132,17 +2183,17 @@
    "niveaus": [
     {
      "waarde": "n1",
-     "label": "N1: basisborging",
+     "label": "Laag",
      "toelichting": "Belang zeer laag of laag."
     },
     {
      "waarde": "n2",
-     "label": "N2: verhoogde borging",
+     "label": "Midden",
      "toelichting": "Belang middel."
     },
     {
      "waarde": "n3",
-     "label": "N3: maximale borging",
+     "label": "Hoog",
      "toelichting": "Belang hoog of zeer hoog, of een cruciaal systeem."
     }
    ],
@@ -3487,7 +3538,7 @@
   },
   "UV2024-2690": {
    "code": "UV2024-2690",
-   "naam": "Uitvoeringsverordening (EU) 2024/2690",
+   "naam": "NIS2-uitvoeringsverordening (EU) 2024/2690",
    "soort": "verordening",
    "publicatie": "Publicatieblad van de Europese Unie, L-serie, 2024/2690 van 18 oktober 2024 (Uitvoeringsverordening (EU) 2024/2690 van de Commissie van 17 oktober 2024)",
    "volledig": true,
@@ -3500,6 +3551,13 @@
    "publicatie": "Publicatieblad van de Europese Unie L 119 van 4 mei 2016 (Verordening (EU) 2016/679), met rectificaties PB L 127 van 23 mei 2018 en PB L 74 van 4 maart 2021",
    "volledig": true,
    "link": "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:32016R0679"
+  },
+  "UAVG": {
+   "code": "UAVG",
+   "naam": "Uitvoeringswet AVG (UAVG)",
+   "soort": "wet",
+   "publicatie": "Staatsblad 2018, 144; gewijzigd per 1 september 2026 (Staatsblad 2026, 154 en 196)",
+   "link": "https://wetten.overheid.nl/BWBR0040940/"
   },
   "IBD-BP-AVG": {
    "code": "IBD-BP-AVG",
@@ -3529,15 +3587,29 @@
    "code": "NEN7510-1",
    "naam": "NEN 7510-1:2024",
    "soort": "norm",
-   "publicatie": "NEN; alleen nummers",
+   "publicatie": "NEN; alleen nummers. Van toepassing sinds 1 juni 2026 (Stcrt. 2026, 17743)",
    "link": "https://www.nen.nl/"
   },
   "NEN7510-2": {
    "code": "NEN7510-2",
-   "naam": "NEN 7510-2:2024",
+   "naam": "NEN 7510-2:2024+A1:2026",
    "soort": "norm",
-   "publicatie": "NEN; alleen nummers",
+   "publicatie": "NEN; alleen nummers en titels. Van toepassing sinds 1 juni 2026 (Stcrt. 2026, 17743)",
    "link": "https://connect.nen.nl/Standard/Detail/3716055"
+  },
+  "NEN7512": {
+   "code": "NEN7512",
+   "naam": "NEN 7512:2022",
+   "soort": "norm",
+   "publicatie": "NEN; alleen nummers en titels",
+   "link": "https://www.nen.nl/"
+  },
+  "NEN7513": {
+   "code": "NEN7513",
+   "naam": "NEN 7513:2024",
+   "soort": "norm",
+   "publicatie": "NEN; alleen nummers en titels",
+   "link": "https://www.nen.nl/"
   },
   "NCS7510": {
    "code": "NCS7510",
@@ -3557,8 +3629,15 @@
    "code": "Begz",
    "naam": "Besluit elektronische gegevensverwerking door zorgaanbieders",
    "soort": "amvb",
-   "publicatie": "wetten.overheid.nl",
+   "publicatie": "Staatsblad 2017, 446",
    "link": "https://zoek.officielebekendmakingen.nl/stb-2017-446.html"
+  },
+  "BesluitLogging": {
+   "code": "BesluitLogging",
+   "naam": "Besluit vaststelling bewaartermijn logging zorg",
+   "soort": "regeling",
+   "publicatie": "Staatscourant 2019, 38007",
+   "link": "https://zoek.officielebekendmakingen.nl/stcrt-2019-38007.html"
   },
   "ABRO2026": {
    "code": "ABRO2026",
@@ -3582,6 +3661,20 @@
    "soort": "regeling",
    "publicatie": "Stcrt. 2025, 30222 (8 september 2025), in werking sinds 9 september 2025",
    "link": "https://zoek.officielebekendmakingen.nl/stcrt-2025-30222.html"
+  },
+  "AWR": {
+   "code": "AWR",
+   "naam": "Algemene wet inzake rijksbelastingen",
+   "soort": "wet",
+   "publicatie": "Lid 1 gelezen in de geldende tekst op wetten.overheid.nl (geldend vanaf 1 oktober 2026)",
+   "link": "https://wetten.overheid.nl/BWBR0002320/"
+  },
+  "IW1990": {
+   "code": "IW1990",
+   "naam": "Invorderingswet 1990",
+   "soort": "wet",
+   "publicatie": "Lid 1 gelezen in de geldende tekst op wetten.overheid.nl (geldend vanaf 1 oktober 2026)",
+   "link": "https://wetten.overheid.nl/BWBR0004770/"
   },
   "Awb": {
    "code": "Awb",
@@ -25213,6 +25306,12 @@
    "tekst": "Zij is van toepassing met ingang van 25 mei 2018. Deze verordening is verbindend in al haar onderdelen en is rechtstreeks toepasselijk in elke lidstaat.",
    "kader": "AVG"
   },
+  "AWR:67-lid-1": {
+   "id": "AWR:67-lid-1",
+   "vindplaats": "art. 67 lid 1",
+   "titel": "Geheimhoudingsplicht",
+   "kader": "AWR"
+  },
   "Algoritmeregister:algemeen": {
    "id": "Algoritmeregister:algemeen",
    "vindplaats": "algemeen",
@@ -27219,6 +27318,11 @@
    "vindplaats": "art. 3",
    "kader": "Begz"
   },
+  "Begz:5": {
+   "id": "Begz:5",
+   "vindplaats": "art. 5",
+   "kader": "Begz"
+  },
   "Besluit:algemeen": {
    "id": "Besluit:algemeen",
    "vindplaats": "algemeen",
@@ -27251,6 +27355,11 @@
    "ouder": "BesluitHTTPS:2",
    "tekst": "een HSTS-geldigheidsduur van tenminste twaalf maanden (max-age=31536000) wordt gehanteerd.",
    "kader": "BesluitHTTPS"
+  },
+  "BesluitLogging:algemeen": {
+   "id": "BesluitLogging:algemeen",
+   "vindplaats": "algemeen",
+   "kader": "BesluitLogging"
   },
   "CRA:1": {
    "id": "CRA:1",
@@ -39427,6 +39536,12 @@
    "titel": "Bescherming van informatiesystemen tijdens audits",
    "kader": "ISO27002"
   },
+  "IW1990:67-lid-1": {
+   "id": "IW1990:67-lid-1",
+   "vindplaats": "art. 67 lid 1",
+   "titel": "Geheimhoudingsplicht",
+   "kader": "IW1990"
+  },
   "InstructieICT:3": {
    "id": "InstructieICT:3",
    "vindplaats": "art. 3",
@@ -39525,70 +39640,148 @@
    "titel": "Handvatten risicomitigatie bij inkoop en aanbesteding",
    "kader": "NCTV-TVI"
   },
+  "NEN7510-1:algemeen": {
+   "id": "NEN7510-1:algemeen",
+   "vindplaats": "algemeen",
+   "kader": "NEN7510-1"
+  },
   "NEN7510-1:9.3": {
    "id": "NEN7510-1:9.3",
    "vindplaats": "§9.3",
+   "titel": "Directiebeoordeling",
    "kader": "NEN7510-1"
   },
   "NEN7510-2:5.14": {
    "id": "NEN7510-2:5.14",
    "vindplaats": "§5.14",
+   "titel": "Overdragen van informatie",
    "kader": "NEN7510-2"
   },
   "NEN7510-2:5.15": {
    "id": "NEN7510-2:5.15",
    "vindplaats": "§5.15",
+   "titel": "Toegangsbeveiliging",
    "kader": "NEN7510-2"
   },
   "NEN7510-2:5.18": {
    "id": "NEN7510-2:5.18",
    "vindplaats": "§5.18",
+   "titel": "Toegangsrechten",
    "kader": "NEN7510-2"
   },
   "NEN7510-2:5.19": {
    "id": "NEN7510-2:5.19",
    "vindplaats": "§5.19",
+   "titel": "Informatiebeveiliging in leveranciersrelaties",
+   "kader": "NEN7510-2"
+  },
+  "NEN7510-2:5.21": {
+   "id": "NEN7510-2:5.21",
+   "vindplaats": "§5.21",
+   "titel": "Beheren van informatiebeveiliging in de ICT-toeleveringsketen",
+   "kader": "NEN7510-2"
+  },
+  "NEN7510-2:5.22": {
+   "id": "NEN7510-2:5.22",
+   "vindplaats": "§5.22",
+   "titel": "Monitoren, beoordelen en het beheren van wijzigingen van leveranciersdiensten",
    "kader": "NEN7510-2"
   },
   "NEN7510-2:5.34": {
    "id": "NEN7510-2:5.34",
    "vindplaats": "§5.34",
+   "titel": "Privacy en bescherming van persoonsgegevens",
    "kader": "NEN7510-2"
   },
   "NEN7510-2:5.35": {
    "id": "NEN7510-2:5.35",
    "vindplaats": "§5.35",
+   "titel": "Onafhankelijke beoordeling van informatiebeveiliging",
    "kader": "NEN7510-2"
   },
   "NEN7510-2:5.38": {
    "id": "NEN7510-2:5.38",
    "vindplaats": "§5.38",
+   "titel": "Analyse en specificatie van informatiebeveiligingseisen (zorgspecifiek)",
    "kader": "NEN7510-2"
   },
   "NEN7510-2:5.39": {
    "id": "NEN7510-2:5.39",
    "vindplaats": "§5.39",
+   "titel": "Zorgontvangers op unieke wijze identificeren (zorgspecifiek)",
    "kader": "NEN7510-2"
   },
   "NEN7510-2:5.40": {
    "id": "NEN7510-2:5.40",
    "vindplaats": "§5.40",
+   "titel": "Validatie van getoonde/geprinte gegevens (zorgspecifiek)",
    "kader": "NEN7510-2"
   },
   "NEN7510-2:5.42": {
    "id": "NEN7510-2:5.42",
    "vindplaats": "§5.42",
+   "titel": "Communicatie in noodsituaties (zorgspecifiek)",
+   "kader": "NEN7510-2"
+  },
+  "NEN7510-2:5.43": {
+   "id": "NEN7510-2:5.43",
+   "vindplaats": "§5.43",
+   "titel": "Incidenten extern melden (zorgspecifiek)",
+   "kader": "NEN7510-2"
+  },
+  "NEN7510-2:7.10": {
+   "id": "NEN7510-2:7.10",
+   "vindplaats": "§7.10",
+   "titel": "Opslagmedia",
+   "kader": "NEN7510-2"
+  },
+  "NEN7510-2:8.5": {
+   "id": "NEN7510-2:8.5",
+   "vindplaats": "§8.5",
+   "titel": "Beveiligde authenticatie",
+   "kader": "NEN7510-2"
+  },
+  "NEN7510-2:8.13": {
+   "id": "NEN7510-2:8.13",
+   "vindplaats": "§8.13",
+   "titel": "Back-up van informatie",
    "kader": "NEN7510-2"
   },
   "NEN7510-2:8.15": {
    "id": "NEN7510-2:8.15",
    "vindplaats": "§8.15",
+   "titel": "Logging",
    "kader": "NEN7510-2"
   },
   "NEN7510-2:8.35": {
    "id": "NEN7510-2:8.35",
    "vindplaats": "§8.35",
+   "titel": "Zero trust-beginselen (zorgspecifiek)",
    "kader": "NEN7510-2"
+  },
+  "NEN7512:6.2.5": {
+   "id": "NEN7512:6.2.5",
+   "vindplaats": "§6.2.5",
+   "titel": "Versleuteling",
+   "kader": "NEN7512"
+  },
+  "NEN7513:6": {
+   "id": "NEN7513:6",
+   "vindplaats": "§6",
+   "titel": "Gebeurtenissen",
+   "kader": "NEN7513"
+  },
+  "NEN7513:8.3": {
+   "id": "NEN7513:8.3",
+   "vindplaats": "§8.3",
+   "titel": "Bewaareisen",
+   "kader": "NEN7513"
+  },
+  "NEN7513:9.2": {
+   "id": "NEN7513:9.2",
+   "vindplaats": "§9.2",
+   "titel": "Weergave voor de cliënt",
+   "kader": "NEN7513"
   },
   "RegEZK:3": {
    "id": "RegEZK:3",
@@ -39974,6 +40167,24 @@
    "titel": "Maatregelen",
    "tekst": "De maatregelen, bedoeld in artikel 21, eerste lid, van de wet en hoofdstuk 4 van het besluit: a. voldoen aantoonbaar aan het bepaalde in NEN 7510; b. voldoen aantoonbaar aan het bepaalde de NEN-ISO-IEC 27001 en NEN-ISO-IEC-27002; of c. hebben aantoonbaar een gelijkwaardig beschermingsniveau.",
    "kader": "RegZorg"
+  },
+  "UAVG:22": {
+   "id": "UAVG:22",
+   "vindplaats": "art. 22",
+   "titel": "Verwerkingsverbod bijzondere categorieën persoonsgegevens",
+   "kader": "UAVG"
+  },
+  "UAVG:31": {
+   "id": "UAVG:31",
+   "vindplaats": "art. 31",
+   "titel": "Persoonsgegevens van strafrechtelijke aard",
+   "kader": "UAVG"
+  },
+  "UAVG:46": {
+   "id": "UAVG:46",
+   "vindplaats": "art. 46",
+   "titel": "Verwerking nationaal identificatienummer",
+   "kader": "UAVG"
   },
   "UV2024-2690:1": {
    "id": "UV2024-2690:1",
@@ -43831,11 +44042,23 @@
    "titel": "Risicoclassificatie per inkoopopdracht",
    "domein": "D1",
    "categorie": "d1-eigen-organisatie",
-   "eis": "Bepaal vóór de offerteaanvraag per inkoopopdracht het belang voor de organisatie, met een BIA of de impacttabel in deze wizard, en leg de uitkomst vast. De uitkomst bepaalt het borgingsniveau en daarmee de beveiligingseisen.",
+   "eis": "Bepaal vóór de offerteaanvraag per inkoopopdracht het belang voor de organisatie, met een BIA of de impacttabel in deze wizard, en leg de uitkomst vast. De uitkomst bepaalt het belangniveau en daarmee de beveiligingseisen.",
    "aanvullingen": [
     {
      "als": "dora",
      "tekst": "Stel vast of de ICT-dienst een kritieke of belangrijke functie ondersteunt en leg dat vast. Daarvan hangt af welke eisen uit DORA gelden."
+    },
+    {
+     "als": "nen7510",
+     "tekst": "Weeg bij zorggegevens ook de gevolgen voor de veiligheid van patiënten mee, en leg vast welke beveiligingseisen daaruit volgen."
+    },
+    {
+     "als": "fiscaal",
+     "tekst": "Fiscale gegevens mogen alleen naar de leverancier voor zover dat nodig is voor de uitvoering van de belastingwet of voor de invordering (art. 67 AWR en art. 67 Invorderingswet 1990)."
+    },
+    {
+     "als": "privacy",
+     "tekst": "Stel bij persoonsgegevens vast of het verwerken is toegestaan. Het BSN mag alleen worden gebruikt als dat bij wet is bepaald (UAVG art. 46). Voor bijzondere en strafrechtelijke persoonsgegevens is een wettelijke uitzondering nodig (UAVG art. 22 tot en met 33)."
     }
    ],
    "niveau": "verplicht",
@@ -43849,10 +44072,19 @@
    "bronnen": [
     "BIO2:5.19.01",
     "ISO27002:5.19",
-    "DORA:28-lid-4-sub-a"
+    "DORA:28-lid-4-sub-a",
+    "NEN7510-2:5.38",
+    "AWR:67-lid-1",
+    "IW1990:67-lid-1",
+    "UAVG:22",
+    "UAVG:31",
+    "UAVG:46"
    ],
    "grondslag_oorspronkelijk": "BIO2 5.19.01 OVM | ISO 27002:2022 §5.19",
    "opmerkingen": [
+    "De aanvulling voor persoonsgegevens is van 24 december 2026 en is nog niet beoordeeld. De UAVG richt zich tot de opdrachtgever; er volgt geen leverancierseis uit.",
+    "De aanvulling voor fiscale gegevens is van 23 december 2026 en is nog niet beoordeeld.",
+    "De aanvulling voor zorggegevens is van 23 december 2026 en is nog niet beoordeeld.",
     "De aanvulling voor DORA is van 23 december 2026 en is nog niet beoordeeld."
    ],
    "status": "concept"
@@ -43908,7 +44140,7 @@
     "ISO27002:5.22"
    ],
    "opmerkingen": [
-    "Geldt onder dezelfde voorwaarde als D2.MIN.04. Buiten de BIO2 volstaat op N1 een eigen verklaring (D2.MIN.09)."
+    "Geldt onder dezelfde voorwaarde als D2.MIN.04. Buiten de BIO2 volstaat op belangniveau laag een eigen verklaring (D2.MIN.09)."
    ],
    "grondslag_oorspronkelijk": "BIO2 5.20.03 OVM | ISO 27002:2022 §5.22",
    "status": "concept"
@@ -43947,7 +44179,7 @@
    ],
    "opmerkingen": [
     "De aanvulling voor DORA is van 23 december 2026 en is nog niet beoordeeld.",
-    "BIO2 5.20.04 vraagt op elk niveau zelfstandig onderzoek. Op N1 en N2 is dat ingevuld met een eigen beoordeling van het bewijs; een eigen audit pas op N3 (oordeel Kees Hintzbergen, 22 december 2026)."
+    "BIO2 5.20.04 vraagt op elk niveau zelfstandig onderzoek. Op belangniveau laag en midden is dat ingevuld met een eigen beoordeling van het bewijs; een eigen audit pas op belangniveau hoog (oordeel Kees Hintzbergen, 22 december 2026)."
    ],
    "grondslag_oorspronkelijk": "BIO2 5.20.04 | ISO 27002:2022 §5.22",
    "status": "concept"
@@ -44387,7 +44619,7 @@
    "moscow": "should",
    "activatie": "always",
    "van_toepassing": {
-    "borging_min": "n2"
+    "belang_min": "n2"
    },
    "verificatie": {
     "n1": "N.v.t.",
@@ -44480,7 +44712,7 @@
      "iaas",
      "managed"
     ],
-    "borging_min": "n2"
+    "belang_min": "n2"
    },
    "verificatie": {
     "n1": "N.v.t.",
@@ -44517,7 +44749,7 @@
      "maatwerk",
      "ot"
     ],
-    "borging_min": "n2"
+    "belang_min": "n2"
    },
    "verificatie": {
     "n1": "N.v.t.",
@@ -44553,7 +44785,7 @@
      "cots",
      "ot"
     ],
-    "borging_min": "n1"
+    "belang_min": "n1"
    },
    "verificatie": {
     "n1": "S-SDLC-beschrijving beschikbaar.",
@@ -44572,7 +44804,7 @@
     "ISO27002:8.27"
    ],
    "opmerkingen": [
-    "D3.P.12 is hierin opgegaan (22 december 2026): bij standaardsoftware en OT geldt deze eis alleen op N3. Het is een eigen eis; de CRA verplicht de fabrikant tot veilig ontwerp, maar geeft de koper geen recht op dit bewijs."
+    "D3.P.12 is hierin opgegaan (22 december 2026): bij standaardsoftware en OT geldt deze eis alleen op belangniveau hoog. Het is een eigen eis; de CRA verplicht de fabrikant tot veilig ontwerp, maar geeft de koper geen recht op dit bewijs."
    ],
    "grondslag_oorspronkelijk": "Cbb art. 10 lid 2 | Cbb art. 11 lid 1 | ISO 27002:2022 §5.20",
    "status": "concept"
@@ -44588,6 +44820,10 @@
     {
      "als": "dora",
      "tekst": "Het contract regelt wanneer personeel van de leverancier deelneemt aan de bewustwordingsprogramma's en trainingen over digitale weerbaarheid van de opdrachtgever."
+    },
+    {
+     "als": "fiscaal",
+     "tekst": "Fiscale gegevens vallen onder de geheimhoudingsplicht van art. 67 AWR en art. 67 Invorderingswet 1990, ook als ze over een bedrijf gaan. De leverancier maakt ze niet verder bekend dan nodig is voor de uitvoering van de belastingwet of voor de invordering."
     }
    ],
    "niveau": "normatief",
@@ -44609,9 +44845,13 @@
     "AVG:32-lid-4",
     "ISO27002:6.3",
     "ISO27002:6.6",
-    "DORA:30-lid-2-sub-i"
+    "DORA:30-lid-2-sub-i",
+    "AWR:67-lid-1",
+    "IW1990:67-lid-1"
    ],
    "opmerkingen": [
+    "Art. 67 AWR geldt ook voor belastingen van gemeenten (Gemeentewet art. 231), provincies (Provinciewet art. 227a) en waterschappen (Waterschapswet art. 123).",
+    "De aanvulling voor fiscale gegevens is van 23 december 2026 en is nog niet beoordeeld. Art. 67 AWR geldt voor een ieder die bij de uitvoering van de belastingwet gegevens krijgt. Of een ICT-leverancier daar altijd onder valt, is niet onomstreden; daarom staat het ook in het contract.",
     "De aanvulling voor DORA is van 23 december 2026 en is nog niet beoordeeld."
    ],
    "status": "beoordeeld"
@@ -44724,7 +44964,7 @@
      "iaas",
      "managed"
     ],
-    "borging_min": "n2"
+    "belang_min": "n2"
    },
    "verificatie": {
     "n1": "N.v.t.",
@@ -44764,7 +45004,7 @@
     },
     {
      "als": "nen7510",
-     "tekst": "Loggegevens over patiëntgegevens blijven minimaal 5 jaar beschikbaar."
+     "tekst": "Voor patiëntgegevens voldoet de logging aan NEN 7513: het inzien, wijzigen, zoeken en uitwisselen van gegevens wordt gelogd, zonder medische inhoud in de logregel. Loggegevens blijven minimaal 5 jaar beschikbaar vanaf het moment van vastleggen, ook na het einde van de overeenkomst. De opdrachtgever kan een patiënt een leesbaar overzicht geven van wie zijn gegevens heeft ingezien."
     }
    ],
    "niveau": "normatief",
@@ -44776,7 +45016,7 @@
      "iaas",
      "managed"
     ],
-    "borging_min": "n1"
+    "belang_min": "n1"
    },
    "verificatie": {
     "n1": "Logfunctionaliteit aanwezig; formaat gecontroleerd.",
@@ -44790,14 +45030,20 @@
     "BIO2:8.15.01",
     "AVG:32-lid-1-sub-d",
     "AVG:28-lid-3-sub-h",
-    "Wkkgz:7",
-    "Begz:3",
     "NEN7510-2:8.15",
     "Cbb:8-lid-3",
     "ISO27002:8.16",
-    "ISO27002:8.17"
+    "ISO27002:8.17",
+    "Begz:5",
+    "BesluitLogging:algemeen",
+    "NEN7513:6",
+    "NEN7513:8.3",
+    "NEN7513:9.2"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
+   "opmerkingen": [
+    "De aanvulling voor zorggegevens is van 23 december 2026 en is nog niet beoordeeld. Het Begz regelt logging in art. 5, niet in art. 3; Wkkgz art. 7 gaat over kwaliteitsbewaking en is als bron verwijderd."
+   ],
    "status": "beoordeeld"
   },
   {
@@ -44816,7 +45062,7 @@
      "iaas",
      "managed"
     ],
-    "borging_min": "n1"
+    "belang_min": "n1"
    },
    "verificatie": {
     "n1": "Opgave van landen ontvangen.",
@@ -44853,6 +45099,12 @@
     "n2": "MFA geldt voor alle gebruikers en beheerders.",
     "n3": "MFA geldt voor alle gebruikers en beheerders. Beheerders gebruiken een vorm die bestand is tegen phishing, zoals een hardwaretoken of passkey."
    },
+   "aanvullingen": [
+    {
+     "als": "nen7510",
+     "tekst": "Bij gezondheidsgegevens geldt MFA op elk belangniveau voor alle gebruikers."
+    }
+   ],
    "niveau": "normatief",
    "moscow": "must",
    "activatie": "always",
@@ -44862,7 +45114,7 @@
      "iaas",
      "managed"
     ],
-    "borging_min": "n1"
+    "belang_min": "n1"
    },
    "verificatie": {
     "n1": "SSO-koppeling en MFA voor beheer en toegang via internet gedemonstreerd.",
@@ -44874,9 +45126,11 @@
     "ISO27002:8.5",
     "Cbw:21-lid-3-sub-j",
     "BIO2:5.17.01",
-    "AVG:32-lid-1-sub-b"
+    "AVG:32-lid-1-sub-b",
+    "NEN7510-2:8.5"
    ],
    "opmerkingen": [
+    "De aanvulling voor zorggegevens is van 23 december 2026 en is nog niet beoordeeld.",
     "Volgorde volgens BIO2 5.17.01: MFA waar mogelijk via SSO, eerst wachtwoordloos (passkey), daarna wachtwoord met een tweede factor."
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
@@ -44905,7 +45159,7 @@
     },
     {
      "als": "nen7510",
-     "tekst": "Elke handeling op patiëntgegevens is te herleiden tot één persoon; toegangsrechten worden minimaal jaarlijks beoordeeld."
+     "tekst": "Elke handeling op patiëntgegevens is te herleiden tot één persoon. Toegang tot een dossier is te beperken tot wie bij de behandeling van de patiënt is betrokken. Gebruik van noodtoegang buiten die rechten om is in de logging te herkennen."
     }
    ],
    "niveau": "normatief",
@@ -44917,7 +45171,7 @@
      "iaas",
      "managed"
     ],
-    "borging_min": "n1"
+    "belang_min": "n1"
    },
    "verificatie": {
     "n1": "Rollen en rechten gedemonstreerd.",
@@ -44935,15 +45189,18 @@
     "BIO2:5.18.01",
     "AVG:28-lid-3-sub-a",
     "AVG:32-lid-4",
-    "Wkkgz:7",
     "NEN7510-2:5.15",
     "NEN7510-2:5.18",
     "RegIenW:13-lid-2",
     "RegKGG:45-lid-2",
     "RegEZK:6-lid-2",
-    "RegLVVN:6-lid-2"
+    "RegLVVN:6-lid-2",
+    "NEN7513:9.2"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
+   "opmerkingen": [
+    "De aanvulling voor zorggegevens is van 23 december 2026 en is nog niet beoordeeld. Wkkgz art. 7 gaat over kwaliteitsbewaking en is als bron verwijderd. De jaarlijkse beoordeling van toegangsrechten is vervallen: die termijn staat niet in NEN 7510-2."
+   ],
    "status": "beoordeeld"
   },
   {
@@ -44970,6 +45227,10 @@
     {
      "als": "forum_beveiliging",
      "tekst": "De dienst blijft hieraan voldoen zolang de overeenkomst loopt. De leverancier toont dat bij oplevering en daarna minstens elk halfjaar aan met een meting van internet.nl, of op een gelijkwaardige manier als internet.nl niet kan meten. Afwijkingen herstelt hij binnen de termijn uit het contract. Wordt een nieuwe beveiligingsstandaard verplicht, dan voert hij die in binnen een termijn die hij met de opdrachtgever afspreekt."
+    },
+    {
+     "als": "nen7510",
+     "tekst": "Wisselt de levering patiëntgegevens uit met andere partijen, dan voldoet die uitwisseling aan NEN 7512."
     }
    ],
    "niveau": "verplicht",
@@ -44981,7 +45242,7 @@
      "iaas",
      "managed"
     ],
-    "borging_min": "n1"
+    "belang_min": "n1"
    },
    "verificatie": {
     "n1": "Configuratie gecontroleerd bij oplevering; opgave over quantumveiligheid ontvangen.",
@@ -44998,11 +45259,15 @@
     "BIO2:5.14.01",
     "BesluitHTTPS:2",
     "BIO2:8.24.04",
-    "DORA:30-lid-2-sub-c"
+    "DORA:30-lid-2-sub-c",
+    "Begz:3",
+    "NEN7510-2:5.14",
+    "NEN7512:6.2.5"
    ],
    "opmerkingen": [
+    "De aanvulling voor zorggegevens is van 23 december 2026 en is nog niet beoordeeld.",
     "De aanvullingen over Forum Standaardisatie zijn van 23 december 2026 en zijn nog niet beoordeeld. De BIO2 vraagt dat systemen blijven voldoen, maar noemt geen meetfrequentie; elk halfjaar is een eigen keuze. De genoemde standaarden volgen de lijst van het Forum op die datum.",
-    "Stand 22 december 2026: TLS-richtlijnen 2026-12 van het NCSC (9 december 2026). Alleen TLS 1.3 is goed, TLS 1.3 met TLS 1.2 ernaast voldoende, alleen TLS 1.2 uit te faseren. De eis noemt geen versie van de richtlijnen, zodat hij meebeweegt. Eind 2030 komt uit het Europese stappenplan voor toepassingen met een hoog risico; de verdeling over N1, N2 en N3 is een eigen keuze."
+    "Stand 22 december 2026: TLS-richtlijnen 2026-12 van het NCSC (9 december 2026). Alleen TLS 1.3 is goed, TLS 1.3 met TLS 1.2 ernaast voldoende, alleen TLS 1.2 uit te faseren. De eis noemt geen versie van de richtlijnen, zodat hij meebeweegt. Eind 2030 komt uit het Europese stappenplan voor toepassingen met een hoog risico; de verdeling over laag, midden en hoog is een eigen keuze."
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
    "status": "beoordeeld"
@@ -45019,6 +45284,12 @@
     "n2": "Het sleutelbeheer is gescheiden van de versleutelde gegevens; het vervangen van sleutels is gedocumenteerd.",
     "n3": "Het sleutelbeheer is gescheiden van de versleutelde gegevens; het vervangen van sleutels wordt jaarlijks getest en de opdrachtgever kan zelf de sleutels beheren."
    },
+   "aanvullingen": [
+    {
+     "als": "nen7510",
+     "tekst": "Gezondheidsgegevens op verwijderbare media en gezondheidsgegevens waar de leverancier bij kan, zijn ook versleuteld."
+    }
+   ],
    "niveau": "normatief",
    "moscow": "must",
    "activatie": "always",
@@ -45028,7 +45299,7 @@
      "iaas",
      "managed"
     ],
-    "borging_min": "n1"
+    "belang_min": "n1"
    },
    "verificatie": {
     "n1": "Documentatie van de versleuteling ontvangen.",
@@ -45041,9 +45312,15 @@
     "Cbw:21-lid-3-sub-h",
     "BIO2:8.24.01",
     "AVG:32-lid-1-sub-a",
-    "DORA:30-lid-2-sub-c"
+    "DORA:30-lid-2-sub-c",
+    "NEN7510-2:5.19",
+    "NEN7510-2:7.10",
+    "NEN7510-2:8.13"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
+   "opmerkingen": [
+    "De aanvulling voor zorggegevens is van 23 december 2026 en is nog niet beoordeeld."
+   ],
    "status": "beoordeeld"
   },
   {
@@ -45061,7 +45338,7 @@
      "saas",
      "iaas"
     ],
-    "borging_min": "n2"
+    "belang_min": "n2"
    },
    "verificatie": {
     "n1": "N.v.t.",
@@ -45092,7 +45369,7 @@
      "iaas",
      "managed"
     ],
-    "borging_min": "n2"
+    "belang_min": "n2"
    },
    "verificatie": {
     "n1": "N.v.t.",
@@ -45128,7 +45405,7 @@
      "iaas",
      "managed"
     ],
-    "borging_min": "n1"
+    "belang_min": "n1"
    },
    "verificatie": {
     "n1": "Escalatieprocedure contractueel; termijnen vastgelegd.",
@@ -45161,7 +45438,7 @@
      "iaas",
      "managed"
     ],
-    "borging_min": "n1"
+    "belang_min": "n1"
    },
    "verificatie": {
     "n1": "Meldplicht wijzigingen contractueel.",
@@ -45197,7 +45474,7 @@
      "iaas",
      "managed"
     ],
-    "borging_min": "n1"
+    "belang_min": "n1"
    },
    "verificatie": {
     "n1": "Back-up- en herstelprocedure ontvangen; hersteldoelen in de SLA.",
@@ -45240,7 +45517,7 @@
     },
     {
      "als": "nen7510",
-     "tekst": "Loggegevens over patiëntgegevens blijven minimaal 5 jaar beschikbaar."
+     "tekst": "Voor patiëntgegevens voldoet de logging aan NEN 7513: het inzien, wijzigen, zoeken en uitwisselen van gegevens wordt gelogd, zonder medische inhoud in de logregel. Loggegevens blijven minimaal 5 jaar beschikbaar vanaf het moment van vastleggen, ook na het einde van de overeenkomst. De opdrachtgever kan een patiënt een leesbaar overzicht geven van wie zijn gegevens heeft ingezien."
     }
    ],
    "niveau": "normatief",
@@ -45252,7 +45529,7 @@
      "maatwerk",
      "ot"
     ],
-    "borging_min": "n1"
+    "belang_min": "n1"
    },
    "verificatie": {
     "n1": "Logfunctie gedemonstreerd; inhoud van logregels gecontroleerd.",
@@ -45266,12 +45543,18 @@
     "BIO2:8.15.01",
     "AVG:32-lid-1-sub-d",
     "AVG:28-lid-3-sub-h",
-    "Wkkgz:7",
-    "Begz:3",
     "NEN7510-2:8.15",
-    "ISO27002:8.17"
+    "ISO27002:8.17",
+    "Begz:5",
+    "BesluitLogging:algemeen",
+    "NEN7513:6",
+    "NEN7513:8.3",
+    "NEN7513:9.2"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
+   "opmerkingen": [
+    "De aanvulling voor zorggegevens is van 23 december 2026 en is nog niet beoordeeld. Het Begz regelt logging in art. 5, niet in art. 3; Wkkgz art. 7 gaat over kwaliteitsbewaking en is als bron verwijderd."
+   ],
    "status": "beoordeeld"
   },
   {
@@ -45286,6 +45569,12 @@
     "n2": "MFA geldt voor alle gebruikers en beheerders.",
     "n3": "MFA geldt voor alle gebruikers en beheerders. Beheerders gebruiken een vorm die bestand is tegen phishing, zoals een hardwaretoken of passkey."
    },
+   "aanvullingen": [
+    {
+     "als": "nen7510",
+     "tekst": "Bij gezondheidsgegevens geldt MFA op elk belangniveau voor alle gebruikers."
+    }
+   ],
    "niveau": "normatief",
    "moscow": "must",
    "activatie": "always",
@@ -45295,7 +45584,7 @@
      "maatwerk",
      "ot"
     ],
-    "borging_min": "n1"
+    "belang_min": "n1"
    },
    "verificatie": {
     "n1": "SSO-koppeling en MFA voor beheer en toegang via internet gedemonstreerd.",
@@ -45307,9 +45596,11 @@
     "ISO27002:8.5",
     "Cbw:21-lid-3-sub-j",
     "BIO2:5.17.01",
-    "AVG:32-lid-1-sub-b"
+    "AVG:32-lid-1-sub-b",
+    "NEN7510-2:8.5"
    ],
    "opmerkingen": [
+    "De aanvulling voor zorggegevens is van 23 december 2026 en is nog niet beoordeeld.",
     "Volgorde volgens BIO2 5.17.01: MFA waar mogelijk via SSO, eerst wachtwoordloos (passkey), daarna wachtwoord met een tweede factor. Bij vervangende maatregelen keurt de proceseigenaar goed en is de CISO betrokken."
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
@@ -45338,7 +45629,7 @@
     },
     {
      "als": "nen7510",
-     "tekst": "Elke handeling op patiëntgegevens is te herleiden tot één persoon; toegangsrechten worden minimaal jaarlijks beoordeeld."
+     "tekst": "Elke handeling op patiëntgegevens is te herleiden tot één persoon. Toegang tot een dossier is te beperken tot wie bij de behandeling van de patiënt is betrokken. Gebruik van noodtoegang buiten die rechten om is in de logging te herkennen."
     }
    ],
    "niveau": "normatief",
@@ -45350,7 +45641,7 @@
      "maatwerk",
      "ot"
     ],
-    "borging_min": "n1"
+    "belang_min": "n1"
    },
    "verificatie": {
     "n1": "Rollen en rechten gedemonstreerd.",
@@ -45368,15 +45659,18 @@
     "BIO2:5.18.01",
     "AVG:28-lid-3-sub-a",
     "AVG:32-lid-4",
-    "Wkkgz:7",
     "NEN7510-2:5.15",
     "NEN7510-2:5.18",
     "RegIenW:13-lid-2",
     "RegKGG:45-lid-2",
     "RegEZK:6-lid-2",
-    "RegLVVN:6-lid-2"
+    "RegLVVN:6-lid-2",
+    "NEN7513:9.2"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
+   "opmerkingen": [
+    "De aanvulling voor zorggegevens is van 23 december 2026 en is nog niet beoordeeld. Wkkgz art. 7 gaat over kwaliteitsbewaking en is als bron verwijderd. De jaarlijkse beoordeling van toegangsrechten is vervallen: die termijn staat niet in NEN 7510-2."
+   ],
    "status": "beoordeeld"
   },
   {
@@ -45403,6 +45697,10 @@
     {
      "als": "forum_beveiliging",
      "tekst": "Het product blijft hieraan voldoen zolang de overeenkomst loopt. De leverancier toont dat bij oplevering en daarna minstens elk halfjaar aan met een meting van internet.nl, of op een gelijkwaardige manier als internet.nl niet kan meten. Afwijkingen herstelt hij binnen de termijn uit het contract. Wordt een nieuwe beveiligingsstandaard verplicht, dan voert hij die in binnen een termijn die hij met de opdrachtgever afspreekt."
+    },
+    {
+     "als": "nen7510",
+     "tekst": "Wisselt de levering patiëntgegevens uit met andere partijen, dan voldoet die uitwisseling aan NEN 7512."
     }
    ],
    "niveau": "verplicht",
@@ -45414,7 +45712,7 @@
      "maatwerk",
      "ot"
     ],
-    "borging_min": "n1"
+    "belang_min": "n1"
    },
    "verificatie": {
     "n1": "Configuratie gecontroleerd bij oplevering; opgave over quantumveiligheid ontvangen.",
@@ -45431,11 +45729,15 @@
     "BIO2:5.14.01",
     "BesluitHTTPS:2",
     "BIO2:8.24.04",
-    "DORA:30-lid-2-sub-c"
+    "DORA:30-lid-2-sub-c",
+    "Begz:3",
+    "NEN7510-2:5.14",
+    "NEN7512:6.2.5"
    ],
    "opmerkingen": [
+    "De aanvulling voor zorggegevens is van 23 december 2026 en is nog niet beoordeeld.",
     "De aanvullingen over Forum Standaardisatie zijn van 23 december 2026 en zijn nog niet beoordeeld. De BIO2 vraagt dat systemen blijven voldoen, maar noemt geen meetfrequentie; elk halfjaar is een eigen keuze. De genoemde standaarden volgen de lijst van het Forum op die datum.",
-    "Stand 22 december 2026: TLS-richtlijnen 2026-12 van het NCSC (9 december 2026). Alleen TLS 1.3 is goed, TLS 1.3 met TLS 1.2 ernaast voldoende, alleen TLS 1.2 uit te faseren. De eis noemt geen versie van de richtlijnen, zodat hij meebeweegt. Eind 2030 komt uit het Europese stappenplan voor toepassingen met een hoog risico; de verdeling over N1, N2 en N3 is een eigen keuze."
+    "Stand 22 december 2026: TLS-richtlijnen 2026-12 van het NCSC (9 december 2026). Alleen TLS 1.3 is goed, TLS 1.3 met TLS 1.2 ernaast voldoende, alleen TLS 1.2 uit te faseren. De eis noemt geen versie van de richtlijnen, zodat hij meebeweegt. Eind 2030 komt uit het Europese stappenplan voor toepassingen met een hoog risico; de verdeling over laag, midden en hoog is een eigen keuze."
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
    "status": "beoordeeld"
@@ -45452,6 +45754,12 @@
     "n2": "Het sleutelbeheer is gescheiden van de versleutelde gegevens; het vervangen van sleutels is gedocumenteerd.",
     "n3": "Het sleutelbeheer is gescheiden van de versleutelde gegevens; het vervangen van sleutels wordt jaarlijks getest en de opdrachtgever kan zelf de sleutels beheren."
    },
+   "aanvullingen": [
+    {
+     "als": "nen7510",
+     "tekst": "Gezondheidsgegevens op verwijderbare media en gezondheidsgegevens waar de leverancier bij kan, zijn ook versleuteld."
+    }
+   ],
    "niveau": "normatief",
    "moscow": "must",
    "activatie": "always",
@@ -45461,7 +45769,7 @@
      "maatwerk",
      "ot"
     ],
-    "borging_min": "n1"
+    "belang_min": "n1"
    },
    "verificatie": {
     "n1": "Documentatie van de versleuteling ontvangen.",
@@ -45474,9 +45782,15 @@
     "Cbw:21-lid-3-sub-h",
     "BIO2:8.24.01",
     "AVG:32-lid-1-sub-a",
-    "DORA:30-lid-2-sub-c"
+    "DORA:30-lid-2-sub-c",
+    "NEN7510-2:5.19",
+    "NEN7510-2:7.10",
+    "NEN7510-2:8.13"
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
+   "opmerkingen": [
+    "De aanvulling voor zorggegevens is van 23 december 2026 en is nog niet beoordeeld."
+   ],
    "status": "concept"
   },
   {
@@ -45486,6 +45800,12 @@
    "categorie": "d3-product",
    "eis": "De leverancier levert bij elke grote release een overzicht van alle softwarecomponenten (SBOM), met versies en afhankelijkheden, in een gangbaar en machineleesbaar formaat, zoals SPDX of CycloneDX. Op verzoek levert hij het overzicht binnen 10 werkdagen.",
    "pve_tekst": "Opdrachtnemer levert bij elke grote release een overzicht van alle softwarecomponenten (SBOM), met versies en afhankelijkheden, in een gangbaar en machineleesbaar formaat, zoals SPDX of CycloneDX. Op verzoek levert hij het overzicht binnen 10 werkdagen.",
+   "aanvullingen": [
+    {
+     "als": "nen7510",
+     "tekst": "Bij medische apparaten die gegevens vastleggen, verwerken of doorgeven levert de fabrikant ook de beveiligingsverklaring voor medische apparaten (MDS2), de eisen aan een veilige configuratie en de uitkomst van zijn kwetsbaarheidsanalyse."
+    }
+   ],
    "niveau": "normatief",
    "moscow": "should",
    "activatie": "always",
@@ -45495,7 +45815,7 @@
      "maatwerk",
      "ot"
     ],
-    "borging_min": "n2"
+    "belang_min": "n2"
    },
    "verificatie": {
     "n1": "N.v.t.",
@@ -45504,9 +45824,11 @@
    },
    "bronnen": [
     "Cbb:10-lid-1",
-    "ISO27002:5.21"
+    "ISO27002:5.21",
+    "NEN7510-2:5.21"
    ],
    "opmerkingen": [
+    "De aanvulling voor zorggegevens is van 23 december 2026 en is nog niet beoordeeld.",
     "Eigen eis van de opdrachtgever. De CRA laat de fabrikant kiezen of hij de softwarestuklijst aan de gebruiker geeft (bijlage II, punt 9)."
    ],
    "grondslag_oorspronkelijk": "CRA Bijlage I | Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
@@ -45528,7 +45850,7 @@
      "maatwerk",
      "ot"
     ],
-    "borging_min": "n1"
+    "belang_min": "n1"
    },
    "verificatie": {
     "n1": "Einddatum van de ondersteuning opgegeven en vergeleken met de verwachte gebruiksduur.",
@@ -45563,7 +45885,7 @@
      "maatwerk",
      "ot"
     ],
-    "borging_min": "n2"
+    "belang_min": "n2"
    },
    "verificatie": {
     "n1": "N.v.t.",
@@ -45598,7 +45920,7 @@
      "maatwerk",
      "ot"
     ],
-    "borging_min": "n1"
+    "belang_min": "n1"
    },
    "verificatie": {
     "n1": "Herstelprocedure ontvangen.",
@@ -45719,7 +46041,9 @@
     "AVG:33-lid-2",
     "AVG:28-lid-3-sub-f",
     "BIO2:5.24.07",
-    "DORA:30-lid-2-sub-f"
+    "DORA:30-lid-2-sub-f",
+    "Wkkgz:11",
+    "NEN7510-2:5.43"
    ],
    "opmerkingen": [
     "De aanvulling voor DORA is van 23 december 2026 en is nog niet beoordeeld.",
@@ -45743,7 +46067,7 @@
    "aanvullingen": [
     {
      "als": "nen7510",
-     "tekst": "Voor zorggegevens is het bewijs een NCS 7510-certificaat of een gelijkwaardig bewijsmiddel, met een scope die de zorginformatiedienst dekt."
+     "tekst": "Voor zorggegevens is het bewijs een NEN 7510-certificaat dat volgens het schema NCS 7510 is afgegeven, of een gelijkwaardig bewijsmiddel, met een scope die de levering dekt. Een ISO 27001-certificaat is gelijkwaardig als ook de extra maatregelen uit NEN 7510-2 aantoonbaar zijn beoordeeld."
     }
    ],
    "niveau": "verplicht",
@@ -45762,16 +46086,17 @@
     "AVG:28-lid-3-sub-h",
     "AVG:32-lid-1-sub-d",
     "BIO2:5.35.02",
-    "NEN7510-1:9.3",
     "NCS7510:algemeen",
-    "Wkkgz:4",
     "Begz:3",
     "RegZorg:2.1",
     "DORA:28-lid-5",
-    "GV2024-1773:8-lid-3"
+    "GV2024-1773:8-lid-3",
+    "NEN7510-1:algemeen",
+    "NEN7510-2:5.22"
    ],
    "opmerkingen": [
-    "Een ISO 27001-audit beoordeelt ook de werking van het managementsysteem en de maatregelen. Een certificaat telt daarom ook op N3, mits scope en auditrapport de levering dekken (oordeel Kees Hintzbergen, 22 december 2026)."
+    "De aanvulling voor zorggegevens is op 23 december 2026 verbeterd en is nog niet beoordeeld. NCS 7510 is het certificatieschema; het certificaat zelf is een NEN 7510-certificaat. De verwijzingen naar NEN 7510-1, 9.3 (directiebeoordeling) en Wkkgz art. 4 (overeenkomst met zorgverleners) klopten niet en zijn verwijderd.",
+    "Een ISO 27001-audit beoordeelt ook de werking van het managementsysteem en de maatregelen. Een certificaat telt daarom ook op belangniveau hoog, mits scope en auditrapport de levering dekken (oordeel Kees Hintzbergen, 22 december 2026)."
    ],
    "grondslag_oorspronkelijk": "Cbb art. 10 lid 2 | BIO2 5.20.03 | ISO 27002:2022 §5.22",
    "status": "concept"
@@ -45952,8 +46277,8 @@
    "activatie": "eigen_verklaring",
    "verificatie": {
     "n1": "Verklaring en onderbouwing ontvangen; steekproef op een deel van de eisen.",
-    "n2": "N.v.t.; vanaf N2 geldt D2.MIN.04.",
-    "n3": "N.v.t.; vanaf N2 geldt D2.MIN.04."
+    "n2": "N.v.t.; vanaf belangniveau midden geldt D2.MIN.04.",
+    "n3": "N.v.t.; vanaf belangniveau midden geldt D2.MIN.04."
    },
    "bronnen": [
     "Cbb:10-lid-2",
@@ -45962,7 +46287,7 @@
     "DORA:28-lid-5"
    ],
    "opmerkingen": [
-    "Alleen bij N1 en buiten de BIO2. Voor BIO2-organisaties vraagt overheidsmaatregel 5.20.03 altijd onderzoek door onafhankelijke derden."
+    "Alleen bij belangniveau laag en buiten de BIO2. Voor BIO2-organisaties vraagt overheidsmaatregel 5.20.03 altijd onderzoek door onafhankelijke derden."
    ],
    "status": "beoordeeld"
   },
@@ -46078,147 +46403,101 @@
    "status": "beoordeeld"
   },
   {
-   "id": "D3.NEN.01",
-   "titel": "NEN 7510 — Analyse informatiebeveiligingeisen zorgsystemen",
-   "domein": "D3",
-   "categorie": "nen7510",
-   "eis": "Het product is ontworpen op basis van een analyse van specifieke informatiebeveiligingeisen voor gezondheidszorgsystemen conform NEN 7510-2 §5.38.",
-   "pve_tekst": "Het zorginformatiesysteem is ontworpen en gedocumenteerd op basis van een analyse van gezondheidszorgspecifieke informatiebeveiligingeisen conform NEN 7510-2 §5.38. Analyserapport beschikbaar voor opdrachtgever.",
-   "niveau": "normatief",
-   "moscow": "should",
-   "activatie": "nen7510",
-   "van_toepassing": {
-    "type": [
-     "cots",
-     "maatwerk"
-    ]
-   },
-   "verificatie": {
-    "n1": "Beveiligingsanalyse aanwezig.",
-    "n2": "Dekking NEN 7510-2 §5.38 beoordeeld.",
-    "n3": "Onafhankelijke beoordeling beveiligingsanalyse."
-   },
-   "bronnen": [
-    "NEN7510-2:5.38",
-    "Cbw:21-lid-3-sub-a"
-   ],
-   "grondslag_oorspronkelijk": "NEN 7510-2:2024 §5.38 | Cbw art. 21.3.a",
-   "status": "concept"
-  },
-  {
    "id": "D3.NEN.02",
-   "titel": "NEN 7510 — Unieke identificatie van zorgontvangers in het systeem",
+   "titel": "Patiënten uniek identificeren en dubbele dossiers samenvoegen",
    "domein": "D3",
    "categorie": "nen7510",
-   "eis": "Het zorginformatiesysteem identificeert zorgontvangers op een unieke, ondubbelzinnige wijze conform NEN 7510-2 §5.39.",
-   "pve_tekst": "Het zorginformatiesysteem identificeert zorgontvangers uniek en ondubbelzinnig. Verwisseling van patiëntidentiteiten is door technische maatregelen voorkomen. Identificatiemechanisme gedocumenteerd in productdocumentatie.",
+   "eis": "Registreert de levering gegevens van patiënten, dan is elke patiënt uniek te identificeren en zijn dubbele registraties van dezelfde patiënt samen te voegen. Het samenvoegen wordt gelogd.",
+   "pve_tekst": "Registreert de levering gegevens van patiënten, dan is elke patiënt uniek te identificeren en zijn dubbele registraties van dezelfde patiënt samen te voegen. Het samenvoegen wordt gelogd.",
    "niveau": "verplicht",
    "moscow": "must",
    "activatie": "nen7510",
    "van_toepassing": {
     "type": [
      "cots",
-     "maatwerk"
+     "maatwerk",
+     "saas",
+     "managed"
     ]
    },
    "verificatie": {
-    "n1": "Productdocumentatie bevestigt unieke identificatie.",
-    "n2": "Functionele test unieke identificatie uitgevoerd.",
-    "n3": "Onafhankelijke beveiligingstest patiëntidentificatie."
+    "n1": "Werking beschreven in de documentatie.",
+    "n2": "Unieke identificatie en samenvoegen gedemonstreerd bij de acceptatie.",
+    "n3": "Samenvoegen getest met dubbele dossiers; logging van het samenvoegen gecontroleerd."
    },
    "bronnen": [
     "NEN7510-2:5.39",
-    "Cbw:21-lid-3-sub-i",
-    "Cbb:15"
+    "NEN7513:6"
    ],
-   "grondslag_oorspronkelijk": "NEN 7510-2:2024 §5.39 | Cbw art. 21.3.i | Cbb art. 15",
+   "opmerkingen": [
+    "Herschreven op 23 december 2026 na toetsing aan de tekst van NEN 7510-2, 5.39. Het samenvoegen van dubbele registraties ontbrak, en de eis gold ten onrechte niet voor diensten. Het loggen volgt uit NEN 7513, hoofdstuk 6."
+   ],
    "status": "concept"
   },
   {
    "id": "D3.NEN.03",
-   "titel": "NEN 7510 — Validatie van getoonde en gedrukte patiëntgegevens",
+   "titel": "Op scherm en afdruk is te zien om welke patiënt het gaat",
    "domein": "D3",
    "categorie": "nen7510",
-   "eis": "Het zorginformatiesysteem valideert dat getoonde of gedrukte patiëntgegevens correct en actueel zijn voordat ze worden weergegeven of afgedrukt, conform NEN 7510-2 §5.40.",
-   "pve_tekst": "Het zorginformatiesysteem bevat technische maatregelen om te valideren dat getoonde of gedrukte patiëntgegevens actueel en correct zijn. Weergave verouderde of onjuiste data is door het systeem aantoonbaar voorkomen.",
+   "eis": "Toont of print de levering gegevens van een patiënt, dan staan daar altijd genoeg gegevens bij om vast te stellen dat het om de juiste patiënt gaat. Op een afdruk is te zien of die compleet is, bijvoorbeeld met paginanummer en totaal aantal pagina's.",
+   "pve_tekst": "Toont of print de levering gegevens van een patiënt, dan staan daar altijd genoeg gegevens bij om vast te stellen dat het om de juiste patiënt gaat. Op een afdruk is te zien of die compleet is, bijvoorbeeld met paginanummer en totaal aantal pagina's.",
    "niveau": "verplicht",
    "moscow": "must",
    "activatie": "nen7510",
    "van_toepassing": {
     "type": [
      "cots",
-     "maatwerk"
+     "maatwerk",
+     "saas",
+     "managed"
     ]
    },
    "verificatie": {
-    "n1": "Productdocumentatie beschrijft validatiemechanisme.",
-    "n2": "Functionele test weergavevalidatie.",
-    "n3": "Onafhankelijke penetratietest data-integriteit."
+    "n1": "Voorbeelden van schermen en afdrukken beoordeeld.",
+    "n2": "Schermen en afdrukken gecontroleerd bij de acceptatie.",
+    "n3": "Schermen en afdrukken gecontroleerd bij de acceptatie en na elke grote release."
    },
    "bronnen": [
-    "NEN7510-2:5.40",
-    "Cbw:21-lid-3-sub-e"
+    "NEN7510-2:5.40"
    ],
-   "grondslag_oorspronkelijk": "NEN 7510-2:2024 §5.40 | Cbw art. 21.3.e",
-   "status": "concept"
-  },
-  {
-   "id": "D3.NEN.04",
-   "titel": "NEN 7510 — Communicatie bij noodsituaties in zorgsystemen",
-   "domein": "D3",
-   "categorie": "nen7510",
-   "eis": "Het zorginformatiesysteem ondersteunt veilige communicatie tijdens nood- of rampsituaties conform NEN 7510-2 §5.42.",
-   "pve_tekst": "Het zorginformatiesysteem bevat een noodcommunicatievoorziening die functioneert bij uitval van reguliere communicatiemiddelen. Noodprocedures zijn in het systeem ondersteund en gedocumenteerd.",
-   "niveau": "normatief",
-   "moscow": "should",
-   "activatie": "nen7510",
-   "van_toepassing": {
-    "type": [
-     "cots",
-     "maatwerk"
-    ]
-   },
-   "verificatie": {
-    "n1": "Noodcommunicatiefunctionaliteit gedocumenteerd in productspec.",
-    "n2": "Functionele test noodcommunicatie.",
-    "n3": "Resilience-test bij gedeeltelijke netwerkuitval."
-   },
-   "bronnen": [
-    "NEN7510-2:5.42",
-    "Cbw:21-lid-3-sub-c",
-    "Cbb:9"
+   "opmerkingen": [
+    "Herschreven op 23 december 2026 na toetsing aan de tekst van NEN 7510-2, 5.40. De oude tekst eiste dat het systeem bewijst dat gegevens juist en actueel zijn; dat vraagt de norm niet."
    ],
-   "grondslag_oorspronkelijk": "NEN 7510-2:2024 §5.42 | Cbw art. 21.3.c | Cbb art. 9",
    "status": "concept"
   },
   {
    "id": "D3.NEN.05",
-   "titel": "NEN 7510 — Zero trust-beginselen in zorgsysteemarchitectuur",
+   "titel": "Kleine netwerksegmenten en geen vertrouwen op basis van locatie",
    "domein": "D3",
    "categorie": "nen7510",
-   "eis": "De architectuur van het zorginformatiesysteem past zero trust-beginselen toe: verifieer altijd, ga nooit uit van vertrouwen op basis van netwerklokatie conform NEN 7510-2 §8.35.",
-   "pve_tekst": "Het zorginformatiesysteem is architectureel gebouwd op zero trust-beginselen: continu verifiëren van identiteit en apparaatstatus, ongeacht netwerklokatie. Zero trust-architectuurkeuzes zijn gedocumenteerd.",
+   "eis": "De omgeving waarin zorggegevens worden verwerkt, is verdeeld in zo klein mogelijke netwerksegmenten. Verkeer tussen segmenten is alleen mogelijk nadat beide kanten elkaar hebben geauthenticeerd. Gebruikers, apparaten en systemen worden niet vertrouwd alleen omdat ze zich binnen het netwerk bevinden.",
+   "pve_tekst": "De omgeving waarin zorggegevens worden verwerkt, is verdeeld in zo klein mogelijke netwerksegmenten. Verkeer tussen segmenten is alleen mogelijk nadat beide kanten elkaar hebben geauthenticeerd. Gebruikers, apparaten en systemen worden niet vertrouwd alleen omdat ze zich binnen het netwerk bevinden. Draait de levering in het netwerk van opdrachtgever, dan ondersteunt zij deze inrichting.",
    "niveau": "normatief",
    "moscow": "should",
    "activatie": "nen7510",
    "van_toepassing": {
     "type": [
      "cots",
-     "maatwerk"
+     "maatwerk",
+     "saas",
+     "iaas",
+     "managed"
     ],
-    "borging_min": "n2"
+    "belang_min": "n2"
    },
    "verificatie": {
-    "n1": "Zero trust-architectuurdocument aanwezig.",
-    "n2": "Technische implementatie gecontroleerd; IAM en microsegmentatie aantoonbaar.",
-    "n3": "Onafhankelijke architectuurreview zero trust."
+    "n1": "N.v.t.",
+    "n2": "Beschrijving van de segmenten en van de authenticatie ertussen beoordeeld.",
+    "n3": "Werking van de segmentatie getest door een onafhankelijke partij."
    },
    "bronnen": [
     "NEN7510-2:8.35",
-    "Cbw:21-lid-3-sub-j",
-    "Cbb:15"
+    "Cbb:15",
+    "ISO27002:8.22"
    ],
-   "grondslag_oorspronkelijk": "NEN 7510-2:2024 §8.35 | Cbw art. 21.3.j | Cbb art. 15",
+   "opmerkingen": [
+    "Herschreven op 23 december 2026 na toetsing aan de tekst van NEN 7510-2, 8.35. Segmentatie en wederzijdse authenticatie zijn de inhoud van de maatregel; die ontbraken in de eis. Geldt nu ook voor diensten."
+   ],
    "status": "concept"
   },
   {
@@ -46245,7 +46524,6 @@
    },
    "bronnen": [
     "AVG:25",
-    "Wkkgz:7",
     "NEN7510-2:5.34"
    ],
    "grondslag_oorspronkelijk": "AVG art. 25 | Wkkgz art. 7 | NEN 7510-2 §5.34",
@@ -46307,7 +46585,6 @@
     "AVG:12-lid-3",
     "AVG:18",
     "AVG:28-lid-3-sub-e",
-    "Wkkgz:7",
     "NEN7510-2:5.34"
    ],
    "grondslag_oorspronkelijk": "AVG art. 15–17 | AVG art. 20 | ISO 27002:2022 §5.34",
@@ -46323,7 +46600,7 @@
    "aanvullingen": [
     {
      "als": "nen7510",
-     "tekst": "De verwerkersovereenkomst regelt ook de eisen aan patiëntgegevens uit de Wkkgz en de Begz."
+     "tekst": "De verwerkersovereenkomst regelt ook wat NEN 7510, NEN 7512 en NEN 7513 voor patiëntgegevens vragen."
     }
    ],
    "niveau": "verplicht",
@@ -46340,11 +46617,13 @@
     "AVG:28-lid-3-sub-f",
     "AVG:35",
     "BIO2:5.20.01",
-    "Wkkgz:11",
     "NEN7510-2:5.19",
-    "ISO27002:8.33"
+    "ISO27002:8.33",
+    "Begz:3",
+    "Begz:5"
    ],
    "opmerkingen": [
+    "De aanvulling voor zorggegevens is op 23 december 2026 verbeterd en is nog niet beoordeeld. De Wkkgz stelt geen eisen aan een verwerkersovereenkomst (art. 11 gaat over het melden van calamiteiten); het Begz verwijst wel naar deze normen.",
     "Een leverancier die geen persoonsgegevens voor de opdrachtgever verwerkt (bijvoorbeeld bij software in eigen beheer zonder toegang), is geen verwerker."
    ],
    "status": "beoordeeld"
@@ -46460,6 +46739,26 @@
    "D1.01"
   ],
   "DORA:28-lid-4-sub-a": [
+   "D1.02"
+  ],
+  "NEN7510-2:5.38": [
+   "D1.02"
+  ],
+  "AWR:67-lid-1": [
+   "D1.02",
+   "D2.13"
+  ],
+  "IW1990:67-lid-1": [
+   "D1.02",
+   "D2.13"
+  ],
+  "UAVG:22": [
+   "D1.02"
+  ],
+  "UAVG:31": [
+   "D1.02"
+  ],
+  "UAVG:46": [
    "D1.02"
   ],
   "BIO2:5.20.01": [
@@ -46677,8 +46976,7 @@
    "D3.MIN.02"
   ],
   "Cbw:21-lid-3-sub-a": [
-   "D2.01",
-   "D3.NEN.01"
+   "D2.01"
   ],
   "UV2024-2690:Bijlage-5.1.4-sub-c": [
    "D2.05"
@@ -46687,8 +46985,7 @@
    "D2.05",
    "D2.13",
    "D3.S.07",
-   "D3.P.04",
-   "D3.NEN.02"
+   "D3.P.04"
   ],
   "Cbw:21-lid-4": [
    "D2.08",
@@ -46729,8 +47026,7 @@
    "D2.09",
    "D3.S.01",
    "D3.S.15",
-   "D3.P.16",
-   "D3.NEN.04"
+   "D3.P.16"
   ],
   "RegIenW:11-lid-2": [
    "D2.09"
@@ -46762,8 +47058,7 @@
    "D2.12",
    "D3.P.08",
    "D3.MIN.01",
-   "D3.MIN.02",
-   "D3.NEN.03"
+   "D3.MIN.02"
   ],
   "ISO27002:8.4": [
    "D2.12"
@@ -46900,19 +47195,6 @@
    "D2.MIN.04",
    "D2.MIN.05"
   ],
-  "Wkkgz:7": [
-   "D3.S.02",
-   "D3.S.07",
-   "D3.P.02",
-   "D3.P.04",
-   "D3.SN.03",
-   "D2.P.09"
-  ],
-  "Begz:3": [
-   "D3.S.02",
-   "D3.P.02",
-   "D2.MIN.04"
-  ],
   "NEN7510-2:8.15": [
    "D3.S.02",
    "D3.P.02"
@@ -46926,6 +47208,30 @@
   "ISO27002:8.17": [
    "D3.S.02",
    "D3.P.02"
+  ],
+  "Begz:5": [
+   "D3.S.02",
+   "D3.P.02",
+   "D2.P.12"
+  ],
+  "BesluitLogging:algemeen": [
+   "D3.S.02",
+   "D3.P.02"
+  ],
+  "NEN7513:6": [
+   "D3.S.02",
+   "D3.P.02",
+   "D3.NEN.02"
+  ],
+  "NEN7513:8.3": [
+   "D3.S.02",
+   "D3.P.02"
+  ],
+  "NEN7513:9.2": [
+   "D3.S.02",
+   "D3.S.07",
+   "D3.P.02",
+   "D3.P.04"
   ],
   "AVG:44": [
    "D3.S.04"
@@ -46963,8 +47269,7 @@
   ],
   "Cbw:21-lid-3-sub-j": [
    "D3.S.06",
-   "D3.P.03",
-   "D3.NEN.05"
+   "D3.P.03"
   ],
   "BIO2:5.17.01": [
    "D3.S.06",
@@ -46975,6 +47280,10 @@
    "D3.S.07",
    "D3.P.03",
    "D3.P.04"
+  ],
+  "NEN7510-2:8.5": [
+   "D3.S.06",
+   "D3.P.03"
   ],
   "Cbb:15-lid-2": [
    "D3.S.07",
@@ -47079,12 +47388,40 @@
    "D3.P.16",
    "D2.MIN.01"
   ],
+  "Begz:3": [
+   "D3.S.08",
+   "D3.P.05",
+   "D2.MIN.04",
+   "D2.P.12"
+  ],
+  "NEN7510-2:5.14": [
+   "D3.S.08",
+   "D3.P.05"
+  ],
+  "NEN7512:6.2.5": [
+   "D3.S.08",
+   "D3.P.05"
+  ],
   "BIO2:8.24.01": [
    "D3.S.09",
    "D3.P.06"
   ],
+  "NEN7510-2:5.19": [
+   "D3.S.09",
+   "D3.P.06",
+   "D2.P.12"
+  ],
+  "NEN7510-2:7.10": [
+   "D3.S.09",
+   "D3.P.06"
+  ],
+  "NEN7510-2:8.13": [
+   "D3.S.09",
+   "D3.P.06"
+  ],
   "ISO27002:8.22": [
-   "D3.S.11"
+   "D3.S.11",
+   "D3.NEN.05"
   ],
   "Cbb:8-lid-4": [
    "D3.S.13"
@@ -47147,6 +47484,9 @@
    "D3.P.07",
    "D2.MIN.03"
   ],
+  "NEN7510-2:5.21": [
+   "D3.P.07"
+  ],
   "ISO27002:8.31": [
    "D3.P.13"
   ],
@@ -47163,6 +47503,12 @@
   "DORA:30-lid-2-sub-f": [
    "D2.MIN.03"
   ],
+  "Wkkgz:11": [
+   "D2.MIN.03"
+  ],
+  "NEN7510-2:5.43": [
+   "D2.MIN.03"
+  ],
   "Cbw:21-lid-3-sub-f": [
    "D2.MIN.04",
    "D2.MIN.05",
@@ -47172,13 +47518,7 @@
   "BIO2:5.35.02": [
    "D2.MIN.04"
   ],
-  "NEN7510-1:9.3": [
-   "D2.MIN.04"
-  ],
   "NCS7510:algemeen": [
-   "D2.MIN.04"
-  ],
-  "Wkkgz:4": [
    "D2.MIN.04"
   ],
   "RegZorg:2.1": [
@@ -47187,6 +47527,12 @@
   "DORA:28-lid-5": [
    "D2.MIN.04",
    "D2.MIN.09"
+  ],
+  "NEN7510-1:algemeen": [
+   "D2.MIN.04"
+  ],
+  "NEN7510-2:5.22": [
+   "D2.MIN.04"
   ],
   "Wkkgz:24": [
    "D2.MIN.05"
@@ -47294,26 +47640,16 @@
   "RegLVVN:5-lid-1": [
    "D3.MIN.04"
   ],
-  "NEN7510-2:5.38": [
-   "D3.NEN.01"
-  ],
   "NEN7510-2:5.39": [
    "D3.NEN.02"
-  ],
-  "Cbb:15": [
-   "D3.NEN.02",
-   "D3.NEN.05"
   ],
   "NEN7510-2:5.40": [
    "D3.NEN.03"
   ],
-  "NEN7510-2:5.42": [
-   "D3.NEN.04"
-  ],
-  "Cbb:9": [
-   "D3.NEN.04"
-  ],
   "NEN7510-2:8.35": [
+   "D3.NEN.05"
+  ],
+  "Cbb:15": [
    "D3.NEN.05"
   ],
   "AVG:25": [
@@ -47357,12 +47693,6 @@
    "D2.P.12"
   ],
   "AVG:35": [
-   "D2.P.12"
-  ],
-  "Wkkgz:11": [
-   "D2.P.12"
-  ],
-  "NEN7510-2:5.19": [
    "D2.P.12"
   ],
   "ISO27002:8.33": [

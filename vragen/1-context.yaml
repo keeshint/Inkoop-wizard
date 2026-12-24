@@ -24,7 +24,7 @@ vragen:
   vraag: Valt uw organisatie onder de Cyberbeveiligingswet (Cbw)?
   toelichting: >-
     Bepaalt de grondslag van de eisen. Bij Nee tonen de eisen geen Cbw en Cbb als bron; de grondslag is dan de eigen
-    risicoanalyse, met de BIO2 en de AVG waar die gelden. De eisen op N1 zijn voor iedereen gelijk.
+    risicoanalyse, met de BIO2 en de AVG waar die gelden. De eisen op belangniveau laag zijn voor iedereen gelijk.
   opties:
   - waarde: ess
     label: Essentiële entiteit
@@ -39,7 +39,7 @@ vragen:
   vraag: In welke sector valt uw organisatie volgens de Cbw?
   toelichting: >-
     Kies alle sectoren die gelden. De sector bepaalt de grondslag: per sector is er een ministeriële regeling. Voor
-    digitale dienstverleners geldt de UV 2024/2690 in plaats van Cbb art. 6 tot en met 18 (Cbb art. 4). Voor financiële
+    digitale dienstverleners geldt de NIS2-uitvoeringsverordening (EU) 2024/2690 in plaats van Cbb art. 6 tot en met 18 (Cbb art. 4). Voor financiële
     instellingen gaat DORA voor op de zorgplicht van de Cbw (Cbw art. 22).
   meerkeuze: true
   tonen_als:
@@ -136,7 +136,9 @@ vragen:
 - sleutel: privacy
   code: C
   vraag: Worden persoonsgegevens verwerkt (AVG art. 28)?
-  toelichting: 'Let op: BSN valt onder UAVG art. 46, niet onder AVG art. 9 (bijzonder persoonsgegevens).'
+  toelichting: >-
+    Bijzondere persoonsgegevens zijn bijvoorbeeld gegevens over gezondheid, geloof of etnische afkomst (AVG art. 9). Het BSN
+    en strafrechtelijke gegevens horen daar niet bij, maar hebben eigen regels: UAVG art. 46 en art. 31 tot en met 33.
   opties:
   - waarde: nee
     label: Nee
@@ -144,9 +146,32 @@ vragen:
     label: Gewone persoonsgegevens
   - waarde: bijzonder
     label: Bijzondere persoonsgegevens
+- sleutel: fiscaal
+  code: C1
+  vraag: Krijgt de leverancier toegang tot fiscale gegevens?
+  toelichting: >-
+    Gegevens over personen of bedrijven die uw organisatie heeft door het heffen of invorderen van belastingen, zoals
+    aangiften, aanslagen en betalingen. Dit geldt voor de Belastingdienst, en ook voor de belastingen van gemeenten, provincies
+    en waterschappen. Gegevens over bedrijven zijn geen persoonsgegevens, maar vallen wel onder de fiscale geheimhouding.
+  tonen_als:
+    vraag: organisatie
+    in:
+    - rijk
+    - decentraal
+    - waterschap
+    - anders
+  opties:
+  - waarde: ja
+    label: Ja
+  - waarde: nee
+    label: Nee
 - sleutel: nen7510
   code: D
   vraag: Betreft het zorggegevens waarop NEN 7510 van toepassing is?
+  toelichting: >-
+    Bijvoorbeeld een patiëntdossier, een zorgportaal of een medisch apparaat dat gegevens van patiënten vastlegt. Zorgaanbieders
+    zijn verplicht NEN 7510, NEN 7512 en NEN 7513 te volgen (Besluit elektronische gegevensverwerking door
+    zorgaanbieders).
   opties:
   - waarde: ja
     label: Ja

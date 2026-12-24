@@ -1,5 +1,5 @@
 id: D3.P.11
-titel: Pentest door opdrachtgever aangewezen derde (N3)
+titel: Pentest door opdrachtgever aangewezen derde (belangniveau hoog)
 domein: D3
 categorie: d3-product
 eis: >-
@@ -17,7 +17,7 @@ van_toepassing:
   - cots
   - maatwerk
   - ot
-  borging_min: n3
+  belang_min: n3
 verificatie:
   n1: N.v.t.
   n2: N.v.t.

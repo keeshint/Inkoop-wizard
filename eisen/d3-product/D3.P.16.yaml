@@ -22,7 +22,7 @@ van_toepassing:
   - cots
   - maatwerk
   - ot
-  borging_min: n1
+  belang_min: n1
 verificatie:
   n1: Herstelprocedure ontvangen.
   n2: Hersteltest bij acceptatie geslaagd.

@@ -16,7 +16,8 @@ pve_tekst: >-
   testomgeving even goed zijn beschermd.
 aanvullingen:
 - als: nen7510
-  tekst: De verwerkersovereenkomst regelt ook de eisen aan patiëntgegevens uit de Wkkgz en de Begz.
+  tekst: >-
+    De verwerkersovereenkomst regelt ook wat NEN 7510, NEN 7512 en NEN 7513 voor patiëntgegevens vragen.
 niveau: verplicht
 moscow: must
 activatie: privacy
@@ -30,10 +31,15 @@ bronnen:
 - AVG:28-lid-3-sub-f
 - AVG:35
 - BIO2:5.20.01
-- Wkkgz:11
 - NEN7510-2:5.19
 - ISO27002:8.33
+- Begz:3
+- Begz:5
 opmerkingen:
+- >-
+  De aanvulling voor zorggegevens is op 23 december 2026 verbeterd en is nog niet beoordeeld. De Wkkgz stelt
+  geen eisen aan een verwerkersovereenkomst (art. 11 gaat over het melden van calamiteiten); het Begz verwijst
+  wel naar deze normen.
 - >-
   Een leverancier die geen persoonsgegevens voor de opdrachtgever verwerkt (bijvoorbeeld bij software in eigen
   beheer zonder toegang), is geen verwerker.

@@ -14,9 +14,9 @@ niveau: verplicht
 moscow: must
 activatie: always
 van_toepassing:
-  borging_min: n2
+  belang_min: n2
 verificatie:
-  n1: N.v.t. bij N1.
+  n1: N.v.t. bij belangniveau laag.
   n2: Certificaat aanwezig; scope gecontroleerd; geldigheid geverifieerd.
   n3: Jaarlijkse review certificaat-scope; aanvullend auditrecht bedongen.
 bronnen:

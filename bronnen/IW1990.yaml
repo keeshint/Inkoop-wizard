@@ -1,0 +1,10 @@
+# Verwijzing naar Invorderingswet 1990. Id = KADER:vindplaats; eisen verwijzen hiernaar. Geen normtekst.
+kader:
+  code: IW1990
+  naam: Invorderingswet 1990
+  soort: wet
+  publicatie: Lid 1 gelezen in de geldende tekst op wetten.overheid.nl (geldend vanaf 1 oktober 2026)
+items:
+- id: IW1990:67-lid-1
+  vindplaats: art. 67 lid 1
+  titel: Geheimhoudingsplicht

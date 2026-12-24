@@ -16,7 +16,7 @@ van_toepassing:
   - saas
   - iaas
   - managed
-  borging_min: n1
+  belang_min: n1
 verificatie:
   n1: Escalatieprocedure contractueel; termijnen vastgelegd.
   n2: Procedure getest; testresultaten beschikbaar.

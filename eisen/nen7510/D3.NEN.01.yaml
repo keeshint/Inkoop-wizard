@@ -1,5 +1,5 @@
 id: D3.NEN.01
-titel: NEN 7510 — Analyse informatiebeveiligingeisen zorgsystemen
+titel: Analyse van informatiebeveiligingseisen voor zorgsystemen
 domein: D3
 categorie: nen7510
 eis: >-
@@ -23,4 +23,8 @@ bronnen:
 - NEN7510-2:5.38
 - Cbw:21-lid-3-sub-a
 grondslag_oorspronkelijk: NEN 7510-2:2024 §5.38 | Cbw art. 21.3.a
-status: concept
+opmerkingen:
+- >-
+  Vervallen op 23 december 2026: NEN 7510-2, 5.38 is een maatregel van de zorginstelling zelf, geen eis aan
+  een product. Opgenomen als aanvulling bij D1.02.
+status: vervallen

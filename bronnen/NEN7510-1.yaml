@@ -1,9 +1,12 @@
-# Bronnen uit NEN 7510-1:2024. Id = KADER:vindplaats; eisen verwijzen hiernaar.
+# Verwijzingen naar NEN 7510-1:2024. Id = KADER:vindplaats; eisen verwijzen hiernaar. Geen normtekst.
 kader:
   code: NEN7510-1
   naam: NEN 7510-1:2024
   soort: norm
-  publicatie: NEN; alleen nummers
+  publicatie: NEN; alleen nummers. Van toepassing sinds 1 juni 2026 (Stcrt. 2026, 17743)
 items:
+- id: NEN7510-1:algemeen
+  vindplaats: algemeen
 - id: NEN7510-1:9.3
   vindplaats: §9.3
+  titel: Directiebeoordeling

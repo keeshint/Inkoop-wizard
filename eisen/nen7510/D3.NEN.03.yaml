@@ -1,13 +1,15 @@
 id: D3.NEN.03
-titel: NEN 7510 — Validatie van getoonde en gedrukte patiëntgegevens
+titel: Op scherm en afdruk is te zien om welke patiënt het gaat
 domein: D3
 categorie: nen7510
 eis: >-
-  Het zorginformatiesysteem valideert dat getoonde of gedrukte patiëntgegevens correct en actueel zijn
-  voordat ze worden weergegeven of afgedrukt, conform NEN 7510-2 §5.40.
+  Toont of print de levering gegevens van een patiënt, dan staan daar altijd genoeg gegevens bij om vast te
+  stellen dat het om de juiste patiënt gaat. Op een afdruk is te zien of die compleet is, bijvoorbeeld met
+  paginanummer en totaal aantal pagina's.
 pve_tekst: >-
-  Het zorginformatiesysteem bevat technische maatregelen om te valideren dat getoonde of gedrukte patiëntgegevens
-  actueel en correct zijn. Weergave verouderde of onjuiste data is door het systeem aantoonbaar voorkomen.
+  Toont of print de levering gegevens van een patiënt, dan staan daar altijd genoeg gegevens bij om vast te
+  stellen dat het om de juiste patiënt gaat. Op een afdruk is te zien of die compleet is, bijvoorbeeld met
+  paginanummer en totaal aantal pagina's.
 niveau: verplicht
 moscow: must
 activatie: nen7510
@@ -15,12 +17,16 @@ van_toepassing:
   type:
   - cots
   - maatwerk
+  - saas
+  - managed
 verificatie:
-  n1: Productdocumentatie beschrijft validatiemechanisme.
-  n2: Functionele test weergavevalidatie.
-  n3: Onafhankelijke penetratietest data-integriteit.
+  n1: Voorbeelden van schermen en afdrukken beoordeeld.
+  n2: Schermen en afdrukken gecontroleerd bij de acceptatie.
+  n3: Schermen en afdrukken gecontroleerd bij de acceptatie en na elke grote release.
 bronnen:
 - NEN7510-2:5.40
-- Cbw:21-lid-3-sub-e
-grondslag_oorspronkelijk: NEN 7510-2:2024 §5.40 | Cbw art. 21.3.e
+opmerkingen:
+- >-
+  Herschreven op 23 december 2026 na toetsing aan de tekst van NEN 7510-2, 5.40. De oude tekst eiste dat het
+  systeem bewijst dat gegevens juist en actueel zijn; dat vraagt de norm niet.
 status: concept

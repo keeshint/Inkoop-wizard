@@ -1,0 +1,16 @@
+# Verwijzingen naar Uitvoeringswet Algemene verordening gegevensbescherming. Id = KADER:vindplaats; eisen verwijzen hiernaar. Geen normtekst.
+kader:
+  code: UAVG
+  naam: Uitvoeringswet AVG (UAVG)
+  soort: wet
+  publicatie: Staatsblad 2018, 144; gewijzigd per 1 september 2026 (Staatsblad 2026, 154 en 196)
+items:
+- id: UAVG:22
+  vindplaats: art. 22
+  titel: Verwerkingsverbod bijzondere categorieën persoonsgegevens
+- id: UAVG:31
+  vindplaats: art. 31
+  titel: Persoonsgegevens van strafrechtelijke aard
+- id: UAVG:46
+  vindplaats: art. 46
+  titel: Verwerking nationaal identificatienummer

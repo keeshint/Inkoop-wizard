@@ -1,5 +1,5 @@
 id: D3.NEN.04
-titel: NEN 7510 — Communicatie bij noodsituaties in zorgsystemen
+titel: Communicatie bij noodsituaties in de zorg
 domein: D3
 categorie: nen7510
 eis: >-
@@ -24,4 +24,8 @@ bronnen:
 - Cbw:21-lid-3-sub-c
 - Cbb:9
 grondslag_oorspronkelijk: NEN 7510-2:2024 §5.42 | Cbw art. 21.3.c | Cbb art. 9
-status: concept
+opmerkingen:
+- >-
+  Vervallen op 23 december 2026: NEN 7510-2, 5.42 gaat over noodcommunicatie van de zorginstelling zelf, juist
+  voor als de eigen ICT is uitgevallen. Dat is geen functie van het in te kopen systeem.
+status: vervallen

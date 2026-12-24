@@ -24,7 +24,7 @@ KADERS = {
     "CRA": ("Cyber Resilience Act (Verordening (EU) 2024/2847)", "verordening",
             "Publicatieblad van de Europese Unie, L-serie, 2024/2847 van 20 november 2024 (Verordening cyberweerbaarheid), "
             "met rectificaties PB L 2025/90555 (2 juli 2025) en PB L 2025/90828 (17 oktober 2025)"),
-    "UV2024-2690": ("Uitvoeringsverordening (EU) 2024/2690", "verordening",
+    "UV2024-2690": ("NIS2-uitvoeringsverordening (EU) 2024/2690", "verordening",
                     "Publicatieblad van de Europese Unie, L-serie, 2024/2690 van 18 oktober 2024 "
                     "(Uitvoeringsverordening (EU) 2024/2690 van de Commissie van 17 oktober 2024)"),
 }
