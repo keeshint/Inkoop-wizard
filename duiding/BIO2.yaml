@@ -30,7 +30,7 @@ items:
     gevolg, werking en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
     tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
   opmerkingen: >-
-    Controleren: risicotekst noemt Cbw art. 24 als zorgplicht (elders in de wizard: art. 21) en de RDI
+    Controleren: risicotekst noemt Cbw art. 24 als zorgplicht (elders in de tool: art. 21) en de RDI
     als toezichthouder.
 - bron: BIO2:5.01.02
   biv:
@@ -100,7 +100,7 @@ items:
     gevolg, werking en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op
     tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen
   opmerkingen: >-
-    Controleren: risicotekst noemt Cbw art. 24; elders in de wizard staat de zorgplicht onder art. 21.
+    Controleren: risicotekst noemt Cbw art. 24; elders in de tool staat de zorgplicht onder art. 21.
     Controleren: tekst van 5.02.02 in BIO2 1.04 wijkt af van de Staatscourant; dreigingen op nummer overgenomen.
 - bron: BIO2:5.04.01
   biv:

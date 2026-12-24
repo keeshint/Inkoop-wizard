@@ -360,7 +360,7 @@ vragen:
     toelichting: Geen van beide. De leverancier bevestigt dit bij inschrijving met een onderbouwing.
   - waarde: onbekend
     label: Nog niet vastgesteld
-    toelichting: De wizard gaat voorlopig uit van een hoog risico.
+    toelichting: De tool gaat voorlopig uit van een hoog risico.
 - sleutel: ai_personen
   code: I2
   vraag: Wordt de uitkomst gebruikt voor besluiten over personen?

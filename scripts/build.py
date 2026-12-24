@@ -1,4 +1,4 @@
-"""Controleert de hele datastructuur en bouwt de data voor de wizard.
+"""Controleert de hele datastructuur en bouwt de data voor de tool.
 
 Gebruik:  python scripts/build.py
 Uitvoer:  docs/data/model.json en docs/data/data.js
@@ -79,7 +79,7 @@ def los_bestand():
             sys.exit(f"docs/index.html: {tag} niet precies één keer gevonden")
         js = re.sub(r"<(/script|!--)", r"<\\\1", (docs / naam).read_text(encoding="utf-8"), flags=re.I)   # anders sluit de tekst het scriptblok
         s = s.replace(tag, "<script>\n" + js + "</script>")
-    (docs / "inkoop-wizard.html").write_text(s, encoding="utf-8")
+    (docs / "inkoopselectietool.html").write_text(s, encoding="utf-8")
 
 
 def main():
@@ -322,13 +322,13 @@ def main():
         if bid not in gebruikt and not any(bid in bronnen[x].get("koppelingen", []) for x in bronnen):
             waarschuwingen.append(f"bron {bid} wordt door geen enkele eis of dreiging gebruikt")
 
-    # vervallen eisen blijven in eisen/ staan voor de herleidbaarheid, maar gaan niet mee naar de wizard
+    # vervallen eisen blijven in eisen/ staan voor de herleidbaarheid, maar gaan niet mee naar de tool
     vervallen = [e["id"] for e in eisen if e.get("status") == "vervallen"]
     eisen = [e for e in eisen if e.get("status") != "vervallen"]
     in_gebruik = {bronnen[b]["kader"] for e in eisen for b in e["bronnen"] if b in bronnen}
     in_gebruik |= {bronnen[b]["kader"] for d in dr["dreigingen"] for b in d.get("beheerst_door", []) if b in bronnen}
     for code in [c for c, k in kaders.items() if not k.get("volledig") and c not in in_gebruik]:
-        waarschuwingen.append(f"kader {code} wordt alleen nog door vervallen eisen gebruikt en gaat niet mee naar de wizard")
+        waarschuwingen.append(f"kader {code} wordt alleen nog door vervallen eisen gebruikt en gaat niet mee naar de tool")
         del kaders[code]
         bronnen = {i: b for i, b in bronnen.items() if b["kader"] != code}
 

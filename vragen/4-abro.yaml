@@ -2,7 +2,7 @@ stap: 4
 titel: Reikwijdte ABRO
 toelichting: >-
   Welke hoofdstukken van de ABRO 2026 gelden, hangt af van de aard van de Bijzondere Opdracht (ABRO 2026,
-  paragraaf 5 van de inleiding, en bijlage 11). NBIV stelt dit vooraf definitief vast; de wizard geeft een indicatie.
+  paragraaf 5 van de inleiding, en bijlage 11). NBIV stelt dit vooraf definitief vast; de tool geeft een indicatie.
 tonen_als:
   vraag: abro
   in:

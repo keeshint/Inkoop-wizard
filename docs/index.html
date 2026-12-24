@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Inkoop-wizard, opmaat naar ICO 1.5 (pilot)</title>
+<title>Inkoopselectietool (concept)</title>
 <style>
   :root { --navy:#162F65; --licht:#EEF2F8; --rand:#D0D7E2; --tekst:#1F2733; --grijs:#5A6475;
           --rood:#B42318; --rood-bg:#FDECEA; --oranje:#B54708; --oranje-bg:#FEF3E2; --geel:#8A6D00; --geel-bg:#FFF8D6; }
@@ -134,26 +134,26 @@
 <body>
 <header>
   <div>
-    <h1>Inkoop-wizard</h1>
-    <p>Opmaat naar ICO 1.5: eisen voor veilig inkopen in stap 1 en 2 van de inkoop</p>
+    <h1>Inkoopselectietool</h1>
+    <p>Eisen voor veilig inkopen in stap 1 en 2 van de inkoop</p>
   </div>
   <nav>
-    <button id="nav-wizard" class="actief">Wizard</button>
+    <button id="nav-wizard" class="actief">Vragen en eisen</button>
     <button id="nav-bronnen">Bronnen en relaties</button>
-    <button id="nav-over">Over deze wizard</button>
+    <button id="nav-over">Over deze tool</button>
     <button id="nav-nieuw" title="Alle antwoorden en projectgegevens wissen en opnieuw beginnen">Nieuw</button>
   </nav>
 </header>
 
 <main>
-  <div class="let-op"><strong>Pilot en concept, opmaat naar ICO 1.5.</strong> De inhoud is nog niet vastgesteld. De teksten van de BIO2 en de ABRO 2026 komen uit de vastgestelde publicaties; de koppeling van eisen aan die bronnen wordt nog getoetst. De wizard vervangt de eigen risicoanalyse niet.</div>
+  <div class="let-op"><strong>Concept.</strong> De inhoud is nog niet vastgesteld. De teksten van de BIO2 en de ABRO 2026 komen uit de vastgestelde publicaties; de koppeling van eisen aan die bronnen wordt nog getoetst. De tool vervangt de eigen risicoanalyse niet.</div>
   <div id="versiemelding" class="noprint" role="status"></div>
   <div id="wizard"></div>
   <div id="bronnen" hidden></div>
 </main>
 
 <dialog id="start" aria-labelledby="start-titel">
-  <div class="kop"><h2 id="start-titel">Inkoop-wizard: lees dit eerst</h2></div>
+  <div class="kop"><h2 id="start-titel">Inkoopselectietool: lees dit eerst</h2></div>
   <div class="inhoud" id="start-inhoud"></div>
   <div class="voet"><button class="primair" id="start-ok">OK, ik heb dit gelezen</button></div>
 </dialog>
@@ -195,14 +195,14 @@
     actueel: () => "gelijk aan de online versie",
     verouderd: (v) => `verouderd: online staat versie ${versieNaam(v.online)}`,
     voorloper: (v) => `nog niet gepubliceerd: online staat versie ${versieNaam(v.online)}`,
-    verhuisd: (v) => `de wizard is verhuisd naar ${v.adres}`,
+    verhuisd: (v) => `de tool is verhuisd naar ${v.adres}`,
     onbekend: () => "versie niet gecontroleerd: de online versie was niet bereikbaar"
   };
   const versieTekst = () => `${versieNaam(D.meta)}, ${VERSIETEKST[versiecontrole.soort](versiecontrole)}`;
   function toonVersie() {
     const v = versiecontrole; const adres = v.adres || D.meta.adres; let h = "";
     if (v.soort === "verouderd") h = `<strong>Dit is niet de laatste versie.</strong> U gebruikt versie ${esc(versieNaam(D.meta))}. Online staat versie ${esc(versieNaam(v.online))}. ${ditAdres() ? "Ververs de pagina (Ctrl+F5 of Cmd+Shift+R)." : `Gebruik voor een inkoop de <a href="${esc(adres)}">laatste versie</a>. Sla eerst uw antwoorden op (laatste stap); u kunt ze daar weer laden.`}`;
-    if (v.soort === "verhuisd") h = `<strong>De wizard is verhuisd.</strong> Deze kopie wordt niet meer bijgewerkt. De laatste versie staat op <a href="${esc(adres)}">${esc(adres)}</a>.`;
+    if (v.soort === "verhuisd") h = `<strong>De tool is verhuisd.</strong> Deze kopie wordt niet meer bijgewerkt. De laatste versie staat op <a href="${esc(adres)}">${esc(adres)}</a>.`;
     if (v.soort === "voorloper") h = `<strong>Deze versie is nog niet gepubliceerd.</strong> Zij is nieuwer dan de <a href="${esc(adres)}">online versie</a>. Gebruik voor een inkoop de online versie.`;
     $("versiemelding").innerHTML = h ? `<div class="let-op">${h}</div>` : "";
     $("versiestatus").textContent = VERSIETEKST[v.soort](v);
@@ -217,7 +217,7 @@
     } catch (e) { versiecontrole = { soort: "onbekend" }; }
     clearTimeout(wekker); toonVersie();
   }
-  $("los").href = D.meta.adres + "inkoop-wizard.html"; $("los").setAttribute("download", "inkoop-wizard.html");
+  $("los").href = D.meta.adres + "inkoopselectietool.html"; $("los").setAttribute("download", "inkoopselectietool.html");
   $("meta").textContent = `Versie ${versieNaam(D.meta)} · ${D.meta.aantal_eisen} eisen · ${D.meta.aantal_bronnen} bronnen`;
 
   const regels = Object.fromEntries(D.regels.regels.map(r => [r.id, r]));
@@ -227,7 +227,7 @@
   const vandaag = () => new Date().toISOString().slice(0, 10);
   const leegProject = () => ({ invuller: "", datum: vandaag(), projectnaam: "", organisatie: "", afdeling: "" });
   let T = { p: leegProject(), a: {}, toel: {}, tabelversie: 2, handmatigTbb: "", keuze: {}, stap: 0, voor: "beide", filter: { kaders: [], moscow: [] }, open: [] };
-  // Tot en met 22 december 2026 vroeg de wizard apart naar de BIO2 (A), de bestuurslaag (A1) en de ABRO (E). Zet die antwoorden om.
+  // Tot en met 22 december 2026 vroeg de tool apart naar de BIO2 (A), de bestuurslaag (A1) en de ABRO (E). Zet die antwoorden om.
   function oudeIndeling(n) {
     const a = n.a; const org = a.bio2 === "nee" ? "privaat" : a.bestuurslaag;
     if (!org) return;                                        // bestuurslaag onbekend: vraag A opnieuw stellen
@@ -365,9 +365,9 @@
   const gebruiksduurTekst = () => T.a.gebruiksduur ? `${T.a.gebruiksduur} jaar` : "[aantal] jaar";
   function meldingen() {
     const open = PRODUCT.includes(T.a.type) && !T.a.gebruiksduur ? "De verwachte gebruiksduur (vraag F1) is niet ingevuld. Vul het aantal jaren nog in bij de eis over ondersteuning (D3.P.08)." : "";
-    const ai = T.a.ai === "onbekend" ? "Het is niet bekend of de levering AI bevat. De leverancier moet dit bij inschrijving opgeven (D2.AI.03); vul de wizard daarna opnieuw in."
+    const ai = T.a.ai === "onbekend" ? "Het is niet bekend of de levering AI bevat. De leverancier moet dit bij inschrijving opgeven (D2.AI.03); vul de tool daarna opnieuw in."
       : T.a.ai === "ja" && !T.a.ai_risico ? "Vraag I1 (hoog risico bij AI) is niet ingevuld. De eisen voor AI met een hoog risico ontbreken daardoor mogelijk."
-      : T.a.ai === "ja" && T.a.ai_risico === "onbekend" ? "Het risico van het AI-systeem is nog niet vastgesteld. De wizard gaat uit van een hoog risico; stel het risico vast vóór de aankoop." : "";
+      : T.a.ai === "ja" && T.a.ai_risico === "onbekend" ? "Het risico van het AI-systeem is nog niet vastgesteld. De tool gaat uit van een hoog risico; stel het risico vast vóór de aankoop." : "";
     const net = !T.a.internet ? "Vraag F2 (bereikbaar via internet) is niet ingevuld. De eis voor een penetratietest op elk niveau ontbreekt daardoor mogelijk." : "";
     const fiscaal = T.a.organisatie && T.a.organisatie !== "privaat" && !T.a.fiscaal ? "Vraag C1 (fiscale gegevens) is niet ingevuld. Gaat het om belastinggegevens, dan ontbreekt nu de tekst over de fiscale geheimhouding." : "";
     return [meldingOnderbouwing(), ...meldingenQuickscan(), ...meldingenVirbi(), ...meldingSector(), ...meldingDora(), meldingLocatie(), meldingGebruiksduur(), open, net, fiscaal, ai, meldingVelden()].filter(Boolean);
@@ -466,7 +466,7 @@
     if (!b.impact) return "Het belang voor de organisatie is nog niet bepaald (eigen BIA of impacttabel). Het belangniveau is daardoor niet bepaald en alle eisen worden getoond.";
     if (!T.a.organisatie) return "Vraag A (soort organisatie) is niet ingevuld. Daardoor is niet bepaald welke regels gelden en of het systeem cruciaal is.";
     if (laag() === "rijk" && !tbbBeoordeeld()) return "Het te beschermen belang van het eigen systeem is niet volledig beoordeeld. Voor het Rijk bepaalt die tabel of het systeem cruciaal is.";
-    if (b.bron === "baselinetoets" && b.hoog) return "De impact is hoog of zeer hoog. Deze wizard bepaalt alleen welke eisen in het programma van eisen komen. Of een aanvullende risicoanalyse nodig is, stelt u apart vast" + (T.a.organisatie === "privaat" ? "." : ", bijvoorbeeld met de Generieke Baselinetoets BIO2.");
+    if (b.bron === "baselinetoets" && b.hoog) return "De impact is hoog of zeer hoog. Deze tool bepaalt alleen welke eisen in het programma van eisen komen. Of een aanvullende risicoanalyse nodig is, stelt u apart vast" + (T.a.organisatie === "privaat" ? "." : ", bijvoorbeeld met de Generieke Baselinetoets BIO2.");
     return "";
   }
   const onderbouwingTekst = () => belangTekst().replace(/([^.])$/, "$1.") + quickscanTekst() + locatieTekst();
@@ -592,7 +592,7 @@
     let h = `<div class="stappen">${stappen.map((s, i) => `<span class="${i === T.stap ? "actief" : i < T.stap ? "klaar" : ""}">${i + 1}. ${esc(s.titel)}</span>`).join("")}</div>`;
     if (st.resultaat) h += resultaatHtml();
     else if (st.project) {
-      h += `<h2>Projectgegevens</h2><p class="uitleg">Deze gegevens komen bovenaan in de PDF en in de export naar Excel en CSV. Alle velden zijn verplicht. De gegevens blijven in deze browser; de wizard verstuurt ze niet.</p>
+      h += `<h2>Projectgegevens</h2><p class="uitleg">Deze gegevens komen bovenaan in de PDF en in de export naar Excel en CSV. Alle velden zijn verplicht. De gegevens blijven in deze browser; de tool verstuurt ze niet.</p>
         <div class="velden">${PROJECTVELDEN.map(v => `<div><label for="p-${v.k}">${esc(v.label)} <span class="verplicht-teken">*</span></label>
           ${v.type === "select"
             ? `<select id="p-${v.k}" data-project="${v.k}"><option value="">Kies...</option>${v.opties.map(o => `<option ${T.p[v.k] === o ? "selected" : ""}>${esc(o)}</option>`).join("")}</select>`
@@ -698,7 +698,7 @@
     return `<h3>Projectgegevens</h3><table class="kv">${kv}</table>${metMeldingen ? meldingen().map(m => `<p class="melding-pve"><strong>Let op.</strong> ${esc(m)}</p>`).join("") : ""}
       <h3>Gemaakte keuzes</h3><table><tr><th style="width:18%">Stap</th><th style="width:6%">Code</th><th>Vraag</th><th style="width:30%">Antwoord</th></tr>
       ${rijen.map(r => `<tr><td>${esc(r[0])}</td><td class="mono">${esc(r[1])}</td><td>${esc(r[2])}</td><td><strong>${esc(r[3])}</strong></td></tr>`).join("")}</table>
-      <p class="uitleg" style="margin-top:6px">Wizardversie: <span id="versieregel">${esc(versieTekst())}</span>.</p>`;
+      <p class="uitleg" style="margin-top:6px">Versie van de tool: <span id="versieregel">${esc(versieTekst())}</span>.</p>`;
   }
 
   // ---------- filters op norm en MoSCoW (leeg = alles) ----------
@@ -792,7 +792,7 @@
     const xs = cbbArtikelen(); if (!xs) return "";
     const vink = (id) => (D.eisen_per_bron[id] || []).map(esc).join(", ");
     return `<h3>Cbb: de zorgplicht van de eigen organisatie (${xs.length} artikelen)</h3>
-      <p class="uitleg">Letterlijke tekst van art. 6 tot en met 18 van het Cyberbeveiligingsbesluit. Deze plichten rusten op uw eigen organisatie en gaan niet als eis naar de leverancier. Bron: ${esc(D.kaders.Cbb.publicatie)}. Rechts staat welke eis uit de wizard het onderdeel uitwerkt; staat er niets, dan regelt u het buiten deze inkoop.</p>
+      <p class="uitleg">Letterlijke tekst van art. 6 tot en met 18 van het Cyberbeveiligingsbesluit. Deze plichten rusten op uw eigen organisatie en gaan niet als eis naar de leverancier. Bron: ${esc(D.kaders.Cbb.publicatie)}. Rechts staat welke eis uit de tool het onderdeel uitwerkt; staat er niets, dan regelt u het buiten deze inkoop.</p>
       ${xs.map(x => `<details><summary><strong>${esc(x.b.vindplaats)}</strong> ${esc(x.b.titel)}</summary><table>${x.regels.map(r => `<tr><td style="width:120px" class="mono">${esc(r.vindplaats)}</td><td>${esc(r.tekst)}</td><td style="width:130px" class="mono">${vink(r.id)}</td></tr>`).join("")}</table></details>`).join("")}`;
   }
   function bio2Gefilterd(w) { const s = bio2Set(w); return s && kaderOk(["BIO2"]) && moscowOk("must") ? s : null; }
@@ -847,7 +847,7 @@
     if (["NEN7510-1", "NEN7510-2", "NEN7512", "NEN7513", "NCS7510", "Wkkgz", "Begz", "BesluitLogging"].includes(k)) return T.a.nen7510 === "ja";
     return true;
   }
-  // Cbw en Cbb leggen de plicht bij de opdrachtgever; bij een leverancierseis zegt de wizard dat erbij
+  // Cbw en Cbb leggen de plicht bij de opdrachtgever; bij een leverancierseis zegt de tool dat erbij
   const plichtOpdrachtgever = (e, b) => e.domein !== "D1" && ["Cbw", "Cbb"].includes(D.bronnen[b].kader);
   const bronMetPlicht = (e) => (b) => bronLabel(b) + (plichtOpdrachtgever(e, b) ? " (grondslag: plicht van de opdrachtgever)" : "");
   const bronnenVan = (e) => e.bronnen.filter(bronGeldt);
@@ -1075,7 +1075,7 @@
       const items = Object.values(D.bronnen).filter(b => b.kader === code);
       const metNiv = items.some(b => b.niveaus);
       const open = !kd.volledig || (focus && D.bronnen[focus] && D.bronnen[focus].kader === code);
-      h += `<h3 id="k-${esc(code)}">${esc(kd.naam)} <span class="mono">(${items.length})</span></h3><p class="uitleg">${esc(kd.publicatie || "")}<br><strong>In de wizard:</strong> ${esc(volledigheid(code))}.${kd.link ? " " + bronLink(kd) : ""} <button data-normexport="${esc(code)}" style="margin-left:8px">Excel van deze norm</button></p>
+      h += `<h3 id="k-${esc(code)}">${esc(kd.naam)} <span class="mono">(${items.length})</span></h3><p class="uitleg">${esc(kd.publicatie || "")}<br><strong>In de tool:</strong> ${esc(volledigheid(code))}.${kd.link ? " " + bronLink(kd) : ""} <button data-normexport="${esc(code)}" style="margin-left:8px">Excel van deze norm</button></p>
         <details ${open ? "open" : ""}><summary>${kd.volledig ? "Volledig kader tonen" : "Tonen"}</summary>
         <table><tr><th style="width:${items.some(b => b.tekst) ? 62 : metNiv ? 34 : 30}%">Vindplaats</th>${metNiv ? '<th style="width:16%">Niveaus</th>' : ""}<th>Eisen</th></tr>${items.map(b => `<tr id="b-${esc(b.id)}" ${b.id === focus ? 'style="background:#FFF6E0"' : ""}><td>${b.ouder ? "" : "<strong>"}${esc(bronLabel(b.id))}${b.titel ? " " + esc(b.titel) : ""}${b.ouder ? "" : "</strong>"}${b.status && b.status !== "actief" ? ` <span class="tag aanbevolen">${esc({ geen: "geen overheidsmaatregel", verplaatst: "verplaatst", vervallen: "vervallen" }[b.status])}</span>` : ""}${b.cbw === false ? ' <span class="tag normatief">buiten reikwijdte Cbw</span>' : ""}${b.rectificatie ? ` <span class="tag aanbevolen" title="${esc(b.rectificatie.join("; "))}">gerectificeerd</span>` : ""}${b.kader === "ISO27002" ? `<br><span style="font-size:.82rem">Doel (eigen woorden): ${esc(D.beheersmaatregelen.per_nummer[b.id.split(":")[1]].doel)}</span>` : ""}${b.tekst ? `<br><span style="font-size:.82rem;white-space:pre-line">${esc(b.tekst)}</span>` : ""}${b.toelichting ? `<br><span class="mono">${esc(b.toelichting)}</span>` : ""}${duidingHtml(b.id)}</td>
           ${metNiv ? `<td class="mono">${(b.niveaus || []).map(n => TBB_KORT[n] || n).join(", ")}</td>` : ""}
@@ -1096,7 +1096,7 @@
   function exportGegevens() {
     const w = waarden(); const doms = VOOR[voor()].domeinen;
     const kop = [["Eisenset voor", VOOR[voor()].label]].concat(filterActief() ? [["Filter", filterTekst()]] : [], PROJECTVELDEN.map(v => [v.label, T.p[v.k]]),
-      [["Onderbouwing", onderbouwingTekst()], ["Grondslag", grondslagTekst()], ...(voorrangTekst() ? [["Verhouding tussen de normen", voorrangTekst()]] : [])], meldingen().map(m => ["Let op", m]), versiecontrole.soort === "verouderd" ? [["Let op", "Gemaakt met een verouderde versie van de wizard: " + versieTekst() + "."]] : []);
+      [["Onderbouwing", onderbouwingTekst()], ["Grondslag", grondslagTekst()], ...(voorrangTekst() ? [["Verhouding tussen de normen", voorrangTekst()]] : [])], meldingen().map(m => ["Let op", m]), versiecontrole.soort === "verouderd" ? [["Let op", "Gemaakt met een verouderde versie van de tool: " + versieTekst() + "."]] : []);
     const eisen = selectie().filter(e => doms.includes(e.domein)).filter(filterOk).map(e => {
       const k = keuze(e);
       return [e.id, e.domein, catLabel[e.categorie], e.titel, tekstVan(e, "eis"), tekstVan(e, "pve_tekst"), effNiveau(e), effMoscow(e),
@@ -1120,12 +1120,12 @@
     // Tekst die met = + - of @ begint, krijgt een apostrof zodat Excel er geen formule van maakt.
     const cel = (x) => `"${String(x ?? "").replace(/\s*[\r\n\u2028\u2029]+\s*/g, " ").replace(/^(?=[=+\-@])/, "'").replace(/"/g, '""')}"`;
     const rij = (r) => r.map(cel).join(";"); const g = exportGegevens();
-    const uit = ["Projectgegevens", ...g.kop.map(rij), rij(["Wizardversie", versieTekst()]), "", "Gemaakte keuzes", "stap;code;vraag;antwoord", ...g.keuzes.map(rij), "", "Eisenset", EXPORTKOLOMMEN.join(";"),
+    const uit = ["Projectgegevens", ...g.kop.map(rij), rij(["Versie van de tool", versieTekst()]), "", "Gemaakte keuzes", "stap;code;vraag;antwoord", ...g.keuzes.map(rij), "", "Eisenset", EXPORTKOLOMMEN.join(";"),
       ...g.eisen.map(rij), ...g.bio2.map(rij), ...g.abro.map(rij)];
-    download(new Blob(["\ufeff" + uit.join("\r\n")], { type: "text/csv;charset=utf-8" }), `inkoop-wizard-${bestandsnaam()}-${voor()}.csv`);
+    download(new Blob(["\ufeff" + uit.join("\r\n")], { type: "text/csv;charset=utf-8" }), `inkoopselectietool-${bestandsnaam()}-${voor()}.csv`);
   }
   function excel() {
-    const g = exportGegevens(); const naam = `inkoop-wizard-${bestandsnaam()}-${voor()}`;
+    const g = exportGegevens(); const naam = `inkoopselectietool-${bestandsnaam()}-${voor()}`;
     const datum = T.p.datum ? new Date(T.p.datum + "T12:00").toLocaleDateString("nl-NL", { day: "numeric", month: "long", year: "numeric" }) : "";
     const leeg = { stijl: "gewoon", cellen: [], hoogte: 12 };
     const overzicht = { naam: "Overzicht", breedtes: [34, 9, 62, 62], rijen: [
@@ -1133,7 +1133,7 @@
       ...g.kop.map(([k, w]) => ({ stijl: "gewoon", stijlen: ["label", "gewoon", k === "Let op" ? "letop" : "gewoon"], cellen: [k, "", k === "Datum" ? datum : w] })),
       leeg, { stijl: "tussenkop", cellen: ["Gemaakte keuzes"] }, { stijl: "kop", cellen: ["Stap", "Code", "Vraag", "Antwoord"] },
       ...g.keuzes.map(r => ({ stijl: "cel", stijlen: ["cel", "cel", "cel", "vet"], cellen: r })),
-      leeg, { stijl: "gewoon", cellen: ["Wizardversie", "", `${versieTekst()}. Pilot, opmaat naar ICO 1.5; de inhoud is nog niet vastgesteld.`] }] };
+      leeg, { stijl: "gewoon", cellen: ["Versie van de tool", "", `${versieTekst()}. Concept; de inhoud is nog niet vastgesteld.`] }] };
     const EISKOP = ["Code", "Titel", "Eis", "Tekst voor het programma van eisen", "Niveau", "MoSCoW", "Toepassen", "Motivering", "Verificatie", "Keuze van de opdrachtgever, geen norm", "Bronnen", "Categorie"];
     const eisblad = (bladnaam, rijen) => ({ naam: bladnaam, kop: 1, vast: 2, breedtes: [13, 32, 62, 62, 12, 10, 11, 28, 42, 34, 42, 26],
       rijen: [{ stijl: "kop", cellen: EISKOP }, ...rijen.map(r => ({ stijl: "cel", stijlen: ["vet", "vet"], cellen: [r[0], r[3], r[4], r[5], r[6], r[7], r[8], r[9], r[10], String(r[12] || "").split(" | ").join("\n"), r[11].split(" | ").join("\n"), r[2]] }))] });
@@ -1146,10 +1146,10 @@
     if (g.bio2.length) bladen.push({ naam: g.bio2[0][0].startsWith("Cbb") ? "Cbb zorgplicht" : "BIO2 en ISO 27002", kop: 1, vast: 1, breedtes: [18, 42, 120, 32],
       rijen: [{ stijl: "kop", cellen: ["Code", "Titel", g.bio2[0][0].startsWith("Cbb") ? "Letterlijke tekst" : "Doel of overheidsmaatregel (letterlijke tekst)", "Soort"] }, ...g.bio2.map(r => { const bm = r[0].startsWith("ISO"); return { stijl: bm ? "grijs" : "cel", stijlen: bm ? ["grijsvet", "grijsvet"] : ["cel"], cellen: [r[0], bm || r[0].startsWith("Cbb") ? r[3] : "", r[4], r[2]] }; })] });
     download(maakXlsx({ bladen, eigenschappen: { titel: naam, onderwerp: `Inkoopeisen informatiebeveiliging voor ${T.p.projectnaam || "een inkoop"}; ${VOOR[voor()].label.toLowerCase()}`,
-      auteur: T.p.invuller, bedrijf: T.p.organisatie, trefwoorden: "#inkoopeisen, #informatiebeveiliging, #BIO2, #Cbw, #ICO",
+      auteur: T.p.invuller, bedrijf: T.p.organisatie, trefwoorden: "#inkoopeisen, #informatiebeveiliging, #BIO2, #Cbw",
       opmerkingen: `${onderbouwingTekst()} Grondslag: ${grondslagTekst()}.` } }), naam + ".xlsx");
   }
-  // ---------- een norm in Excel: de norm zelf (blauwe koppen) met wat de wizard eraan toevoegt (bruine koppen) ----------
+  // ---------- een norm in Excel: de norm zelf (blauwe koppen) met wat de tool eraan toevoegt (bruine koppen) ----------
   function normExcel(code) {
     const kd = D.kaders[code]; const items = Object.values(D.bronnen).filter(b => b.kader === code); const eis = Object.fromEntries(D.eisen.map(e => [e.id, e]));
     const DR = D.dreigingen.dreigingen; const drNaam = Object.fromEntries(DR.map(d => [d.code, d]));
@@ -1168,7 +1168,7 @@
       ["Dreigingen", 38, 1, b => codes(b).map(c => `${c} ${(drNaam[c] || {}).naam || ""}`.trim()).join("\n")],
       ["Gevolg operationeel", 48, 1, b => (duiding(b).gevolg || {}).operationeel], ["Gevolg bestuurlijk", 48, 1, b => (duiding(b).gevolg || {}).bestuurlijk], ["Werking", 48, 1, b => duiding(b).werking],
       ["Tekst voor het programma van eisen", 54, 1, b => (duiding(b).pve || {}).tekst], ["Status toevoeging", 14, 1, b => duiding(b).status || (maatregel(b) || {}).status], ["Opmerkingen", 40, 1, b => duiding(b).opmerkingen],
-      ["Eisen in de wizard", 44, 1, b => (D.eisen_per_bron[b.id] || []).map(i => `${i} ${eis[i].titel}`).join("\n")]
+      ["Eisen in de tool", 44, 1, b => (D.eisen_per_bron[b.id] || []).map(i => `${i} ${eis[i].titel}`).join("\n")]
     ].filter((k, i) => i === 0 || items.some(b => k[3](b)));
     const norm = { naam: "Norm", kop: 1, vast: 1, breedtes: KOL.map(k => k[1]), rijen: [{ stijl: "kop", stijlen: KOL.map(k => k[2] ? "kopeigen" : "kop"), cellen: KOL.map(k => k[0]) },
       ...items.map(b => { const groep = !b.ouder && items.some(x => x.ouder === b.id); return { stijl: groep ? "grijs" : "cel", stijlen: [groep ? "grijsvet" : "vet"], cellen: KOL.map(k => k[3](b) || "") }; })] };
@@ -1176,7 +1176,7 @@
     const EK = [["Code", 13], ["Titel", 32], ["Domein", 26], ["Eis", 64], ["Tekst voor het programma van eisen", 64], ["Extra tekst in bepaalde gevallen", 50], ["Geldt wanneer", 32], ["MoSCoW", 10], ["Verificatie belangniveau laag", 32], ["Verificatie belangniveau midden", 32], ["Verificatie belangniveau hoog", 32], ["Vindplaats in deze norm", 28], ["Andere bronnen", 34], ["Status", 12]];
     const open = (e, t) => invulplek((e.invulvelden || []).reduce((x, v) => x.replaceAll(`{veld:${v.id}}`, `[in te vullen: ${v.label}, bijvoorbeeld ${v.voorbeeld}]`), String(t || "")));
     const perNiveau = (e) => Object.entries(e.per_niveau || {}).map(([n, t]) => `\nBelangniveau ${BELANG_LABEL[n]}: ${t}`).join("");
-    const eisen = { naam: "Eisen in de wizard", kop: 1, vast: 1, breedtes: EK.map(k => k[1]), rijen: [{ stijl: "kopeigen", cellen: EK.map(k => k[0]) }, ...gekoppeld.map(e => ({ stijl: "cel", stijlen: ["vet", "vet"], cellen: [
+    const eisen = { naam: "Eisen in de tool", kop: 1, vast: 1, breedtes: EK.map(k => k[1]), rijen: [{ stijl: "kopeigen", cellen: EK.map(k => k[0]) }, ...gekoppeld.map(e => ({ stijl: "cel", stijlen: ["vet", "vet"], cellen: [
       e.id, e.titel, DOMEINEN[e.domein][0], open(e, e.eis + perNiveau(e)), open(e, e.pve_tekst), open(e, (e.aanvullingen || []).map(a => `Bij ${EXTRA[a.als] || a.als}: ${a.tekst}`).join("\n")), regelTekst(e.activatie), e.moscow,
       e.verificatie.n1, e.verificatie.n2, e.verificatie.n3, e.bronnen.filter(b => D.bronnen[b].kader === code).map(b => D.bronnen[b].vindplaats).join("\n"), e.bronnen.filter(b => D.bronnen[b].kader !== code).map(bronLabel).join("\n"), e.status] }))] };
     const gebruikt = [...new Set(items.flatMap(codes))].sort();
@@ -1186,14 +1186,14 @@
     const uitleg = { naam: "Toelichting", breedtes: [28, 110], rijen: [{ stijl: "titel", cellen: [kd.naam] }, leeg,
       regel("Bron", kd.publicatie || ""), regel("Adres", kd.link || ""), regel("In deze lijst", volledigheid(code) + "."),
       ...(zonderTekst ? [regel("Normtekst", "De tekst van de norm staat niet in dit bestand. Raadpleeg daarvoor de bron.")] : []), leeg,
-      regel("Tabblad Norm", `Blauwe koppen: overgenomen uit de norm. ${eigen.length ? "Bruine koppen: toegevoegd door de wizard, geen onderdeel van de norm (" + eigen.join(", ") + ")." : "Er zijn nog geen eigen gegevens toegevoegd."}`),
-      ...(gekoppeld.length ? [regel("Tabblad Eisen in de wizard", `De ${gekoppeld.length} ${gekoppeld.length === 1 ? "eis" : "eisen"} die naar deze norm ${gekoppeld.length === 1 ? "verwijst" : "verwijzen"}, los van uw antwoorden. Of een eis bij een inkoop geldt, bepaalt de wizard.`)] : []),
+      regel("Tabblad Norm", `Blauwe koppen: overgenomen uit de norm. ${eigen.length ? "Bruine koppen: toegevoegd door de tool, geen onderdeel van de norm (" + eigen.join(", ") + ")." : "Er zijn nog geen eigen gegevens toegevoegd."}`),
+      ...(gekoppeld.length ? [regel("Tabblad Eisen in de tool", `De ${gekoppeld.length} ${gekoppeld.length === 1 ? "eis" : "eisen"} die naar deze norm ${gekoppeld.length === 1 ? "verwijst" : "verwijzen"}, los van uw antwoorden. Of een eis bij een inkoop geldt, bepaalt de tool.`)] : []),
       ...(gebruikt.length ? [regel("Tabblad Dreigingen", "De dreigingen die in de lijst voorkomen, met uitleg.")] : []),
-      regel("Status", "Concept betekent: nog niet beoordeeld. De toevoegingen zijn een hulpmiddel en geen vastgestelde uitleg van de norm."), regel("Wizardversie", versieTekst() + "."), leeg,
+      regel("Status", "Concept betekent: nog niet beoordeeld. De toevoegingen zijn een hulpmiddel en geen vastgestelde uitleg van de norm."), regel("Versie van de tool", versieTekst() + "."), leeg,
       regel("Let op", "Dit is een momentopname. Alleen de officiële publicatie is geldig; controleer de tekst daar voordat u hem gebruikt.")] };
-    const naam = `norm-${code}-inkoopwizard-${D.meta.versie}`;
-    download(maakXlsx({ bladen: [uitleg, norm].concat(gekoppeld.length ? [eisen] : [], gebruikt.length ? [dreig] : []), eigenschappen: { titel: naam, onderwerp: `${kd.naam}, met de duiding en de eisen uit de Inkoop-wizard`, auteur: "Inkoop-wizard", bedrijf: "",
-      trefwoorden: `#${code}, #norm, #inkoopeisen, #informatiebeveiliging, #ICO`, opmerkingen: `Overzicht van ${items.length} normregels uit ${kd.naam} met toevoegingen uit de Inkoop-wizard. Bron: ${kd.publicatie || ""}` } }), naam + ".xlsx");
+    const naam = `norm-${code}-inkoopselectietool-${D.meta.versie}`;
+    download(maakXlsx({ bladen: [uitleg, norm].concat(gekoppeld.length ? [eisen] : [], gebruikt.length ? [dreig] : []), eigenschappen: { titel: naam, onderwerp: `${kd.naam}, met de duiding en de eisen uit de Inkoopselectietool`, auteur: "Inkoopselectietool", bedrijf: "",
+      trefwoorden: `#${code}, #norm, #inkoopeisen, #informatiebeveiliging`, opmerkingen: `Overzicht van ${items.length} normregels uit ${kd.naam} met toevoegingen uit de Inkoopselectietool. Bron: ${kd.publicatie || ""}` } }), naam + ".xlsx");
   }
   document.addEventListener("click", (ev) => { const b = ev.target.closest && ev.target.closest("[data-normexport]"); if (b) normExcel(b.dataset.normexport); });
   function bestandsnaam() { return (T.filter.kaders.length ? T.filter.kaders.join("-") + "-" : "") + ((T.p.projectnaam || "export").replace(/[^\p{L}\p{N} ._-]/gu, "").trim().replace(/\s+/g, "-") || "export") + "-" + (T.p.datum || vandaag()); }
@@ -1245,7 +1245,7 @@
     const fw = $("filter-wis"); if (fw) fw.addEventListener("click", () => { T.filter = { kaders: [], moscow: [] }; bewaar(); const y = window.scrollY; render(); window.scrollTo(0, y); });
     w.querySelectorAll("input[name=voor]").forEach(r => r.addEventListener("change", () => { T.voor = r.value; bewaar(); render(); }));
     const pd = $("pdf"); if (pd) pd.addEventListener("click", () => window.print());
-    const bw = $("bewaar"); if (bw) bw.addEventListener("click", () => download(new Blob([JSON.stringify(T, null, 1)], { type: "application/json" }), `inkoop-wizard-${bestandsnaam()}.json`));
+    const bw = $("bewaar"); if (bw) bw.addEventListener("click", () => download(new Blob([JSON.stringify(T, null, 1)], { type: "application/json" }), `inkoopselectietool-${bestandsnaam()}.json`));
     const ld = $("laad"); if (ld) ld.addEventListener("change", async () => { try { T = normaliseer(JSON.parse(await ld.files[0].text())); bewaar(); render(); } catch (e) { alert("Dit bestand kan niet worden gelezen."); } });
   }
   // ---------- startvenster ----------
@@ -1253,23 +1253,23 @@
     const kaders = Object.entries(D.kaders).map(([c, k]) => `<tr><td><strong>${esc(k.naam)}</strong><br><span class="uitleg">${esc(k.publicatie || "")}</span>${k.link ? `<br>${bronLink(k)}` : ""}</td><td>${esc(volledigheid(c))}</td><td><button data-normexport="${esc(c)}" aria-label="Excel van ${esc(k.naam)}">Excel</button></td></tr>`).join("");
     return `
       <h3>Disclaimer</h3>
-      <p>Dit is een <strong>pilot</strong> en de opmaat naar ICO 1.5 (Inkoopeisen Cybersecurity Overheid). De inhoud is nog niet vastgesteld door een beheerder. De teksten van de BIO2 en de ABRO 2026 komen uit de vastgestelde publicaties; de koppeling van eisen aan die bronnen en de verwijzingen naar andere kaders worden nog getoetst. De wizard is een hulpmiddel en geen juridisch advies. Hij vervangt de eigen risicoanalyse, de afweging van de inkoper en de vaststelling door bijvoorbeeld NBIV niet. Controleer de uitkomst altijd voordat u eisen in een aanbesteding opneemt.</p>
-      <p>Uw antwoorden blijven in deze browser (lokale opslag). De wizard verstuurt ze niet.</p>
-      <p>Bij het openen vraagt de wizard op <span class="mono">${esc(D.meta.adres)}</span> welke versie de laatste is. Daarbij gaan geen antwoorden mee; de beheerder van die website kan wel uw IP-adres zien. Zonder internet werkt de wizard gewoon, maar dan is de versie niet gecontroleerd. U kunt de wizard ook <a href="${esc(D.meta.adres)}inkoop-wizard.html" download="inkoop-wizard.html">als los html-bestand downloaden</a>.</p>
+      <p>Deze tool selecteert per inkoop de passende eisen. Hij is nog een <strong>concept</strong>: de inhoud is niet vastgesteld. De teksten van de BIO2 en de ABRO 2026 komen uit de vastgestelde publicaties; de koppeling van eisen aan die bronnen en de verwijzingen naar andere kaders worden nog getoetst. De tool is een hulpmiddel en geen juridisch advies. Hij vervangt de eigen risicoanalyse, de afweging van de inkoper en de vaststelling door bijvoorbeeld NBIV niet. Controleer de uitkomst altijd voordat u eisen in een aanbesteding opneemt.</p>
+      <p>Uw antwoorden blijven in deze browser (lokale opslag). De tool verstuurt ze niet.</p>
+      <p>Bij het openen vraagt de tool op <span class="mono">${esc(D.meta.adres)}</span> welke versie de laatste is. Daarbij gaan geen antwoorden mee; de beheerder van die website kan wel uw IP-adres zien. Zonder internet werkt de tool gewoon, maar dan is de versie niet gecontroleerd. U kunt de tool ook <a href="${esc(D.meta.adres)}inkoopselectietool.html" download="inkoopselectietool.html">als los html-bestand downloaden</a>.</p>
       <h3>Doel</h3>
-      <p>De wizard helpt bij het opstellen van informatiebeveiligingseisen in de eerste twee stappen van een inkoop: de behoeftestelling en het programma van eisen. Op basis van uw antwoorden selecteert hij de eisen die wettelijk of normatief van toepassing zijn, met de bron per eis.</p>
+      <p>De tool helpt bij het opstellen van informatiebeveiligingseisen in de eerste twee stappen van een inkoop: de behoeftestelling en het programma van eisen. Op basis van uw antwoorden selecteert hij de eisen die wettelijk of normatief van toepassing zijn, met de bron per eis.</p>
       <h3>Niveaus</h3>
       <ul>
-        <li><strong>Verplicht, normatief, aanbevolen.</strong> Verplichte eisen volgen uit een wet of kader dat voor uw organisatie geldt; geldt dat kader niet, dan toont de wizard de eis als normatief. Normatieve eisen kunt u met motivering buiten toepassing laten. Aanbevolen eisen zijn goede praktijk.</li>
+        <li><strong>Verplicht, normatief, aanbevolen.</strong> Verplichte eisen volgen uit een wet of kader dat voor uw organisatie geldt; geldt dat kader niet, dan toont de tool de eis als normatief. Normatieve eisen kunt u met motivering buiten toepassing laten. Aanbevolen eisen zijn goede praktijk.</li>
         <li><strong>MoSCoW.</strong> Per eis kunt u must, should, could of won't kiezen voor het programma van eisen.</li>
-        <li><strong>Belangniveau laag, midden of hoog.</strong> Volgt uit het belang van het proces of de applicatie voor de organisatie: de uitkomst van een eigen BIA of van de impacttabel, op de schaal van bijlage 2 van de Cyberbeveiligingsregeling sector overheid. Zeer laag of laag geeft belangniveau laag, middel geeft midden, hoog of zeer hoog geeft hoog. Belangniveau laag is de ondergrens en is voor iedereen gelijk; de Cbw, de BIO2 en de AVG bepalen de grondslag. Het niveau bepaalt welke zwaardere eisen gelden en hoe zwaar de verificatie bij de leverancier is. Het belangniveau is een hulpmiddel van de wizard en geen norm. Het gaat over het proces of de applicatie. Het is iets anders dan het borgingsniveau uit PLC (Proportioneel Leveranciers- en Contractbeheer, IBD), dat over de leverancier gaat; de uitkomsten kunnen verschillen.</li>
+        <li><strong>Belangniveau laag, midden of hoog.</strong> Volgt uit het belang van het proces of de applicatie voor de organisatie: de uitkomst van een eigen BIA of van de impacttabel, op de schaal van bijlage 2 van de Cyberbeveiligingsregeling sector overheid. Zeer laag of laag geeft belangniveau laag, middel geeft midden, hoog of zeer hoog geeft hoog. Belangniveau laag is de ondergrens en is voor iedereen gelijk; de Cbw, de BIO2 en de AVG bepalen de grondslag. Het niveau bepaalt welke zwaardere eisen gelden en hoe zwaar de verificatie bij de leverancier is. Het belangniveau is een hulpmiddel van de tool en geen norm. Het gaat over het proces of de applicatie. Het is iets anders dan het borgingsniveau uit PLC (Proportioneel Leveranciers- en Contractbeheer, IBD), dat over de leverancier gaat; de uitkomsten kunnen verschillen.</li>
         <li><strong>TBB-niveau (ABRO 2026).</strong> TBB4 Departementaal VERTROUWELIJK, TBB3 Stg. CONFIDENTIEEL, TBB2 Stg. GEHEIM, TBB1 Stg. ZEER GEHEIM. Voor de ABRO telt wat de leverancier in handen krijgt; de TBB van het eigen systeem (alleen Rijk) bepaalt of dat systeem cruciaal is. Het niveau en de aard van de opdracht bepalen welke ABRO-eisen gelden. Eisen met een open bolletje uit bijlage 11 waarvan de voorwaarde nog onbekend is, staan op should.</li>
         <li><strong>Domeinen.</strong> D1 eigen organisatie, D2 de leverancier als organisatie, D3 het product of de dienst.</li>
       </ul>
       <h3>Bronnen</h3>
       <p>De eisen verwijzen naar deze kaders. Alleen kaders met "volledig" staan er helemaal in; van de sectorregelingen staan alleen de zorgplichtartikelen erin en van de andere alleen de artikelen waarnaar een eis verwijst. Delen van die kaders zonder eis ziet u dus (nog) niet. Onder "Bronnen en relaties" ziet u per artikel of maatregel de duiding en welke eisen eraan hangen.</p>
-      <p><strong>Excel per norm.</strong> Met de knop Excel haalt u een norm op in een overzichtelijke lijst. De blauwe kolommen komen uit de norm. De bruine kolommen hebben wij toegevoegd: beschikbaarheid, integriteit en vertrouwelijkheid, dreigingen, het gevolg als de maatregel ontbreekt, en de eisen in deze wizard.</p>
-      <table class="normen"><tr><th>Norm en bron</th><th style="width:30%">In deze wizard</th><th style="width:95px">Lijst</th></tr>${kaders}</table>
+      <p><strong>Excel per norm.</strong> Met de knop Excel haalt u een norm op in een overzichtelijke lijst. De blauwe kolommen komen uit de norm. De bruine kolommen hebben wij toegevoegd: beschikbaarheid, integriteit en vertrouwelijkheid, dreigingen, het gevolg als de maatregel ontbreekt, en de eisen in deze tool.</p>
+      <table class="normen"><tr><th>Norm en bron</th><th style="width:30%">In deze tool</th><th style="width:95px">Lijst</th></tr>${kaders}</table>
       <h3>Gebruik</h3>
       <ol>
         <li>Vul de projectgegevens in.</li>
