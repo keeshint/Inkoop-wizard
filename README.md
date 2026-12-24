@@ -1,26 +1,26 @@
-# Inkoop-wizard
+# Inkoopselectietool
 
-Open set eisen voor veilig inkopen door de overheid, met een wizard die per inkoop de passende eisen selecteert.
+Open set eisen voor veilig inkopen door de overheid, met een selectietool die per inkoop de passende eisen kiest.
 
-> **Status: pilot, opmaat naar ICO 1.5.** Transparante proefomgeving voor projectleden, waarin de inhoud en werkwijze van ICO 1.5 (Inkoopeisen Cybersecurity Overheid) worden uitgewerkt. De inhoud is nog niet vastgesteld. Op termijn gaat het beheer naar het CIP, in opdracht van BZK.
+> **Status: concept.** De inhoud is nog niet vastgesteld.
 
-**Wizard:** https://keeshint.github.io/Inkoop-wizard/
+**Tool:** https://keeshint.github.io/Inkoop-wizard/
 
-## Wat de wizard doet
+## Wat de tool doet
 
-De wizard ondersteunt stap 1 (initiatief en behoefte) en stap 2 (voorbereiden en selecteren) van een inkoop. Na contractering gebruiken organisaties hun eigen tooling voor contract- en leveranciersmanagement.
+De tool ondersteunt stap 1 (initiatief en behoefte) en stap 2 (voorbereiden en selecteren) van een inkoop. Na contractering gebruiken organisaties hun eigen tooling voor contract- en leveranciersmanagement.
 
-1. **Organisatiecontext**: soort organisatie (Rijk of zbo, decentraal, waterschap, andere BIO2-organisatie, of een bedrijf of instelling buiten de overheid), Cbw, sector, persoonsgegevens, zorg, soort product of dienst, inkoopvoorwaarden, AI. Hieruit volgt welke grondslag bij de eisen staat: de BIO2 alleen bij overheden, een sectorregeling alleen bij de eigen sector, de UV 2024/2690 alleen bij digitale dienstverleners (Cbb art. 4). Is een bedrijf een financiële entiteit, dan vraagt de wizard naar DORA (Verordening (EU) 2022/2554, die voorgaat op de zorgplicht van de Cbw: Cbw art. 22) en toont hij per contractelement uit DORA art. 30 welke eis dat dekt.
+1. **Organisatiecontext**: soort organisatie (Rijk of zbo, decentraal, waterschap, andere BIO2-organisatie, of een bedrijf of instelling buiten de overheid), Cbw, sector, persoonsgegevens, zorg, soort product of dienst, inkoopvoorwaarden, AI. Hieruit volgt welke grondslag bij de eisen staat: de BIO2 alleen bij overheden, een sectorregeling alleen bij de eigen sector, de UV 2024/2690 alleen bij digitale dienstverleners (Cbb art. 4). Is een bedrijf een financiële entiteit, dan vraagt de tool naar DORA (Verordening (EU) 2022/2554, die voorgaat op de zorgplicht van de Cbw: Cbw art. 22) en toont hij per contractelement uit DORA art. 30 welke eis dat dekt.
 2. **Te beschermen belang van het eigen systeem**: alleen voor het Rijk en zbo's (bijlage 1 Cbr, letterlijke tekst). De uitkomst bepaalt of het systeem cruciaal is en zegt niets over de leverancier.
 3. **Wat krijgt de leverancier in handen?**: quickscan, gerubriceerde informatie en andere belangen die de nationale veiligheid raken. Hieruit volgt of het VIRBI 2025, de ABRO 2026, allebei of geen van beide geldt, en op welk TBB-niveau. Een bedrijf ziet deze stap alleen als het zelf een ABRO-opdracht uitvoert en het belang bij deze leverancier komt.
 
-   Het VIRBI 2025 hoort bij de informatie, de ABRO bij de opdracht. Geldt de ABRO, dan staan de eisen aan de leverancier daarin. Krijgt een leverancier van het Rijk alleen informatie met rubricering Dep. VERTROUWELIJK zonder risico voor de nationale veiligheid, dan geldt D2.14. De maatregelen uit de bijlage van het VIRBI staan niet in de wizard, want die richten zich tot de Rijksdienst.
+   Het VIRBI 2025 hoort bij de informatie, de ABRO bij de opdracht. Geldt de ABRO, dan staan de eisen aan de leverancier daarin. Krijgt een leverancier van het Rijk alleen informatie met rubricering Dep. VERTROUWELIJK zonder risico voor de nationale veiligheid, dan geldt D2.14. De maatregelen uit de bijlage van het VIRBI staan niet in de tool, want die richten zich tot de Rijksdienst.
 
-   De Quickscan nationale veiligheid hoort bij de Toolbox veilig inkopen van de NCTV en gaat aan de wizard vooraf: de toolbox signaleert of er een risico voor de nationale veiligheid is, de wizard bepaalt welke eisen in het programma van eisen komen. De wizard verwijst naar de toolbox en neemt de vragen niet over. De uitkomst komt in de onderbouwing en geeft meldingen in deze stap en bij vraag B99 (locatie en jurisdictie), maar zet zelf geen eisen aan. Alleen D2.08 krijgt bij een risico een aanvulling: toestemming vooraf voor nieuwe onderaannemers met toegang.
+   De Quickscan nationale veiligheid hoort bij de Toolbox veilig inkopen van de NCTV en gaat aan de tool vooraf: de toolbox signaleert of er een risico voor de nationale veiligheid is, de tool bepaalt welke eisen in het programma van eisen komen. De tool verwijst naar de toolbox en neemt de vragen niet over. De uitkomst komt in de onderbouwing en geeft meldingen in deze stap en bij vraag B99 (locatie en jurisdictie), maar zet zelf geen eisen aan. Alleen D2.08 krijgt bij een risico een aanvulling: toestemming vooraf voor nieuwe onderaannemers met toegang.
 4. **Reikwijdte ABRO**: alleen als de ABRO geldt.
 5. **Belang voor de organisatie (BIA of impacttabel)**: kies de uitkomst van een eigen BIA (zeer laag t/m zeer hoog, met verplichte verwijzing) of schat de business impact in met de impacttabel. Voor bedrijven is de tabel alleen een hulpmiddel. De tabel heeft de 21 aspecten van bijlage 2 van de Cyberbeveiligingsregeling sector overheid (Cbr); per cel is de letterlijke tekst te tonen. Het hoogste aspect geeft het belang. Of het systeem cruciaal is, hangt af van de bestuurslaag: decentraal bij hoog of zeer hoog (art. 4, derde lid, Cbr), Rijk bij TBB3 of hoger (tweede lid), waterschap bij hoog of zeer hoog (art. 7, tweede lid, Cyberbeveiligingsregeling IenW). Zeer laag of laag geeft belangniveau laag, middel geeft midden, hoog of zeer hoog geeft hoog. De tabel geeft ook een indicatief BIV-profiel en de hersteldoelen RPO en RTO. De soevereiniteitseisen gelden alleen als een BIA of risicoanalyse (ook die voor nationale veiligheid) een risico door locatie of jurisdictie toont; de opdrachtgever vult dan verplicht in welk document dat risico toont en welk risico het is.
 
-   De impacttabel is geen baselinetoets. De Generieke Baselinetoets BIO2 bepaalt of een aanvullende risicoanalyse nodig is; de wizard bepaalt welke eisen in het programma van eisen komen. Daarom telt aspect 21 (privacy) in de wizard mee en in de toets niet. De korte celteksten zijn wel uit de toets overgenomen.
+   De impacttabel is geen baselinetoets. De Generieke Baselinetoets BIO2 bepaalt of een aanvullende risicoanalyse nodig is; de tool bepaalt welke eisen in het programma van eisen komen. Daarom telt aspect 21 (privacy) in de tool mee en in de toets niet. De korte celteksten zijn wel uit de toets overgenomen.
 6. **Eisen en export**: de eisen die van toepassing zijn, per domein, met MoSCoW, toepassingsafweging, verificatie per belangniveau en bronnen. Export als Excel, CSV of PDF; antwoorden opslaan en later weer laden. De eisen staan per norm in een uitklapbare lijst, met een keuze voor leverancier, eigen organisatie of beide. Een eis die op meer normen steunt, staat onder elk van die normen; in de PDF en de volledige download staat hij één keer. Per norm is er ook een eigen download.
 
 | Domein | Betekenis | Waar de eis terechtkomt |
@@ -33,11 +33,11 @@ De wizard ondersteunt stap 1 (initiatief en behoefte) en stap 2 (voorbereiden en
 
 De eisen op belangniveau laag zijn gelijk voor elke organisatie. Alleen de grondslag verschilt: de Cbw (art. 21) en het Cbb, de BIO2, de AVG of de eigen risicoanalyse. De tien zorgplichtmaatregelen zijn een plicht van de opdrachtgever; de leverancierseisen helpen om eraan te voldoen. Belangniveau laag bepaalt dat een maatregel er is, midden en hoog bepalen hoe zwaar die is en hoe die wordt bewezen (`per_niveau` in de eis). Eén uitzondering: BIO2-organisaties vragen ook op belangniveau laag bewijs van een onafhankelijke derde (5.20.03), andere organisaties een eigen verklaring.
 
-Het belangniveau is een eigen indeling van de wizard; de BIO2 en de Cbw kennen haar niet. Het is ook niet het borgingsniveau uit PLC (Proportioneel Leveranciers- en Contractbeheer, IBD), waar de indeling in drie niveaus van afgeleid is. PLC beoordeelt de leverancier, de wizard het proces of de applicatie. De uitkomsten kunnen dus verschillen. In de YAML-bestanden heten de niveaus `n1` (laag), `n2` (midden) en `n3` (hoog).
+Het belangniveau is een eigen indeling van de tool; de BIO2 en de Cbw kennen haar niet. Het is ook niet het borgingsniveau uit PLC (Proportioneel Leveranciers- en Contractbeheer, IBD), waar de indeling in drie niveaus van afgeleid is. PLC beoordeelt de leverancier, de tool het proces of de applicatie. De uitkomsten kunnen dus verschillen. In de YAML-bestanden heten de niveaus `n1` (laag), `n2` (midden) en `n3` (hoog).
 
 ### Eigen keuzes zijn invulvelden
 
-Een getal of termijn die in geen norm staat, komt niet als eis van de wizard in het programma van eisen. De tekst krijgt dan een invulveld (`{veld:id}`, beschreven onder `invulvelden`), met een voorbeeld en de tekst "keuze van de opdrachtgever, geen norm". Vult de opdrachtgever niets in, dan blijft er een open plek. Is een hele eis een eigen keuze, dan staat `eigen_keuze: true` in de eis.
+Een getal of termijn die in geen norm staat, komt niet als eis van de tool in het programma van eisen. De tekst krijgt dan een invulveld (`{veld:id}`, beschreven onder `invulvelden`), met een voorbeeld en de tekst "keuze van de opdrachtgever, geen norm". Vult de opdrachtgever niets in, dan blijft er een open plek. Is een hele eis een eigen keuze, dan staat `eigen_keuze: true` in de eis.
 
 ### Normen worden samengevoegd, niet gestapeld
 
@@ -49,14 +49,14 @@ Een plicht die de leverancier al rechtstreeks uit de wet heeft, wordt geen eis, 
 
 `scripts/test_ondergrens.py` controleert dat op belangniveau laag alle tien maatregelen een leverancierseis hebben, bij elk soort product of dienst.
 
-De wizard vervangt de eigen risicoanalyse niet.
+De tool vervangt de eigen risicoanalyse niet.
 
 ## Datamodel
 
-Alle inhoud staat in YAML-bestanden. Het build-script maakt er één JSON-bestand van voor de wizard.
+Alle inhoud staat in YAML-bestanden. Het build-script maakt er één JSON-bestand van voor de tool.
 
 ```
-eisen/<categorie>/<id>.yaml    één bestand per eis; vervallen eisen blijven staan maar gaan niet mee naar de wizard
+eisen/<categorie>/<id>.yaml    één bestand per eis; vervallen eisen blijven staan maar gaan niet mee naar de tool
 bronnen/<kader>.yaml           artikelen en maatregelen per kader (BIO2, Cbw, AVG, ABRO, ...)
                                ABRO2026.yaml bevat de volledige ABRO 2026 met de TBB-niveaus per eis
                                BIO2.yaml bevat alle overheidsmaatregelen uit deel 2 van BIO2 v1.3, Staatscourant 2026, 7416 (alleen de Staatscourant-versie is officieel)
@@ -83,9 +83,9 @@ scripts/import_eu_geconsolideerd.py leest de geconsolideerde AI-verordening in (
 scripts/import_cbr_bijlage1.py leest bijlage 1 (te beschermen belangen centrale overheden) van de Cbr letterlijk in naar model/tbbtabel.yaml
 scripts/import_cbr_bijlage2.py leest bijlage 2 (impactniveaus decentrale overheden) van de Cbr letterlijk in naar model/impacttabel.yaml
 scripts/import_baselinetoets.py leest de impactaspecten uit de Generieke Baselinetoets BIO2 3.3 (xlsx) naar model/baselinetoets.yaml
-docs/index.html                de wizard (GitHub Pages)
+docs/index.html                de tool (GitHub Pages)
 docs/versie.json               versie en controlecode; elke kopie vergelijkt zich hiermee
-docs/inkoop-wizard.html        de hele wizard in een enkel bestand (gemaakt door build.py, niet in git)
+docs/inkoopselectietool.html        de hele tool in een enkel bestand (gemaakt door build.py, niet in git)
 docs/xlsx.js                   schrijft het Excel-bestand in de browser, zonder externe bibliotheek
 ```
 
@@ -97,7 +97,7 @@ eis ──bronnen────▶ bron ──koppelingen──▶ bron in ander k
 eis ──categorie──▶ categorie
 ```
 
-Het build-script controleert elke relatie, zoals een database met foreign keys dat doet: een eis mag alleen naar bestaande bronnen, regels en categorieën verwijzen, en een regel alleen naar bestaande vragen en geldige antwoorden. Daarnaast maakt het een omgekeerde index, zodat de wizard per bron laat zien welke eisen eraan hangen (tabblad **Bronnen en relaties**).
+Het build-script controleert elke relatie, zoals een database met foreign keys dat doet: een eis mag alleen naar bestaande bronnen, regels en categorieën verwijzen, en een regel alleen naar bestaande vragen en geldige antwoorden. Daarnaast maakt het een omgekeerde index, zodat de tool per bron laat zien welke eisen eraan hangen (tabblad **Bronnen en relaties**).
 
 Een eis ziet er zo uit:
 
@@ -129,7 +129,7 @@ Teksten uit de BIO2, wetten en EU-verordeningen zijn openbaar gepubliceerd (Staa
 
 ## Bijdragen
 
-Zie [CONTRIBUTING.md](CONTRIBUTING.md). Via **Issues** kun je zonder Git-kennis een nieuwe eis of een wijziging voorstellen. In de wizard staat bij elke eis een link "Wijziging voorstellen".
+Zie [CONTRIBUTING.md](CONTRIBUTING.md). Via **Issues** kun je zonder Git-kennis een nieuwe eis of een wijziging voorstellen. In de tool staat bij elke eis een link "Wijziging voorstellen".
 
 ## Lokaal werken
 
@@ -142,13 +142,11 @@ open docs/index.html
 
 ## Publicatie en beheer
 
-Bij elke wijziging op `main` controleert GitHub Actions alle bestanden en publiceert de wizard op GitHub Pages. `main` is beschermd: wijzigingen lopen via een pull request en de controle moet slagen.
-
-Voorstel voor beheer na de pilot: BZK als eigenaar stelt periodiek een versie vast, het CIP beheert de repository, en een redactieraad uit Rijk, gemeenten, provincies en waterschappen beoordeelt inhoudelijke wijzigingen.
+Bij elke wijziging op `main` controleert GitHub Actions alle bestanden en publiceert de tool op GitHub Pages. `main` is beschermd: wijzigingen lopen via een pull request en de controle moet slagen.
 
 ## Licentie
 
-- **Code** (wizardpagina, build-script, schema's, workflow): [EUPL-1.2](LICENSE)
+- **Code** (toolpagina, build-script, schema's, workflow): [EUPL-1.2](LICENSE)
 - **Inhoud** (eisen, bronnen, vragen en regels): [CC BY 4.0](LICENSE-inhoud)
 
 Bij hergebruik van de inhoud: vermeld de bron en geef aan of je iets hebt gewijzigd.
@@ -165,7 +163,7 @@ na publicatie opnieuw geïmporteerd. Onze eigen lezing van de norm staat apart, 
 
 ## Beheersmaatregelen zonder overheidsmaatregel
 
-De BIO2 heeft bij 39 van de 93 beheersmaatregelen uit ISO 27002 geen overheidsmaatregel. Ze gelden wel: volgens de inleiding van deel 2 gebruikt de entiteit dan de implementatierichtlijn uit ISO 27002, en onderbouwt zij een afwijking met een risicoanalyse in de Verklaring van Toepasselijkheid. De wizard toont daarom alle 93 beheersmaatregelen, met een verwijzing naar de norm en een doel in eigen woorden. De tekst van ISO 27002 zelf nemen we niet over.
+De BIO2 heeft bij 39 van de 93 beheersmaatregelen uit ISO 27002 geen overheidsmaatregel. Ze gelden wel: volgens de inleiding van deel 2 gebruikt de entiteit dan de implementatierichtlijn uit ISO 27002, en onderbouwt zij een afwijking met een risicoanalyse in de Verklaring van Toepasselijkheid. De tool toont daarom alle 93 beheersmaatregelen, met een verwijzing naar de norm en een doel in eigen woorden. De tekst van ISO 27002 zelf nemen we niet over.
 
 ## Duiding per normregel
 

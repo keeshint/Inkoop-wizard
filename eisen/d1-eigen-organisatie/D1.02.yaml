@@ -4,7 +4,7 @@ domein: D1
 categorie: d1-eigen-organisatie
 eis: >-
   Bepaal vóór de offerteaanvraag per inkoopopdracht het belang voor de organisatie, met een BIA of de
-  impacttabel in deze wizard, en leg de uitkomst vast. De uitkomst bepaalt het belangniveau en daarmee de
+  impacttabel in deze tool, en leg de uitkomst vast. De uitkomst bepaalt het belangniveau en daarmee de
   beveiligingseisen.
 aanvullingen:
 - als: dora
@@ -45,7 +45,7 @@ bronnen:
 grondslag_oorspronkelijk: BIO2 5.19.01 OVM | ISO 27002:2022 §5.19
 opmerkingen:
 - >-
-  Belangniveau laag, midden en hoog is een hulpmiddel van de wizard en geen norm. De indeling in drie niveaus
+  Belangniveau laag, midden en hoog is een hulpmiddel van de tool en geen norm. De indeling in drie niveaus
   is ontleend aan PLC van de IBD.
 - >-
   De aanvulling voor persoonsgegevens is van 24 december 2026 en is nog niet beoordeeld. De UAVG richt zich

@@ -3,7 +3,7 @@
 # In de tabel staat bij Clouddienst een open bolletje voor H3 en H4. De ABRO definieert dat teken niet;
 # p. 35 en bijlage 11 laten zien dat dan alleen een benoemde subset uit H3 en H4 geldt. Zie 'gedeeltelijk'.
 #
-# status van een ABRO-eis in de wizard:
+# status van een ABRO-eis in de tool:
 #   must    eis geldt (gesloten bolletje, of subset uit bijlage 11, of voorwaarde van bijlage 11 is vervuld)
 #   should  voorwaarde uit bijlage 11 is nog onbekend; vaststellen met opdrachtgever en NBIV
 soorten:

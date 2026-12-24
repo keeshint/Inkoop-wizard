@@ -16,7 +16,7 @@ berekening:
     hoog: n3
     zeer_hoog: n3
 # De korte celteksten komen uit de Generieke Baselinetoets BIO2 (zelfde aspecten). Het doel verschilt: de toets bepaalt of een
-# aanvullende risicoanalyse nodig is, de wizard bepaalt welke eisen in het PvE komen. Daarom telt aspect 21 hier wel mee en in
+# aanvullende risicoanalyse nodig is, de tool bepaalt welke eisen in het PvE komen. Daarom telt aspect 21 hier wel mee en in
 # de toets niet (besluit van Kees Hintzbergen, 22 december 2026).
 baselinetoets: model/baselinetoets.yaml
 afwijkingen:

@@ -1,4 +1,4 @@
-# Bijdragen aan de Inkoop-wizard
+# Bijdragen aan de Inkoopselectietool
 
 > Issues en pull requests zijn openbaar. Deel geen vertrouwelijke informatie, zoals gegevens over een lopende aanbesteding, incidenten bij een leverancier of persoonsgegevens.
 
@@ -8,7 +8,7 @@
 2. Kies **Nieuwe eis voorstellen** of **Bestaande eis wijzigen**.
 3. Vul het formulier in. Geef vooral de bron en je praktijkervaring.
 
-Vanuit de wizard opent de link "Wijziging voorstellen" het formulier met de code van de eis al ingevuld.
+Vanuit de tool opent de link "Wijziging voorstellen" het formulier met de code van de eis al ingevuld.
 
 ## Met Git
 
@@ -25,7 +25,7 @@ Vanuit de wizard opent de link "Wijziging voorstellen" het formulier met de code
 | Een artikel of maatregel (alleen via import of verwijzing, zie hieronder) | `bronnen/<kader>.yaml` |
 | Duiding van een normregel (BIV, dreigingen, gevolg, PvE) | `duiding/<kader>.yaml` |
 | Dreigingen | `model/dreigingen.yaml` |
-| Een vraag in de wizard | `vragen/<n>-<stap>.yaml` |
+| Een vraag in de tool | `vragen/<n>-<stap>.yaml` |
 | Wanneer een eis geldt | `regels/activatie.yaml` |
 
 Een nieuwe vraag die een eis activeert, krijgt een regel in `regels/activatie.yaml`.
@@ -48,7 +48,7 @@ Een nieuwe vraag die een eis activeert, krijgt een regel in `regels/activatie.ya
 - **Proportioneel.** Gebruik `activatie` en `van_toepassing` (soort dienst, minimaal belangniveau) om aan te geven wanneer een eis geldt.
 - **Samenvoegen, niet stapelen.** Bestaat er al een eis over het onderwerp, voeg dan de norm als bron toe. Vraagt de norm meer, gebruik dan `aanvullingen`. Maak alleen een nieuwe eis voor een nieuw onderwerp.
 - **Geen wettelijke plicht herhalen.** Heeft de leverancier een plicht al uit de wet, maak er dan alleen een eis van als de opdrachtgever iets extra's of een bewijsstuk nodig heeft.
-- **Verschil per niveau.** Verschilt de eis per belangniveau, zet dat dan in `per_niveau`; de wizard toont alleen de tekst van het gekozen niveau.
+- **Verschil per niveau.** Verschilt de eis per belangniveau, zet dat dan in `per_niveau`; de tool toont alleen de tekst van het gekozen niveau.
 - **Geen eigen normen.** Staat een getal of termijn niet in de aangehaalde bron, gebruik dan een invulveld: `{veld:termijn}` in de tekst en onder `invulvelden` het id, een label en een voorbeeld.
 - **Verificatie per niveau.** Geef voor `n1` (belangniveau laag), `n2` (midden) en `n3` (hoog) aan hoe de eis wordt aangetoond.
 

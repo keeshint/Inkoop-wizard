@@ -82,9 +82,9 @@
    "D2.P.11"
   ],
   "aantal_bronnen": 5305,
-  "versie": "0.11",
-  "code": "6cce51a3",
-  "gebouwd_op": "2026-12-24T17:26:31Z",
+  "versie": "0.12",
+  "code": "7070b5aa",
+  "gebouwd_op": "2026-12-24T20:13:50Z",
   "adres": "https://keeshint.github.io/Inkoop-wizard/",
   "verhuisd_naar": "",
   "gebouwd": "2026-12-24"
@@ -1402,7 +1402,7 @@
       {
        "waarde": "onbekend",
        "label": "Nog niet vastgesteld",
-       "toelichting": "De wizard gaat voorlopig uit van een hoog risico."
+       "toelichting": "De tool gaat voorlopig uit van een hoog risico."
       }
      ]
     },
@@ -1833,7 +1833,7 @@
      "sleutel": "quickscan",
      "code": "E1",
      "vraag": "Is de Quickscan nationale veiligheid van de NCTV gedaan?",
-     "toelichting": "De quickscan signaleert risico's door statelijke actoren en hoort bij de Toolbox veilig inkopen. Hij is bedoeld voor Rijk, provincies, gemeenten, waterschappen en andere aanbestedende diensten. De interne opdrachtgever vult hem in, ruim vóór de publicatie of de offerteaanvraag. Staat er één keer \"ja\" of \"mogelijk\", dan volgt een risicoanalyse. De vragen staan niet in deze wizard; gebruik het document van de NCTV.",
+     "toelichting": "De quickscan signaleert risico's door statelijke actoren en hoort bij de Toolbox veilig inkopen. Hij is bedoeld voor Rijk, provincies, gemeenten, waterschappen en andere aanbestedende diensten. De interne opdrachtgever vult hem in, ruim vóór de publicatie of de offerteaanvraag. Staat er één keer \"ja\" of \"mogelijk\", dan volgt een risicoanalyse. De vragen staan niet in deze tool; gebruik het document van de NCTV.",
      "tonen_als": {
       "vraag": "organisatie",
       "in": [
@@ -2017,7 +2017,7 @@
   {
    "stap": 4,
    "titel": "Reikwijdte ABRO",
-   "toelichting": "Welke hoofdstukken van de ABRO 2026 gelden, hangt af van de aard van de Bijzondere Opdracht (ABRO 2026, paragraaf 5 van de inleiding, en bijlage 11). NBIV stelt dit vooraf definitief vast; de wizard geeft een indicatie.",
+   "toelichting": "Welke hoofdstukken van de ABRO 2026 gelden, hangt af van de aard van de Bijzondere Opdracht (ABRO 2026, paragraaf 5 van de inleiding, en bijlage 11). NBIV stelt dit vooraf definitief vast; de tool geeft een indicatie.",
    "tonen_als": {
     "vraag": "abro",
     "in": [
@@ -44013,7 +44013,7 @@
    "titel": "Risicoclassificatie per inkoopopdracht",
    "domein": "D1",
    "categorie": "d1-eigen-organisatie",
-   "eis": "Bepaal vóór de offerteaanvraag per inkoopopdracht het belang voor de organisatie, met een BIA of de impacttabel in deze wizard, en leg de uitkomst vast. De uitkomst bepaalt het belangniveau en daarmee de beveiligingseisen.",
+   "eis": "Bepaal vóór de offerteaanvraag per inkoopopdracht het belang voor de organisatie, met een BIA of de impacttabel in deze tool, en leg de uitkomst vast. De uitkomst bepaalt het belangniveau en daarmee de beveiligingseisen.",
    "aanvullingen": [
     {
      "als": "dora",
@@ -44054,7 +44054,7 @@
    ],
    "grondslag_oorspronkelijk": "BIO2 5.19.01 OVM | ISO 27002:2022 §5.19",
    "opmerkingen": [
-    "Belangniveau laag, midden en hoog is een hulpmiddel van de wizard en geen norm. De indeling in drie niveaus is ontleend aan PLC van de IBD.",
+    "Belangniveau laag, midden en hoog is een hulpmiddel van de tool en geen norm. De indeling in drie niveaus is ontleend aan PLC van de IBD.",
     "De aanvulling voor persoonsgegevens is van 24 december 2026 en is nog niet beoordeeld. De UAVG richt zich tot de opdrachtgever; er volgt geen leverancierseis uit.",
     "De aanvulling voor fiscale gegevens is van 23 december 2026, beoordeeld door Kees Hintzbergen op 24 december 2026.",
     "De aanvulling voor zorggegevens is van 23 december 2026, beoordeeld door Kees Hintzbergen op 24 december 2026.",
@@ -44897,7 +44897,7 @@
    ],
    "opmerkingen": [
     "Geldt alleen als de ABRO niet van toepassing is. Geldt de ABRO wel, dan staan de eisen aan de leverancier daarin.",
-    "Het VIRBI heeft geen directe werking buiten de Rijksdienst; daarom moeten de maatregelen in het contract staan. De wizard neemt de maatregelen uit de bijlage van het VIRBI niet over."
+    "Het VIRBI heeft geen directe werking buiten de Rijksdienst; daarom moeten de maatregelen in het contract staan. De tool neemt de maatregelen uit de bijlage van het VIRBI niet over."
    ],
    "status": "beoordeeld"
   },
@@ -49600,7 +49600,7 @@
    },
    "status": "concept",
    "herkomst": "gevolg, werking en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen",
-   "opmerkingen": "Controleren: risicotekst noemt Cbw art. 24 als zorgplicht (elders in de wizard: art. 21) en de RDI als toezichthouder."
+   "opmerkingen": "Controleren: risicotekst noemt Cbw art. 24 als zorgplicht (elders in de tool: art. 21) en de RDI als toezichthouder."
   },
   "BIO2:5.01.02": {
    "biv": [
@@ -49664,7 +49664,7 @@
    },
    "status": "concept",
    "herkomst": "gevolg, werking en scores: BIO2-1.03-Maatregelen-v1.3.xlsx; dreigingen: BIO2_1.04_koppeltabel (op tekst gekoppeld aan Stcrt. 2026, 7416); BIV: afgeleid uit de dreigingen",
-   "opmerkingen": "Controleren: risicotekst noemt Cbw art. 24; elders in de wizard staat de zorgplicht onder art. 21. Controleren: tekst van 5.02.02 in BIO2 1.04 wijkt af van de Staatscourant; dreigingen op nummer overgenomen."
+   "opmerkingen": "Controleren: risicotekst noemt Cbw art. 24; elders in de tool staat de zorgplicht onder art. 21. Controleren: tekst van 5.02.02 in BIO2 1.04 wijkt af van de Staatscourant; dreigingen op nummer overgenomen."
   },
   "BIO2:5.04.01": {
    "biv": [
