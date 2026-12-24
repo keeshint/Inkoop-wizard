@@ -1,6 +1,6 @@
 {
  "meta": {
-  "aantal_eisen": 77,
+  "aantal_eisen": 80,
   "vervallen_eisen": [
    "D2.ABRO.01",
    "D2.ABRO.02",
@@ -82,9 +82,9 @@
    "D2.P.11"
   ],
   "aantal_bronnen": 5305,
-  "versie": "0.12",
-  "code": "7070b5aa",
-  "gebouwd_op": "2026-12-24T20:13:50Z",
+  "versie": "0.13",
+  "code": "a47dc24a",
+  "gebouwd_op": "2026-12-24T20:29:05Z",
   "adres": "https://keeshint.github.io/Inkoop-wizard/",
   "verhuisd_naar": "",
   "gebouwd": "2026-12-24"
@@ -1640,7 +1640,7 @@
     {
      "sleutel": "tbb_10",
      "code": "6",
-     "toelichting": "Wat zijn de betrouwbaarheidseisen (B, I en V) van dit systeem? ZL is zeer laag, H is hoog, ZH is zeer hoog. Zijn twee van de drie aspecten zeer hoog, kies dan TBB3; bij alle drie geldt TBB2.",
+     "toelichting": "Wat zijn de betrouwbaarheidseisen (B, I en V) van dit systeem? ZL is zeer laag, H is hoog, ZH is zeer hoog. De quickscan BIR staat in bijlage 2 van Stcrt. 2019, 26526. Bijlage 1 noemt alleen één aspect of alle aspecten zeer hoog. Zijn het er twee, dan gaat de tool uit van TBB3; dat is een uitleg van de tool en staat niet in de regeling.",
      "vraag": "Betrouwbaarheidseisen IT-systemen (quickscan BIR)",
      "tabel": true,
      "opties": [
@@ -45562,6 +45562,129 @@
    "status": "beoordeeld"
   },
   {
+   "id": "D3.S.16",
+   "titel": "Fysieke beveiliging van de locaties",
+   "domein": "D3",
+   "categorie": "d3-dienst",
+   "eis": "De leverancier beveiligt de locaties waar de dienst draait en waar gegevens van de opdrachtgever staan, ook als een onderaannemer die locaties levert. Alleen bevoegde personen hebben toegang en de toegang wordt bewaakt. Kritieke systemen zijn nooit via één beveiligde zone te bereiken. De locaties zijn beschermd tegen brand, water en andere omgevingsdreigingen, en tegen uitval van stroom en andere nutsvoorzieningen.",
+   "pve_tekst": "Opdrachtnemer beveiligt de locaties waar de dienst draait en waar gegevens van opdrachtgever staan, ook als een onderaannemer die locaties levert. Alleen bevoegde personen hebben toegang en de toegang wordt bewaakt. Kritieke systemen zijn nooit via één beveiligde zone te bereiken. De locaties zijn beschermd tegen brand, water en andere omgevingsdreigingen, en tegen uitval van stroom en andere nutsvoorzieningen.",
+   "niveau": "verplicht",
+   "moscow": "must",
+   "activatie": "always",
+   "van_toepassing": {
+    "type": [
+     "saas",
+     "iaas",
+     "managed"
+    ]
+   },
+   "verificatie": {
+    "n1": "Beschrijving van de fysieke maatregelen ontvangen.",
+    "n2": "Fysieke beveiliging valt aantoonbaar binnen de scope van het certificaat of auditrapport.",
+    "n3": "Bevindingen over de fysieke beveiliging in het auditrapport beoordeeld; opvolging aantoonbaar."
+   },
+   "bronnen": [
+    "Cbw:21-lid-3",
+    "Cbb:15-lid-1",
+    "BIO2:7.01.02",
+    "ISO27002:7.1",
+    "ISO27002:7.2",
+    "ISO27002:7.4",
+    "ISO27002:7.5",
+    "ISO27002:7.8",
+    "ISO27002:7.11",
+    "UV2024-2690:Bijlage-13.1.1",
+    "UV2024-2690:Bijlage-13.2.1",
+    "UV2024-2690:Bijlage-13.3.1"
+   ],
+   "opmerkingen": [
+    "Nieuw op 24 december 2026 en nog niet beoordeeld.",
+    "De BIO2 heeft over fysieke beveiliging bijna geen overheidsmaatregelen; daar is ISO 27002 de basis. De zin over één beveiligde zone komt uit BIO2 7.01.02. De Cbw noemt de fysieke omgeving van systemen in art. 21, derde lid."
+   ],
+   "status": "concept"
+  },
+  {
+   "id": "D3.S.17",
+   "titel": "Bescherming tegen malware",
+   "domein": "D3",
+   "categorie": "d3-dienst",
+   "eis": "De leverancier beschermt de systemen die hij voor de dienst beheert tegen malware. De bescherming is actueel en wordt regelmatig bijgewerkt. Bestanden die deze systemen ontvangen, worden gescand vóór gebruik of opslag.",
+   "pve_tekst": "Opdrachtnemer beschermt de systemen die hij voor de dienst beheert tegen malware. De bescherming is actueel en wordt regelmatig bijgewerkt. Bestanden die deze systemen ontvangen, worden gescand vóór gebruik of opslag.",
+   "niveau": "verplicht",
+   "moscow": "must",
+   "activatie": "always",
+   "van_toepassing": {
+    "type": [
+     "saas",
+     "iaas",
+     "managed"
+    ]
+   },
+   "verificatie": {
+    "n1": "Beschrijving van de bescherming ontvangen.",
+    "n2": "Bescherming en updates zijn aantoonbaar, bijvoorbeeld met een auditrapport.",
+    "n3": "Werking gedemonstreerd of getest; opvolging van meldingen aantoonbaar."
+   },
+   "bronnen": [
+    "Cbw:21-lid-3-sub-e",
+    "BIO2:8.07.03",
+    "BIO2:8.07.04",
+    "ISO27002:8.7",
+    "UV2024-2690:Bijlage-6.9.1",
+    "UV2024-2690:Bijlage-6.9.2",
+    "RegIenW:12-lid-3",
+    "RegKGG:44-lid-3",
+    "RegEZK:5-lid-3",
+    "RegLVVN:5-lid-3"
+   ],
+   "opmerkingen": [
+    "Nieuw op 24 december 2026 en nog niet beoordeeld.",
+    "De eis geldt voor wat de leverancier zelf beheert. Bij IaaS beheert de opdrachtgever de eigen servers en regelt hij daar zelf de bescherming."
+   ],
+   "status": "concept"
+  },
+  {
+   "id": "D3.S.18",
+   "titel": "Opslagmedia en apparatuur veilig afvoeren",
+   "domein": "D3",
+   "categorie": "d3-dienst",
+   "eis": "De leverancier wist of vernietigt opslagmedia en apparatuur met gegevens van de opdrachtgever onherstelbaar voordat hij ze hergebruikt of afvoert. Hij controleert dat en legt het vast.",
+   "pve_tekst": "Opdrachtnemer wist of vernietigt opslagmedia en apparatuur met gegevens van opdrachtgever onherstelbaar voordat hij ze hergebruikt of afvoert. Hij controleert dat en legt het vast.",
+   "aanvullingen": [
+    {
+     "als": "overheid",
+     "tekst": "De leverancier gebruikt waar mogelijk wisproducten met een positief inzetadvies van het Nationaal Bureau voor Verbindingsbeveiliging (NBV) van de AIVD."
+    }
+   ],
+   "niveau": "normatief",
+   "moscow": "must",
+   "activatie": "always",
+   "van_toepassing": {
+    "type": [
+     "saas",
+     "iaas",
+     "managed"
+    ]
+   },
+   "verificatie": {
+    "n1": "Werkwijze beschreven.",
+    "n2": "Verslagen van wissen of vernietigen op verzoek ingezien.",
+    "n3": "Verslagen beoordeeld; volledigheid gecontroleerd."
+   },
+   "bronnen": [
+    "BIO2:7.10.01",
+    "BIO2:7.10.02",
+    "ISO27002:7.10",
+    "ISO27002:7.14",
+    "NEN7510-2:7.10"
+   ],
+   "opmerkingen": [
+    "Nieuw op 24 december 2026 en nog niet beoordeeld.",
+    "Het vernietigen van gegevens bij het einde van het contract staat in D2.MIN.06. Deze eis gaat over media en apparatuur tijdens de looptijd."
+   ],
+   "status": "concept"
+  },
+  {
    "id": "D3.P.02",
    "titel": "Logging van beveiligingsgebeurtenissen",
    "domein": "D3",
@@ -47232,6 +47355,7 @@
   ],
   "Cbw:21-lid-3-sub-e": [
    "D2.12",
+   "D3.S.17",
    "D3.P.08",
    "D3.MIN.01",
    "D3.MIN.02"
@@ -47436,6 +47560,7 @@
   "Cbb:15-lid-1": [
    "D3.S.06",
    "D3.S.12",
+   "D3.S.16",
    "D3.P.03"
   ],
   "ISO27002:8.5": [
@@ -47589,6 +47714,7 @@
   ],
   "NEN7510-2:7.10": [
    "D3.S.09",
+   "D3.S.18",
    "D3.P.06"
   ],
   "NEN7510-2:8.13": [
@@ -47655,6 +47781,82 @@
   "RegLVVN:4-lid-1": [
    "D3.S.15",
    "D3.P.16"
+  ],
+  "Cbw:21-lid-3": [
+   "D3.S.16"
+  ],
+  "BIO2:7.01.02": [
+   "D3.S.16"
+  ],
+  "ISO27002:7.1": [
+   "D3.S.16"
+  ],
+  "ISO27002:7.2": [
+   "D3.S.16"
+  ],
+  "ISO27002:7.4": [
+   "D3.S.16"
+  ],
+  "ISO27002:7.5": [
+   "D3.S.16"
+  ],
+  "ISO27002:7.8": [
+   "D3.S.16"
+  ],
+  "ISO27002:7.11": [
+   "D3.S.16"
+  ],
+  "UV2024-2690:Bijlage-13.1.1": [
+   "D3.S.16"
+  ],
+  "UV2024-2690:Bijlage-13.2.1": [
+   "D3.S.16"
+  ],
+  "UV2024-2690:Bijlage-13.3.1": [
+   "D3.S.16"
+  ],
+  "BIO2:8.07.03": [
+   "D3.S.17"
+  ],
+  "BIO2:8.07.04": [
+   "D3.S.17"
+  ],
+  "ISO27002:8.7": [
+   "D3.S.17"
+  ],
+  "UV2024-2690:Bijlage-6.9.1": [
+   "D3.S.17"
+  ],
+  "UV2024-2690:Bijlage-6.9.2": [
+   "D3.S.17"
+  ],
+  "RegIenW:12-lid-3": [
+   "D3.S.17",
+   "D3.MIN.02"
+  ],
+  "RegKGG:44-lid-3": [
+   "D3.S.17",
+   "D3.MIN.02"
+  ],
+  "RegEZK:5-lid-3": [
+   "D3.S.17",
+   "D3.MIN.02"
+  ],
+  "RegLVVN:5-lid-3": [
+   "D3.S.17",
+   "D3.MIN.02"
+  ],
+  "BIO2:7.10.01": [
+   "D3.S.18"
+  ],
+  "BIO2:7.10.02": [
+   "D3.S.18"
+  ],
+  "ISO27002:7.10": [
+   "D3.S.18"
+  ],
+  "ISO27002:7.14": [
+   "D3.S.18"
   ],
   "NEN7510-2:5.21": [
    "D3.P.07"
@@ -47773,25 +47975,13 @@
   "RegIenW:12-lid-2": [
    "D3.MIN.02"
   ],
-  "RegIenW:12-lid-3": [
-   "D3.MIN.02"
-  ],
   "RegKGG:44-lid-2": [
-   "D3.MIN.02"
-  ],
-  "RegKGG:44-lid-3": [
    "D3.MIN.02"
   ],
   "RegEZK:5-lid-2": [
    "D3.MIN.02"
   ],
-  "RegEZK:5-lid-3": [
-   "D3.MIN.02"
-  ],
   "RegLVVN:5-lid-2": [
-   "D3.MIN.02"
-  ],
-  "RegLVVN:5-lid-3": [
    "D3.MIN.02"
   ],
   "BIO2:8.08.04": [
