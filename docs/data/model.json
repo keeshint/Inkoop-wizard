@@ -83,8 +83,8 @@
   ],
   "aantal_bronnen": 5305,
   "versie": "0.11",
-  "code": "420aba4a",
-  "gebouwd_op": "2026-12-24T17:24:26Z",
+  "code": "6cce51a3",
+  "gebouwd_op": "2026-12-24T17:26:31Z",
   "adres": "https://keeshint.github.io/Inkoop-wizard/",
   "verhuisd_naar": "",
   "gebouwd": "2026-12-24"
@@ -44132,7 +44132,7 @@
    "per_niveau": {
     "n1": "De organisatie controleert zelf het bewijs en onderzoekt afwijkingen verder: scope, geldigheid en bevindingen.",
     "n2": "De organisatie controleert zelf het bewijs en onderzoekt afwijkingen verder: scope, geldigheid, bevindingen en opvolging.",
-    "n3": "De organisatie voert naast de beoordeling van het bewijs een eigen audit uit, of laat die uitvoeren. Geldt de ABRO, dan is dat niet nodig voor onderdelen die het NBIV al controleert."
+    "n3": "De organisatie voert naast de beoordeling van het bewijs een eigen audit uit, of laat die uitvoeren."
    },
    "aanvullingen": [
     {
@@ -44146,7 +44146,7 @@
    "verificatie": {
     "n1": "Auditrecht staat in het contract; beoordeling van het bewijs vastgelegd.",
     "n2": "Beoordeling van het bewijs en de opvolging van bevindingen vastgelegd.",
-    "n3": "Auditrapport aanwezig, of onder de ABRO de uitkomst van de controle door het NBIV."
+    "n3": "Auditrapport aanwezig; opvolging van bevindingen vastgelegd."
    },
    "bronnen": [
     "Cbw:21-lid-3-sub-d",
@@ -44158,6 +44158,7 @@
     "Cbb:10-lid-2"
    ],
    "opmerkingen": [
+    "De uitzondering voor onderdelen die het NBIV controleert, is vervallen (besluit Kees Hintzbergen, 24 december 2026): het NBIV controleert de ABRO en niet de BIO2.",
     "De aanvulling voor DORA is van 23 december 2026, beoordeeld door Kees Hintzbergen op 24 december 2026.",
     "BIO2 5.20.04 vraagt op elk niveau zelfstandig onderzoek. Op belangniveau laag en midden is dat ingevuld met een eigen beoordeling van het bewijs; een eigen audit pas op belangniveau hoog (oordeel Kees Hintzbergen, 22 december 2026)."
    ],

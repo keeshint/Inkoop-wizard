@@ -13,8 +13,7 @@ per_niveau:
     De organisatie controleert zelf het bewijs en onderzoekt afwijkingen verder: scope, geldigheid,
     bevindingen en opvolging.
   n3: >-
-    De organisatie voert naast de beoordeling van het bewijs een eigen audit uit, of laat die uitvoeren. Geldt
-    de ABRO, dan is dat niet nodig voor onderdelen die het NBIV al controleert.
+    De organisatie voert naast de beoordeling van het bewijs een eigen audit uit, of laat die uitvoeren.
 aanvullingen:
 - als: dora_kritiek
   tekst: >-
@@ -26,7 +25,7 @@ activatie: always
 verificatie:
   n1: Auditrecht staat in het contract; beoordeling van het bewijs vastgelegd.
   n2: Beoordeling van het bewijs en de opvolging van bevindingen vastgelegd.
-  n3: Auditrapport aanwezig, of onder de ABRO de uitkomst van de controle door het NBIV.
+  n3: Auditrapport aanwezig; opvolging van bevindingen vastgelegd.
 bronnen:
 - Cbw:21-lid-3-sub-d
 - BIO2:5.20.04
@@ -36,6 +35,9 @@ bronnen:
 - GV2024-1773:8-lid-3
 - Cbb:10-lid-2
 opmerkingen:
+- >-
+  De uitzondering voor onderdelen die het NBIV controleert, is vervallen (besluit Kees Hintzbergen, 24 december
+  2026): het NBIV controleert de ABRO en niet de BIO2.
 - >-
   De aanvulling voor DORA is van 23 december 2026, beoordeeld door Kees Hintzbergen op 24 december 2026.
 - >-
