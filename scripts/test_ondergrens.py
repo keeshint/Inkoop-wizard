@@ -66,7 +66,7 @@ for t, n in product(TYPEN, ORDE):
     # 5. de tekst en de verificatie van een getoonde eis horen bij het niveau
     for i in zonder | met:
         pn = EISEN[i].get("per_niveau")
-        eis(not pn or n in pn, f"{i}: per_niveau mist {n}")
+        eis(not pn or n in pn or (n == "n1" and i in ("D3.S.08", "D3.P.05")), f"{i}: per_niveau mist {n}")   # quantumveilig: geen aanbeveling op laag
         eis(not EISEN[i]["verificatie"][n].lower().startswith("n.v.t"), f"{i}: getoond op {n}, maar verificatie is n.v.t.")
 # 5a. een risico uit de Quickscan nationale veiligheid zet zelf geen eis aan; alleen D2.08 krijgt een aanvulling
 eis(selectie(**{**BASIS, "quickscan": "risico"}, type="saas", belangniveau="n1") == selectie(**{**BASIS, "quickscan": "nee"}, type="saas", belangniveau="n1"),
@@ -144,6 +144,19 @@ eis({i for i, e in EISEN.items() if any(a["als"] == "fiscaal" for a in e.get("aa
 for t, n in product(TYPEN, ORDE):
     eis("D3.MIN.04" in selectie(**BASIS, internet="ja", type=t, belangniveau=n), f"{t} {n}: penetratietest ontbreekt bij een systeem op internet")
     eis(("D3.MIN.04" in selectie(**BASIS, internet="nee", type=t, belangniveau=n)) == (n != "n1"), f"{t} {n}: penetratietest zonder internet hoort vanaf belangniveau midden")
+# 5f. termijnen en getallen in de tekst van een leverancierseis komen uit een norm of zijn een invulveld (besluit 24 december 2026)
+import re
+TOEGESTAAN = {"D3.MIN.02": "binnen een week", "D2.P.09": "binnen een maand", "D3.S.02": "5 jaar", "D3.P.02": "5 jaar"}   # BIO2 8.08.01, AVG art. 12 lid 3, Stcrt. 2019, 38007
+for i, e in EISEN.items():
+    if e["domein"] == "D1":
+        continue
+    tekst = " ".join([e["eis"], e.get("pve_tekst", "")] + list(e.get("per_niveau", {}).values()) + [a["tekst"] for a in e.get("aanvullingen", [])])
+    for m in re.findall(r"\b(?:\d+|een|elke \d+) (?:uur|dagen|werkdagen|kalenderdagen|week|weken|maand|maanden|jaar)\b|\d+(?:,\d+)?%|elk halfjaar|CVSS", tekst):
+        eis(m in TOEGESTAAN.get(i, ""), f"{i}: '{m}' staat in de tekst zonder bron of invulveld")
+# 5g. geen vrijwillige toepassing van de ABRO meer; elke D1-eis over leveranciers steunt ook buiten de BIO2 op het Cbb waar dat kan
+eis("abro_vrijwillig" not in {q["sleutel"] for s in M["stappen"] for q in s["vragen"]}, "vraag E5 (ABRO vrijwillig) hoort te zijn vervallen")
+for i in ("D1.01", "D1.02", "D1.03", "D1.04", "D1.05", "D1.07", "D1.08", "D1.10"):
+    eis(any(b.startswith(("Cbb:", "Cbw:")) for b in EISEN[i]["bronnen"]), f"{i}: grondslag uit Cbw of Cbb ontbreekt voor organisaties buiten de BIO2")
 # 6. alle 21 aspecten van de impacttabel tellen mee (bijlage 2 Cbr kent geen uitzondering)
 aspecten = [q for s in M["stappen"] for q in s["vragen"] if q.get("impact")]
 eis(len(aspecten) == 21 and all(q["telt_mee"] for q in aspecten), "niet alle 21 aspecten van de impacttabel tellen mee")

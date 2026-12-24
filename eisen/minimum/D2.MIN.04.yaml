@@ -9,8 +9,8 @@ eis: >-
 pve_tekst: >-
   Opdrachtnemer toont jaarlijks met onderzoek door een onafhankelijke derde aan dat hij aan de overeengekomen
   beveiligingseisen voldoet in opzet, bestaan en werking. De scope dekt de levering. Verlies of beperking van
-  een certificaat of verklaring wordt binnen 5 werkdagen gemeld. Gelijkwaardige bewijsmiddelen worden
-  geaccepteerd; opdrachtnemer onderbouwt de gelijkwaardigheid.
+  een certificaat of verklaring wordt direct gemeld. Gelijkwaardige bewijsmiddelen worden geaccepteerd;
+  opdrachtnemer onderbouwt de gelijkwaardigheid.
 per_niveau:
   n1: >-
     Bewijs is bijvoorbeeld een geldig ISO 27001-certificaat of een ander onafhankelijk onderzoeksrapport.
@@ -53,12 +53,16 @@ bronnen:
 - NEN7510-2:5.22
 opmerkingen:
 - >-
-  De aanvulling voor zorggegevens is op 23 december 2026 verbeterd en is nog niet beoordeeld. NCS 7510 is het
-  certificatieschema; het certificaat zelf is een NEN 7510-certificaat. De verwijzingen naar NEN 7510-1, 9.3
-  (directiebeoordeling) en Wkkgz art. 4 (overeenkomst met zorgverleners) klopten niet en zijn verwijderd.
+  De controle door het NBIV gaat over de ABRO en telt niet als bewijs voor de BIO2 (Kees Hintzbergen, 24
+  december 2026). Het toezicht op de Cbw bij de overheid ligt bij de RDI, bij waterschappen bij de ILT.
+- >-
+  De aanvulling voor zorggegevens is op 23 december 2026 verbeterd, beoordeeld door Kees Hintzbergen op 24
+  december 2026. NCS 7510 is het certificatieschema; het certificaat zelf is een NEN 7510-certificaat. De
+  verwijzingen naar NEN 7510-1, 9.3 (directiebeoordeling) en Wkkgz art. 4 (overeenkomst met zorgverleners)
+  klopten niet en zijn verwijderd.
 - >-
   Een ISO 27001-audit beoordeelt ook de werking van het managementsysteem en de maatregelen. Een certificaat
-  telt daarom ook op belangniveau hoog, mits scope en auditrapport de levering dekken (oordeel Kees Hintzbergen, 22
-  december 2026).
+  telt daarom ook op belangniveau hoog, mits scope en auditrapport de levering dekken (oordeel Kees
+  Hintzbergen, 22 december 2026).
 grondslag_oorspronkelijk: Cbb art. 10 lid 2 | BIO2 5.20.03 | ISO 27002:2022 §5.22
-status: concept
+status: beoordeeld

@@ -3,11 +3,12 @@ titel: Gerubriceerde informatie bij een leverancier voorbereiden
 domein: D1
 categorie: d1-eigen-organisatie
 eis: >-
-  Neem vóór de inkoop contact op met de beveiligingsautoriteit (BVA) over de geldende normen en de accreditatie. Zorg
-  voordat de leverancier de informatie krijgt voor toestemming van de secretaris-generaal of de door hem aangewezen
-  ambtenaar, en leg in het contract de beveiligingsmaatregelen en het recht op toezicht en controle vast. Komt de
-  informatie uit een verdrag of internationale overeenkomst, dan is vooraf ook toestemming nodig van het land of de
-  organisatie van herkomst.
+  Neem vóór de inkoop contact op met de beveiligingsautoriteit (BVA) over de geldende normen en de
+  accreditatie; dat is verplicht vanaf Stg. CONFIDENTIEEL en aangeraden bij Dep. VERTROUWELIJK. Zorg voordat
+  de leverancier de informatie krijgt voor toestemming van de secretaris-generaal of, bij Dep. VERTROUWELIJK,
+  van een door hem aangewezen ambtenaar, en leg in het contract de beveiligingsmaatregelen en het recht op
+  toezicht en controle vast. Komt de informatie uit een verdrag of internationale overeenkomst, dan is vooraf
+  ook toestemming nodig van het land of de organisatie van herkomst.
 niveau: verplicht
 moscow: must
 activatie: virbi_rijk
@@ -22,4 +23,4 @@ opmerkingen:
 - >-
   De toestemming van de secretaris-generaal en het recht op toezicht en controle staan in de toelichting op art. 7. Bij
   structurele overdracht kan het ministerie een generieke regeling treffen.
-status: concept
+status: beoordeeld

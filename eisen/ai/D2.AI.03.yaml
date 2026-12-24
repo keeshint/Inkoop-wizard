@@ -4,14 +4,14 @@ domein: D2
 categorie: ai
 eis: >-
   De leverancier geeft bij inschrijving op of de levering AI bevat, wie de aanbieder van het AI-systeem is,
-  waarvoor het bedoeld is en of het een hoog risico heeft volgens de AI-verordening, met onderbouwing. Gaan
-  er tijdens het contract verplichtingen uit de AI-verordening gelden voor het systeem, dan zorgt de leverancier
-  dat het systeem op tijd voldoet, zonder extra kosten.
+  waarvoor het bedoeld is en of het een hoog risico heeft volgens de AI-verordening, met onderbouwing. Gaan er
+  tijdens het contract verplichtingen uit de AI-verordening gelden voor het systeem, dan zorgt de leverancier
+  dat het systeem op tijd voldoet.
 pve_tekst: >-
   Opdrachtnemer geeft bij inschrijving op of de levering AI bevat, wie de aanbieder van het AI-systeem is,
-  waarvoor het bedoeld is en of het een hoog risico heeft volgens de AI-verordening, met onderbouwing. Gaan
-  er tijdens het contract verplichtingen uit de AI-verordening gelden voor het systeem, dan zorgt opdrachtnemer
-  dat het systeem op tijd voldoet, zonder extra kosten.
+  waarvoor het bedoeld is en of het een hoog risico heeft volgens de AI-verordening, met onderbouwing. Gaan er
+  tijdens het contract verplichtingen uit de AI-verordening gelden voor het systeem, dan zorgt opdrachtnemer
+  dat het systeem op tijd voldoet.
 aanvullingen:
 - als: ai_overheid
   tekst: >-

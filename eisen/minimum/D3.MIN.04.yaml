@@ -1,15 +1,21 @@
 id: D3.MIN.04
-titel: Onafhankelijke beveiligingstest (pentest)
+titel: Onafhankelijke beveiligingstest
 domein: D3
 categorie: minimum
 eis: >-
-  De leverancier laat het product of de dienst minimaal jaarlijks testen op kwetsbaarheden door een onafhankelijke,
-  aantoonbaar gekwalificeerde tester (bijvoorbeeld OSCP, CREST of gelijkwaardig). De opdrachtgever krijgt de
-  bevindingen en de status van het herstel. Kritieke bevindingen zijn binnen 30 dagen opgelost en opnieuw getest.
+  De leverancier laat het product of de dienst minimaal jaarlijks technisch controleren op kwetsbaarheden,
+  bijvoorbeeld met een kwetsbaarheidsscan of penetratietest, door een onafhankelijke, aantoonbaar
+  gekwalificeerde tester (bijvoorbeeld OSCP, CREST of gelijkwaardig). De opdrachtgever krijgt de bevindingen
+  en de status van het herstel. Kritieke bevindingen zijn binnen {veld:herstel} opgelost en opnieuw getest.
 pve_tekst: >-
-  Opdrachtnemer laat het product of de dienst minimaal jaarlijks testen op kwetsbaarheden door een onafhankelijke,
-  aantoonbaar gekwalificeerde tester (bijvoorbeeld OSCP, CREST of gelijkwaardig). Opdrachtgever krijgt de bevindingen
-  en de status van het herstel. Kritieke bevindingen zijn binnen 30 dagen opgelost en opnieuw getest.
+  Opdrachtnemer laat het product of de dienst minimaal jaarlijks technisch controleren op kwetsbaarheden,
+  bijvoorbeeld met een kwetsbaarheidsscan of penetratietest, door een onafhankelijke, aantoonbaar
+  gekwalificeerde tester (bijvoorbeeld OSCP, CREST of gelijkwaardig). Opdrachtgever krijgt de bevindingen en
+  de status van het herstel. Kritieke bevindingen zijn binnen {veld:herstel} opgelost en opnieuw getest.
+invulvelden:
+- id: herstel
+  label: hersteltermijn
+  voorbeeld: '30 dagen'
 per_niveau:
   n1: De test omvat ten minste alles wat via internet bereikbaar is.
   n2: De test omvat de applicatie en de onderliggende infrastructuur.
@@ -19,9 +25,9 @@ per_niveau:
 aanvullingen:
 - als: internet
   tekst: >-
-    Bij elke nieuwe release of grote update vindt ook een penetratietest plaats, waar mogelijk geautomatiseerd.
-    Een release met een bevinding met een hoog risico gaat niet in productie, tenzij dat risico op een andere
-    manier is beperkt.
+    De jaarlijkse controle is een penetratietest. Bij elke nieuwe release of grote update vindt ook een
+    penetratietest plaats, waar mogelijk geautomatiseerd. Een release met een bevinding met een hoog risico
+    gaat niet in productie, tenzij dat risico op een andere manier is beperkt.
 niveau: normatief
 moscow: must
 activatie: beveiligingstest

@@ -3,10 +3,12 @@ titel: Quickscan nationale veiligheid vóór de aanbesteding
 domein: D1
 categorie: d1-eigen-organisatie
 eis: >-
-  De interne opdrachtgever voert de Quickscan nationale veiligheid van de NCTV uit, ruim vóór de publicatie van de
-  aankondiging of de offerteaanvraag, en legt de uitkomst vast. Geeft de quickscan een risico of een mogelijk risico,
-  dan volgt een risicoanalyse nationale veiligheid. Eisen die daaruit volgen, zoals over locatie, eigendom of
-  zeggenschap, verwijzen naar die analyse. Verandert de opdracht, dan wordt de quickscan opnieuw gedaan.
+  Bestaat het vermoeden dat de opdracht risico's voor de nationale veiligheid heeft, dan voert de interne
+  opdrachtgever de Quickscan nationale veiligheid van de NCTV uit, ruim vóór de publicatie van de aankondiging
+  of de offerteaanvraag, en legt hij de uitkomst vast. Voor ministeries is dit verplicht; voor zbo's en andere
+  overheden is het aanbevolen. Geeft de quickscan een risico of een mogelijk risico, dan volgt een
+  risicoanalyse nationale veiligheid. Eisen die daaruit volgen, zoals over locatie, eigendom of zeggenschap,
+  verwijzen naar die analyse. Verandert de opdracht, dan wordt de quickscan opnieuw gedaan.
 niveau: verplicht
 moscow: should
 moscow_als:
@@ -14,9 +16,13 @@ moscow_als:
   moscow: must
 activatie: overheid
 verificatie:
-  n1: Ingevulde quickscan aanwezig, met datum en naam van de opdrachtgever.
-  n2: Quickscan aanwezig; bij een risico ook de risicoanalyse, met de gekozen maatregelen.
-  n3: Quickscan en risicoanalyse aanwezig en beoordeeld door de CISO of een andere onafhankelijke functionaris.
+  n1: >-
+    Vastgelegd of er een vermoeden van een risico is; zo ja, ingevulde quickscan met datum en naam van de
+    opdrachtgever.
+  n2: >-
+    Quickscan aanwezig; bij een risico ook de risicoanalyse, met de gekozen maatregelen.
+  n3: >-
+    Quickscan en risicoanalyse aanwezig en beoordeeld door de CISO of een andere onafhankelijke functionaris.
 bronnen:
 - KaderABRO:3-lid-1
 - NCTV-TVI:Quickscan
@@ -31,4 +37,4 @@ opmerkingen:
 - >-
   Verschil met D1.02: de risicoclassificatie gaat over het belang van de opdracht voor de eigen organisatie, de
   quickscan over de nationale veiligheid en dreiging door statelijke actoren.
-status: concept
+status: beoordeeld

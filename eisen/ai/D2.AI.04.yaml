@@ -10,8 +10,12 @@ pve_tekst: >-
   Opdrachtnemer gebruikt gegevens van opdrachtgever, waaronder invoer en uitkomsten, niet om AI-modellen te
   trainen of te verbeteren, tenzij opdrachtgever daar vooraf schriftelijk mee instemt. Dit geldt ook voor onderaannemers
   en voor de aanbieder van het onderliggende model.
+eigen_keuze: true
 niveau: normatief
-moscow: must
+moscow: should
+moscow_als:
+- als: privacy
+  moscow: must
 activatie: ai_of_onbekend
 verificatie:
   n1: Contractbepaling aanwezig.

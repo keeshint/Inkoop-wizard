@@ -15,11 +15,13 @@ verificatie:
     Scope van het rapport dekkend voor gecontracteerde dienst; bevindingen beoordeeld en gedocumenteerd.
   n3: Bewijs jaarlijks beoordeeld; afwijkingen gevolgd tot herstel.
 bronnen:
+- Cbw:21-lid-3-sub-d
 - BIO2:5.20.03
 - ISO27002:5.22
+- Cbb:10-lid-2
 opmerkingen:
 - >-
   Geldt onder dezelfde voorwaarde als D2.MIN.04. Buiten de BIO2 volstaat op belangniveau laag een eigen verklaring
   (D2.MIN.09).
 grondslag_oorspronkelijk: BIO2 5.20.03 OVM | ISO 27002:2022 §5.22
-status: concept
+status: beoordeeld

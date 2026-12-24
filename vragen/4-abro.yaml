@@ -7,7 +7,6 @@ tonen_als:
   vraag: abro
   in:
   - ja
-  - nee-ja
 vragen:
 - sleutel: abro_soort
   code: R1

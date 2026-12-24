@@ -3,12 +3,11 @@ titel: Controle en registratie vóór gebruik van AI met een hoog risico
 domein: D1
 categorie: d1-eigen-organisatie
 eis: >-
-  De organisatie controleert vóór gebruik of het systeem een CE-markering en een gebruiksaanwijzing heeft en,
-  waar dat verplicht is, in de EU-databank staat; staat het daar ten onrechte niet in, dan gebruikt zij het
-  niet. Een overheidsorganisatie registreert bij een gebied uit bijlage III ook haar eigen gebruik in de
-  EU-databank; voor kritieke infrastructuur is dat een nationale registratie. Zij wijst bekwame medewerkers
-  aan voor het menselijk toezicht. Deze plichten gelden vanaf 2 december 2027 (gebieden uit bijlage III) of 2
-  augustus 2028 (producten uit bijlage I).
+  De organisatie controleert vóór gebruik of het systeem, waar dat verplicht is, in de EU-databank staat;
+  staat het daar ten onrechte niet in, dan gebruikt zij het niet. Een overheidsorganisatie registreert bij een
+  gebied uit bijlage III ook haar eigen gebruik in de EU-databank; voor kritieke infrastructuur is dat een
+  nationale registratie. Zij wijst bekwame medewerkers aan voor het menselijk toezicht. Deze plichten gelden
+  vanaf 2 december 2027 (gebieden uit bijlage III) of 2 augustus 2028 (producten uit bijlage I).
 niveau: verplicht
 moscow: must
 activatie: ai_hoog
@@ -24,9 +23,12 @@ bronnen:
 - AIAct:49-lid-5
 opmerkingen:
 - >-
+  De controle op de CE-markering staat in D1.13 (besluit Kees Hintzbergen, 24 december 2026).
+- >-
   De organisatie beoordeelt de conformiteit niet zelf; dat is de taak van de aanbieder en de toezichthouder.
 - >-
   Zet de organisatie haar eigen naam op het systeem, wijzigt zij het ingrijpend of geeft zij het een ander
   doel met een hoog risico, dan wordt zij zelf aanbieder (art. 25 lid 1).
-- Plichten tijdens het gebruik staan sinds 22 december 2026 in D1.19.
-status: concept
+- >-
+  Plichten tijdens het gebruik staan sinds 22 december 2026 in D1.19.
+status: beoordeeld

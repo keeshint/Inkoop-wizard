@@ -4,12 +4,16 @@ domein: D2
 categorie: d2-leverancier
 eis: >-
   De leverancier heeft een continuïteitsplan voor de dienst dat past bij de hersteldoelen van de opdrachtgever
-  (D3.S.15). Het plan wordt jaarlijks getest; de resultaten zijn op verzoek beschikbaar. Zet de leverancier
-  het plan in en raakt dat de opdrachtgever, dan meldt hij dat binnen 4 uur.
+  (D3.S.15). Het plan wordt periodiek getest ({veld:frequentie}); de resultaten zijn op verzoek beschikbaar.
+  Zet de leverancier het plan in en raakt dat de opdrachtgever, dan meldt hij dat direct.
 pve_tekst: >-
   Opdrachtnemer heeft een continuïteitsplan voor de dienst dat past bij de hersteldoelen van opdrachtgever.
-  Het plan wordt jaarlijks getest; de resultaten zijn op verzoek beschikbaar. Zet opdrachtnemer het plan in en
-  raakt dat opdrachtgever, dan meldt hij dat binnen 4 uur.
+  Het plan wordt periodiek getest ({veld:frequentie}); de resultaten zijn op verzoek beschikbaar. Zet
+  opdrachtnemer het plan in en raakt dat opdrachtgever, dan meldt hij dat direct.
+invulvelden:
+- id: frequentie
+  label: hoe vaak
+  voorbeeld: 'jaarlijks'
 niveau: normatief
 moscow: must
 activatie: always
@@ -20,9 +24,12 @@ van_toepassing:
   - managed
   belang_min: n2
 verificatie:
-  n1: N.v.t.
-  n2: Continuïteitsplan aanwezig; sluit aan op de hersteldoelen.
-  n3: Jaarlijkse test aantoonbaar; resultaten beoordeeld en verbeterpunten opgevolgd.
+  n1: >-
+    N.v.t.
+  n2: >-
+    Continuïteitsplan aanwezig; sluit aan op de hersteldoelen.
+  n3: >-
+    Test aantoonbaar; resultaten beoordeeld en verbeterpunten opgevolgd.
 bronnen:
 - Cbb:10-lid-2
 - BIO2:5.20.01
@@ -34,4 +41,4 @@ bronnen:
 - RegLVVN:4-lid-2
 - DORA:30-lid-3-sub-c
 grondslag_oorspronkelijk: Cbb art. 10 lid 2 | BIO2 5.20.01 | ISO 27002:2022 §5.20
-status: concept
+status: beoordeeld

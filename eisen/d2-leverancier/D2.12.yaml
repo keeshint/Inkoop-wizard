@@ -13,11 +13,13 @@ pve_tekst: >-
   voorkomen, en code en afhankelijkheden worden automatisch op kwetsbaarheden getest. Alleen bevoegde personen
   hebben toegang tot de broncode en wijzigingen daarin zijn te herleiden.
 per_niveau:
-  n1: Het proces is beschreven.
-  n2: Het proces is beschreven en testresultaten zijn bij elke oplevering beschikbaar.
+  n1: >-
+    Het proces is beschreven.
+  n2: >-
+    Het proces is beschreven en testresultaten zijn bij elke oplevering beschikbaar.
   n3: >-
     Het proces is beschreven, testresultaten en de dreigingsanalyse zijn bij elke oplevering beschikbaar en
-    er staan geen kritieke bevindingen open.
+    openstaande kritieke bevindingen zijn door de opdrachtgever geaccepteerd.
 niveau: normatief
 moscow: must
 activatie: ontwikkelproces
@@ -47,4 +49,4 @@ opmerkingen:
   Het is een eigen eis; de CRA verplicht de fabrikant tot veilig ontwerp, maar geeft de koper geen recht op
   dit bewijs.
 grondslag_oorspronkelijk: Cbb art. 10 lid 2 | Cbb art. 11 lid 1 | ISO 27002:2022 §5.20
-status: concept
+status: beoordeeld

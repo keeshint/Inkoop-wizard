@@ -11,7 +11,7 @@ pve_tekst: >-
   hij een vragenlijst in over zijn informatiebeveiliging: beleid, verantwoordelijke functionarissen, omgaan
   met incidenten, bewustwording en continuïteit. Opdrachtgever mag de antwoorden controleren.
 niveau: normatief
-moscow: must
+moscow: should
 activatie: always
 verificatie:
   n1: Certificaat, rapport of ingevulde vragenlijst ontvangen.
@@ -23,4 +23,4 @@ bronnen:
 - ISO27002:5.20
 - Cbw:21-lid-3-sub-a
 grondslag_oorspronkelijk: Cbb art. 10 lid 2 | BIO2 5.20.01 | ISO 27002:2022 §5.20
-status: concept
+status: beoordeeld

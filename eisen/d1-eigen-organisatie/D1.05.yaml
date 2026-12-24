@@ -6,12 +6,14 @@ eis: >-
   Onderzoek zelf of het bewijs van de leverancier klopt en leg het recht op een audit vast in het contract.
   Restrisico's gaan mee in het eigen risicomanagement.
 per_niveau:
-  n1: 'Een beoordeling van het aangeleverde bewijs is genoeg: scope, geldigheid en bevindingen.'
+  n1: >-
+    De organisatie controleert zelf het bewijs en onderzoekt afwijkingen verder: scope, geldigheid en
+    bevindingen.
   n2: >-
-    Een beoordeling van het aangeleverde bewijs is genoeg: scope, geldigheid, bevindingen en opvolging.
+    De organisatie controleert zelf het bewijs en onderzoekt afwijkingen verder: scope, geldigheid,
+    bevindingen en opvolging.
   n3: >-
     De organisatie voert naast de beoordeling van het bewijs een eigen audit uit, of laat die uitvoeren.
-    Geldt de ABRO, dan is dat niet nodig voor onderdelen die het NBIV al controleert.
 aanvullingen:
 - als: dora_kritiek
   tekst: >-
@@ -23,18 +25,24 @@ activatie: always
 verificatie:
   n1: Auditrecht staat in het contract; beoordeling van het bewijs vastgelegd.
   n2: Beoordeling van het bewijs en de opvolging van bevindingen vastgelegd.
-  n3: Auditrapport aanwezig, of onder de ABRO de uitkomst van de controle door het NBIV.
+  n3: Auditrapport aanwezig; opvolging van bevindingen vastgelegd.
 bronnen:
+- Cbw:21-lid-3-sub-d
 - BIO2:5.20.04
 - ISO27002:5.22
 - DORA:28-lid-6
 - GV2024-1773:8-lid-2
 - GV2024-1773:8-lid-3
+- Cbb:10-lid-2
 opmerkingen:
 - >-
-  De aanvulling voor DORA is van 23 december 2026 en is nog niet beoordeeld.
+  De uitzondering voor onderdelen die het NBIV controleert, is vervallen (besluit Kees Hintzbergen, 24 december
+  2026): het NBIV controleert de ABRO en niet de BIO2.
 - >-
-  BIO2 5.20.04 vraagt op elk niveau zelfstandig onderzoek. Op belangniveau laag en midden is dat ingevuld met een eigen
-  beoordeling van het bewijs; een eigen audit pas op belangniveau hoog (oordeel Kees Hintzbergen, 22 december 2026).
+  De aanvulling voor DORA is van 23 december 2026, beoordeeld door Kees Hintzbergen op 24 december 2026.
+- >-
+  BIO2 5.20.04 vraagt op elk niveau zelfstandig onderzoek. Op belangniveau laag en midden is dat ingevuld met
+  een eigen beoordeling van het bewijs; een eigen audit pas op belangniveau hoog (oordeel Kees Hintzbergen, 22
+  december 2026).
 grondslag_oorspronkelijk: BIO2 5.20.04 | ISO 27002:2022 §5.22
-status: concept
+status: beoordeeld

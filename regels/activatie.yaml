@@ -25,10 +25,9 @@ afgeleid:
     - anders
     berekend_in: leidAf
   abro:
-    label: ABRO van toepassing (ja, vrijwillig of nee)
+    label: ABRO van toepassing
     waarden:
     - ja
-    - nee-ja
     - nee-nee
     berekend_in: leidAf
   belangniveau:
@@ -188,12 +187,11 @@ regels:
         in:
         - ja
 - id: abro
-  omschrijving: ABRO verplicht of vrijwillig van toepassing
+  omschrijving: ABRO van toepassing
   voorwaarde:
     vraag: abro
     in:
     - ja
-    - nee-ja
 - id: abro_tbb3
   omschrijving: ABRO met TBB3 of hoger
   voorwaarde:
@@ -201,7 +199,6 @@ regels:
     - vraag: abro
       in:
       - ja
-      - nee-ja
     - vraag: tbb
       in:
       - tbb3

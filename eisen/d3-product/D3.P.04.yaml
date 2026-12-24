@@ -3,34 +3,24 @@ titel: Autorisaties op basis van rollen en minimale rechten
 domein: D3
 categorie: d3-product
 eis: >-
-  Het product regelt toegang op basis van rollen. De opdrachtgever beheert zelf wie welke rol heeft.
+  Het product regelt toegang op basis van rollen. De opdrachtgever beheert zelf wie welke rol heeft. Rollen en
+  rechten zijn in te stellen volgens het principe van minimale rechten; wijzigingen in rechten worden gelogd.
+  Overzichten van speciale rechten zijn beschikbaar, zodat de opdrachtgever ze elk kwartaal kan beoordelen.
 pve_tekst: >-
-  Het product regelt toegang op basis van rollen. Opdrachtgever kan zelf rollen toekennen, wijzigen en intrekken.
-per_niveau:
-  n1: >-
-    Rollen en rechten zijn in te stellen volgens het principe van minimale rechten; wijzigingen in rechten
-    worden gelogd.
-  n2: >-
-    Rollen en rechten zijn in te stellen volgens het principe van minimale rechten; wijzigingen in rechten
-    worden gelogd. Overzichten voor de periodieke controle van rechten zijn beschikbaar.
-  n3: >-
-    Rollen en rechten zijn in te stellen volgens het principe van minimale rechten; wijzigingen in rechten
-    worden gelogd. Overzichten voor de controle van rechten per kwartaal zijn beschikbaar en ongebruikte rechten
-    worden gesignaleerd.
+  Het product regelt toegang op basis van rollen. Opdrachtgever kan zelf rollen toekennen, wijzigen en
+  intrekken. Rollen en rechten zijn in te stellen volgens het principe van minimale rechten; wijzigingen in
+  rechten worden gelogd. Overzichten van speciale rechten zijn beschikbaar, zodat opdrachtgever ze elk
+  kwartaal kan beoordelen.
 aanvullingen:
 - als: privacy
   tekst: >-
-    De leverancier heeft alleen toegang tot persoonsgegevens na voorafgaande toestemming van de opdrachtgever;
-    elke toegang wordt gelogd.
-- als: privacy_bijzonder
-  tekst: >-
-    Voor bijzondere persoonsgegevens vraagt het wijzigen van rechten en het exporteren van grote hoeveelheden
-    gegevens goedkeuring door een tweede persoon.
+    De leverancier heeft alleen toegang tot persoonsgegevens op instructie van de opdrachtgever; elke toegang
+    wordt gelogd.
 - als: nen7510
   tekst: >-
-    Elke handeling op patiëntgegevens is te herleiden tot één persoon. Toegang tot een dossier is te
-    beperken tot wie bij de behandeling van de patiënt is betrokken. Gebruik van noodtoegang buiten die
-    rechten om is in de logging te herkennen.
+    Elke handeling op patiëntgegevens is te herleiden tot één persoon. Toegang tot een dossier is te beperken
+    tot wie bij de behandeling van de patiënt is betrokken. Gebruik van noodtoegang buiten die rechten om is
+    in de logging te herkennen.
 niveau: normatief
 moscow: must
 activatie: always
@@ -41,9 +31,12 @@ van_toepassing:
   - ot
   belang_min: n1
 verificatie:
-  n1: Rollen en rechten gedemonstreerd.
-  n2: RBAC-documentatie aanwezig; rechtenmodel gecontroleerd.
-  n3: RBAC-audit jaarlijks; niet-gebruikte rechten tijdig ingetrokken.
+  n1: >-
+    Rollen, rechten en het overzicht van speciale rechten gedemonstreerd.
+  n2: >-
+    Rechtenmodel en overzichten gecontroleerd.
+  n3: >-
+    Rechtenmodel gecontroleerd; beoordeling van speciale rechten per kwartaal aantoonbaar.
 bronnen:
 - Cbb:15-lid-2
 - ISO27002:5.15
@@ -65,7 +58,7 @@ bronnen:
 grondslag_oorspronkelijk: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
 opmerkingen:
 - >-
-  De aanvulling voor zorggegevens is van 23 december 2026 en is nog niet beoordeeld. Wkkgz art. 7 gaat over
-  kwaliteitsbewaking en is als bron verwijderd. De jaarlijkse beoordeling van toegangsrechten is vervallen: die
-  termijn staat niet in NEN 7510-2.
+  De aanvulling voor zorggegevens is van 23 december 2026, beoordeeld door Kees Hintzbergen op 24 december
+  2026. Wkkgz art. 7 gaat over kwaliteitsbewaking en is als bron verwijderd. De jaarlijkse beoordeling van
+  toegangsrechten is vervallen: die termijn staat niet in NEN 7510-2.
 status: beoordeeld

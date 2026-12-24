@@ -1,18 +1,22 @@
 id: D3.S.01
-titel: Beschikbaarheid in de SLA met financiële gevolgen
+titel: Beschikbaarheid in de SLA
 domein: D3
 categorie: d3-dienst
 eis: >-
-  De SLA bevat een meetbare beschikbaarheid per kalendermaand, exclusief gepland onderhoud dat minimaal 5 werkdagen
-  vooraf is gemeld, met financiële gevolgen als die niet wordt gehaald. De leverancier bewaakt de capaciteit
-  en breidt die op tijd uit.
+  De SLA bevat een meetbare beschikbaarheid van minimaal {veld:beschikbaarheid} per kalendermaand, exclusief
+  gepland onderhoud dat minimaal {veld:onderhoud} vooraf is gemeld. De leverancier bewaakt de capaciteit en
+  breidt die op tijd uit.
 pve_tekst: >-
-  De SLA bevat een meetbare beschikbaarheid per kalendermaand, exclusief gepland onderhoud dat minimaal 5 werkdagen
-  vooraf is gemeld. Bij niet nakomen gelden financiële gevolgen. Opdrachtnemer bewaakt de capaciteit en breidt
-  die op tijd uit.
-per_niveau:
-  n2: De beschikbaarheid is minimaal 99,5%.
-  n3: De beschikbaarheid is minimaal 99,9%.
+  De SLA bevat een meetbare beschikbaarheid van minimaal {veld:beschikbaarheid} per kalendermaand, exclusief
+  gepland onderhoud dat minimaal {veld:onderhoud} vooraf is gemeld. Opdrachtnemer bewaakt de capaciteit en
+  breidt die op tijd uit.
+invulvelden:
+- id: beschikbaarheid
+  label: beschikbaarheid
+  voorbeeld: '99,5% bij belangniveau midden, 99,9% bij hoog'
+- id: onderhoud
+  label: aankondiging van onderhoud
+  voorbeeld: '5 werkdagen'
 niveau: normatief
 moscow: must
 activatie: always
@@ -23,9 +27,12 @@ van_toepassing:
   - managed
   belang_min: n2
 verificatie:
-  n1: N.v.t.
-  n2: SLA aanwezig; beschikbaarheidspercentage en boetebepaling gecontroleerd.
-  n3: SLA jaarlijks geëvalueerd; uptime-rapportage beschikbaar.
+  n1: >-
+    N.v.t.
+  n2: >-
+    SLA aanwezig; beschikbaarheidspercentage gecontroleerd.
+  n3: >-
+    SLA jaarlijks geëvalueerd; uptime-rapportage beschikbaar.
 bronnen:
 - Cbb:9-lid-2
 - UV2024-2690:Bijlage-5.1.4

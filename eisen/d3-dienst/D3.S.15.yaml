@@ -9,12 +9,13 @@ pve_tekst: >-
   Opdrachtnemer maakt back-ups van gegevens en configuratie en herstelt de dienst binnen deze hersteldoelen:
   {hersteldoelen}. Back-ups staan op een andere locatie dan de productiegegevens en zijn beschermd tegen ransomware.
 per_niveau:
-  n1: De leverancier test het herstel minimaal jaarlijks en na een grote wijziging.
+  n1: >-
+    De leverancier test het herstel minimaal jaarlijks of na een grote wijziging.
   n2: >-
-    De leverancier test het herstel minimaal jaarlijks en na een grote wijziging, en deelt de resultaten met
+    De leverancier test het herstel minimaal jaarlijks of na een grote wijziging, en deelt de resultaten met
     de opdrachtgever.
   n3: >-
-    De leverancier test het herstel minimaal elke 6 maanden en na een grote wijziging, samen met de opdrachtgever,
+    De leverancier test het herstel minimaal jaarlijks of na een grote wijziging, samen met de opdrachtgever,
     en toont aan dat de hersteldoelen worden gehaald.
 niveau: normatief
 moscow: must

@@ -3,17 +3,24 @@ titel: Relevante open standaarden bepalen (pas toe of leg uit)
 domein: D1
 categorie: d1-eigen-organisatie
 eis: >-
-  Bepaal vóór de uitvraag met de Beslisboom van Forum Standaardisatie welke verplichte open standaarden relevant
-  zijn, en neem ze bij naam op in het programma van eisen. Laat de organisatie een relevante standaard weg, dan
-  legt zij de reden vast en verantwoordt zij dat in het jaarverslag. Controleer bij oplevering of de standaarden
-  echt worden gebruikt.
+  Bepaal vóór de uitvraag met de Beslisboom van Forum Standaardisatie welke verplichte open standaarden
+  relevant zijn, en neem ze bij naam op in het programma van eisen. Laat de organisatie een relevante
+  standaard weg, dan legt zij de reden vast.
+aanvullingen:
+- als: rijk
+  tekst: >-
+    De organisatie verantwoordt een afwijking in het jaarverslag.
 niveau: verplicht
 moscow: must
 activatie: overheid
 verificatie:
-  n1: Lijst met relevante standaarden aanwezig; afwijkingen met reden vastgelegd.
-  n2: Lijst aanwezig en gelijk aan het programma van eisen; toepassing gecontroleerd bij oplevering.
-  n3: Lijst aanwezig en gelijk aan het programma van eisen; toepassing gecontroleerd bij oplevering en daarna jaarlijks.
+  n1: >-
+    Lijst met relevante standaarden aanwezig; afwijkingen met reden vastgelegd.
+  n2: >-
+    Lijst aanwezig en gelijk aan het programma van eisen; afwijkingen met reden vastgelegd.
+  n3: >-
+    Lijst aanwezig en gelijk aan het programma van eisen; afwijkingen beoordeeld door een onafhankelijke
+    functionaris.
 bronnen:
 - InstructieICT:3
 - ForumStd:Lijst
@@ -23,4 +30,4 @@ opmerkingen:
   Voor het Rijk volgt dit uit de Instructie rijksdienst; zbo's volgen die volgens een bestuurlijke afspraak. Voor
   medeoverheden is het een bestuurlijke afspraak en geen wet. Pas toe of leg uit geldt bij ICT-inkoop vanaf 50.000
   euro. BIO2 5.14.01 (beveiligingsstandaarden voor internet en e-mail) kent geen ondergrens.
-status: concept
+status: beoordeeld

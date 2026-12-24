@@ -3,32 +3,41 @@ titel: Kwetsbaarheden en beveiligingsupdates binnen vaste termijnen
 domein: D3
 categorie: minimum
 eis: >-
-  De leverancier heeft een proces om kwetsbaarheden te ontdekken, te beoordelen en te verhelpen, met een openbaar
-  meldpunt. Beveiligingsupdates komen beschikbaar of worden, bij een dienst, doorgevoerd: kritiek (CVSS 9.0
-  of hoger) zo snel mogelijk en uiterlijk binnen 7 kalenderdagen, hoog (CVSS 7.0 tot 9.0) binnen 30 dagen na
-  publicatie van de kwetsbaarheid. De leverancier informeert de opdrachtgever actief over kritieke kwetsbaarheden
-  die de levering raken.
+  De leverancier heeft een proces om kwetsbaarheden te ontdekken, te beoordelen en te verhelpen, met een
+  openbaar meldpunt. Beveiligingsupdates komen beschikbaar of worden, bij een dienst, doorgevoerd: bij een
+  hoge kans op misbruik en hoge schade zo snel mogelijk en uiterlijk binnen een week, bij andere ernstige
+  kwetsbaarheden binnen {veld:ernstig} na publicatie van de kwetsbaarheid. De leverancier informeert de
+  opdrachtgever actief over kritieke kwetsbaarheden die de levering raken.
 pve_tekst: >-
-  Opdrachtnemer heeft een proces om kwetsbaarheden te ontdekken, te beoordelen en te verhelpen, met een openbaar
-  meldpunt. Beveiligingsupdates komen beschikbaar of worden, bij een dienst, doorgevoerd: kritiek (CVSS 9.0
-  of hoger) zo snel mogelijk en uiterlijk binnen 7 kalenderdagen, hoog (CVSS 7.0 tot 9.0) binnen 30 dagen na
-  publicatie van de kwetsbaarheid. Opdrachtnemer informeert opdrachtgever actief over kritieke kwetsbaarheden
-  die de levering raken.
+  Opdrachtnemer heeft een proces om kwetsbaarheden te ontdekken, te beoordelen en te verhelpen, met een
+  openbaar meldpunt. Beveiligingsupdates komen beschikbaar of worden, bij een dienst, doorgevoerd: bij een
+  hoge kans op misbruik en hoge schade zo snel mogelijk en uiterlijk binnen een week, bij andere ernstige
+  kwetsbaarheden binnen {veld:ernstig} na publicatie van de kwetsbaarheid. Opdrachtnemer informeert
+  opdrachtgever actief over kritieke kwetsbaarheden die de levering raken.
+invulvelden:
+- id: ernstig
+  label: termijn voor andere ernstige kwetsbaarheden
+  voorbeeld: '30 dagen'
+- id: minder_ernstig
+  label: termijn voor minder ernstige kwetsbaarheden
+  voorbeeld: '90 dagen'
 per_niveau:
-  n1: De termijnen staan in het contract.
+  n1: >-
+    De termijnen staan in het contract.
   n2: >-
-    Kwetsbaarheden met score midden zijn binnen 90 dagen verholpen. De leverancier rapporteert jaarlijks over
-    de gehaalde termijnen.
+    Minder ernstige kwetsbaarheden zijn binnen {veld:minder_ernstig} verholpen.
   n3: >-
-    Kwetsbaarheden met score midden zijn binnen 90 dagen verholpen. De leverancier rapporteert elk kwartaal
-    over de gehaalde termijnen; bij overschrijding gelden financiële gevolgen.
+    Minder ernstige kwetsbaarheden zijn binnen {veld:minder_ernstig} verholpen.
 niveau: verplicht
 moscow: must
 activatie: always
 verificatie:
-  n1: Procesbeschrijving ontvangen; termijnen in het contract.
-  n2: Registratie van kwetsbaarheden en jaarrapportage beoordeeld.
-  n3: Kwartaalrapportage beoordeeld; overschrijdingen opgevolgd.
+  n1: >-
+    Procesbeschrijving ontvangen; termijnen in het contract.
+  n2: >-
+    Registratie van kwetsbaarheden en gehaalde termijnen beoordeeld.
+  n3: >-
+    Registratie van kwetsbaarheden beoordeeld; overschrijdingen opgevolgd.
 bronnen:
 - CRA:Bijlage-I
 - Cbb:11-lid-3
@@ -48,4 +57,8 @@ bronnen:
 - RegLVVN:5-lid-2
 - RegLVVN:5-lid-3
 grondslag_oorspronkelijk: CRA Bijlage I | Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
+opmerkingen:
+- >-
+  De week komt uit BIO2 8.08.01 en blijft ook onder de ABRO gelden. De andere termijnen staan in geen norm en
+  zijn invulvelden (besluit Kees Hintzbergen, 24 december 2026).
 status: beoordeeld

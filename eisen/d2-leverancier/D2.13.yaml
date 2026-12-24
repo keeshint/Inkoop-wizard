@@ -9,9 +9,9 @@ eis: >-
   training ook de omgang daarmee.
 pve_tekst: >-
   Opdrachtnemer zorgt dat al het personeel met toegang tot gegevens of systemen van opdrachtgever, ook bij
-  onderaannemers, schriftelijk aan geheimhouding is gebonden en jaarlijks training volgt over informatiebeveiliging
-  en, waar van toepassing, persoonsgegevens. De geheimhouding blijft na afloop van het werk gelden. Deelname
-  wordt geregistreerd.
+  onderaannemers, schriftelijk aan geheimhouding is gebonden en aantoonbaar is getraind in
+  informatiebeveiliging en, waar van toepassing, persoonsgegevens. De geheimhouding blijft na afloop van het
+  werk gelden.
 aanvullingen:
 - als: dora
   tekst: >-
@@ -26,9 +26,12 @@ niveau: normatief
 moscow: must
 activatie: always
 verificatie:
-  n1: Contractbepaling aanwezig; leverancier bevestigt geheimhouding en training.
-  n2: Registratie van geheimhouding en training op verzoek ingezien.
-  n3: Registratie jaarlijks gecontroleerd; opvolging van achterstanden aantoonbaar.
+  n1: >-
+    Contractbepaling aanwezig; leverancier bevestigt geheimhouding en training.
+  n2: >-
+    Bewijs van geheimhouding en training op verzoek ingezien.
+  n3: >-
+    Bewijs van geheimhouding en training beoordeeld; opvolging van achterstanden aantoonbaar.
 bronnen:
 - Cbw:21-lid-3-sub-g
 - Cbw:21-lid-3-sub-i
@@ -48,9 +51,9 @@ opmerkingen:
   Art. 67 AWR geldt ook voor belastingen van gemeenten (Gemeentewet art. 231), provincies (Provinciewet art.
   227a) en waterschappen (Waterschapswet art. 123).
 - >-
-  De aanvulling voor fiscale gegevens is van 23 december 2026 en is nog niet beoordeeld. Art. 67 AWR geldt
-  voor een ieder die bij de uitvoering van de belastingwet gegevens krijgt. Of een ICT-leverancier daar altijd
-  onder valt, is niet onomstreden; daarom staat het ook in het contract.
+  De aanvulling voor fiscale gegevens is van 23 december 2026, beoordeeld door Kees Hintzbergen op 24 december
+  2026. Art. 67 AWR geldt voor een ieder die bij de uitvoering van de belastingwet gegevens krijgt. Of een
+  ICT-leverancier daar altijd onder valt, is niet onomstreden; daarom staat het ook in het contract.
 - >-
-  De aanvulling voor DORA is van 23 december 2026 en is nog niet beoordeeld.
+  De aanvulling voor DORA is van 23 december 2026, beoordeeld door Kees Hintzbergen op 24 december 2026.
 status: beoordeeld

@@ -4,41 +4,57 @@ domein: D2
 categorie: minimum
 eis: >-
   Gegevens blijven van de opdrachtgever. Bij het einde van het contract levert de leverancier alle gegevens,
-  inclusief metadata, binnen 30 dagen zonder extra kosten in een open en gedocumenteerd formaat. Bij grote
-  hoeveelheden gegevens kan in het exitplan vooraf een langere termijn worden afgesproken. Daarna vernietigt
-  de leverancier binnen 90 dagen alle kopieën, inclusief back-ups, en bevestigt dat schriftelijk. Verdere hulp
-  bij de overdracht is hooguit kostendekkend.
+  inclusief metadata, binnen {veld:levering} in een open en gedocumenteerd formaat. Bij grote hoeveelheden
+  gegevens kan in het exitplan vooraf een langere termijn worden afgesproken. Daarna vernietigt de leverancier
+  binnen {veld:vernietiging} alle kopieën, inclusief back-ups, en bevestigt dat schriftelijk.
 pve_tekst: >-
   Gegevens blijven van opdrachtgever. Bij het einde van het contract levert opdrachtnemer alle gegevens,
-  inclusief metadata, binnen 30 dagen zonder extra kosten in een open en gedocumenteerd formaat. Bij grote
-  hoeveelheden gegevens kan in het exitplan vooraf een langere termijn worden afgesproken. Daarna vernietigt
-  opdrachtnemer binnen 90 dagen alle kopieën, inclusief back-ups, en bevestigt dat schriftelijk. Verdere hulp
-  bij de overdracht is hooguit kostendekkend.
+  inclusief metadata, binnen {veld:levering} in een open en gedocumenteerd formaat. Bij grote hoeveelheden
+  gegevens kan in het exitplan vooraf een langere termijn worden afgesproken. Daarna vernietigt opdrachtnemer
+  binnen {veld:vernietiging} alle kopieën, inclusief back-ups, en bevestigt dat schriftelijk.
+invulvelden:
+- id: levering
+  label: termijn voor levering
+  voorbeeld: '30 dagen'
+- id: vernietiging
+  label: termijn voor vernietiging
+  voorbeeld: '90 dagen'
 per_niveau:
-  n1: De exitprocedure staat in het contract.
-  n2: De exitprocedure staat in het contract en de export is bij acceptatie getest.
+  n1: >-
+    De exitprocedure staat in het contract.
+  n2: >-
+    De exitprocedure staat in het contract en de export is bij acceptatie getest.
   n3: >-
-    De exitprocedure staat in het contract en de export wordt jaarlijks samen met de opdrachtgever getest.
+    De exitprocedure staat in het contract en de export is bij acceptatie getest.
 aanvullingen:
 - als: privacy
   tekst: >-
-    Persoonsgegevens worden, naar keuze van de opdrachtgever, teruggegeven of gewist, tenzij een wet
-    bewaring verplicht.
+    Persoonsgegevens worden, naar keuze van de opdrachtgever, teruggegeven of gewist, tenzij een wet bewaring
+    verplicht.
 - als: dora
   tekst: >-
-    Dit geldt ook bij insolventie, afwikkeling of het stoppen van de bedrijfsactiviteiten van de leverancier. De
-    opdrachtgever houdt ook dan toegang tot zijn gegevens.
+    Dit geldt ook bij insolventie, afwikkeling of het stoppen van de bedrijfsactiviteiten van de leverancier.
+    De opdrachtgever houdt ook dan toegang tot zijn gegevens.
 - als: dora_kritiek
   tekst: >-
-    Bij het einde van het contract levert de leverancier door gedurende een overgangsperiode die in het contract
-    staat, zodat de opdrachtgever kan overstappen naar een andere leverancier of naar een eigen oplossing.
+    Bij het einde van het contract levert de leverancier door gedurende een overgangsperiode die in het
+    contract staat, zodat de opdrachtgever kan overstappen naar een andere leverancier of naar een eigen
+    oplossing.
+- als: abro
+  tekst: >-
+    Onder de ABRO levert de leverancier alle te beschermen belangen terug. Vernietigen mag alleen na
+    schriftelijke goedkeuring van de opdrachtgever, in afstemming met het NBIV (ABRO 2026, 1.1.17). De termijn
+    voor vernietiging geldt dan niet.
 niveau: verplicht
 moscow: must
 activatie: always
 verificatie:
-  n1: Contractbepaling aanwezig; formaten benoemd.
-  n2: Export getest bij acceptatie.
-  n3: Jaarlijkse exporttest geslaagd; volledigheid gecontroleerd.
+  n1: >-
+    Contractbepaling aanwezig; formaten benoemd.
+  n2: >-
+    Export getest bij acceptatie.
+  n3: >-
+    Export getest bij acceptatie; volledigheid gecontroleerd.
 bronnen:
 - Cbb:10-lid-2
 - BIO2:5.20.06
@@ -52,5 +68,5 @@ bronnen:
 grondslag_oorspronkelijk: Cbb art. 10 lid 2 | BIO2 5.20.06 | UV 2024/2690 Bijlage 5.1.4 sub h
 opmerkingen:
 - >-
-  De aanvulling voor DORA is van 23 december 2026 en is nog niet beoordeeld.
-status: concept
+  De aanvulling voor DORA is van 23 december 2026, beoordeeld door Kees Hintzbergen op 24 december 2026.
+status: beoordeeld

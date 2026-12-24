@@ -3,17 +3,21 @@ titel: Wijziging van het AI-model vooraf gemeld
 domein: D2
 categorie: ai
 eis: >-
-  De leverancier meldt minimaal 30 dagen vooraf dat het AI-model wordt vervangen of ingrijpend wordt
+  De leverancier meldt minimaal {veld:termijn} vooraf dat het AI-model wordt vervangen of ingrijpend wordt
   gewijzigd, of dat het bedoelde gebruik verandert, met de gevolgen voor de uitkomsten en de testresultaten.
   De opdrachtgever kan de wijziging eerst testen. Beveiligingsupdates vallen hier niet onder; die worden zo
   snel mogelijk doorgevoerd en uiterlijk op dat moment gemeld.
 pve_tekst: >-
-  Opdrachtnemer meldt minimaal 30 dagen vooraf dat het AI-model wordt vervangen of ingrijpend wordt gewijzigd,
-  of dat het bedoelde gebruik verandert, met de gevolgen voor de uitkomsten en de testresultaten.
+  Opdrachtnemer meldt minimaal {veld:termijn} vooraf dat het AI-model wordt vervangen of ingrijpend wordt
+  gewijzigd, of dat het bedoelde gebruik verandert, met de gevolgen voor de uitkomsten en de testresultaten.
   Opdrachtgever kan de wijziging eerst testen. Beveiligingsupdates vallen hier niet onder; die worden zo snel
   mogelijk doorgevoerd en uiterlijk op dat moment gemeld.
+invulvelden:
+- id: termijn
+  label: termijn voor melding vooraf
+  voorbeeld: '30 dagen'
 niveau: normatief
-moscow: must
+moscow: should
 activatie: ai
 verificatie:
   n1: Contractbepaling aanwezig.
@@ -24,4 +28,4 @@ bronnen:
 - ISO27002:5.22
 opmerkingen:
 - Eigen eis van de opdrachtgever; volgt niet rechtstreeks uit de AI-verordening.
-status: concept
+status: beoordeeld

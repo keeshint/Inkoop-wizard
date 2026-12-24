@@ -4,12 +4,10 @@ domein: D3
 categorie: nen7510
 eis: >-
   Worden gezondheidsgegevens gebruikt buiten de behandeling, bijvoorbeeld om te testen, voor onderzoek of voor
-  rapportages, dan kan de dienst ze pseudonimiseren of anonimiseren. De leverancier toont met een test aan dat
-  dit werkt.
+  rapportages, dan kan de dienst ze pseudonimiseren of anonimiseren.
 pve_tekst: >-
   Worden gezondheidsgegevens gebruikt buiten de behandeling, bijvoorbeeld om te testen, voor onderzoek of voor
-  rapportages, dan kan de dienst ze pseudonimiseren of anonimiseren. Opdrachtnemer toont met een test aan dat
-  dit werkt.
+  rapportages, dan kan de dienst ze pseudonimiseren of anonimiseren.
 niveau: normatief
 moscow: should
 activatie: nen7510
@@ -19,11 +17,14 @@ van_toepassing:
   - iaas
   - managed
 verificatie:
-  n1: Functionaliteit gedocumenteerd.
-  n2: Test-resultaten beschikbaar; pseudonimisering geconfigureerd.
-  n3: Anonimiseringstest door onafhankelijke derde.
+  n1: >-
+    Functionaliteit gedocumenteerd.
+  n2: >-
+    Functionaliteit gedemonstreerd.
+  n3: >-
+    Functionaliteit beoordeeld door een onafhankelijke derde.
 bronnen:
 - AVG:25
 - NEN7510-2:5.34
 grondslag_oorspronkelijk: AVG art. 25 | Wkkgz art. 7 | NEN 7510-2 §5.34
-status: concept
+status: beoordeeld

@@ -3,18 +3,28 @@ titel: Auditrecht opdrachtgever
 domein: D2
 categorie: minimum
 eis: >-
-  De opdrachtgever mag maximaal eenmaal per jaar zelf een audit of technisch beveiligingsonderzoek (laten)
-  uitvoeren bij de leverancier, na aankondiging van 30 dagen. Na een ernstig beveiligingsincident dat de
-  levering raakt, mag de opdrachtgever een extra audit (laten) uitvoeren; de aankondigingstermijn van 30 dagen
-  geldt dan niet. De leverancier werkt mee en geeft toegang tot de relevante documentatie.
+  De opdrachtgever mag zelf een audit of technisch beveiligingsonderzoek (laten) uitvoeren bij de leverancier,
+  maximaal {veld:maximum} en na aankondiging van {veld:aankondiging}. Deze beperking geldt niet als de wet of
+  een toezichthouder een audit nodig maakt. Na een ernstig beveiligingsincident dat de levering raakt, mag de
+  opdrachtgever een extra audit (laten) uitvoeren; de aankondigingstermijn geldt dan niet. De leverancier
+  werkt mee en geeft toegang tot de relevante documentatie.
 pve_tekst: >-
-  Opdrachtgever mag maximaal eenmaal per jaar zelf een audit of technisch beveiligingsonderzoek (laten)
-  uitvoeren bij opdrachtnemer, na aankondiging van 30 dagen. Na een ernstig beveiligingsincident dat de
-  levering raakt, mag opdrachtgever een extra audit (laten) uitvoeren; de aankondigingstermijn van 30 dagen
-  geldt dan niet. Opdrachtnemer werkt mee en geeft toegang tot de relevante documentatie.
+  Opdrachtgever mag zelf een audit of technisch beveiligingsonderzoek (laten) uitvoeren bij opdrachtnemer,
+  maximaal {veld:maximum} en na aankondiging van {veld:aankondiging}. Deze beperking geldt niet als de wet of
+  een toezichthouder een audit nodig maakt. Na een ernstig beveiligingsincident dat de levering raakt, mag
+  opdrachtgever een extra audit (laten) uitvoeren; de aankondigingstermijn geldt dan niet. Opdrachtnemer werkt
+  mee en geeft toegang tot de relevante documentatie.
+invulvelden:
+- id: maximum
+  label: maximum aantal audits
+  voorbeeld: 'eenmaal per jaar'
+- id: aankondiging
+  label: aankondigingstermijn
+  voorbeeld: '30 dagen'
 aanvullingen:
 - als: nen7510
-  tekst: De leverancier werkt mee aan toezicht door de IGJ, ook bij onaangekondigd bezoek.
+  tekst: >-
+    De leverancier werkt mee aan toezicht door de IGJ, ook bij onaangekondigd bezoek.
 - als: ai
   tekst: >-
     Het auditrecht omvat ook het AI-systeem: de documentatie, de testresultaten en de manier waarop risico's
@@ -25,11 +35,11 @@ aanvullingen:
     opdrachtgever en met personen die zij aanwijzen.
 - als: dora_kritiek
   tekst: >-
-    In afwijking van het bovenstaande gelden het maximum van een audit per jaar en de aankondigingstermijn niet. De
-    opdrachtgever, een door hem aangewezen derde en de toezichthouder hebben onbeperkt recht op toegang, inspectie
-    en audit, ook ter plaatse, en mogen kopieën maken van relevante documenten. Omvang, werkwijze en frequentie
-    worden vooraf besproken. Raakt een audit de rechten van andere klanten, dan spreken partijen een andere manier
-    af om dezelfde zekerheid te krijgen.
+    In afwijking van het bovenstaande gelden het maximum aantal audits en de aankondigingstermijn niet. De
+    opdrachtgever, een door hem aangewezen derde en de toezichthouder hebben onbeperkt recht op toegang,
+    inspectie en audit, ook ter plaatse, en mogen kopieën maken van relevante documenten. Omvang, werkwijze en
+    frequentie worden vooraf besproken. Raakt een audit de rechten van andere klanten, dan spreken partijen
+    een andere manier af om dezelfde zekerheid te krijgen.
 niveau: verplicht
 moscow: must
 activatie: always
@@ -52,5 +62,5 @@ bronnen:
 grondslag_oorspronkelijk: Cbb art. 10 lid 2 | BIO2 5.20.04 | ISO 27002:2022 §5.22
 opmerkingen:
 - >-
-  De aanvulling voor DORA is van 23 december 2026 en is nog niet beoordeeld.
+  De aanvulling voor DORA is van 23 december 2026, beoordeeld door Kees Hintzbergen op 24 december 2026.
 status: beoordeeld
