@@ -16,7 +16,7 @@ van_toepassing:
   type:
   - cots
   - ot
-  borging_min: n1
+  belang_min: n1
 verificatie:
   n1: Tijdpad CRA-conformiteit aanwezig.
   n2: Conformiteitstraject gedocumenteerd.

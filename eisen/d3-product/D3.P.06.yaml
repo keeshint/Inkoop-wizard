@@ -33,7 +33,7 @@ van_toepassing:
   - cots
   - maatwerk
   - ot
-  borging_min: n1
+  belang_min: n1
 verificatie:
   n1: Documentatie van de versleuteling ontvangen.
   n2: Encryptie-documentatie aanwezig; sleutelbeheerbeleid aanwezig.

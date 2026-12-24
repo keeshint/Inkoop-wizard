@@ -4,7 +4,7 @@ domein: D1
 categorie: d1-eigen-organisatie
 eis: >-
   Bepaal vóór de offerteaanvraag per inkoopopdracht het belang voor de organisatie, met een BIA of de
-  impacttabel in deze wizard, en leg de uitkomst vast. De uitkomst bepaalt het borgingsniveau en daarmee de
+  impacttabel in deze wizard, en leg de uitkomst vast. De uitkomst bepaalt het belangniveau en daarmee de
   beveiligingseisen.
 aanvullingen:
 - als: dora

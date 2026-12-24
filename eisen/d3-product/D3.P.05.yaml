@@ -52,7 +52,7 @@ van_toepassing:
   - cots
   - maatwerk
   - ot
-  borging_min: n1
+  belang_min: n1
 verificatie:
   n1: Configuratie gecontroleerd bij oplevering; opgave over quantumveiligheid ontvangen.
   n2: >-
@@ -85,6 +85,6 @@ opmerkingen:
   Stand 22 december 2026: TLS-richtlijnen 2026-12 van het NCSC (9 december 2026). Alleen TLS 1.3 is goed,
   TLS 1.3 met TLS 1.2 ernaast voldoende, alleen TLS 1.2 uit te faseren. De eis noemt geen versie van de
   richtlijnen, zodat hij meebeweegt. Eind 2030 komt uit het Europese stappenplan voor toepassingen met een
-  hoog risico; de verdeling over N1, N2 en N3 is een eigen keuze.
+  hoog risico; de verdeling over laag, midden en hoog is een eigen keuze.
 grondslag_oorspronkelijk: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
 status: beoordeeld

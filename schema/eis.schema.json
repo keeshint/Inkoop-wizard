@@ -58,7 +58,7 @@
         "n2": { "type": "string" },
         "n3": { "type": "string" }
       },
-      "description": "Aanvulling op eis en pve_tekst voor het gekozen borgingsniveau. {hersteldoelen} wordt vervangen door RPO en RTO uit de impacttabel. {gebruiksduur} wordt vervangen door het antwoord op vraag F1."
+      "description": "Aanvulling op eis en pve_tekst voor het gekozen belangniveau. {hersteldoelen} wordt vervangen door RPO en RTO uit de impacttabel. {gebruiksduur} wordt vervangen door het antwoord op vraag F1."
     },
     "aanvullingen": {
       "type": "array",
@@ -125,7 +125,7 @@
             ]
           }
         },
-        "borging_min": {
+        "belang_min": {
           "enum": [
             "n1",
             "n2",

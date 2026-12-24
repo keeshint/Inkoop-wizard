@@ -37,7 +37,7 @@ van_toepassing:
   - saas
   - iaas
   - managed
-  borging_min: n1
+  belang_min: n1
 verificatie:
   n1: Logfunctionaliteit aanwezig; formaat gecontroleerd.
   n2: Retentie aantoonbaar; exportfunctie getest.

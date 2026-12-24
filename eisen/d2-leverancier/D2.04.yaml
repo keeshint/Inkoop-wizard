@@ -15,7 +15,7 @@ niveau: normatief
 moscow: must
 activatie: always
 van_toepassing:
-  borging_min: n2
+  belang_min: n2
 verificatie:
   n1: N.v.t.
   n2: Kwetsbaarheidsbeheerproces beschikbaar; termijnen aantoonbaar.

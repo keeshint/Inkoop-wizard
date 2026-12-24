@@ -59,13 +59,13 @@ body:
     validations:
       required: true
   - type: checkboxes
-    id: borgingsniveau
+    id: belangniveau
     attributes:
-      label: Vanaf welk borgingsniveau geldt de eis?
+      label: Vanaf welk belangniveau geldt de eis?
       options:
-        - label: N1 basisborging
-        - label: N2 verhoogde borging
-        - label: N3 maximale borging
+        - label: Laag (n1)
+        - label: Midden (n2)
+        - label: Hoog (n3)
   - type: textarea
     id: onderbouwing
     attributes:

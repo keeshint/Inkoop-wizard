@@ -31,8 +31,8 @@ afgeleid:
     - nee-ja
     - nee-nee
     berekend_in: leidAf
-  borgingsniveau:
-    label: Borgingsniveau
+  belangniveau:
+    label: Belangniveau
     waarden:
     - n1
     - n2
@@ -285,20 +285,20 @@ regels:
     in:
     - ja
 - id: n2
-  omschrijving: Borgingsniveau N2 of hoger
+  omschrijving: Belangniveau midden of hoger
   voorwaarde:
-    vraag: borgingsniveau
+    vraag: belangniveau
     in:
     - n2
     - n3
 - id: n3
-  omschrijving: Borgingsniveau N3
+  omschrijving: Belangniveau hoog
   voorwaarde:
-    vraag: borgingsniveau
+    vraag: belangniveau
     in:
     - n3
 - id: onafhankelijk_bewijs
-  omschrijving: BIO2-organisatie (5.20.03, elk niveau), zorggegevens of borgingsniveau N2 of hoger
+  omschrijving: BIO2-organisatie (5.20.03, elk niveau), zorggegevens of belangniveau midden of hoger
   voorwaarde:
     een_van:
     - vraag: nen7510
@@ -307,12 +307,12 @@ regels:
     - vraag: bio2
       in:
       - ja
-    - vraag: borgingsniveau
+    - vraag: belangniveau
       in:
       - n2
       - n3
 - id: eigen_verklaring
-  omschrijving: Geen BIO2-organisatie, geen zorggegevens en borgingsniveau N1
+  omschrijving: Geen BIO2-organisatie, geen zorggegevens en belangniveau laag
   voorwaarde:
     alle:
     - vraag: nen7510
@@ -321,11 +321,11 @@ regels:
     - vraag: bio2
       in:
       - nee
-    - vraag: borgingsniveau
+    - vraag: belangniveau
       in:
       - n1
 - id: ontwikkelproces
-  omschrijving: Maatwerk, of standaardsoftware en OT op borgingsniveau N3
+  omschrijving: Maatwerk, of standaardsoftware en OT op belangniveau hoog
   voorwaarde:
     een_van:
     - vraag: type
@@ -336,7 +336,7 @@ regels:
         in:
         - cots
         - ot
-      - vraag: borgingsniveau
+      - vraag: belangniveau
         in:
         - n3
 - id: internet
@@ -390,13 +390,13 @@ regels:
         in:
         - ja
 - id: beveiligingstest
-  omschrijving: Systeem dat via internet bereikbaar is (BIO2 8.08.05, elk niveau) of borgingsniveau N2 of hoger
+  omschrijving: Systeem dat via internet bereikbaar is (BIO2 8.08.05, elk niveau) of belangniveau midden of hoger
   voorwaarde:
     een_van:
     - vraag: internet
       in:
       - ja
-    - vraag: borgingsniveau
+    - vraag: belangniveau
       in:
       - n2
       - n3

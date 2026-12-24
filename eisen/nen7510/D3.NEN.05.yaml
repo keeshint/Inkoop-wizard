@@ -21,7 +21,7 @@ van_toepassing:
   - saas
   - iaas
   - managed
-  borging_min: n2
+  belang_min: n2
 verificatie:
   n1: N.v.t.
   n2: Beschrijving van de segmenten en van de authenticatie ertussen beoordeeld.

@@ -39,7 +39,7 @@ van_toepassing:
   - cots
   - maatwerk
   - ot
-  borging_min: n1
+  belang_min: n1
 verificatie:
   n1: Logfunctie gedemonstreerd; inhoud van logregels gecontroleerd.
   n2: Logfunctionaliteit gedemonstreerd; formaat gecontroleerd; retentie aantoonbaar.

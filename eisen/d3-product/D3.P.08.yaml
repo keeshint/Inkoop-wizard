@@ -20,7 +20,7 @@ van_toepassing:
   - cots
   - maatwerk
   - ot
-  borging_min: n1
+  belang_min: n1
 verificatie:
   n1: Einddatum van de ondersteuning opgegeven en vergeleken met de verwachte gebruiksduur.
   n2: Einddatum in het contract; voorstel beoordeeld als de ondersteuning eerder eindigt.

@@ -14,7 +14,7 @@ activatie: always
 van_toepassing:
   type:
   - maatwerk
-  borging_min: n1
+  belang_min: n1
 verificatie:
   n1: OWASP-naleving gedocumenteerd.
   n2: SAST/DAST-resultaten beschikbaar; tooling aantoonbaar.

@@ -24,7 +24,7 @@ van_toepassing:
   - saas
   - iaas
   - managed
-  borging_min: n1
+  belang_min: n1
 verificatie:
   n1: Back-up- en herstelprocedure ontvangen; hersteldoelen in de SLA.
   n2: Resultaat van de laatste hersteltest beoordeeld.

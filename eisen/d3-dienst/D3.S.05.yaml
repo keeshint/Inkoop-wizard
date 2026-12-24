@@ -16,7 +16,7 @@ van_toepassing:
   type:
   - saas
   - managed
-  borging_min: n1
+  belang_min: n1
 verificatie:
   n1: Export-functionaliteit aanwezig; formaat gespecificeerd.
   n2: Export-functionaliteit gedemonstreerd bij acceptatietest.

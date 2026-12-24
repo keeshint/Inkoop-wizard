@@ -23,7 +23,7 @@ per_niveau:
 aanvullingen:
 - als: nen7510
   tekst: >-
-    Bij gezondheidsgegevens geldt MFA op elk borgingsniveau voor alle gebruikers.
+    Bij gezondheidsgegevens geldt MFA op elk belangniveau voor alle gebruikers.
 niveau: normatief
 moscow: must
 activatie: always
@@ -32,7 +32,7 @@ van_toepassing:
   - saas
   - iaas
   - managed
-  borging_min: n1
+  belang_min: n1
 verificatie:
   n1: SSO-koppeling en MFA voor beheer en toegang via internet gedemonstreerd.
   n2: SSO-koppeling in gebruik; MFA voor alle accounts gedemonstreerd.

@@ -26,7 +26,7 @@ van_toepassing:
   - maatwerk
   - cots
   - ot
-  borging_min: n1
+  belang_min: n1
 verificatie:
   n1: S-SDLC-beschrijving beschikbaar.
   n2: Threat models, code review-documentatie en scan-resultaten beschikbaar.
@@ -43,7 +43,7 @@ bronnen:
 - ISO27002:8.27
 opmerkingen:
 - >-
-  D3.P.12 is hierin opgegaan (22 december 2026): bij standaardsoftware en OT geldt deze eis alleen op N3.
+  D3.P.12 is hierin opgegaan (22 december 2026): bij standaardsoftware en OT geldt deze eis alleen op belangniveau hoog.
   Het is een eigen eis; de CRA verplicht de fabrikant tot veilig ontwerp, maar geeft de koper geen recht op
   dit bewijs.
 grondslag_oorspronkelijk: Cbb art. 10 lid 2 | Cbb art. 11 lid 1 | ISO 27002:2022 §5.20

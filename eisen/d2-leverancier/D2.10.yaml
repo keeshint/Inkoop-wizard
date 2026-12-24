@@ -17,7 +17,7 @@ van_toepassing:
   type:
   - saas
   - iaas
-  borging_min: n1
+  belang_min: n1
 verificatie:
   n1: Overzicht sub-verwerkers beschikbaar; meldproces contractueel.
   n2: Meldproces getest; instemming-procedure gedocumenteerd.

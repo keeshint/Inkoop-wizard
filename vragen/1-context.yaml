@@ -24,7 +24,7 @@ vragen:
   vraag: Valt uw organisatie onder de Cyberbeveiligingswet (Cbw)?
   toelichting: >-
     Bepaalt de grondslag van de eisen. Bij Nee tonen de eisen geen Cbw en Cbb als bron; de grondslag is dan de eigen
-    risicoanalyse, met de BIO2 en de AVG waar die gelden. De eisen op N1 zijn voor iedereen gelijk.
+    risicoanalyse, met de BIO2 en de AVG waar die gelden. De eisen op belangniveau laag zijn voor iedereen gelijk.
   opties:
   - waarde: ess
     label: Essentiële entiteit

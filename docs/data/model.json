@@ -83,8 +83,8 @@
   ],
   "aantal_bronnen": 5305,
   "versie": "0.10",
-  "code": "da039041",
-  "gebouwd_op": "2026-12-24T15:08:16Z",
+  "code": "3a462825",
+  "gebouwd_op": "2026-12-24T15:15:01Z",
   "adres": "https://keeshint.github.io/Inkoop-wizard/",
   "verhuisd_naar": "",
   "gebouwd": "2026-12-24"
@@ -175,8 +175,8 @@
     ],
     "berekend_in": "leidAf"
    },
-   "borgingsniveau": {
-    "label": "Borgingsniveau",
+   "belangniveau": {
+    "label": "Belangniveau",
     "waarden": [
      "n1",
      "n2",
@@ -640,9 +640,9 @@
    },
    {
     "id": "n2",
-    "omschrijving": "Borgingsniveau N2 of hoger",
+    "omschrijving": "Belangniveau midden of hoger",
     "voorwaarde": {
-     "vraag": "borgingsniveau",
+     "vraag": "belangniveau",
      "in": [
       "n2",
       "n3"
@@ -651,9 +651,9 @@
    },
    {
     "id": "n3",
-    "omschrijving": "Borgingsniveau N3",
+    "omschrijving": "Belangniveau hoog",
     "voorwaarde": {
-     "vraag": "borgingsniveau",
+     "vraag": "belangniveau",
      "in": [
       "n3"
      ]
@@ -661,7 +661,7 @@
    },
    {
     "id": "onafhankelijk_bewijs",
-    "omschrijving": "BIO2-organisatie (5.20.03, elk niveau), zorggegevens of borgingsniveau N2 of hoger",
+    "omschrijving": "BIO2-organisatie (5.20.03, elk niveau), zorggegevens of belangniveau midden of hoger",
     "voorwaarde": {
      "een_van": [
       {
@@ -677,7 +677,7 @@
        ]
       },
       {
-       "vraag": "borgingsniveau",
+       "vraag": "belangniveau",
        "in": [
         "n2",
         "n3"
@@ -688,7 +688,7 @@
    },
    {
     "id": "eigen_verklaring",
-    "omschrijving": "Geen BIO2-organisatie, geen zorggegevens en borgingsniveau N1",
+    "omschrijving": "Geen BIO2-organisatie, geen zorggegevens en belangniveau laag",
     "voorwaarde": {
      "alle": [
       {
@@ -704,7 +704,7 @@
        ]
       },
       {
-       "vraag": "borgingsniveau",
+       "vraag": "belangniveau",
        "in": [
         "n1"
        ]
@@ -714,7 +714,7 @@
    },
    {
     "id": "ontwikkelproces",
-    "omschrijving": "Maatwerk, of standaardsoftware en OT op borgingsniveau N3",
+    "omschrijving": "Maatwerk, of standaardsoftware en OT op belangniveau hoog",
     "voorwaarde": {
      "een_van": [
       {
@@ -733,7 +733,7 @@
          ]
         },
         {
-         "vraag": "borgingsniveau",
+         "vraag": "belangniveau",
          "in": [
           "n3"
          ]
@@ -845,7 +845,7 @@
    },
    {
     "id": "beveiligingstest",
-    "omschrijving": "Systeem dat via internet bereikbaar is (BIO2 8.08.05, elk niveau) of borgingsniveau N2 of hoger",
+    "omschrijving": "Systeem dat via internet bereikbaar is (BIO2 8.08.05, elk niveau) of belangniveau midden of hoger",
     "voorwaarde": {
      "een_van": [
       {
@@ -855,7 +855,7 @@
        ]
       },
       {
-       "vraag": "borgingsniveau",
+       "vraag": "belangniveau",
        "in": [
         "n2",
         "n3"
@@ -904,7 +904,7 @@
      "sleutel": "cbw",
      "code": "B",
      "vraag": "Valt uw organisatie onder de Cyberbeveiligingswet (Cbw)?",
-     "toelichting": "Bepaalt de grondslag van de eisen. Bij Nee tonen de eisen geen Cbw en Cbb als bron; de grondslag is dan de eigen risicoanalyse, met de BIO2 en de AVG waar die gelden. De eisen op N1 zijn voor iedereen gelijk.",
+     "toelichting": "Bepaalt de grondslag van de eisen. Bij Nee tonen de eisen geen Cbw en Cbb als bron; de grondslag is dan de eigen risicoanalyse, met de BIO2 en de AVG waar die gelden. De eisen op belangniveau laag zijn voor iedereen gelijk.",
      "opties": [
       {
        "waarde": "ess",
@@ -2168,10 +2168,10 @@
   {
    "stap": 5,
    "titel": "Belang voor de organisatie (BIA of impacttabel)",
-   "toelichting": "Bepaal hoe belangrijk het proces of de applicatie is voor de organisatie. Dat kan met de uitkomst van een eigen BIA, of met de impacttabel: een inschatting van de business impact op 21 aspecten. De tabel volgt bijlage 2 van de Cyberbeveiligingsregeling sector overheid (Stcrt. 2026, 27679); de letterlijke tekst van de regeling is per cel te tonen. Het hoogste aspect bepaalt het belang, en het belang bepaalt het borgingsniveau: zeer laag of laag geeft N1, middel N2, hoog of zeer hoog N3.",
+   "toelichting": "Bepaal hoe belangrijk het proces of de applicatie is voor de organisatie. Dat kan met de uitkomst van een eigen BIA, of met de impacttabel: een inschatting van de business impact op 21 aspecten. De tabel volgt bijlage 2 van de Cyberbeveiligingsregeling sector overheid (Stcrt. 2026, 27679); de letterlijke tekst van de regeling is per cel te tonen. Het hoogste aspect bepaalt het belang, en het belang bepaalt het belangniveau: zeer laag of laag geeft laag, middel geeft midden, hoog of zeer hoog geeft hoog.",
    "berekening": {
     "soort": "impact_hoogste",
-    "uitkomst": "borgingsniveau",
+    "uitkomst": "belangniveau",
     "niveau_per_waarde": {
      "zeer_laag": "n1",
      "laag": "n1",
@@ -2183,17 +2183,17 @@
    "niveaus": [
     {
      "waarde": "n1",
-     "label": "N1: basisborging",
+     "label": "Laag",
      "toelichting": "Belang zeer laag of laag."
     },
     {
      "waarde": "n2",
-     "label": "N2: verhoogde borging",
+     "label": "Midden",
      "toelichting": "Belang middel."
     },
     {
      "waarde": "n3",
-     "label": "N3: maximale borging",
+     "label": "Hoog",
      "toelichting": "Belang hoog of zeer hoog, of een cruciaal systeem."
     }
    ],
@@ -44042,7 +44042,7 @@
    "titel": "Risicoclassificatie per inkoopopdracht",
    "domein": "D1",
    "categorie": "d1-eigen-organisatie",
-   "eis": "Bepaal vóór de offerteaanvraag per inkoopopdracht het belang voor de organisatie, met een BIA of de impacttabel in deze wizard, en leg de uitkomst vast. De uitkomst bepaalt het borgingsniveau en daarmee de beveiligingseisen.",
+   "eis": "Bepaal vóór de offerteaanvraag per inkoopopdracht het belang voor de organisatie, met een BIA of de impacttabel in deze wizard, en leg de uitkomst vast. De uitkomst bepaalt het belangniveau en daarmee de beveiligingseisen.",
    "aanvullingen": [
     {
      "als": "dora",
@@ -44140,7 +44140,7 @@
     "ISO27002:5.22"
    ],
    "opmerkingen": [
-    "Geldt onder dezelfde voorwaarde als D2.MIN.04. Buiten de BIO2 volstaat op N1 een eigen verklaring (D2.MIN.09)."
+    "Geldt onder dezelfde voorwaarde als D2.MIN.04. Buiten de BIO2 volstaat op belangniveau laag een eigen verklaring (D2.MIN.09)."
    ],
    "grondslag_oorspronkelijk": "BIO2 5.20.03 OVM | ISO 27002:2022 §5.22",
    "status": "concept"
@@ -44179,7 +44179,7 @@
    ],
    "opmerkingen": [
     "De aanvulling voor DORA is van 23 december 2026 en is nog niet beoordeeld.",
-    "BIO2 5.20.04 vraagt op elk niveau zelfstandig onderzoek. Op N1 en N2 is dat ingevuld met een eigen beoordeling van het bewijs; een eigen audit pas op N3 (oordeel Kees Hintzbergen, 22 december 2026)."
+    "BIO2 5.20.04 vraagt op elk niveau zelfstandig onderzoek. Op belangniveau laag en midden is dat ingevuld met een eigen beoordeling van het bewijs; een eigen audit pas op belangniveau hoog (oordeel Kees Hintzbergen, 22 december 2026)."
    ],
    "grondslag_oorspronkelijk": "BIO2 5.20.04 | ISO 27002:2022 §5.22",
    "status": "concept"
@@ -44619,7 +44619,7 @@
    "moscow": "should",
    "activatie": "always",
    "van_toepassing": {
-    "borging_min": "n2"
+    "belang_min": "n2"
    },
    "verificatie": {
     "n1": "N.v.t.",
@@ -44712,7 +44712,7 @@
      "iaas",
      "managed"
     ],
-    "borging_min": "n2"
+    "belang_min": "n2"
    },
    "verificatie": {
     "n1": "N.v.t.",
@@ -44749,7 +44749,7 @@
      "maatwerk",
      "ot"
     ],
-    "borging_min": "n2"
+    "belang_min": "n2"
    },
    "verificatie": {
     "n1": "N.v.t.",
@@ -44785,7 +44785,7 @@
      "cots",
      "ot"
     ],
-    "borging_min": "n1"
+    "belang_min": "n1"
    },
    "verificatie": {
     "n1": "S-SDLC-beschrijving beschikbaar.",
@@ -44804,7 +44804,7 @@
     "ISO27002:8.27"
    ],
    "opmerkingen": [
-    "D3.P.12 is hierin opgegaan (22 december 2026): bij standaardsoftware en OT geldt deze eis alleen op N3. Het is een eigen eis; de CRA verplicht de fabrikant tot veilig ontwerp, maar geeft de koper geen recht op dit bewijs."
+    "D3.P.12 is hierin opgegaan (22 december 2026): bij standaardsoftware en OT geldt deze eis alleen op belangniveau hoog. Het is een eigen eis; de CRA verplicht de fabrikant tot veilig ontwerp, maar geeft de koper geen recht op dit bewijs."
    ],
    "grondslag_oorspronkelijk": "Cbb art. 10 lid 2 | Cbb art. 11 lid 1 | ISO 27002:2022 §5.20",
    "status": "concept"
@@ -44964,7 +44964,7 @@
      "iaas",
      "managed"
     ],
-    "borging_min": "n2"
+    "belang_min": "n2"
    },
    "verificatie": {
     "n1": "N.v.t.",
@@ -45016,7 +45016,7 @@
      "iaas",
      "managed"
     ],
-    "borging_min": "n1"
+    "belang_min": "n1"
    },
    "verificatie": {
     "n1": "Logfunctionaliteit aanwezig; formaat gecontroleerd.",
@@ -45062,7 +45062,7 @@
      "iaas",
      "managed"
     ],
-    "borging_min": "n1"
+    "belang_min": "n1"
    },
    "verificatie": {
     "n1": "Opgave van landen ontvangen.",
@@ -45102,7 +45102,7 @@
    "aanvullingen": [
     {
      "als": "nen7510",
-     "tekst": "Bij gezondheidsgegevens geldt MFA op elk borgingsniveau voor alle gebruikers."
+     "tekst": "Bij gezondheidsgegevens geldt MFA op elk belangniveau voor alle gebruikers."
     }
    ],
    "niveau": "normatief",
@@ -45114,7 +45114,7 @@
      "iaas",
      "managed"
     ],
-    "borging_min": "n1"
+    "belang_min": "n1"
    },
    "verificatie": {
     "n1": "SSO-koppeling en MFA voor beheer en toegang via internet gedemonstreerd.",
@@ -45171,7 +45171,7 @@
      "iaas",
      "managed"
     ],
-    "borging_min": "n1"
+    "belang_min": "n1"
    },
    "verificatie": {
     "n1": "Rollen en rechten gedemonstreerd.",
@@ -45242,7 +45242,7 @@
      "iaas",
      "managed"
     ],
-    "borging_min": "n1"
+    "belang_min": "n1"
    },
    "verificatie": {
     "n1": "Configuratie gecontroleerd bij oplevering; opgave over quantumveiligheid ontvangen.",
@@ -45267,7 +45267,7 @@
    "opmerkingen": [
     "De aanvulling voor zorggegevens is van 23 december 2026 en is nog niet beoordeeld.",
     "De aanvullingen over Forum Standaardisatie zijn van 23 december 2026 en zijn nog niet beoordeeld. De BIO2 vraagt dat systemen blijven voldoen, maar noemt geen meetfrequentie; elk halfjaar is een eigen keuze. De genoemde standaarden volgen de lijst van het Forum op die datum.",
-    "Stand 22 december 2026: TLS-richtlijnen 2026-12 van het NCSC (9 december 2026). Alleen TLS 1.3 is goed, TLS 1.3 met TLS 1.2 ernaast voldoende, alleen TLS 1.2 uit te faseren. De eis noemt geen versie van de richtlijnen, zodat hij meebeweegt. Eind 2030 komt uit het Europese stappenplan voor toepassingen met een hoog risico; de verdeling over N1, N2 en N3 is een eigen keuze."
+    "Stand 22 december 2026: TLS-richtlijnen 2026-12 van het NCSC (9 december 2026). Alleen TLS 1.3 is goed, TLS 1.3 met TLS 1.2 ernaast voldoende, alleen TLS 1.2 uit te faseren. De eis noemt geen versie van de richtlijnen, zodat hij meebeweegt. Eind 2030 komt uit het Europese stappenplan voor toepassingen met een hoog risico; de verdeling over laag, midden en hoog is een eigen keuze."
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
    "status": "beoordeeld"
@@ -45299,7 +45299,7 @@
      "iaas",
      "managed"
     ],
-    "borging_min": "n1"
+    "belang_min": "n1"
    },
    "verificatie": {
     "n1": "Documentatie van de versleuteling ontvangen.",
@@ -45338,7 +45338,7 @@
      "saas",
      "iaas"
     ],
-    "borging_min": "n2"
+    "belang_min": "n2"
    },
    "verificatie": {
     "n1": "N.v.t.",
@@ -45369,7 +45369,7 @@
      "iaas",
      "managed"
     ],
-    "borging_min": "n2"
+    "belang_min": "n2"
    },
    "verificatie": {
     "n1": "N.v.t.",
@@ -45405,7 +45405,7 @@
      "iaas",
      "managed"
     ],
-    "borging_min": "n1"
+    "belang_min": "n1"
    },
    "verificatie": {
     "n1": "Escalatieprocedure contractueel; termijnen vastgelegd.",
@@ -45438,7 +45438,7 @@
      "iaas",
      "managed"
     ],
-    "borging_min": "n1"
+    "belang_min": "n1"
    },
    "verificatie": {
     "n1": "Meldplicht wijzigingen contractueel.",
@@ -45474,7 +45474,7 @@
      "iaas",
      "managed"
     ],
-    "borging_min": "n1"
+    "belang_min": "n1"
    },
    "verificatie": {
     "n1": "Back-up- en herstelprocedure ontvangen; hersteldoelen in de SLA.",
@@ -45529,7 +45529,7 @@
      "maatwerk",
      "ot"
     ],
-    "borging_min": "n1"
+    "belang_min": "n1"
    },
    "verificatie": {
     "n1": "Logfunctie gedemonstreerd; inhoud van logregels gecontroleerd.",
@@ -45572,7 +45572,7 @@
    "aanvullingen": [
     {
      "als": "nen7510",
-     "tekst": "Bij gezondheidsgegevens geldt MFA op elk borgingsniveau voor alle gebruikers."
+     "tekst": "Bij gezondheidsgegevens geldt MFA op elk belangniveau voor alle gebruikers."
     }
    ],
    "niveau": "normatief",
@@ -45584,7 +45584,7 @@
      "maatwerk",
      "ot"
     ],
-    "borging_min": "n1"
+    "belang_min": "n1"
    },
    "verificatie": {
     "n1": "SSO-koppeling en MFA voor beheer en toegang via internet gedemonstreerd.",
@@ -45641,7 +45641,7 @@
      "maatwerk",
      "ot"
     ],
-    "borging_min": "n1"
+    "belang_min": "n1"
    },
    "verificatie": {
     "n1": "Rollen en rechten gedemonstreerd.",
@@ -45712,7 +45712,7 @@
      "maatwerk",
      "ot"
     ],
-    "borging_min": "n1"
+    "belang_min": "n1"
    },
    "verificatie": {
     "n1": "Configuratie gecontroleerd bij oplevering; opgave over quantumveiligheid ontvangen.",
@@ -45737,7 +45737,7 @@
    "opmerkingen": [
     "De aanvulling voor zorggegevens is van 23 december 2026 en is nog niet beoordeeld.",
     "De aanvullingen over Forum Standaardisatie zijn van 23 december 2026 en zijn nog niet beoordeeld. De BIO2 vraagt dat systemen blijven voldoen, maar noemt geen meetfrequentie; elk halfjaar is een eigen keuze. De genoemde standaarden volgen de lijst van het Forum op die datum.",
-    "Stand 22 december 2026: TLS-richtlijnen 2026-12 van het NCSC (9 december 2026). Alleen TLS 1.3 is goed, TLS 1.3 met TLS 1.2 ernaast voldoende, alleen TLS 1.2 uit te faseren. De eis noemt geen versie van de richtlijnen, zodat hij meebeweegt. Eind 2030 komt uit het Europese stappenplan voor toepassingen met een hoog risico; de verdeling over N1, N2 en N3 is een eigen keuze."
+    "Stand 22 december 2026: TLS-richtlijnen 2026-12 van het NCSC (9 december 2026). Alleen TLS 1.3 is goed, TLS 1.3 met TLS 1.2 ernaast voldoende, alleen TLS 1.2 uit te faseren. De eis noemt geen versie van de richtlijnen, zodat hij meebeweegt. Eind 2030 komt uit het Europese stappenplan voor toepassingen met een hoog risico; de verdeling over laag, midden en hoog is een eigen keuze."
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
    "status": "beoordeeld"
@@ -45769,7 +45769,7 @@
      "maatwerk",
      "ot"
     ],
-    "borging_min": "n1"
+    "belang_min": "n1"
    },
    "verificatie": {
     "n1": "Documentatie van de versleuteling ontvangen.",
@@ -45815,7 +45815,7 @@
      "maatwerk",
      "ot"
     ],
-    "borging_min": "n2"
+    "belang_min": "n2"
    },
    "verificatie": {
     "n1": "N.v.t.",
@@ -45850,7 +45850,7 @@
      "maatwerk",
      "ot"
     ],
-    "borging_min": "n1"
+    "belang_min": "n1"
    },
    "verificatie": {
     "n1": "Einddatum van de ondersteuning opgegeven en vergeleken met de verwachte gebruiksduur.",
@@ -45885,7 +45885,7 @@
      "maatwerk",
      "ot"
     ],
-    "borging_min": "n2"
+    "belang_min": "n2"
    },
    "verificatie": {
     "n1": "N.v.t.",
@@ -45920,7 +45920,7 @@
      "maatwerk",
      "ot"
     ],
-    "borging_min": "n1"
+    "belang_min": "n1"
    },
    "verificatie": {
     "n1": "Herstelprocedure ontvangen.",
@@ -46096,7 +46096,7 @@
    ],
    "opmerkingen": [
     "De aanvulling voor zorggegevens is op 23 december 2026 verbeterd en is nog niet beoordeeld. NCS 7510 is het certificatieschema; het certificaat zelf is een NEN 7510-certificaat. De verwijzingen naar NEN 7510-1, 9.3 (directiebeoordeling) en Wkkgz art. 4 (overeenkomst met zorgverleners) klopten niet en zijn verwijderd.",
-    "Een ISO 27001-audit beoordeelt ook de werking van het managementsysteem en de maatregelen. Een certificaat telt daarom ook op N3, mits scope en auditrapport de levering dekken (oordeel Kees Hintzbergen, 22 december 2026)."
+    "Een ISO 27001-audit beoordeelt ook de werking van het managementsysteem en de maatregelen. Een certificaat telt daarom ook op belangniveau hoog, mits scope en auditrapport de levering dekken (oordeel Kees Hintzbergen, 22 december 2026)."
    ],
    "grondslag_oorspronkelijk": "Cbb art. 10 lid 2 | BIO2 5.20.03 | ISO 27002:2022 §5.22",
    "status": "concept"
@@ -46277,8 +46277,8 @@
    "activatie": "eigen_verklaring",
    "verificatie": {
     "n1": "Verklaring en onderbouwing ontvangen; steekproef op een deel van de eisen.",
-    "n2": "N.v.t.; vanaf N2 geldt D2.MIN.04.",
-    "n3": "N.v.t.; vanaf N2 geldt D2.MIN.04."
+    "n2": "N.v.t.; vanaf belangniveau midden geldt D2.MIN.04.",
+    "n3": "N.v.t.; vanaf belangniveau midden geldt D2.MIN.04."
    },
    "bronnen": [
     "Cbb:10-lid-2",
@@ -46287,7 +46287,7 @@
     "DORA:28-lid-5"
    ],
    "opmerkingen": [
-    "Alleen bij N1 en buiten de BIO2. Voor BIO2-organisaties vraagt overheidsmaatregel 5.20.03 altijd onderzoek door onafhankelijke derden."
+    "Alleen bij belangniveau laag en buiten de BIO2. Voor BIO2-organisaties vraagt overheidsmaatregel 5.20.03 altijd onderzoek door onafhankelijke derden."
    ],
    "status": "beoordeeld"
   },
@@ -46483,7 +46483,7 @@
      "iaas",
      "managed"
     ],
-    "borging_min": "n2"
+    "belang_min": "n2"
    },
    "verificatie": {
     "n1": "N.v.t.",

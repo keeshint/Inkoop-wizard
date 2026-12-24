@@ -18,7 +18,7 @@ van_toepassing:
   - saas
   - iaas
   - managed
-  borging_min: n1
+  belang_min: n1
 verificatie:
   n1: Opgave van landen ontvangen.
   n2: Opgave beoordeeld; datacenters bij naam bekend.

@@ -4,10 +4,11 @@ toelichting: >-
   Bepaal hoe belangrijk het proces of de applicatie is voor de organisatie. Dat kan met de uitkomst van een eigen
   BIA, of met de impacttabel: een inschatting van de business impact op 21 aspecten. De tabel volgt bijlage 2 van de
   Cyberbeveiligingsregeling sector overheid (Stcrt. 2026, 27679); de letterlijke tekst van de regeling is per cel te tonen. Het hoogste aspect bepaalt het belang, en het belang
-  bepaalt het borgingsniveau: zeer laag of laag geeft N1, middel N2, hoog of zeer hoog N3.
+  bepaalt het belangniveau: zeer laag of laag geeft laag, middel geeft midden,
+  hoog of zeer hoog geeft hoog.
 berekening:
   soort: impact_hoogste
-  uitkomst: borgingsniveau
+  uitkomst: belangniveau
   niveau_per_waarde:
     zeer_laag: n1
     laag: n1
@@ -29,13 +30,13 @@ afwijkingen:
 impacttabel: model/impacttabel.yaml
 niveaus:
 - waarde: n1
-  label: 'N1: basisborging'
+  label: Laag
   toelichting: Belang zeer laag of laag.
 - waarde: n2
-  label: 'N2: verhoogde borging'
+  label: Midden
   toelichting: Belang middel.
 - waarde: n3
-  label: 'N3: maximale borging'
+  label: Hoog
   toelichting: Belang hoog of zeer hoog, of een cruciaal systeem.
 vragen:
 - sleutel: belang_bron

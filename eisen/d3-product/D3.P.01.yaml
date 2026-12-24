@@ -17,7 +17,7 @@ van_toepassing:
   - cots
   - maatwerk
   - ot
-  borging_min: n1
+  belang_min: n1
 verificatie:
   n1: Patchbeleid beschikbaar; termijnen contractueel.
   n2: Update-log beschikbaar; CVE-tracering aantoonbaar.
