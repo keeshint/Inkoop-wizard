@@ -1,0 +1,51 @@
+id: D3.AR.01
+titel: Documenten bewaren en vernietigen
+domein: D3
+categorie: archief
+eis: >-
+  Bevat het systeem documenten in de zin van de Archiefwet 2026, dan is per document of per groep documenten
+  de categorie uit het selectiebesluit en de bewaartermijn vast te leggen. Na afloop van die termijn zijn de
+  documenten gecontroleerd te vernietigen, alleen in opdracht van de opdrachtgever. Het systeem geeft daarna
+  een overzicht van wat er is vernietigd en op welke wijze.
+pve_tekst: >-
+  Bevat het systeem documenten in de zin van de Archiefwet 2026, dan is per document of per groep documenten
+  de categorie uit het selectiebesluit en de bewaartermijn vast te leggen. Na afloop van die termijn zijn de
+  documenten gecontroleerd te vernietigen, alleen in opdracht van opdrachtgever. Het systeem geeft daarna een
+  overzicht van wat er is vernietigd en op welke wijze.
+niveau: verplicht
+moscow: must
+activatie: overheid
+van_toepassing:
+  type:
+  - cots
+  - maatwerk
+  - saas
+verificatie:
+  n1: >-
+    Functies beschreven.
+  n2: >-
+    Bewaartermijn en vernietiging gedemonstreerd bij acceptatie.
+  n3: >-
+    Vernietiging getest, ook in back-ups en gekoppelde opslag; overzicht beoordeeld.
+bronnen:
+- Archiefwet:5.1-lid-1
+- Archiefwet:5.3-lid-1
+- Archiefbesluit:4.1-lid-1
+- Archiefbesluit:4.1-lid-2
+- Archiefregeling:2.5-lid-2-sub-j
+- Archiefregeling:2.5-lid-2-sub-k
+- Archiefregeling:4.2
+- BIO2:5.33.01
+- ISO27002:5.33
+opmerkingen:
+- >-
+  Nieuw op 24 december 2026 en nog niet beoordeeld. De Archiefwet 2026, het Archiefbesluit 2026 en de
+  Archiefregeling 2026 gelden vanaf 1 januari 2027.
+- >-
+  Een document is elk geheel van vastgelegde gegevens dat het overheidsorgaan voor zijn publieke taak opmaakt
+  of ontvangt (Archiefwet art. 1.1), dus ook gegevens in een applicatie. Bevat het systeem geen documenten,
+  zet de eis dan uit.
+- >-
+  De plicht ligt bij de opdrachtgever. Die levert het selectiebesluit aan. Een bestaande selectielijst telt
+  als selectiebesluit (Archiefwet art. 12.2).
+status: concept

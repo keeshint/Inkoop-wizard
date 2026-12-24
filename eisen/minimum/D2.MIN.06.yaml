@@ -45,6 +45,11 @@ aanvullingen:
     Onder de ABRO levert de leverancier alle te beschermen belangen terug. Vernietigen mag alleen na
     schriftelijke goedkeuring van de opdrachtgever, in afstemming met het NBIV (ABRO 2026, 1.1.17). De termijn
     voor vernietiging geldt dan niet.
+- als: overheid
+  tekst: >-
+    De leverancier vernietigt documenten alleen in opdracht van de opdrachtgever. Bij het overzetten naar een
+    ander systeem blijven inhoud en metadata juist en volledig. De leverancier geeft op wat is vernietigd, uit
+    welk systeem en op welke wijze.
 niveau: verplicht
 moscow: must
 activatie: always
@@ -65,8 +70,14 @@ bronnen:
 - DORA:28-lid-8
 - DORA:30-lid-2-sub-d
 - DORA:30-lid-3-sub-f
+- Archiefbesluit:2.2-lid-1
+- Archiefbesluit:4.1-lid-2
+- Archiefregeling:4.2
 grondslag_oorspronkelijk: Cbb art. 10 lid 2 | BIO2 5.20.06 | UV 2024/2690 Bijlage 5.1.4 sub h
 opmerkingen:
+- >-
+  De aanvulling voor de overheid is van 24 december 2026 en is nog niet beoordeeld. De opdrachtgever maakt
+  zelf de verklaring van migratie en van vernietiging op; de leverancier levert de gegevens daarvoor.
 - >-
   De aanvulling voor DORA is van 23 december 2026, beoordeeld door Kees Hintzbergen op 24 december 2026.
 status: beoordeeld

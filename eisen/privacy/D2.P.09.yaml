@@ -13,8 +13,9 @@ pve_tekst: >-
 aanvullingen:
 - als: overheid
   tekst: >-
-    Bij een overheidsorganisatie volgt de bewaartermijn uit de selectielijst of het selectiebesluit op grond
-    van de Archiefwet. De leverancier verwijdert gegevens alleen in opdracht van de opdrachtgever.
+    Bij een overheidsorganisatie volgt de bewaartermijn uit het selectiebesluit op grond van de Archiefwet
+    2026; een bestaande selectielijst telt als selectiebesluit. De leverancier verwijdert gegevens alleen in
+    opdracht van de opdrachtgever.
 niveau: verplicht
 moscow: must
 activatie: privacy
@@ -36,6 +37,8 @@ bronnen:
 - AVG:28-lid-3-sub-e
 - NEN7510-2:5.34
 - AVG:5-lid-1-sub-e
+- Archiefwet:5.3-lid-1
+- Archiefwet:12.2
 grondslag_oorspronkelijk: AVG art. 15–17 | AVG art. 20 | ISO 27002:2022 §5.34
 opmerkingen:
 - >-

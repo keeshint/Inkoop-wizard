@@ -1,0 +1,1806 @@
+# Archiefwet 2026, letterlijk overgenomen met scripts/import_archief.py.
+# Normtekst: niet met de hand wijzigen (zie CONTRIBUTING.md).
+kader:
+  code: Archiefwet
+  naam: Archiefwet 2026
+  soort: wet
+  publicatie: 'Staatsblad 2026, 149; geldend vanaf 1 januari 2027 (Stb. 2026, 375). Tekst: wetten.overheid.nl, BWBR0052739,
+    geraadpleegd op 24 december 2026.'
+  volledig: true
+items:
+- id: Archiefwet:1.1
+  vindplaats: art. 1.1
+  titel: Begripsbepalingen
+  hoofdstuk: 1. Algemene bepalingen
+  tekst: 'In deze wet en de daarop berustende bepalingen wordt verstaan onder: Algemene verordening gegevensbescherming:
+    Verordening (EU) 2016/679 van het Europees Parlement en de Raad van 27 april 2016 betreffende de bescherming
+    van natuurlijke personen in verband met de verwerking van persoonsgegevens en betreffende het vrije verkeer
+    van die gegevens en tot intrekking van Richtlijn 95/46/EG (algemene verordening gegevensbescherming) (PbEU 2016,
+    L 119); archiefdienst: Nationaal Archief of decentrale archiefdienst; archivaris: archivaris als bedoeld in
+    artikel 6.2, tweede lid; decentrale archiefdienst: decentrale archiefdienst als bedoeld in artikel 6.2, eerste
+    lid; document: schriftelijk stuk of ander geheel van vastgelegde gegevens dat: a.door een overheidsorgaan is
+    opgemaakt of ontvangen en dat naar zijn aard verband houdt met de publieke taak van dat overheidsorgaan; b.is
+    opgemaakt of ontvangen door instellingen of personen, waarvan of van wie de rechten of functies op een overheidsorgaan
+    zijn overgegaan; of c.ingevolge artikel 9.4 voor blijvende bewaring is opgenomen door een archiefdienst; gemeenschappelijke
+    regeling: regeling als bedoeld in de Wet gemeenschappelijke regelingen; hoofdinspecteur: hoofdinspecteur als
+    bedoeld in artikel 10.1, eerste lid; milieu-informatie: milieu-informatie als bedoeld in artikel 19.1a van de
+    Wet milieubeheer; Nationaal Archief: Nationaal Archief als bedoeld in artikel 6.1; Onze Minister: Onze Minister
+    van Onderwijs, Cultuur en Wetenschap; overbrenging: voor blijvende bewaring onder beheer brengen van documenten
+    bij een archiefdienst; overheidsorgaan: a.orgaan van een rechtspersoon die krachtens publiekrecht is ingesteld;
+    of b.ander persoon of college, met enig openbaar gezag bekleed; rijksarchivaris: rijksarchivaris als bedoeld
+    in artikel 6.1, derde lid; selectiebesluit: selectiebesluit als bedoeld in artikel 5.1; verantwoordelijk overheidsorgaan:
+    verantwoordelijk overheidsorgaan als bedoeld in hoofdstuk 2; vervreemding: eigendomsoverdracht van documenten
+    anders dan in het kader van de overbrenging van documenten; verwerking: verwerking als bedoeld in artikel 4,
+    onderdeel 2, van de Algemene verordening gegevensbescherming.'
+- id: Archiefwet:1.2
+  vindplaats: art. 1.2
+  titel: Afbakening met andere wetten
+  hoofdstuk: 1. Algemene bepalingen
+- id: Archiefwet:1.2-lid-1
+  vindplaats: art. 1.2 lid 1
+  ouder: Archiefwet:1.2
+  tekst: De Wet open overheid is niet van toepassing op overgebrachte documenten, tenzij bij deze wet anders is
+    bepaald.
+- id: Archiefwet:1.2-lid-1a
+  vindplaats: art. 1.2 lid 1a
+  ouder: Archiefwet:1.2
+  tekst: De Wet hergebruik van overheidsinformatie is niet van toepassing op overgebrachte documenten, behoudens
+    indien sprake is van specifieke hoogwaardige gegevenssets als bedoeld in artikel 1 van die wet, en tenzij bij
+    deze wet anders is bepaald.
+- id: Archiefwet:1.2-lid-2
+  vindplaats: art. 1.2 lid 2
+  ouder: Archiefwet:1.2
+  tekst: 'Bijzondere categorieën van persoonsgegevens en persoonsgegevens van strafrechtelijke aard als bedoeld
+    in paragraaf 3.1 onderscheidenlijk paragraaf 3.2 van de Uitvoeringswet Algemene verordening gegevensbescherming
+    kunnen worden verwerkt, indien de verwerking verband houdt met:'
+- id: Archiefwet:1.2-lid-2-sub-a
+  vindplaats: art. 1.2 lid 2 sub a
+  ouder: Archiefwet:1.2-lid-2
+  tekst: de vervanging van documenten, bedoeld in artikel 4.3;
+- id: Archiefwet:1.2-lid-2-sub-b
+  vindplaats: art. 1.2 lid 2 sub b
+  ouder: Archiefwet:1.2-lid-2
+  tekst: de overbrenging van documenten;
+- id: Archiefwet:1.2-lid-2-sub-c
+  vindplaats: art. 1.2 lid 2 sub c
+  ouder: Archiefwet:1.2-lid-2
+  tekst: 'het beheer van overgebrachte documenten, met uitzondering van:'
+- id: Archiefwet:1.2-lid-2-sub-c-1
+  vindplaats: art. 1.2 lid 2 sub c onder 1°
+  ouder: Archiefwet:1.2-lid-2-sub-c
+  tekst: het verlenen van toegang tot documenten, bedoeld in de artikelen 8.2, 8.3 en 8.6, eerste lid;
+- id: Archiefwet:1.2-lid-2-sub-c-2
+  vindplaats: art. 1.2 lid 2 sub c onder 2°
+  ouder: Archiefwet:1.2-lid-2-sub-c
+  tekst: het verstrekken of openbaar maken van informatie in andere vorm, bedoeld in artikel 8.4; en
+- id: Archiefwet:1.2-lid-2-sub-c-3
+  vindplaats: art. 1.2 lid 2 sub c onder 3°
+  ouder: Archiefwet:1.2-lid-2-sub-c
+  tekst: het uitlenen van documenten, bedoeld in de artikelen 8.5 en 8.6, tweede lid; of
+- id: Archiefwet:1.2-lid-2-sub-d
+  vindplaats: art. 1.2 lid 2 sub d
+  ouder: Archiefwet:1.2-lid-2
+  tekst: het opnemen van documenten door een archiefdienst, bedoeld in artikel 9.4.
+- id: Archiefwet:1.2-lid-3
+  vindplaats: art. 1.2 lid 3
+  ouder: Archiefwet:1.2
+  tekst: Een bij of krachtens enige andere wet opgelegde geheimhoudingsverplichting is niet van toepassing ten aanzien
+    van de overbrenging van documenten naar een archiefdienst, met dien verstande dat dit de toepassing van artikel
+    7.2 onverlet laat.
+- id: Archiefwet:1.3
+  vindplaats: art. 1.3
+  titel: Belang van documenten
+  hoofdstuk: 1. Algemene bepalingen
+  tekst: 'Een overheidsorgaan houdt bij de uitoefening van zijn taken en bevoegdheden die voortvloeien uit het bepaalde
+    bij of krachtens deze wet rekening met het belang van documenten:'
+- id: Archiefwet:1.3-sub-a
+  vindplaats: art. 1.3 sub a
+  ouder: Archiefwet:1.3
+  tekst: voor de uitvoering van de publieke taken van het betreffende overheidsorgaan of de publieke taken van andere
+    overheidsorganen, alsook voor het afleggen van verantwoording daarover;
+- id: Archiefwet:1.3-sub-b
+  vindplaats: art. 1.3 sub b
+  ouder: Archiefwet:1.3
+  tekst: voor eenieder bij het kennisnemen van en het uitoefenen van rechten en plichten;
+- id: Archiefwet:1.3-sub-c
+  vindplaats: art. 1.3 sub c
+  ouder: Archiefwet:1.3
+  tekst: voor onderzoek; en
+- id: Archiefwet:1.3-sub-d
+  vindplaats: art. 1.3 sub d
+  ouder: Archiefwet:1.3
+  tekst: als onderdeel van het cultureel erfgoed.
+- id: Archiefwet:2.1
+  vindplaats: art. 2.1
+  titel: Verantwoordelijke overheidsorganen van de Staat
+  hoofdstuk: 2. Verantwoordelijke overheidsorganen
+- id: Archiefwet:2.1-lid-1
+  vindplaats: art. 2.1 lid 1
+  ouder: Archiefwet:2.1
+  tekst: 'Verantwoordelijke overheidsorganen voor de documenten van de Staat zijn, ieder voor zijn organisatie:'
+- id: Archiefwet:2.1-lid-1-sub-a
+  vindplaats: art. 2.1 lid 1 sub a
+  ouder: Archiefwet:2.1-lid-1
+  tekst: de Eerste Kamer der Staten-Generaal;
+- id: Archiefwet:2.1-lid-1-sub-b
+  vindplaats: art. 2.1 lid 1 sub b
+  ouder: Archiefwet:2.1-lid-1
+  tekst: de Tweede Kamer der Staten-Generaal;
+- id: Archiefwet:2.1-lid-1-sub-c
+  vindplaats: art. 2.1 lid 1 sub c
+  ouder: Archiefwet:2.1-lid-1
+  tekst: de verenigde vergadering der Staten-Generaal;
+- id: Archiefwet:2.1-lid-1-sub-d
+  vindplaats: art. 2.1 lid 1 sub d
+  ouder: Archiefwet:2.1-lid-1
+  tekst: het Kabinet van de Koning;
+- id: Archiefwet:2.1-lid-1-sub-e
+  vindplaats: art. 2.1 lid 1 sub e
+  ouder: Archiefwet:2.1-lid-1
+  tekst: de Raad van State;
+- id: Archiefwet:2.1-lid-1-sub-f
+  vindplaats: art. 2.1 lid 1 sub f
+  ouder: Archiefwet:2.1-lid-1
+  tekst: de Algemene Rekenkamer;
+- id: Archiefwet:2.1-lid-1-sub-g
+  vindplaats: art. 2.1 lid 1 sub g
+  ouder: Archiefwet:2.1-lid-1
+  tekst: de Nationale ombudsman;
+- id: Archiefwet:2.1-lid-1-sub-h
+  vindplaats: art. 2.1 lid 1 sub h
+  ouder: Archiefwet:2.1-lid-1
+  tekst: Onze Ministers die met de leiding van een ministerie zijn belast;
+- id: Archiefwet:2.1-lid-1-sub-i
+  vindplaats: art. 2.1 lid 1 sub i
+  ouder: Archiefwet:2.1-lid-1
+  tekst: de Kabinetten van de Gouverneurs van Aruba, Curaçao en St. Maarten;
+- id: Archiefwet:2.1-lid-1-sub-j
+  vindplaats: art. 2.1 lid 1 sub j
+  ouder: Archiefwet:2.1-lid-1
+  tekst: de Hoge Raad van Adel;
+- id: Archiefwet:2.1-lid-1-sub-k
+  vindplaats: art. 2.1 lid 1 sub k
+  ouder: Archiefwet:2.1-lid-1
+  tekst: de Kanselarij der Nederlandse Orden, het Kapittel van de Militaire Willems-Orde en het Kapittel voor de
+    Civiele Orden;
+- id: Archiefwet:2.1-lid-1-sub-l
+  vindplaats: art. 2.1 lid 1 sub l
+  ouder: Archiefwet:2.1-lid-1
+  tekst: de commissarissen van de Koning in de provincie, voor de documenten die verband houden met de taken, bedoeld
+    in artikel 182, eerste en tweede lid, van de Provinciewet;
+- id: Archiefwet:2.1-lid-1-sub-m
+  vindplaats: art. 2.1 lid 1 sub m
+  ouder: Archiefwet:2.1-lid-1
+  tekst: de onafhankelijke bij wet ingestelde organen die met de rechtspraak zijn belast, alsmede de Raad voor de
+    rechtspraak en het College van afgevaardigden, bedoeld in de Wet op de rechterlijke organisatie; en
+- id: Archiefwet:2.1-lid-1-sub-n
+  vindplaats: art. 2.1 lid 1 sub n
+  ouder: Archiefwet:2.1-lid-1
+  tekst: de zelfstandige bestuursorganen, bedoeld in artikel 1 van de Kaderwet zelfstandige bestuursorganen, die
+    deel uitmaken van de Staat;
+- id: Archiefwet:2.1-lid-1-sub-o
+  vindplaats: art. 2.1 lid 1 sub o
+  ouder: Archiefwet:2.1-lid-1
+  tekst: de vaste colleges van advies, bedoeld in artikel 79 van de Grondwet, die deel uitmaken van de Staat; en
+- id: Archiefwet:2.1-lid-1-sub-p
+  vindplaats: art. 2.1 lid 1 sub p
+  ouder: Archiefwet:2.1-lid-1
+  tekst: de openbare lichamen, bedoeld in artikel 134 van de Grondwet, die deel uitmaken van de Staat.
+- id: Archiefwet:2.1-lid-2
+  vindplaats: art. 2.1 lid 2
+  ouder: Archiefwet:2.1
+  tekst: Voor de documenten van andere overheidsorganen van de Staat dan in het eerste lid bedoeld zijn Onze Ministers
+    wie het aangaat als bedoeld in het eerste lid, onderdeel h, verantwoordelijk.
+- id: Archiefwet:2.2
+  vindplaats: art. 2.2
+  titel: Verantwoordelijke overheidsorganen van een provincie, gemeente of waterschap
+  hoofdstuk: 2. Verantwoordelijke overheidsorganen
+- id: Archiefwet:2.2-lid-1
+  vindplaats: art. 2.2 lid 1
+  ouder: Archiefwet:2.2
+  tekst: Verantwoordelijk overheidsorgaan voor de documenten van een provincie zijn gedeputeerde staten, overeenkomstig
+    een door provinciale staten vast te stellen verordening.
+- id: Archiefwet:2.2-lid-2
+  vindplaats: art. 2.2 lid 2
+  ouder: Archiefwet:2.2
+  tekst: Verantwoordelijk overheidsorgaan voor de documenten van een gemeente is het college van burgemeester en
+    wethouders, overeenkomstig een door de gemeenteraad vast te stellen verordening.
+- id: Archiefwet:2.2-lid-3
+  vindplaats: art. 2.2 lid 3
+  ouder: Archiefwet:2.2
+  tekst: Verantwoordelijk overheidsorgaan voor de documenten van een waterschap is het dagelijks bestuur, overeenkomstig
+    een door het algemeen bestuur vast te stellen verordening.
+- id: Archiefwet:2.3
+  vindplaats: art. 2.3
+  titel: Verantwoordelijke overheidsorganen bij gemeenschappelijke regelingen
+  hoofdstuk: 2. Verantwoordelijke overheidsorganen
+- id: Archiefwet:2.3-lid-1
+  vindplaats: art. 2.3 lid 1
+  ouder: Archiefwet:2.3
+  tekst: Verantwoordelijk overheidsorgaan voor de documenten van een krachtens gemeenschappelijke regeling ingesteld
+    openbaar lichaam is het dagelijks bestuur, overeenkomstig een door het algemeen bestuur vast te stellen verordening.
+- id: Archiefwet:2.3-lid-2
+  vindplaats: art. 2.3 lid 2
+  ouder: Archiefwet:2.3
+  tekst: Verantwoordelijk overheidsorgaan voor de documenten van een krachtens gemeenschappelijke regeling ingestelde
+    bedrijfsvoeringsorganisatie is het bestuur.
+- id: Archiefwet:2.3-lid-3
+  vindplaats: art. 2.3 lid 3
+  ouder: Archiefwet:2.3
+  tekst: Voor de documenten van een krachtens gemeenschappelijke regeling ingesteld gemeenschappelijk orgaan zijn
+    de verantwoordelijke overheidsorganen van de deelnemers gezamenlijk verantwoordelijk.
+- id: Archiefwet:2.4
+  vindplaats: art. 2.4
+  titel: Verantwoordelijke overheidsorganen van andere publiekrechtelijke rechtspersonen
+  hoofdstuk: 2. Verantwoordelijke overheidsorganen
+  tekst: Voor de documenten van een andere rechtspersoon die krachtens publiekrecht is ingesteld dan bedoeld in
+    de artikelen 2.1 tot en met 2.3, is het verantwoordelijke overheidsorgaan het orgaan dat met het dagelijks bestuur
+    van de rechtspersoon is belast.
+- id: Archiefwet:2.5
+  vindplaats: art. 2.5
+  titel: Privaatrechtelijke verantwoordelijke overheidsorganen
+  hoofdstuk: 2. Verantwoordelijke overheidsorganen
+  tekst: Voor de documenten van een ander persoon of college dan bedoeld in de artikelen 2.1 tot en met 2.4, met
+    enig openbaar gezag bekleed, is die persoon of dat college het verantwoordelijke overheidsorgaan.
+- id: Archiefwet:2.6
+  vindplaats: art. 2.6
+  titel: Verantwoordelijkheid na overbrenging
+  hoofdstuk: 2. Verantwoordelijke overheidsorganen
+- id: Archiefwet:2.6-lid-1
+  vindplaats: art. 2.6 lid 1
+  ouder: Archiefwet:2.6
+  tekst: Onze Minister is het verantwoordelijke overheidsorgaan voor de documenten die naar het Nationaal Archief
+    zijn overgebracht.
+- id: Archiefwet:2.6-lid-2
+  vindplaats: art. 2.6 lid 2
+  ouder: Archiefwet:2.6
+  tekst: 'Voor de overgebrachte documenten van een krachtens gemeenschappelijke regeling ingesteld openbaar lichaam,
+    gemeenschappelijk orgaan of ingestelde bedrijfsvoeringsorganisatie wordt in de gemeenschappelijke regeling een
+    verantwoordelijk overheidsorgaan aangewezen, met dien verstande dat:'
+- id: Archiefwet:2.6-lid-2-sub-a
+  vindplaats: art. 2.6 lid 2 sub a
+  ouder: Archiefwet:2.6-lid-2
+  tekst: het aangewezen verantwoordelijke overheidsorgaan eveneens verantwoordelijk is voor de niet-overgebrachte
+    documenten van ten minste één van de deelnemers in de gemeenschappelijke regeling; en
+- id: Archiefwet:2.6-lid-2-sub-b
+  vindplaats: art. 2.6 lid 2 sub b
+  ouder: Archiefwet:2.6-lid-2
+  tekst: uitsluitend Onze Minister of een verantwoordelijk overheidsorgaan als bedoeld in artikel 2.2 als verantwoordelijk
+    overheidsorgaan kan worden aangewezen.
+- id: Archiefwet:3.1
+  vindplaats: art. 3.1
+  titel: Overdracht verantwoordelijkheid Onze Minister
+  hoofdstuk: 3. Bijzondere bepalingen verantwoordelijkheid
+- id: Archiefwet:3.1-lid-1
+  vindplaats: art. 3.1 lid 1
+  ouder: Archiefwet:3.1
+  tekst: 'Bij besluit kan Onze Minister zijn taken en bevoegdheden die voortvloeien uit artikel 2.6, eerste lid,
+    voor bepaalde in het besluit omschreven documenten overdragen aan:'
+- id: Archiefwet:3.1-lid-1-sub-a
+  vindplaats: art. 3.1 lid 1 sub a
+  ouder: Archiefwet:3.1-lid-1
+  tekst: het dagelijks bestuur van een openbaar lichaam als bedoeld in de Wet gemeenschappelijke regelingen, dat
+    blijkens de gemeenschappelijke regeling archiefbeheer ten doel heeft;
+- id: Archiefwet:3.1-lid-1-sub-b
+  vindplaats: art. 3.1 lid 1 sub b
+  ouder: Archiefwet:3.1-lid-1
+  tekst: het bestuur van een bedrijfsvoeringsorganisatie als bedoeld in de Wet gemeenschappelijke regelingen, die
+    blijkens de gemeenschappelijke regeling archiefbeheer ten doel heeft; of
+- id: Archiefwet:3.1-lid-1-sub-c
+  vindplaats: art. 3.1 lid 1 sub c
+  ouder: Archiefwet:3.1-lid-1
+  tekst: gedeputeerde staten of een college van burgemeester en wethouders.
+- id: Archiefwet:3.1-lid-2
+  vindplaats: art. 3.1 lid 2
+  ouder: Archiefwet:3.1
+  tekst: In het besluit kan Onze Minister bovendien bepalen dat taken en bevoegdheden die de rijksarchivaris ten
+    aanzien van de documenten heeft, worden overgedragen aan een persoon die onder de verantwoordelijkheid van het
+    desbetreffende bestuursorgaan werkzaam is. De rijksarchivaris kan ten aanzien van zijn overgedragen taken en
+    bevoegdheden beleidsregels vaststellen.
+- id: Archiefwet:3.1-lid-3
+  vindplaats: art. 3.1 lid 3
+  ouder: Archiefwet:3.1
+  tekst: Ten aanzien van de persoon, bedoeld in het tweede lid, is artikel 6.3, vierde lid, van overeenkomstige
+    toepassing.
+- id: Archiefwet:3.1-lid-4
+  vindplaats: art. 3.1 lid 4
+  ouder: Archiefwet:3.1
+  tekst: Het besluit kan niet de delegatie inhouden van de bevoegdheid van Onze Minister om bij ministeriële regeling
+    nadere regels te stellen en leidt niet tot eigendomsoverdracht van de desbetreffende documenten.
+- id: Archiefwet:3.1-lid-5
+  vindplaats: art. 3.1 lid 5
+  ouder: Archiefwet:3.1
+  tekst: Het besluit geldt voor onbepaalde tijd.
+- id: Archiefwet:3.2
+  vindplaats: art. 3.2
+  titel: Specifieke uitkering
+  hoofdstuk: 3. Bijzondere bepalingen verantwoordelijkheid
+- id: Archiefwet:3.2-lid-1
+  vindplaats: art. 3.2 lid 1
+  ouder: Archiefwet:3.2
+  tekst: Voor de uitoefening van de overgedragen taken en bevoegdheden, bedoeld in artikel 3.1, eerste en tweede
+    lid, verstrekt Onze Minister een specifieke uitkering als bedoeld in artikel 15a van de Financiële-verhoudingswet
+    aan het desbetreffende openbaar lichaam of de desbetreffende bedrijfsvoeringsorganisatie, provincie of gemeente.
+- id: Archiefwet:3.2-lid-2
+  vindplaats: art. 3.2 lid 2
+  ouder: Archiefwet:3.2
+  tekst: Bij ministeriële regeling worden nadere regels gesteld over de specifieke uitkering.
+- id: Archiefwet:3.3
+  vindplaats: art. 3.3
+  titel: Intrekking besluit verantwoordelijkheidsoverdracht
+  hoofdstuk: 3. Bijzondere bepalingen verantwoordelijkheid
+- id: Archiefwet:3.3-lid-1
+  vindplaats: art. 3.3 lid 1
+  ouder: Archiefwet:3.3
+  tekst: 'Onze Minister kan een besluit als bedoeld in artikel 3.1, eerste lid, intrekken:'
+- id: Archiefwet:3.3-lid-1-sub-a
+  vindplaats: art. 3.3 lid 1 sub a
+  ouder: Archiefwet:3.3-lid-1
+  tekst: op verzoek van het desbetreffende bestuursorgaan, bedoeld in artikel 3.1, eerste lid;
+- id: Archiefwet:3.3-lid-1-sub-b
+  vindplaats: art. 3.3 lid 1 sub b
+  ouder: Archiefwet:3.3-lid-1
+  tekst: indien de duurzame toegankelijkheid van de documenten door gebrekkig beheer in gevaar komt, of indien het
+    desbetreffende bestuursorgaan anderszins aanmerkelijk tekortschiet in de uitoefening van de aan hem overgedragen
+    taken en verplichtingen; of
+- id: Archiefwet:3.3-lid-1-sub-c
+  vindplaats: art. 3.3 lid 1 sub c
+  ouder: Archiefwet:3.3-lid-1
+  tekst: indien een beleidsmatige heroverweging daartoe aanleiding geeft.
+- id: Archiefwet:3.3-lid-2
+  vindplaats: art. 3.3 lid 2
+  ouder: Archiefwet:3.3
+  tekst: Bij toepassing van het eerste lid, aanhef en onderdeel c, treedt het besluit tot intrekking niet eerder
+    in werking dan vijf jaren na dagtekening van het besluit.
+- id: Archiefwet:3.4
+  vindplaats: art. 3.4
+  titel: Samenwerkingsverbanden
+  hoofdstuk: 3. Bijzondere bepalingen verantwoordelijkheid
+- id: Archiefwet:3.4-lid-1
+  vindplaats: art. 3.4 lid 1
+  ouder: Archiefwet:3.4
+  tekst: 'In dit artikel wordt verstaan onder samenwerkingsverband: duurzame onderlinge samenwerking tussen meerdere
+    overheidsorganen en al dan niet één of meer andere partijen, in welk kader onder de verantwoordelijkheid van
+    meerdere verantwoordelijke overheidsorganen documenten worden opgemaakt of ontvangen.'
+- id: Archiefwet:3.4-lid-2
+  vindplaats: art. 3.4 lid 2
+  ouder: Archiefwet:3.4
+  tekst: De verantwoordelijke overheidsorganen onder wier verantwoordelijkheid binnen een samenwerkingsverband documenten
+    worden opgemaakt of ontvangen, treffen gezamenlijk een regeling voor deze documenten.
+- id: Archiefwet:3.4-lid-3
+  vindplaats: art. 3.4 lid 3
+  ouder: Archiefwet:3.4
+  tekst: 'In een regeling wordt in ieder geval opgenomen:'
+- id: Archiefwet:3.4-lid-3-sub-a
+  vindplaats: art. 3.4 lid 3 sub a
+  ouder: Archiefwet:3.4-lid-3
+  tekst: op welke wijze de verantwoordelijke overheidsorganen gezamenlijk invulling geven aan hun taken en bevoegdheden
+    ten aanzien van de documenten op grond van het bepaalde bij of krachtens deze wet;
+- id: Archiefwet:3.4-lid-3-sub-b
+  vindplaats: art. 3.4 lid 3 sub b
+  ouder: Archiefwet:3.4-lid-3
+  tekst: naar welke archiefdienst of archiefdiensten van de betrokken verantwoordelijke overheidsorganen de blijvend
+    te bewaren documenten van het samenwerkingsverband worden overgebracht;
+- id: Archiefwet:3.4-lid-3-sub-c
+  vindplaats: art. 3.4 lid 3 sub c
+  ouder: Archiefwet:3.4-lid-3
+  tekst: op welke wijze het toezicht ten aanzien van de documenten plaatsvindt; en
+- id: Archiefwet:3.4-lid-3-sub-d
+  vindplaats: art. 3.4 lid 3 sub d
+  ouder: Archiefwet:3.4-lid-3
+  tekst: een regeling voor het beheer van de documenten.
+- id: Archiefwet:3.4-lid-4
+  vindplaats: art. 3.4 lid 4
+  ouder: Archiefwet:3.4
+  tekst: In een regeling kunnen de betrokken verantwoordelijke overheidsorganen bepalen dat hun gezamenlijke taken
+    en bevoegdheden ten aanzien van de documenten bij één van hen worden belegd.
+- id: Archiefwet:3.5
+  vindplaats: art. 3.5
+  titel: Organisatorische wijzigingen
+  hoofdstuk: 3. Bijzondere bepalingen verantwoordelijkheid
+- id: Archiefwet:3.5-lid-1
+  vindplaats: art. 3.5 lid 1
+  ouder: Archiefwet:3.5
+  tekst: Een regeling waarbij overheidsorganen worden opgeheven, samengevoegd of gesplitst, dan wel waarbij een
+    of meer taken van een overheidsorgaan worden overgedragen aan een ander overheidsorgaan, houdt een voorziening
+    in omtrent hun documenten.
+- id: Archiefwet:3.5-lid-2
+  vindplaats: art. 3.5 lid 2
+  ouder: Archiefwet:3.5
+  tekst: Een regeling waarbij een tijdelijk overheidsorgaan wordt ingesteld houdt een voorziening in omtrent de
+    bewaring van zijn documenten na zijn opheffing.
+- id: Archiefwet:3.5-lid-3
+  vindplaats: art. 3.5 lid 3
+  ouder: Archiefwet:3.5
+  tekst: 'Een regeling waarbij taken van een overheidsorgaan geheel of gedeeltelijk worden overgedragen aan een
+    niet-overheidsorgaan kan een voorziening inhouden omtrent de tijdelijke terbeschikkingstelling aan dat niet-overheidsorgaan
+    van de op die taken betrekking hebbende documenten, voor zover deze documenten niet zijn overgebracht. In de
+    voorziening wordt in ieder geval bepaald:'
+- id: Archiefwet:3.5-lid-3-sub-a
+  vindplaats: art. 3.5 lid 3 sub a
+  ouder: Archiefwet:3.5-lid-3
+  tekst: welke documenten aan het niet-overheidsorgaan ter beschikking worden gesteld;
+- id: Archiefwet:3.5-lid-3-sub-b
+  vindplaats: art. 3.5 lid 3 sub b
+  ouder: Archiefwet:3.5-lid-3
+  tekst: gedurende welke periode de documenten aan het niet-overheidsorgaan ter beschikking worden gesteld, met
+    dien verstande dat daarbij, behoudens onder overeenkomstige toepassing van artikel 5.5, tweede lid, niet kan
+    worden afgeweken van de overbrengingstermijn, bedoeld in artikel 5.4, eerste lid; en
+- id: Archiefwet:3.5-lid-3-sub-c
+  vindplaats: art. 3.5 lid 3 sub c
+  ouder: Archiefwet:3.5-lid-3
+  tekst: op welke wijze het toezicht ten aanzien van de documenten plaatsvindt, overeenkomstig het bij of krachtens
+    deze wet bepaalde.
+- id: Archiefwet:4.1
+  vindplaats: art. 4.1
+  titel: Duurzame toegankelijkheid
+  hoofdstuk: 4. Duurzame toegankelijkheid en beheerhandelingen
+- id: Archiefwet:4.1-lid-1
+  vindplaats: art. 4.1 lid 1
+  ouder: Archiefwet:4.1
+  tekst: Verantwoordelijke overheidsorganen treffen passende maatregelen om hun documenten duurzaam toegankelijk
+    te maken en te houden.
+- id: Archiefwet:4.1-lid-2
+  vindplaats: art. 4.1 lid 2
+  ouder: Archiefwet:4.1
+  tekst: Een passende maatregel kan er niet toe strekken dat deze wet of de daarop berustende bepalingen ten aanzien
+    van de desbetreffende documenten buiten toepassing worden gelaten.
+- id: Archiefwet:4.1-lid-3
+  vindplaats: art. 4.1 lid 3
+  ouder: Archiefwet:4.1
+  tekst: Indien documenten ten onrechte berusten onder een ander overheidsorgaan dan dat waaronder zij behoren te
+    berusten, zorgen de verantwoordelijke overheidsorganen ervoor dat de documenten bij het juiste overheidsorgaan
+    terechtkomen.
+- id: Archiefwet:4.1-lid-4
+  vindplaats: art. 4.1 lid 4
+  ouder: Archiefwet:4.1
+  tekst: Bij of krachtens algemene maatregel van bestuur worden nadere regels gesteld over het op passende wijze
+    duurzaam toegankelijk maken en houden van documenten.
+- id: Archiefwet:4.1-lid-5
+  vindplaats: art. 4.1 lid 5
+  ouder: Archiefwet:4.1
+  tekst: Onze Minister kan, in overeenstemming met Onze Minister van Binnenlandse Zaken en Koninkrijksrelaties en
+    in aanvulling op hetgeen bij of krachtens de in het vierde lid bedoelde algemene maatregel van bestuur wordt
+    bepaald, ten behoeve van de verantwoordelijke overheidsorganen, bedoeld in artikel 2.1, 2.4 en 2.5, normen vaststellen
+    ter bevordering van de eenheid, de kwaliteit of de doelmatigheid van de duurzame toegankelijkheid van documenten.
+    Van deze normen kan uitsluitend gemotiveerd door een verantwoordelijk overheidsorgaan worden afgeweken.
+- id: Archiefwet:4.1-lid-6
+  vindplaats: art. 4.1 lid 6
+  ouder: Archiefwet:4.1
+  tekst: Onze Minister kan, in overeenstemming met Onze Minister van Binnenlandse Zaken en Koninkrijksrelaties,
+    de in het vijfde lid bedoelde bevoegdheid mandateren aan de rijksarchivaris.
+- id: Archiefwet:4.2
+  vindplaats: art. 4.2
+  titel: Beheerregels
+  hoofdstuk: 4. Duurzame toegankelijkheid en beheerhandelingen
+- id: Archiefwet:4.2-lid-1
+  vindplaats: art. 4.2 lid 1
+  ouder: Archiefwet:4.2
+  tekst: Een verantwoordelijk overheidsorgaan stelt regels vast voor het beheer van de niet-overgebrachte documenten
+    waarvoor het verantwoordelijk is.
+- id: Archiefwet:4.2-lid-2
+  vindplaats: art. 4.2 lid 2
+  ouder: Archiefwet:4.2
+  tekst: 'In de beheerregels wordt ten minste beschreven:'
+- id: Archiefwet:4.2-lid-2-sub-a
+  vindplaats: art. 4.2 lid 2 sub a
+  ouder: Archiefwet:4.2-lid-2
+  tekst: welke overheidsorganen of dienstonderdelen zijn belast met het feitelijke beheer van de documenten;
+- id: Archiefwet:4.2-lid-2-sub-b
+  vindplaats: art. 4.2 lid 2 sub b
+  ouder: Archiefwet:4.2-lid-2
+  tekst: per categorie documenten, een omschrijving van de passende maatregelen die het verantwoordelijke overheidsorgaan
+    neemt om de documenten duurzaam toegankelijk te maken en te houden en in voorkomend geval ingevolge artikel
+    5.3 te vernietigen; en
+- id: Archiefwet:4.2-lid-2-sub-c
+  vindplaats: art. 4.2 lid 2 sub c
+  ouder: Archiefwet:4.2-lid-2
+  tekst: op welke wijze het beheer periodiek wordt onderzocht, geëvalueerd en indien nodig bijgesteld, in het bijzonder
+    wat betreft de maatregelen ten behoeve van de duurzame toegankelijkheid van documenten.
+- id: Archiefwet:4.2-lid-3
+  vindplaats: art. 4.2 lid 3
+  ouder: Archiefwet:4.2
+  tekst: Het verantwoordelijke overheidsorgaan maakt de door hem vastgestelde beheerregels openbaar.
+- id: Archiefwet:4.3
+  vindplaats: art. 4.3
+  titel: Vervanging
+  hoofdstuk: 4. Duurzame toegankelijkheid en beheerhandelingen
+- id: Archiefwet:4.3-lid-1
+  vindplaats: art. 4.3 lid 1
+  ouder: Archiefwet:4.3
+  tekst: Een verantwoordelijk overheidsorgaan kan documenten vervangen door reproducties, teneinde de vervangen
+    documenten te vernietigen.
+- id: Archiefwet:4.3-lid-2
+  vindplaats: art. 4.3 lid 2
+  ouder: Archiefwet:4.3
+  tekst: De reproducties worden na de vervanging als de originele documenten aangemerkt.
+- id: Archiefwet:4.3-lid-3
+  vindplaats: art. 4.3 lid 3
+  ouder: Archiefwet:4.3
+  tekst: Bij of krachtens algemene maatregel van bestuur worden nadere regels gesteld over de vervanging van documenten.
+- id: Archiefwet:4.4
+  vindplaats: art. 4.4
+  titel: Vervreemding
+  hoofdstuk: 4. Duurzame toegankelijkheid en beheerhandelingen
+- id: Archiefwet:4.4-lid-1
+  vindplaats: art. 4.4 lid 1
+  ouder: Archiefwet:4.4
+  tekst: Een verantwoordelijk overheidsorgaan kan documenten slechts vervreemden na machtiging van Onze Minister.
+- id: Archiefwet:4.4-lid-2
+  vindplaats: art. 4.4 lid 2
+  ouder: Archiefwet:4.4
+  tekst: Een machtiging is niet vereist indien de vervreemding noodzakelijk is ter uitvoering van een in enige wet
+    neergelegd voorschrift.
+- id: Archiefwet:4.4-lid-3
+  vindplaats: art. 4.4 lid 3
+  ouder: Archiefwet:4.4
+  tekst: Bij of krachtens algemene maatregel van bestuur worden nadere regels gesteld over de vervreemding van documenten.
+- id: Archiefwet:4.5
+  vindplaats: art. 4.5
+  titel: Tijdelijke invordering
+  hoofdstuk: 4. Duurzame toegankelijkheid en beheerhandelingen
+- id: Archiefwet:4.5-lid-1
+  vindplaats: art. 4.5 lid 1
+  ouder: Archiefwet:4.5
+  tekst: Eenieder die documenten onder zich heeft is verplicht deze binnen vier weken, nadat hij van het verantwoordelijke
+    overheidsorgaan een daartoe strekkende kennisgeving heeft ontvangen, aan hem af te staan, zodat het verantwoordelijke
+    overheidsorgaan van die documenten een reproductie kan maken.
+- id: Archiefwet:4.5-lid-2
+  vindplaats: art. 4.5 lid 2
+  ouder: Archiefwet:4.5
+  tekst: Het verantwoordelijke overheidsorgaan geeft de documenten binnen vier weken na ontvangst terug aan degene
+    die ze heeft afgestaan, ongeacht de eventuele andere rechten die het verantwoordelijke overheidsorgaan op die
+    documenten kan doen gelden.
+- id: Archiefwet:5.1
+  vindplaats: art. 5.1
+  titel: Selectiebesluiten
+  hoofdstuk: 5. Selectie, vernietiging en overbrenging
+- id: Archiefwet:5.1-lid-1
+  vindplaats: art. 5.1 lid 1
+  ouder: Archiefwet:5.1
+  tekst: Een verantwoordelijk overheidsorgaan ontwerpt een of meer selectiebesluiten voor de documenten waarvoor
+    het verantwoordelijk is en past de selectiebesluiten toe die voor deze documenten zijn vastgesteld.
+- id: Archiefwet:5.1-lid-2
+  vindplaats: art. 5.1 lid 2
+  ouder: Archiefwet:5.1
+  tekst: 'Een selectiebesluit bevat ten minste:'
+- id: Archiefwet:5.1-lid-2-sub-a
+  vindplaats: art. 5.1 lid 2 sub a
+  ouder: Archiefwet:5.1-lid-2
+  tekst: een beschrijving van de categorieën documenten waarop het besluit betrekking heeft; en
+- id: Archiefwet:5.1-lid-2-sub-b
+  vindplaats: art. 5.1 lid 2 sub b
+  ouder: Archiefwet:5.1-lid-2
+  tekst: een opgave van de categorieën documenten die blijvend worden bewaard en de categorieën documenten die tijdelijk
+    worden bewaard gedurende een in het selectiebesluit op te nemen bewaartermijn.
+- id: Archiefwet:5.1-lid-3
+  vindplaats: art. 5.1 lid 3
+  ouder: Archiefwet:5.1
+  tekst: Een selectiebesluit wordt vastgesteld door Onze Minister in overeenstemming met het verantwoordelijke overheidsorgaan.
+- id: Archiefwet:5.1-lid-4
+  vindplaats: art. 5.1 lid 4
+  ouder: Archiefwet:5.1
+  tekst: In een selectiebesluit kan voor categorieën tijdelijk te bewaren documenten worden bepaald dat zij op elk
+    moment kunnen worden vernietigd.
+- id: Archiefwet:5.1-lid-5
+  vindplaats: art. 5.1 lid 5
+  ouder: Archiefwet:5.1
+  tekst: 'Bij algemene maatregel van bestuur worden nadere regels gesteld over:'
+- id: Archiefwet:5.1-lid-5-sub-a
+  vindplaats: art. 5.1 lid 5 sub a
+  ouder: Archiefwet:5.1-lid-5
+  tekst: de procedure van het ontwerpen van selectiebesluiten;
+- id: Archiefwet:5.1-lid-5-sub-b
+  vindplaats: art. 5.1 lid 5 sub b
+  ouder: Archiefwet:5.1-lid-5
+  tekst: de inhoud van selectiebesluiten; en
+- id: Archiefwet:5.1-lid-5-sub-c
+  vindplaats: art. 5.1 lid 5 sub c
+  ouder: Archiefwet:5.1-lid-5
+  tekst: de gevallen waarin en de voorwaarden waaronder van een selectiebesluit kan worden afgeweken, met dien verstande
+    dat een dergelijke afwijking in ieder geval niet ten gevolge kan hebben dat documenten die op grond van een
+    selectiebesluit blijvend worden bewaard, worden vernietigd.
+- id: Archiefwet:5.2
+  vindplaats: art. 5.2
+  titel: Groepsselectiebesluiten
+  hoofdstuk: 5. Selectie, vernietiging en overbrenging
+- id: Archiefwet:5.2-lid-1
+  vindplaats: art. 5.2 lid 1
+  ouder: Archiefwet:5.2
+  tekst: Onze Minister kan een groepsselectiebesluit vaststellen ten behoeve van een specifieke groep verantwoordelijke
+    overheidsorganen als bedoeld in artikel 2.5.
+- id: Archiefwet:5.2-lid-2
+  vindplaats: art. 5.2 lid 2
+  ouder: Archiefwet:5.2
+  tekst: Onze Minister gaat alleen over tot vaststelling van een groepsselectiebesluit op basis van een ontwerp
+    dat daartoe door een representatieve organisatie bij hem is ingediend.
+- id: Archiefwet:5.2-lid-3
+  vindplaats: art. 5.2 lid 3
+  ouder: Archiefwet:5.2
+  tekst: Een vastgesteld groepsselectiebesluit wordt toegepast door alle verantwoordelijke overheidsorganen waarop
+    het besluit betrekking heeft, voor zover voor de desbetreffende verantwoordelijke overheidsorganen geen selectiebesluiten
+    als bedoeld in artikel 5.1 zijn vastgesteld.
+- id: Archiefwet:5.2-lid-4
+  vindplaats: art. 5.2 lid 4
+  ouder: Archiefwet:5.2
+  tekst: Artikel 5.1, tweede en vijfde lid, zijn van overeenkomstige toepassing.
+- id: Archiefwet:5.3
+  vindplaats: art. 5.3
+  titel: Vernietiging
+  hoofdstuk: 5. Selectie, vernietiging en overbrenging
+- id: Archiefwet:5.3-lid-1
+  vindplaats: art. 5.3 lid 1
+  ouder: Archiefwet:5.3
+  tekst: Het verantwoordelijke overheidsorgaan treft passende maatregelen om ervoor te zorgen dat de documenten
+    waarvan de bewaartermijn, bedoeld in artikel 5.1, tweede lid, onderdeel b, is verstreken en die niet op grond
+    van artikel 5.1, vijfde lid, onderdeel c, van vernietiging zijn uitgezonderd, worden vernietigd.
+- id: Archiefwet:5.3-lid-2
+  vindplaats: art. 5.3 lid 2
+  ouder: Archiefwet:5.3
+  tekst: Bij of krachtens algemene maatregel van bestuur worden nadere regels gesteld over de vernietiging van documenten.
+- id: Archiefwet:5.3-lid-3
+  vindplaats: art. 5.3 lid 3
+  ouder: Archiefwet:5.3
+  tekst: Onze Minister-President kan regels stellen op grond waarvan in buitengewone omstandigheden kan worden afgeweken
+    van hetgeen in deze wet is bepaald met betrekking tot de vernietiging van documenten.
+- id: Archiefwet:5.4
+  vindplaats: art. 5.4
+  titel: Overbrenging en overbrengingstermijn
+  hoofdstuk: 5. Selectie, vernietiging en overbrenging
+- id: Archiefwet:5.4-lid-1
+  vindplaats: art. 5.4 lid 1
+  ouder: Archiefwet:5.4
+  tekst: Het verantwoordelijke overheidsorgaan brengt documenten die ouder zijn dan tien jaar en die op grond van
+    een selectiebesluit voor blijvende bewaring in aanmerking komen over naar de archiefdienst die met de blijvende
+    bewaring van die documenten is belast.
+- id: Archiefwet:5.4-lid-2
+  vindplaats: art. 5.4 lid 2
+  ouder: Archiefwet:5.4
+  tekst: Het eerste lid is van overeenkomstige toepassing ten aanzien van documenten die onder toepassing van het
+    bepaalde krachtens artikel 5.1, vijfde lid, aanhef en onderdeel c, in afwijking van een selectiebesluit blijvend
+    worden bewaard.
+- id: Archiefwet:5.4-lid-3
+  vindplaats: art. 5.4 lid 3
+  ouder: Archiefwet:5.4
+  tekst: Bij algemene maatregel van bestuur worden nadere regels gesteld over de overbrenging.
+- id: Archiefwet:5.5
+  vindplaats: art. 5.5
+  titel: Afwijking overbrengingstermijn
+  hoofdstuk: 5. Selectie, vernietiging en overbrenging
+- id: Archiefwet:5.5-lid-1
+  vindplaats: art. 5.5 lid 1
+  ouder: Archiefwet:5.5
+  tekst: 'In afwijking van artikel 5.4, eerste lid, kunnen documenten die op grond van een selectiebesluit voor
+    blijvende bewaring in aanmerking komen eerder dan na tien jaar worden overgebracht in overeenstemming met:'
+- id: Archiefwet:5.5-lid-1-sub-a
+  vindplaats: art. 5.5 lid 1 sub a
+  ouder: Archiefwet:5.5-lid-1
+  tekst: de archivaris van de decentrale archiefdienst, waarnaar de documenten worden overgebracht; of
+- id: Archiefwet:5.5-lid-1-sub-b
+  vindplaats: art. 5.5 lid 1 sub b
+  ouder: Archiefwet:5.5-lid-1
+  tekst: de rijksarchivaris, indien het documenten betreft die naar het Nationaal Archief worden overgebracht.
+- id: Archiefwet:5.5-lid-2
+  vindplaats: art. 5.5 lid 2
+  ouder: Archiefwet:5.5
+  tekst: 'Indien documenten na de termijn, bedoeld in artikel 5.4, eerste lid, nog veelvuldig door een overheidsorgaan
+    worden gebruikt of geraadpleegd, kan het verantwoordelijke overheidsorgaan de overbrenging opschorten met machtiging
+    van:'
+- id: Archiefwet:5.5-lid-2-sub-a
+  vindplaats: art. 5.5 lid 2 sub a
+  ouder: Archiefwet:5.5-lid-2
+  tekst: gedeputeerde staten; of
+- id: Archiefwet:5.5-lid-2-sub-b
+  vindplaats: art. 5.5 lid 2 sub b
+  ouder: Archiefwet:5.5-lid-2
+  tekst: Onze Minister, indien het documenten betreft die naar het Nationaal Archief of een daartoe door gedeputeerde
+    staten aangewezen decentrale archiefdienst worden overgebracht.
+- id: Archiefwet:5.5-lid-3
+  vindplaats: art. 5.5 lid 3
+  ouder: Archiefwet:5.5
+  tekst: Een machtiging wordt verleend voor een periode van ten hoogste tien jaar. Indien de desbetreffende documenten
+    na deze periode nog steeds veelvuldig worden gebruikt of geraadpleegd, kan een verleende machtiging worden verlengd,
+    telkens met een periode van ten hoogste tien jaar.
+- id: Archiefwet:5.5-lid-4
+  vindplaats: art. 5.5 lid 4
+  ouder: Archiefwet:5.5
+  tekst: Bij of krachtens algemene maatregel van bestuur kunnen nadere regels worden gesteld over de procedure voor
+    het aanvragen van een machtiging en worden voorwaarden vastgesteld die aan een machtiging verbonden zijn.
+- id: Archiefwet:5.6
+  vindplaats: art. 5.6
+  titel: Ontheffing overbrengingsverplichting
+  hoofdstuk: 5. Selectie, vernietiging en overbrenging
+- id: Archiefwet:5.6-lid-1
+  vindplaats: art. 5.6 lid 1
+  ouder: Archiefwet:5.6
+  tekst: Een verantwoordelijk overheidsorgaan kan ontheffing worden verleend van de verplichting om documenten naar
+    een archiefdienst over te brengen. Een ontheffing kan worden verleend door de rijksarchivaris.
+- id: Archiefwet:5.6-lid-2
+  vindplaats: art. 5.6 lid 2
+  ouder: Archiefwet:5.6
+  tekst: 'Een ontheffing kan alleen worden verleend, indien:'
+- id: Archiefwet:5.6-lid-2-sub-a
+  vindplaats: art. 5.6 lid 2 sub a
+  ouder: Archiefwet:5.6-lid-2
+  tekst: de documenten deel uitmaken van een omvangrijke en samenhangende verzameling;
+- id: Archiefwet:5.6-lid-2-sub-b
+  vindplaats: art. 5.6 lid 2 sub b
+  ouder: Archiefwet:5.6-lid-2
+  tekst: overbrenging van de documenten naar het oordeel van de rijksarchivaris ernstig afbreuk zou doen aan de
+    integriteit van de verzameling dan wel aan de uitvoering van de wettelijke taak van het betreffende overheidsorgaan;
+    en
+- id: Archiefwet:5.6-lid-2-sub-c
+  vindplaats: art. 5.6 lid 2 sub c
+  ouder: Archiefwet:5.6-lid-2
+  tekst: het verantwoordelijke overheidsorgaan adequate voorzieningen heeft getroffen voor de blijvende bewaring
+    en beschikbaarstelling van de documenten waarmee naar het oordeel van de rijksarchivaris de blijvende bewaring
+    en beschikbaarstelling op een gelijkwaardig niveau geborgd zijn als bij overgebrachte documenten.
+- id: Archiefwet:5.6-lid-3
+  vindplaats: art. 5.6 lid 3
+  ouder: Archiefwet:5.6
+  tekst: 'Het verantwoordelijke overheidsorgaan zorgt ervoor dat:'
+- id: Archiefwet:5.6-lid-3-sub-a
+  vindplaats: art. 5.6 lid 3 sub a
+  ouder: Archiefwet:5.6-lid-3
+  tekst: de documenten waarvoor ontheffing is verleend, tenzij enig wettelijk voorschrift zich hiertegen verzet,
+    voor eenieder kosteloos zijn te raadplegen en dat het eenieder is toegestaan om van deze documenten kopieën,
+    afschriften, uittreksels of bewerkingen te maken;
+- id: Archiefwet:5.6-lid-3-sub-b
+  vindplaats: art. 5.6 lid 3 sub b
+  ouder: Archiefwet:5.6-lid-3
+  tekst: een overzicht van de documenten waarvoor ontheffing is verleend, openbaar beschikbaar wordt gesteld; en
+- id: Archiefwet:5.6-lid-3-sub-c
+  vindplaats: art. 5.6 lid 3 sub c
+  ouder: Archiefwet:5.6-lid-3
+  tekst: adequate informatie beschikbaar is over de wijze waarop de documenten waarvoor ontheffing is verleend geraadpleegd
+    kunnen worden.
+- id: Archiefwet:5.6-lid-4
+  vindplaats: art. 5.6 lid 4
+  ouder: Archiefwet:5.6
+  tekst: 'Een verleende ontheffing kan door de rijksarchivaris worden ingetrokken, indien:'
+- id: Archiefwet:5.6-lid-4-sub-a
+  vindplaats: art. 5.6 lid 4 sub a
+  ouder: Archiefwet:5.6-lid-4
+  tekst: de overbrenging van de desbetreffende documenten niet langer afbreuk zou doen aan de integriteit van de
+    verzameling of aan de uitvoering van de wettelijke taak van het desbetreffende overheidsorgaan; of
+- id: Archiefwet:5.6-lid-4-sub-b
+  vindplaats: art. 5.6 lid 4 sub b
+  ouder: Archiefwet:5.6-lid-4
+  tekst: het verantwoordelijke overheidsorgaan niet langer voldoet aan het bepaalde in het tweede lid, onderdeel
+    c.
+- id: Archiefwet:5.6-lid-5
+  vindplaats: art. 5.6 lid 5
+  ouder: Archiefwet:5.6
+  tekst: 'Bij of krachtens algemene maatregel van bestuur worden nadere regels gesteld over:'
+- id: Archiefwet:5.6-lid-5-sub-a
+  vindplaats: art. 5.6 lid 5 sub a
+  ouder: Archiefwet:5.6-lid-5
+  tekst: de procedure voor het aanvragen van een ontheffing;
+- id: Archiefwet:5.6-lid-5-sub-b
+  vindplaats: art. 5.6 lid 5 sub b
+  ouder: Archiefwet:5.6-lid-5
+  tekst: de bekendmaking van een ontheffingsbesluit; en
+- id: Archiefwet:5.6-lid-5-sub-c
+  vindplaats: art. 5.6 lid 5 sub c
+  ouder: Archiefwet:5.6-lid-5
+  tekst: de door het verantwoordelijke overheidsorgaan te treffen adequate voorzieningen.
+- id: Archiefwet:6.1
+  vindplaats: art. 6.1
+  titel: Het Nationaal Archief
+  hoofdstuk: 6. Archiefdiensten en archivarissen
+- id: Archiefwet:6.1-lid-1
+  vindplaats: art. 6.1 lid 1
+  ouder: Archiefwet:6.1
+  tekst: Er is een Nationaal Archief, dat ressorteert onder Onze Minister.
+- id: Archiefwet:6.1-lid-2
+  vindplaats: art. 6.1 lid 2
+  ouder: Archiefwet:6.1
+  tekst: 'Het Nationaal Archief is belast met de bewaring en beschikbaarstelling van blijvend te bewaren documenten
+    van:'
+- id: Archiefwet:6.1-lid-2-sub-a
+  vindplaats: art. 6.1 lid 2 sub a
+  ouder: Archiefwet:6.1-lid-2
+  tekst: overheidsorganen van de Staat;
+- id: Archiefwet:6.1-lid-2-sub-b
+  vindplaats: art. 6.1 lid 2 sub b
+  ouder: Archiefwet:6.1-lid-2
+  tekst: overheidsorganen als bedoeld in artikel 2.3, waarvoor Onze Minister na overbrenging het verantwoordelijke
+    overheidsorgaan is;
+- id: Archiefwet:6.1-lid-2-sub-c
+  vindplaats: art. 6.1 lid 2 sub c
+  ouder: Archiefwet:6.1-lid-2
+  tekst: overheidsorganen als bedoeld in de artikelen 2.4 en 2.5;
+- id: Archiefwet:6.1-lid-2-sub-d
+  vindplaats: art. 6.1 lid 2 sub d
+  ouder: Archiefwet:6.1-lid-2
+  tekst: de voormalige provinciale en departementale besturen; en
+- id: Archiefwet:6.1-lid-2-sub-e
+  vindplaats: art. 6.1 lid 2 sub e
+  ouder: Archiefwet:6.1-lid-2
+  tekst: andere overheidsorganen of van particuliere rechtspersonen of natuurlijke personen, die ingevolge vervreemding,
+    door toepassing van artikel 9.4, of uit anderen hoofde voor blijvende bewaring onder het Nationaal Archief zijn
+    komen te berusten.
+- id: Archiefwet:6.1-lid-3
+  vindplaats: art. 6.1 lid 3
+  ouder: Archiefwet:6.1
+  tekst: Het Nationaal Archief heeft een rijksarchivaris, die verantwoordelijk is voor het beheer van de documenten
+    die blijvend door het Nationaal Archief worden bewaard.
+- id: Archiefwet:6.1-lid-4
+  vindplaats: art. 6.1 lid 4
+  ouder: Archiefwet:6.1
+  tekst: Onze Minister kan het Nationaal Archief bij ministeriële regeling aanvullende taken opdragen.
+- id: Archiefwet:6.2
+  vindplaats: art. 6.2
+  titel: Decentrale archiefdiensten
+  hoofdstuk: 6. Archiefdiensten en archivarissen
+- id: Archiefwet:6.2-lid-1
+  vindplaats: art. 6.2 lid 1
+  ouder: Archiefwet:6.2
+  tekst: 'Gedeputeerde staten, het college van burgemeester en wethouders, onderscheidenlijk het dagelijks bestuur
+    van een waterschap voorzien in een decentrale archiefdienst die is belast met de bewaring en beschikbaarstelling
+    van:'
+- id: Archiefwet:6.2-lid-1-sub-a
+  vindplaats: art. 6.2 lid 1 sub a
+  ouder: Archiefwet:6.2-lid-1
+  tekst: de blijvend te bewaren documenten van de overheidsorganen van de provincie, de gemeente, onderscheidenlijk
+    het waterschap;
+- id: Archiefwet:6.2-lid-1-sub-b
+  vindplaats: art. 6.2 lid 1 sub b
+  ouder: Archiefwet:6.2-lid-1
+  tekst: de blijvend te bewaren documenten van overheidsorganen als bedoeld in artikel 2.3, waarvoor gedeputeerde
+    staten, het college van burgemeester en wethouders, onderscheidenlijk het dagelijks bestuur van het waterschap
+    na overbrenging het verantwoordelijke overheidsorgaan is; en
+- id: Archiefwet:6.2-lid-1-sub-c
+  vindplaats: art. 6.2 lid 1 sub c
+  ouder: Archiefwet:6.2-lid-1
+  tekst: andere overheidsorganen of van particuliere rechtspersonen of natuurlijke personen, die ingevolge vervreemding,
+    door toepassing van artikel 9.4, of uit anderen hoofde onder de decentrale archiefdienst zijn komen te berusten.
+- id: Archiefwet:6.2-lid-2
+  vindplaats: art. 6.2 lid 2
+  ouder: Archiefwet:6.2
+  tekst: Elke decentrale archiefdienst heeft een archivaris, die verantwoordelijk is voor het beheer van de documenten
+    die blijvend door de dienst worden bewaard.
+- id: Archiefwet:6.3
+  vindplaats: art. 6.3
+  titel: Aanwijzing rijksarchivaris en archivaris decentrale archiefdienst
+  hoofdstuk: 6. Archiefdiensten en archivarissen
+- id: Archiefwet:6.3-lid-1
+  vindplaats: art. 6.3 lid 1
+  ouder: Archiefwet:6.3
+  tekst: De rijksarchivaris wordt aangewezen door Onze Minister, gehoord het gevoelen van de ministerraad.
+- id: Archiefwet:6.3-lid-2
+  vindplaats: art. 6.3 lid 2
+  ouder: Archiefwet:6.3
+  tekst: Een archivaris wordt aangewezen door gedeputeerde staten, het college van burgemeester en wethouders, of
+    het dagelijks bestuur van een waterschap.
+- id: Archiefwet:6.3-lid-3
+  vindplaats: art. 6.3 lid 3
+  ouder: Archiefwet:6.3
+  tekst: Een aanwijzing eindigt van rechtswege met ingang van de datum dat de uitoefening van de functie van rijksarchivaris,
+    onderscheidenlijk archivaris geen onderdeel meer uitmaakt van de werkzaamheden van de betreffende ambtenaar.
+- id: Archiefwet:6.3-lid-4
+  vindplaats: art. 6.3 lid 4
+  ouder: Archiefwet:6.3
+  tekst: De rijksarchivaris of een archivaris beschikt over een diploma en wordt aangewezen in elk geval op grond
+    van zijn professionele kwaliteiten, in het bijzonder zijn deskundigheid op het gebied van de wetgeving en de
+    praktijk inzake archivistiek, alsmede zijn vermogen de taken te vervullen die voortvloeien uit het bepaalde
+    bij of krachtens deze wet.
+- id: Archiefwet:6.3-lid-5
+  vindplaats: art. 6.3 lid 5
+  ouder: Archiefwet:6.3
+  tekst: Bij of krachtens algemene maatregel van bestuur kunnen nadere regels worden gesteld over diploma’s als
+    bedoeld in het vierde lid. De voordracht voor de vast te stellen algemene maatregel van bestuur wordt niet eerder
+    gedaan dan vier weken nadat het ontwerp aan beide Kamers der Staten-Generaal is overgelegd.
+- id: Archiefwet:7.1
+  vindplaats: art. 7.1
+  titel: Openbaarheid
+  hoofdstuk: 7. Openbaarheid en openbaarheidsbeperking
+- id: Archiefwet:7.1-lid-1
+  vindplaats: art. 7.1 lid 1
+  ouder: Archiefwet:7.1
+  tekst: Na overbrenging zijn documenten openbaar.
+- id: Archiefwet:7.1-lid-2
+  vindplaats: art. 7.1 lid 2
+  ouder: Archiefwet:7.1
+  tekst: Het is eenieder toegestaan op verzoek overgebrachte documenten kosteloos te raadplegen en daarvan kopieën,
+    afschriften, uittreksels of bewerkingen te maken.
+- id: Archiefwet:7.1-lid-3
+  vindplaats: art. 7.1 lid 3
+  ouder: Archiefwet:7.1
+  tekst: Voor het doen maken van kopieën, afschriften, uittreksels of bewerkingen van overgebrachte documenten kan
+    volgens door het verantwoordelijke overheidsorgaan te stellen regels een vergoeding worden gevraagd. Het verantwoordelijke
+    overheidsorgaan maakt actief algemeen kenbaar welke kosten in rekening worden gebracht en met welke factoren
+    rekening wordt gehouden bij de berekening daarvan. Op verzoek geeft het verantwoordelijke overheidsorgaan inzicht
+    in de berekening met betrekking tot een concreet verzoek om gebruik.
+- id: Archiefwet:7.1-lid-4
+  vindplaats: art. 7.1 lid 4
+  ouder: Archiefwet:7.1
+  tekst: De vergoeding bedraagt ten hoogste de marginale kosten voor vermenigvuldiging, verstrekking en verspreiding
+    van de documenten.
+- id: Archiefwet:7.1-lid-5
+  vindplaats: art. 7.1 lid 5
+  ouder: Archiefwet:7.1
+  tekst: Een archivaris of de rijksarchivaris kan uit eigen beweging kopieën, afschriften, uittreksels of bewerkingen
+    publiceren van de openbare documenten die blijvend door de dienst worden bewaard.
+- id: Archiefwet:7.2
+  vindplaats: art. 7.2
+  titel: Openbaarheidsbeperking
+  hoofdstuk: 7. Openbaarheid en openbaarheidsbeperking
+- id: Archiefwet:7.2-lid-1
+  vindplaats: art. 7.2 lid 1
+  ouder: Archiefwet:7.2
+  tekst: 'Het verantwoordelijke overheidsorgaan beperkt de openbaarheid van documenten bij de overbrenging, indien
+    zij informatie bevatten die:'
+- id: Archiefwet:7.2-lid-1-sub-a
+  vindplaats: art. 7.2 lid 1 sub a
+  ouder: Archiefwet:7.2-lid-1
+  tekst: de eenheid van de Kroon in gevaar zou kunnen brengen;
+- id: Archiefwet:7.2-lid-1-sub-b
+  vindplaats: art. 7.2 lid 1 sub b
+  ouder: Archiefwet:7.2-lid-1
+  tekst: de veiligheid van de Staat zou kunnen schaden;
+- id: Archiefwet:7.2-lid-1-sub-c
+  vindplaats: art. 7.2 lid 1 sub c
+  ouder: Archiefwet:7.2-lid-1
+  tekst: bedrijfs- en fabricagegegevens betreft die door natuurlijke personen of rechtspersonen vertrouwelijk aan
+    de overheid zijn medegedeeld;
+- id: Archiefwet:7.2-lid-1-sub-d
+  vindplaats: art. 7.2 lid 1 sub d
+  ouder: Archiefwet:7.2-lid-1
+  tekst: persoonsgegevens betreft als bedoeld in paragraaf 3.1 onderscheidenlijk paragraaf 3.2 van de Uitvoeringswet
+    Algemene verordening gegevensbescherming, tenzij de betrokkene uitdrukkelijk toestemming heeft gegeven voor
+    de openbaarmaking van deze persoonsgegevens of deze persoonsgegevens kennelijk door de betrokkene openbaar zijn
+    gemaakt; of
+- id: Archiefwet:7.2-lid-1-sub-e
+  vindplaats: art. 7.2 lid 1 sub e
+  ouder: Archiefwet:7.2-lid-1
+  tekst: nummers betreft die dienen ter identificatie van personen die bij wet of algemene maatregel van bestuur
+    zijn voorgeschreven als bedoeld in artikel 46 van de Uitvoeringswet Algemene verordening gegevensbescherming,
+    tenzij de verstrekking kennelijk geen inbreuk op de levenssfeer maakt.
+- id: Archiefwet:7.2-lid-2
+  vindplaats: art. 7.2 lid 2
+  ouder: Archiefwet:7.2
+  tekst: 'Het verantwoordelijke overheidsorgaan beperkt de openbaarheid van documenten bij de overbrenging voorts,
+    indien het belang van de openbaarheid van de in de documenten opgenomen informatie niet opweegt tegen de volgende
+    belangen:'
+- id: Archiefwet:7.2-lid-2-sub-a
+  vindplaats: art. 7.2 lid 2 sub a
+  ouder: Archiefwet:7.2-lid-2
+  tekst: de betrekkingen van Nederland met andere landen en staten en met internationale organisaties;
+- id: Archiefwet:7.2-lid-2-sub-b
+  vindplaats: art. 7.2 lid 2 sub b
+  ouder: Archiefwet:7.2-lid-2
+  tekst: de economische of financiële belangen van de Staat, andere publiekrechtelijke lichamen of bestuursorganen,
+    in geval van milieu-informatie slechts voor zover de informatie betrekking heeft op handelingen met een vertrouwelijk
+    karakter;
+- id: Archiefwet:7.2-lid-2-sub-c
+  vindplaats: art. 7.2 lid 2 sub c
+  ouder: Archiefwet:7.2-lid-2
+  tekst: de opsporing en vervolging van strafbare feiten;
+- id: Archiefwet:7.2-lid-2-sub-d
+  vindplaats: art. 7.2 lid 2 sub d
+  ouder: Archiefwet:7.2-lid-2
+  tekst: inspectie, controle en toezicht door bestuursorganen;
+- id: Archiefwet:7.2-lid-2-sub-e
+  vindplaats: art. 7.2 lid 2 sub e
+  ouder: Archiefwet:7.2-lid-2
+  tekst: de eerbiediging van de persoonlijke levenssfeer;
+- id: Archiefwet:7.2-lid-2-sub-f
+  vindplaats: art. 7.2 lid 2 sub f
+  ouder: Archiefwet:7.2-lid-2
+  tekst: de bescherming van andere dan in het eerste lid, onderdeel c, genoemde concurrentiegevoelige bedrijfs-
+    en fabricagegegevens;
+- id: Archiefwet:7.2-lid-2-sub-g
+  vindplaats: art. 7.2 lid 2 sub g
+  ouder: Archiefwet:7.2-lid-2
+  tekst: de beveiliging van personen en bedrijven en het voorkomen van sabotage;
+- id: Archiefwet:7.2-lid-2-sub-h
+  vindplaats: art. 7.2 lid 2 sub h
+  ouder: Archiefwet:7.2-lid-2
+  tekst: het goed functioneren van de Staat, andere publiekrechtelijke lichamen of bestuursorganen.
+- id: Archiefwet:7.2-lid-3
+  vindplaats: art. 7.2 lid 3
+  ouder: Archiefwet:7.2
+  tekst: In afwijking van het eerste lid, onderdeel c, wordt de openbaarheid van documenten die milieu-informatie
+    bevatten eveneens beperkt voor zover door de openbaarmaking van die informatie het in het eerste lid, onderdeel
+    c, genoemde belang ernstig zou worden geschaad, en het algemeen belang van openbaarheid van informatie niet
+    opweegt tegen deze schade.
+- id: Archiefwet:7.2-lid-4
+  vindplaats: art. 7.2 lid 4
+  ouder: Archiefwet:7.2
+  tekst: Het eerste en tweede lid zijn niet van toepassing op milieu-informatie die betrekking heeft op emissies
+    in het milieu.
+- id: Archiefwet:7.3
+  vindplaats: art. 7.3
+  titel: Advisering en motivering besluit beperking openbaarheid
+  hoofdstuk: 7. Openbaarheid en openbaarheidsbeperking
+- id: Archiefwet:7.3-lid-1
+  vindplaats: art. 7.3 lid 1
+  ouder: Archiefwet:7.3
+  tekst: 'Het verantwoordelijke overheidsorgaan vraagt over een voorgenomen besluit tot openbaarheidsbeperking advies
+    aan:'
+- id: Archiefwet:7.3-lid-1-sub-a
+  vindplaats: art. 7.3 lid 1 sub a
+  ouder: Archiefwet:7.3-lid-1
+  tekst: de archivaris van de decentrale archiefdienst, waarnaar de documenten worden overgebracht; of
+- id: Archiefwet:7.3-lid-1-sub-b
+  vindplaats: art. 7.3 lid 1 sub b
+  ouder: Archiefwet:7.3-lid-1
+  tekst: de rijksarchivaris, indien het documenten betreft die naar het Nationaal Archief worden overgebracht.
+- id: Archiefwet:7.3-lid-2
+  vindplaats: art. 7.3 lid 2
+  ouder: Archiefwet:7.3
+  tekst: Het verantwoordelijke overheidsorgaan motiveert een besluit tot openbaarheidsbeperking aan de hand van
+    de gronden, bedoeld in artikel 7.2, die zich, ondanks het tijdsverloop, tegen openbaarmaking van de documenten
+    verzetten.
+- id: Archiefwet:7.4
+  vindplaats: art. 7.4
+  titel: Beperkingstermijnen
+  hoofdstuk: 7. Openbaarheid en openbaarheidsbeperking
+- id: Archiefwet:7.4-lid-1
+  vindplaats: art. 7.4 lid 1
+  ouder: Archiefwet:7.4
+  tekst: De beperkingsgronden, bedoeld in artikel 7.2, eerste lid, onderdelen a en b, en tweede lid, onderdeel a,
+    zijn niet van toepassing op overgebrachte documenten die ouder zijn dan 75 jaar.
+- id: Archiefwet:7.4-lid-2
+  vindplaats: art. 7.4 lid 2
+  ouder: Archiefwet:7.4
+  tekst: De beperkingsgronden, bedoeld in artikel 7.2, eerste lid, onderdelen d en e, en tweede lid, onderdeel e,
+    zijn niet van toepassing op overgebrachte documenten die ouder zijn dan 110 jaar.
+- id: Archiefwet:7.4-lid-3
+  vindplaats: art. 7.4 lid 3
+  ouder: Archiefwet:7.4
+  tekst: De andere beperkingsgronden, bedoeld in artikel 7.2, zijn niet van toepassing op overgebrachte documenten
+    die ouder zijn dan twintig jaar.
+- id: Archiefwet:7.4-lid-4
+  vindplaats: art. 7.4 lid 4
+  ouder: Archiefwet:7.4
+  tekst: 'In afwijking van het eerste tot en met derde lid kan in een besluit tot openbaarheidsbeperking voor bepaalde
+    documenten aan een beperkingsgrond een langere geldingsduur worden toegekend. In een dergelijk geval kan een
+    besluit tot openbaarheidsbeperking enkel worden genomen met instemming van:'
+- id: Archiefwet:7.4-lid-4-sub-a
+  vindplaats: art. 7.4 lid 4 sub a
+  ouder: Archiefwet:7.4-lid-4
+  tekst: gedeputeerde staten; of
+- id: Archiefwet:7.4-lid-4-sub-b
+  vindplaats: art. 7.4 lid 4 sub b
+  ouder: Archiefwet:7.4-lid-4
+  tekst: Onze Minister, indien het documenten betreft die naar het Nationaal Archief of een daartoe door gedeputeerde
+    staten aangewezen decentrale archiefdienst worden overgebracht.
+- id: Archiefwet:7.5
+  vindplaats: art. 7.5
+  titel: Openbaarheidsbeperking na overbrenging
+  hoofdstuk: 7. Openbaarheid en openbaarheidsbeperking
+  tekst: Na overbrenging kan het verantwoordelijke overheidsorgaan de openbaarheid van documenten niet alsnog beperken,
+    tenzij de voortdurende openbaarheid van die documenten onaanvaardbaar zou zijn gelet op een of meer van de beperkingsgronden,
+    bedoeld in artikel 7.2.
+- id: Archiefwet:7.6
+  vindplaats: art. 7.6
+  titel: Opheffing openbaarheidsbeperking
+  hoofdstuk: 7. Openbaarheid en openbaarheidsbeperking
+- id: Archiefwet:7.6-lid-1
+  vindplaats: art. 7.6 lid 1
+  ouder: Archiefwet:7.6
+  tekst: Het verantwoordelijke overheidsorgaan kan besluiten tot opheffing van de op documenten rustende openbaarheidsbeperkingen,
+    indien de beperkingsgronden, bedoeld in artikel 7.2, zich niet langer tegen openbaarmaking verzetten.
+- id: Archiefwet:7.6-lid-2
+  vindplaats: art. 7.6 lid 2
+  ouder: Archiefwet:7.6
+  tekst: 'Indien het documenten betreft waarvoor Onze Minister ingevolge artikel 2.6, eerste lid, het verantwoordelijke
+    overheidsorgaan is, kan hij enkel tot opheffing besluiten:'
+- id: Archiefwet:7.6-lid-2-sub-a
+  vindplaats: art. 7.6 lid 2 sub a
+  ouder: Archiefwet:7.6-lid-2
+  tekst: gehoord het verantwoordelijke overheidsorgaan dat de documenten heeft overgebracht; of
+- id: Archiefwet:7.6-lid-2-sub-b
+  vindplaats: art. 7.6 lid 2 sub b
+  ouder: Archiefwet:7.6-lid-2
+  tekst: in overeenstemming met het verantwoordelijke overheidsorgaan dat de documenten heeft overgebracht, indien
+    het documenten betreft waarvan de openbaarheid mede of uitsluitend is beperkt met het oog op een of meer van
+    de beperkingsgronden, bedoeld in artikel 7.2, eerste lid, onderdelen a en b, en tweede lid, onderdeel a.
+- id: Archiefwet:8.1
+  vindplaats: art. 8.1
+  titel: Begripsbepaling
+  hoofdstuk: 8. Toegang tot overgebracht archief
+  tekst: 'In afwijking van artikel 1.1 wordt in dit hoofdstuk verstaan onder archivaris: archivaris of rijksarchivaris
+    van de archiefdienst die de desbetreffende documenten blijvend bewaart.'
+- id: Archiefwet:8.2
+  vindplaats: art. 8.2
+  titel: Toegang openbare documenten
+  hoofdstuk: 8. Toegang tot overgebracht archief
+- id: Archiefwet:8.2-lid-1
+  vindplaats: art. 8.2 lid 1
+  ouder: Archiefwet:8.2
+  tekst: De archivaris verleent eenieder op verzoek toegang tot openbare documenten voor raadpleging of gebruik.
+- id: Archiefwet:8.2-lid-2
+  vindplaats: art. 8.2 lid 2
+  ouder: Archiefwet:8.2
+  tekst: 'De archivaris kan weigeren toegang te verlenen tot openbare documenten, indien:'
+- id: Archiefwet:8.2-lid-2-sub-a
+  vindplaats: art. 8.2 lid 2 sub a
+  ouder: Archiefwet:8.2-lid-2
+  tekst: de toestand van de documenten zich daar naar zijn oordeel tegen verzet; of
+- id: Archiefwet:8.2-lid-2-sub-b
+  vindplaats: art. 8.2 lid 2 sub b
+  ouder: Archiefwet:8.2-lid-2
+  tekst: de documenten niet veilig aan de verzoeker kunnen worden toevertrouwd.
+- id: Archiefwet:8.2-lid-3
+  vindplaats: art. 8.2 lid 3
+  ouder: Archiefwet:8.2
+  tekst: Indien de aard of de mate van raadpleging of gebruik van documenten een ernstige bedreiging vormt voor
+    hun toestand, kan de archivaris een verzoeker toegang verlenen tot kopieën van die documenten.
+- id: Archiefwet:8.2-lid-4
+  vindplaats: art. 8.2 lid 4
+  ouder: Archiefwet:8.2
+  tekst: Gebruik als bedoeld in het eerste lid omvat mede hergebruik als bedoeld in de Richtlijn 2019/1024/EU van
+    het Europees Parlement en de Raad van 20 juni 2019 inzake het hergebruik van overheidsinformatie (PbEU 2019,
+    L 172).
+- id: Archiefwet:8.2-lid-5
+  vindplaats: art. 8.2 lid 5
+  ouder: Archiefwet:8.2
+  tekst: Het verlenen van toegang vindt plaats overeenkomstig de artikelen 5 en 6 van de Wet hergebruik van overheidsinformatie.
+- id: Archiefwet:8.3
+  vindplaats: art. 8.3
+  titel: Toegang beperkt openbare documenten
+  hoofdstuk: 8. Toegang tot overgebracht archief
+- id: Archiefwet:8.3-lid-1
+  vindplaats: art. 8.3 lid 1
+  ouder: Archiefwet:8.3
+  tekst: De archivaris verleent een verzoeker toegang tot beperkt openbare documenten voor raadpleging of gebruik
+    voor zover het belang van de relevante beperkingsgronden, bedoeld in artikel 7.2, niet opweegt tegen het belang
+    van de verzoeker tot raadpleging of gebruik van de documenten.
+- id: Archiefwet:8.3-lid-2
+  vindplaats: art. 8.3 lid 2
+  ouder: Archiefwet:8.3
+  tekst: Artikel 8.2, tweede tot en met vijfde lid, is van overeenkomstige toepassing.
+- id: Archiefwet:8.3-lid-3
+  vindplaats: art. 8.3 lid 3
+  ouder: Archiefwet:8.3
+  tekst: Indien het verzoek betrekking heeft op documenten die ingevolge artikel 9.4 door de archiefdienst zijn
+    opgenomen, vindt het verlenen van toegang in voorkomend geval plaats met inachtneming van de voorwaarden, bedoeld
+    in artikel 9.4, tweede lid.
+- id: Archiefwet:8.3-lid-4
+  vindplaats: art. 8.3 lid 4
+  ouder: Archiefwet:8.3
+  tekst: De archivaris kan aan het verlenen van toegang tot beperkt openbare documenten voorwaarden verbinden. Bij
+    algemene maatregel van bestuur kunnen voorwaarden worden vastgesteld die in ieder geval door de archivaris aan
+    het verlenen van toegang worden verbonden.
+- id: Archiefwet:8.3-lid-5
+  vindplaats: art. 8.3 lid 5
+  ouder: Archiefwet:8.3
+  tekst: Indien een verzoek betrekking heeft op documenten waarvan de openbaarheid is beperkt op basis van of mede
+    op basis van één van de beperkingsgronden, bedoeld in artikel 7.2, eerste lid, onderdelen a en b, en tweede
+    lid, onderdeel a, wordt op dat verzoek beslist door het verantwoordelijke overheidsorgaan dat de documenten
+    heeft overgebracht. Ten aanzien van deze documenten zijn het eerste tot en met vierde lid niet van toepassing,
+    maar gelden de regelingen inzake het recht op informatie die zouden gelden indien de documenten niet naar een
+    archiefdienst zouden zijn overgebracht.
+- id: Archiefwet:8.4
+  vindplaats: art. 8.4
+  titel: Verstrekken van informatie in andere vorm
+  hoofdstuk: 8. Toegang tot overgebracht archief
+- id: Archiefwet:8.4-lid-1
+  vindplaats: art. 8.4 lid 1
+  ouder: Archiefwet:8.4
+  tekst: 'De archivaris verstrekt naar aanleiding van een verzoek informatie in andere vorm, indien:'
+- id: Archiefwet:8.4-lid-1-sub-a
+  vindplaats: art. 8.4 lid 1 sub a
+  ouder: Archiefwet:8.4-lid-1
+  tekst: de verzoeker onder toepassing van de artikelen 8.2 en 8.3 geen toegang kan worden verleend tot de desbetreffende
+    documenten; en
+- id: Archiefwet:8.4-lid-1-sub-b
+  vindplaats: art. 8.4 lid 1 sub b
+  ouder: Archiefwet:8.4-lid-1
+  tekst: de verstrekking van de archivaris een inspanning vergt die niet onevenredig is in verhouding tot het belang
+    van de verzoeker bij de raadpleging van de informatie.
+- id: Archiefwet:8.4-lid-2
+  vindplaats: art. 8.4 lid 2
+  ouder: Archiefwet:8.4
+  tekst: In andere gevallen kan de archivaris een verzoeker in andere vorm dan door het verlenen van toegang informatie
+    verstrekken uit openbare of beperkt openbare documenten.
+- id: Archiefwet:8.4-lid-3
+  vindplaats: art. 8.4 lid 3
+  ouder: Archiefwet:8.4
+  tekst: De archivaris kan naar aanleiding van een of meerdere verzoeken informatie uit beperkt openbare documenten
+    voor eenieder openbaar maken.
+- id: Archiefwet:8.4-lid-4
+  vindplaats: art. 8.4 lid 4
+  ouder: Archiefwet:8.4
+  tekst: Bij de verstrekking of openbaarmaking van informatie uit beperkt openbare documenten aan een verzoeker
+    is artikel 8.3, eerste, derde en vijfde lid, van overeenkomstige toepassing.
+- id: Archiefwet:8.5
+  vindplaats: art. 8.5
+  titel: Uitlening
+  hoofdstuk: 8. Toegang tot overgebracht archief
+- id: Archiefwet:8.5-lid-1
+  vindplaats: art. 8.5 lid 1
+  ouder: Archiefwet:8.5
+  tekst: De archivaris kan documenten voor een bepaalde tijd uitlenen aan een verzoeker, mits deskundig beheer en
+    veilige bewaring naar zijn oordeel voldoende zijn gewaarborgd.
+- id: Archiefwet:8.5-lid-2
+  vindplaats: art. 8.5 lid 2
+  ouder: Archiefwet:8.5
+  tekst: De artikelen 8.2, tweede lid, en 8.3, eerste, derde en vijfde lid, zijn van overeenkomstige toepassing.
+- id: Archiefwet:8.5-lid-3
+  vindplaats: art. 8.5 lid 3
+  ouder: Archiefwet:8.5
+  tekst: De kosten van de uitlening kunnen volgens door het verantwoordelijke overheidsorgaan te stellen regels
+    bij de verzoeker in rekening worden gebracht. De vergoeding bedraagt ten hoogste de marginale kosten voor de
+    verstrekking van documenten. Het verantwoordelijke overheidsorgaan maakt actief algemeen kenbaar welke kosten
+    in rekening worden gebracht en met welke factoren rekening wordt gehouden bij de berekening daarvan. Op verzoek
+    geeft het verantwoordelijke overheidsorgaan inzicht in de berekening met betrekking tot een concreet verzoek
+    om gebruik.
+- id: Archiefwet:8.6
+  vindplaats: art. 8.6
+  titel: Toegang of uitlening verantwoordelijk overheidsorgaan
+  hoofdstuk: 8. Toegang tot overgebracht archief
+- id: Archiefwet:8.6-lid-1
+  vindplaats: art. 8.6 lid 1
+  ouder: Archiefwet:8.6
+  tekst: De archivaris verleent een verantwoordelijk overheidsorgaan op verzoek toegang tot de documenten die het
+    heeft overgebracht en leent die documenten op verzoek aan hem uit.
+- id: Archiefwet:8.6-lid-2
+  vindplaats: art. 8.6 lid 2
+  ouder: Archiefwet:8.6
+  tekst: De archivaris kan een verzoek weigeren indien de toestand van de documenten zich naar het oordeel van de
+    archivaris tegen het verlenen van toegang of tegen uitlening verzet. In dat geval stelt de archivaris het verantwoordelijke
+    overheidsorgaan zo mogelijk kopieën ter beschikking.
+- id: Archiefwet:8.7
+  vindplaats: art. 8.7
+  titel: Verzoek om toegang of uitlening
+  hoofdstuk: 8. Toegang tot overgebracht archief
+- id: Archiefwet:8.7-lid-1
+  vindplaats: art. 8.7 lid 1
+  ouder: Archiefwet:8.7
+  tekst: Een verzoek als bedoeld in artikel 8.2 kan mondeling of schriftelijk worden gedaan en kan elektronisch
+    worden verzonden op de door de archivaris aangegeven wijze.
+- id: Archiefwet:8.7-lid-2
+  vindplaats: art. 8.7 lid 2
+  ouder: Archiefwet:8.7
+  tekst: Een verzoek als bedoeld in de artikel 8.3 en 8.5 wordt schriftelijk gedaan en kan elektronisch worden verzonden
+    op de door het verantwoordelijke overheidsorgaan aangegeven wijze.
+- id: Archiefwet:8.7-lid-3
+  vindplaats: art. 8.7 lid 3
+  ouder: Archiefwet:8.7
+  tekst: De verzoeker geeft bij zijn verzoek aan op welke documenten het verzoek betrekking heeft.
+- id: Archiefwet:8.7-lid-4
+  vindplaats: art. 8.7 lid 4
+  ouder: Archiefwet:8.7
+  tekst: 'Indien een verzoek betrekking heeft op beperkt openbare documenten kan de archivaris:'
+- id: Archiefwet:8.7-lid-4-sub-a
+  vindplaats: art. 8.7 lid 4 sub a
+  ouder: Archiefwet:8.7-lid-4
+  tekst: nadere eisen stellen aan het verzoek, teneinde te kunnen beoordelen of de verzoeker met inachtneming van
+    artikel 7.2 toegang kan worden verleend tot de betreffende documenten; of
+- id: Archiefwet:8.7-lid-4-sub-b
+  vindplaats: art. 8.7 lid 4 sub b
+  ouder: Archiefwet:8.7-lid-4
+  tekst: de verzoeker om nadere specificering vragen van het onderwerp waarover hij informatie wenst te ontvangen,
+    teneinde te kunnen beoordelen of een verzoeker in andere vorm informatie uit beperkt openbare documenten kan
+    worden verstrekt.
+- id: Archiefwet:8.7-lid-5
+  vindplaats: art. 8.7 lid 5
+  ouder: Archiefwet:8.7
+  tekst: 'Bij of krachtens algemene maatregel van bestuur kunnen nadere regels worden gesteld over:'
+- id: Archiefwet:8.7-lid-5-sub-a
+  vindplaats: art. 8.7 lid 5 sub a
+  ouder: Archiefwet:8.7-lid-5
+  tekst: het verzoek met betrekking tot beperkt openbare documenten; en
+- id: Archiefwet:8.7-lid-5-sub-b
+  vindplaats: art. 8.7 lid 5 sub b
+  ouder: Archiefwet:8.7-lid-5
+  tekst: de wijze waarop de archivaris aan de hand van een dergelijk verzoek beoordeelt of de verzoeker met inachtneming
+    van artikel 7.2 toegang kan worden verleend tot beperkt openbare documenten, hetzij of aan hem in andere vorm
+    informatie kan worden verstrekt.
+- id: Archiefwet:9.1
+  vindplaats: art. 9.1
+  titel: Vervreemding door Onze Minister na overbrenging
+  hoofdstuk: 9. Bijzondere bepalingen beheer overgebracht archief
+- id: Archiefwet:9.1-lid-1
+  vindplaats: art. 9.1 lid 1
+  ouder: Archiefwet:9.1
+  tekst: Onze Minister kan overgebrachte documenten waarvoor hij ingevolge artikel 2.6, eerste lid, het verantwoordelijke
+    overheidsorgaan is, slechts vervreemden na machtiging van het verantwoordelijke overheidsorgaan dat de documenten
+    heeft overgebracht.
+- id: Archiefwet:9.1-lid-2
+  vindplaats: art. 9.1 lid 2
+  ouder: Archiefwet:9.1
+  tekst: Een machtiging is niet vereist, indien de vervreemding geschiedt ter uitvoering van een in enige wet neergelegd
+    voorschrift.
+- id: Archiefwet:9.2
+  vindplaats: art. 9.2
+  titel: Vernietiging na overbrenging
+  hoofdstuk: 9. Bijzondere bepalingen beheer overgebracht archief
+  tekst: Onze Minister kan overgebrachte documenten waarvoor hij ingevolge artikel 2.6, eerste lid, het verantwoordelijke
+    overheidsorgaan is, slechts vernietigen na machtiging van het verantwoordelijke overheidsorgaan dat de documenten
+    heeft overgebracht.
+- id: Archiefwet:9.3
+  vindplaats: art. 9.3
+  titel: Afschriften van een authentieke akte
+  hoofdstuk: 9. Bijzondere bepalingen beheer overgebracht archief
+  tekst: De archivaris of de rijksarchivaris kan afschriften afgeven van bij de archiefdienst berustende authentieke
+    akten.
+- id: Archiefwet:9.4
+  vindplaats: art. 9.4
+  titel: Het opnemen van bescheiden door een archiefdienst
+  hoofdstuk: 9. Bijzondere bepalingen beheer overgebracht archief
+- id: Archiefwet:9.4-lid-1
+  vindplaats: art. 9.4 lid 1
+  ouder: Archiefwet:9.4
+  tekst: Onze Minister of een verantwoordelijk overheidsorgaan als bedoeld in artikel 2.2 kan met het oog op de
+    belangen, bedoeld in artikel 1.3, schriftelijke stukken of andere gehelen van vastgelegde gegevens die daartoe
+    door een rechtspersoon of natuurlijke persoon beschikbaar worden gesteld in bewaring doen nemen of voor blijvende
+    bewaring doen opnemen door het Nationaal Archief, onderscheidenlijk de door hem aangewezen decentrale archiefdienst.
+    Onze Minister of het verantwoordelijke overheidsorgaan kan daartoe met de betreffende persoon een overeenkomst
+    sluiten.
+- id: Archiefwet:9.4-lid-2
+  vindplaats: art. 9.4 lid 2
+  ouder: Archiefwet:9.4
+  tekst: Op de ingevolge het eerste lid door een archiefdienst opgenomen documenten is artikel 7.1 van overeenkomstige
+    toepassing.
+- id: Archiefwet:9.4-lid-3
+  vindplaats: art. 9.4 lid 3
+  ouder: Archiefwet:9.4
+  tekst: Bij het opnemen van schriftelijke stukken of andere gehelen van vastgelegde gegevens kan Onze Minister
+    of het verantwoordelijke overheidsorgaan besluiten de openbaarheid daarvan voor bepaalde tijd te beperken. Indien
+    de overeenkomst daartoe aanleiding geeft, kunnen daarbij bijzondere voorwaarden worden vastgesteld waaronder
+    daartoe toegang kan worden verleend of waaronder daaruit informatie in andere vorm kan worden verstrekt.
+- id: Archiefwet:10.1
+  vindplaats: art. 10.1
+  titel: Toezicht centrale overheid
+  hoofdstuk: 10. Toezicht en handhaving
+- id: Archiefwet:10.1-lid-1
+  vindplaats: art. 10.1 lid 1
+  ouder: Archiefwet:10.1
+  tekst: Met het toezicht op de naleving van het bij of krachtens deze wet bepaalde door de verantwoordelijke overheidsorganen,
+    bedoeld in artikel 2.1, 2.4 en 2.5, zijn belast de bij besluit van Onze Minister als hoofdinspecteur en inspecteurs
+    aangewezen ambtenaren.
+- id: Archiefwet:10.1-lid-2
+  vindplaats: art. 10.1 lid 2
+  ouder: Archiefwet:10.1
+  tekst: Ten aanzien van de aanwijzing van de hoofdinspecteur is artikel 6.3, vierde lid, van overeenkomstige toepassing.
+- id: Archiefwet:10.1-lid-3
+  vindplaats: art. 10.1 lid 3
+  ouder: Archiefwet:10.1
+  tekst: Van een besluit als bedoeld in het eerste lid wordt mededeling gedaan in de Staatscourant.
+- id: Archiefwet:10.1-lid-4
+  vindplaats: art. 10.1 lid 4
+  ouder: Archiefwet:10.1
+  tekst: De toezichthouder beschikt niet over de bevoegdheid, genoemd in artikel 5:19 van de Algemene wet bestuursrecht.
+- id: Archiefwet:10.1-lid-5
+  vindplaats: art. 10.1 lid 5
+  ouder: Archiefwet:10.1
+  tekst: Indien een toezichthouder met toepassing van artikel 5:15 van de Algemene wet bestuursrecht een ruimte
+    betreedt, waarin documenten worden bewaard van overheidsorganen als bedoeld in het eerste lid, of met toepassing
+    van artikel 5:18 van de Algemene wet bestuursrecht inzage vordert in zulke documenten, neemt hij de voorschriften
+    ten aanzien van de beveiliging van geheimen in acht.
+- id: Archiefwet:10.1-lid-6
+  vindplaats: art. 10.1 lid 6
+  ouder: Archiefwet:10.1
+  tekst: De hoofdinspecteur doet aan het verantwoordelijk overheidsorgaan mededeling van de bevindingen van het
+    toezicht en van de voorzieningen die naar zijn oordeel dienen te worden getroffen.
+- id: Archiefwet:10.1-lid-7
+  vindplaats: art. 10.1 lid 7
+  ouder: Archiefwet:10.1
+  tekst: Jaarlijks brengt de hoofdinspecteur aan Onze Minister schriftelijk verslag uit van zijn bevindingen van
+    het toezicht. Onze Minister zendt dit verslag, vergezeld van zijn standpunt, aan de Tweede en Eerste Kamer der
+    Staten-Generaal.
+- id: Archiefwet:10.2
+  vindplaats: art. 10.2
+  titel: Meldplicht incidenten
+  hoofdstuk: 10. Toezicht en handhaving
+- id: Archiefwet:10.2-lid-1
+  vindplaats: art. 10.2 lid 1
+  ouder: Archiefwet:10.2
+  tekst: 'Een verantwoordelijk overheidsorgaan als bedoeld in de artikelen 2.1, 2.4 of 2.5 doet onverwijld melding
+    aan de hoofdinspecteur van:'
+- id: Archiefwet:10.2-lid-1-sub-a
+  vindplaats: art. 10.2 lid 1 sub a
+  ouder: Archiefwet:10.2-lid-1
+  tekst: de beschadiging, vermissing, het verlies of anderszins ontoegankelijk worden, anders dan ingevolge vernietiging
+    of vervreemding in overeenstemming met het bepaalde bij of krachtens deze wet, van een of meer documenten waaraan
+    ingevolge artikel 1.3 een aanmerkelijk belang moet worden toegekend, alsook de dreiging daarvan; of
+- id: Archiefwet:10.2-lid-1-sub-b
+  vindplaats: art. 10.2 lid 1 sub b
+  ouder: Archiefwet:10.2-lid-1
+  tekst: een calamiteit die heeft geleid of dreigt te leiden tot de beschadiging, vermissing, het verlies of anderszins
+    ontoegankelijk worden van een groot aantal documenten.
+- id: Archiefwet:10.2-lid-2
+  vindplaats: art. 10.2 lid 2
+  ouder: Archiefwet:10.2
+  tekst: Onze Minister kan nadere regels stellen over de wijze waarop een melding wordt gedaan.
+- id: Archiefwet:10.3
+  vindplaats: art. 10.3
+  titel: Handhaving centrale overheid
+  hoofdstuk: 10. Toezicht en handhaving
+- id: Archiefwet:10.3-lid-1
+  vindplaats: art. 10.3 lid 1
+  ouder: Archiefwet:10.3
+  tekst: Indien een verantwoordelijk overheidsorgaan als bedoeld in artikel 2.1, 2.4 of 2.5, niet voldoet aan het
+    bepaalde bij of krachtens deze wet, kan Onze Minister hem een aanwijzing geven.
+- id: Archiefwet:10.3-lid-2
+  vindplaats: art. 10.3 lid 2
+  ouder: Archiefwet:10.3
+  tekst: In de aanwijzing geeft Onze Minister met redenen omkleed aan op welke punten het verantwoordelijk overheidsorgaan
+    in de naleving van het bepaalde bij of krachtens deze wet tekortschiet, alsmede de in verband daarmee te nemen
+    maatregelen.
+- id: Archiefwet:10.3-lid-3
+  vindplaats: art. 10.3 lid 3
+  ouder: Archiefwet:10.3
+  tekst: Onze Minister kan een verantwoordelijk overheidsorgaan een last onder bestuursdwang opleggen, indien het
+    overheidsorgaan de gegeven aanwijzing niet opvolgt.
+- id: Archiefwet:10.3-lid-4
+  vindplaats: art. 10.3 lid 4
+  ouder: Archiefwet:10.3
+  tekst: Onze Minister kan een verantwoordelijk overheidsorgaan als bedoeld in het eerste lid, dat niet voldoet
+    aan het bepaalde bij of krachtens deze wet, een bestuurlijke boete opleggen. De op grond van de eerste zin op
+    te leggen bestuurlijke boete bedraagt ten hoogste het bedrag dat is vastgesteld voor de vijfde categorie, bedoeld
+    in artikel 23, vierde lid, van het Wetboek van Strafrecht.
+- id: Archiefwet:10.3-lid-5
+  vindplaats: art. 10.3 lid 5
+  ouder: Archiefwet:10.3
+  tekst: Onze Minister heeft de bevoegdheden, bedoeld in het derde en vierde lid, niet ten aanzien van een verantwoordelijk
+    overheidsorgaan als bedoeld in artikel 2.1, eerste lid, onderdelen a tot en met g.
+- id: Archiefwet:10.3-lid-6
+  vindplaats: art. 10.3 lid 6
+  ouder: Archiefwet:10.3
+  tekst: Onze Minister maakt van de bevoegdheid tot het geven van een aanwijzing, het opleggen van een last onder
+    bestuursdwang of bestuurlijke boete geen gebruik dan na overleg met het betreffende overheidsorgaan.
+- id: Archiefwet:10.4
+  vindplaats: art. 10.4
+  titel: Toezicht decentrale overheden
+  hoofdstuk: 10. Toezicht en handhaving
+- id: Archiefwet:10.4-lid-1
+  vindplaats: art. 10.4 lid 1
+  ouder: Archiefwet:10.4
+  tekst: De archivaris van de door gedeputeerde staten, het college van burgemeester en wethouders of het dagelijks
+    bestuur van een waterschap aangewezen decentrale archiefdienst is belast met het toezicht op de naleving van
+    het bepaalde bij of krachtens deze wet door de overheidsorganen van de provincie, de gemeente, onderscheidenlijk
+    het waterschap.
+- id: Archiefwet:10.4-lid-2
+  vindplaats: art. 10.4 lid 2
+  ouder: Archiefwet:10.4
+  tekst: De archivaris rapporteert rechtstreeks aan gedeputeerde staten, het college van burgemeester en wethouders,
+    onderscheidenlijk het dagelijks bestuur van het waterschap, over de bevindingen van het toezicht.
+- id: Archiefwet:10.4-lid-3
+  vindplaats: art. 10.4 lid 3
+  ouder: Archiefwet:10.4
+  tekst: Over het toezicht door de archivaris wordt door provinciale staten, de gemeenteraad, onderscheidenlijk
+    het algemeen bestuur van het waterschap een verordening vastgesteld. In de verordening wordt in ieder geval
+    een regeling opgenomen over de periodieke verslaglegging, ten minste tweejaarlijks, van de bevindingen van het
+    toezicht door gedeputeerde staten, het college van burgemeester en wethouders, of het dagelijks bestuur van
+    het waterschap aan provinciale staten, de gemeenteraad, onderscheidenlijk het algemeen bestuur van het waterschap.
+- id: Archiefwet:10.4-lid-4
+  vindplaats: art. 10.4 lid 4
+  ouder: Archiefwet:10.4
+  tekst: Met betrekking tot de uitvoering van deze wet door het dagelijks bestuur van een waterschap zijn de artikelen
+    124, 124a, 124c tot en met 124h, alsmede hoofdstuk XVII van de Gemeentewet van overeenkomstige toepassing.
+- id: Archiefwet:10.5
+  vindplaats: art. 10.5
+  titel: Toezicht gemeenschappelijke regelingen
+  hoofdstuk: 10. Toezicht en handhaving
+- id: Archiefwet:10.5-lid-1
+  vindplaats: art. 10.5 lid 1
+  ouder: Archiefwet:10.5
+  tekst: De archivaris van de door het verantwoordelijke overheidsorgaan, bedoeld in artikel 2.6, tweede lid, aangewezen
+    decentrale archiefdienst is belast met het toezicht op de naleving van het bepaalde bij of krachtens deze wet
+    door een krachtens gemeenschappelijke regeling ingesteld openbaar lichaam, gemeenschappelijk orgaan, of ingestelde
+    bedrijfsvoeringsorganisatie.
+- id: Archiefwet:10.5-lid-2
+  vindplaats: art. 10.5 lid 2
+  ouder: Archiefwet:10.5
+  tekst: Indien Onze Minister dat verantwoordelijke overheidsorgaan is, geschiedt het toezicht door de als hoofdinspecteur
+    en inspecteurs aangewezen ambtenaren, bedoeld in artikel 10.1, eerste lid, en zijn de artikelen 10.2 en 10.3
+    van overeenkomstige toepassing.
+- id: Archiefwet:10.6
+  vindplaats: art. 10.6
+  titel: Last onder bestuursdwang
+  hoofdstuk: 10. Toezicht en handhaving
+  tekst: Het verantwoordelijke overheidsorgaan kan degene die niet voldoet aan de in artikel 4.5, eerste lid, gestelde
+    verplichting een last onder bestuursdwang opleggen.
+- id: Archiefwet:11.1
+  vindplaats: art. 11.1
+  titel: Algemene wet bestuursrecht
+  hoofdstuk: 11. Wijziging andere wetgeving
+  tekst: '[Wijzigt de Algemene wet bestuursrecht.]'
+- id: Archiefwet:11.1a
+  vindplaats: art. 11.1a
+  titel: Algemene wet inzake rijksbelastingen
+  hoofdstuk: 11. Wijziging andere wetgeving
+  tekst: '[Wijzigt de Algemene wet inzake rijksbelastingen.]'
+- id: Archiefwet:11.2
+  vindplaats: art. 11.2
+  titel: Boek 1 van het Burgerlijk Wetboek
+  hoofdstuk: 11. Wijziging andere wetgeving
+  tekst: '[Wijzigt het Burgerlijk Wetboek Boek 1.]'
+- id: Archiefwet:11.3
+  vindplaats: art. 11.3
+  titel: Erfgoedwet
+  hoofdstuk: 11. Wijziging andere wetgeving
+  tekst: '[Wijzigt de Erfgoedwet.]'
+- id: Archiefwet:11.4
+  vindplaats: art. 11.4
+  titel: Jeugdwet
+  hoofdstuk: 11. Wijziging andere wetgeving
+  tekst: '[Wijzigt de Jeugdwet.]'
+- id: Archiefwet:11.5
+  vindplaats: art. 11.5
+  titel: Machtigingswet oprichting Invest-NL
+  hoofdstuk: 11. Wijziging andere wetgeving
+  tekst: '[Wijzigt de Machtigingswet oprichting Invest-NL.]'
+- id: Archiefwet:11.5a
+  vindplaats: art. 11.5a
+  titel: Machtigingswet oprichting Invest International
+  hoofdstuk: 11. Wijziging andere wetgeving
+  tekst: '[Wijzigt de Machtigingswet oprichting Invest International.]'
+- id: Archiefwet:11.6
+  vindplaats: art. 11.6
+  titel: Uitvoeringswet Algemene verordening gegevensbescherming
+  hoofdstuk: 11. Wijziging andere wetgeving
+  tekst: '[Wijzigt de Uitvoeringswet Algemene verordening gegevensbescherming.]'
+- id: Archiefwet:11.7
+  vindplaats: art. 11.7
+  titel: Uitvoeringswet EGTS-verordening
+  hoofdstuk: 11. Wijziging andere wetgeving
+  tekst: '[Wijzigt de Uitvoeringswet EGTS-verordening.]'
+- id: Archiefwet:11.8
+  vindplaats: art. 11.8
+  titel: Visserijwet 1963
+  hoofdstuk: 11. Wijziging andere wetgeving
+  tekst: '[Wijzigt de Visserijwet 1963.]'
+- id: Archiefwet:11.9
+  vindplaats: art. 11.9
+  titel: Wet algemene regels herindeling
+  hoofdstuk: 11. Wijziging andere wetgeving
+  tekst: '[Wijzigt de Wet algemene regels herindeling.]'
+- id: Archiefwet:11.10
+  vindplaats: art. 11.10
+  titel: Wet basisregistratie personen
+  hoofdstuk: 11. Wijziging andere wetgeving
+  tekst: '[Wijzigt de Wet basisregistratie personen.]'
+- id: Archiefwet:11.11
+  vindplaats: art. 11.11
+  titel: Wet gebruik Friese taal
+  hoofdstuk: 11. Wijziging andere wetgeving
+  tekst: '[Wijzigt de Wet gebruik Friese taal.]'
+- id: Archiefwet:11.12
+  vindplaats: art. 11.12
+  titel: Wet gemeentelijke indeling zuidelijk deel IJsselmeer behorende bij Flevoland
+  hoofdstuk: 11. Wijziging andere wetgeving
+  tekst: '[Wijzigt de Wet gemeentelijke indeling zuidelijk deel IJsselmeer behorende bij Flevoland.]'
+- id: Archiefwet:11.12a
+  vindplaats: art. 11.12a
+  titel: Wijziging Wet hergebruik van overheidsinformatie
+  hoofdstuk: 11. Wijziging andere wetgeving
+  tekst: '[Wijzigt de Wet hergebruik van overheidsinformatie.]'
+- id: Archiefwet:11.13
+  vindplaats: art. 11.13
+  titel: Wet instelling gemeente Lelystad
+  hoofdstuk: 11. Wijziging andere wetgeving
+  tekst: '[Wijzigt de Wet instelling gemeente Lelystad.]'
+- id: Archiefwet:11.14
+  vindplaats: art. 11.14
+  titel: Wet instelling provincie Flevoland
+  hoofdstuk: 11. Wijziging andere wetgeving
+  tekst: '[Wijzigt de Wet instelling provincie Flevoland.]'
+- id: Archiefwet:11.15
+  vindplaats: art. 11.15
+  titel: Wet op de inlichtingen- en veiligheidsdiensten 2017
+  hoofdstuk: 11. Wijziging andere wetgeving
+  tekst: '[Wijzigt de Wet op de inlichtingen- en veiligheidsdiensten 2017.]'
+- id: Archiefwet:11.16
+  vindplaats: art. 11.16
+  titel: Wet op het notarisambt
+  hoofdstuk: 11. Wijziging andere wetgeving
+  tekst: '[Wijzigt de Wet op het notarisambt.]'
+- id: Archiefwet:11.17
+  vindplaats: art. 11.17
+  titel: Wet open overheid
+  hoofdstuk: 11. Wijziging andere wetgeving
+  tekst: '[Wijzigt de Wet open overheid.]'
+- id: Archiefwet:11.18
+  vindplaats: art. 11.18
+  titel: Wet opheffing bedrijfslichamen
+  hoofdstuk: 11. Wijziging andere wetgeving
+  tekst: '[Wijzigt de Wet opheffing bedrijfslichamen.]'
+- id: Archiefwet:11.19
+  vindplaats: art. 11.19
+  titel: Wet opheffing openbaar lichaam Rijnmond
+  hoofdstuk: 11. Wijziging andere wetgeving
+  tekst: '[Wijzigt de Wet opheffing openbaar lichaam Rijnmond.]'
+- id: Archiefwet:11.20
+  vindplaats: art. 11.20
+  titel: Wet politiegegevens
+  hoofdstuk: 11. Wijziging andere wetgeving
+  tekst: '[Wijzigt de Wet politiegegevens.]'
+- id: Archiefwet:11.21
+  vindplaats: art. 11.21
+  titel: Wet stichting administratiekantoor beheer financiële instellingen
+  hoofdstuk: 11. Wijziging andere wetgeving
+  tekst: '[Wijzigt de Wet stichting administratiekantoor beheer financiële instellingen.]'
+- id: Archiefwet:11.22
+  vindplaats: art. 11.22
+  titel: Wet tot gemeentelijke indeling van de Waddenzee
+  hoofdstuk: 11. Wijziging andere wetgeving
+  tekst: '[Wijzigt de Wet tot gemeentelijke indeling van de Waddenzee.]'
+- id: Archiefwet:11.23
+  vindplaats: art. 11.23
+  titel: Wet tot instelling gemeenten Almere en Zeewolde
+  hoofdstuk: 11. Wijziging andere wetgeving
+  tekst: '[Wijzigt de Wet tot instelling gemeenten Almere en Zeewolde.]'
+- id: Archiefwet:11.24
+  vindplaats: art. 11.24
+  titel: Wet tot intrekking van de Wet verzelfstandiging Informatiseringsbank en wijziging van diverse wetten in
+    verband met de oprichting van de Dienst Uitvoering Onderwijs
+  hoofdstuk: 11. Wijziging andere wetgeving
+  tekst: '[Wijzigt de Wijzigingswet Wet educatie en beroepsonderwijs, enz. (oprichting Dienst Uitvoering Onderwijs
+    (DUO)).]'
+- id: Archiefwet:11.25
+  vindplaats: art. 11.25
+  titel: Wijzigingswet financiële markten 2014
+  hoofdstuk: 11. Wijziging andere wetgeving
+  tekst: '[Wijzigt de Wijzigingswet financiële markten 2014.]'
+- id: Archiefwet:11.26
+  vindplaats: art. 11.26
+  titel: Verwerking definitieve citeertitel
+  hoofdstuk: 11. Wijziging andere wetgeving
+  tekst: Op het moment dat hoofdstuk 11 van deze wet in werking treedt, wordt de aanduiding «2026» in hoofdstuk
+    11 telkens vervangen door het jaartal van het Staatsblad waarin deze wet wordt geplaatst.
+- id: Archiefwet:12.1
+  vindplaats: art. 12.1
+  titel: Overgangsbepaling gemeenschappelijke regelingen
+  hoofdstuk: 12. Overgangs- en slotbepalingen
+  tekst: Gemeenschappelijke regelingen op grond waarvan een openbaar lichaam, een bedrijfsvoeringsorganisatie of
+    een gemeenschappelijk orgaan zijn ingesteld, worden zo nodig uiterlijk binnen twee jaar na het moment van inwerkingtreding
+    van deze wet met het bepaalde in de artikelen 2.3, 2.6 en 10.5 in overeenstemming gebracht.
+- id: Archiefwet:12.2
+  vindplaats: art. 12.2
+  titel: Overgangsbepaling selectielijsten
+  hoofdstuk: 12. Overgangs- en slotbepalingen
+  tekst: Selectielijsten die zijn vastgesteld op grond van artikel 5 van de Archiefwet 1995, zoals dat luidde voor
+    de inwerkingtreding van deze wet, worden geacht als selectiebesluiten te zijn vastgesteld op grond van artikel
+    5.1 van deze wet.
+- id: Archiefwet:12.3
+  vindplaats: art. 12.3
+  titel: Overgangsbepalingen overbrenging
+  hoofdstuk: 12. Overgangs- en slotbepalingen
+- id: Archiefwet:12.3-lid-1
+  vindplaats: art. 12.3 lid 1
+  ouder: Archiefwet:12.3
+  tekst: In afwijking van artikel 5.4, eerste lid, hoeft een verantwoordelijk overheidsorgaan documenten die voor
+    blijvende bewaring in aanmerking komen en die zijn opgemaakt of ontvangen voorafgaand aan het moment van inwerkingtreding
+    van deze wet, niet eerder over te brengen dan het moment waarop die documenten de leeftijd van twintig jaar
+    hebben bereikt.
+- id: Archiefwet:12.3-lid-2
+  vindplaats: art. 12.3 lid 2
+  ouder: Archiefwet:12.3
+  tekst: Machtigingen die zijn gegeven op grond van artikel 13, vierde lid, van de Archiefwet 1995, zoals dat luidde
+    voor de inwerkingtreding van deze wet, worden geacht te zijn gegeven op grond van artikel 5.5, tweede lid, van
+    deze wet, met dien verstande dat de voor deze machtigingen geldende werkingsduur onverkort van toepassing blijft.
+- id: Archiefwet:12.4
+  vindplaats: art. 12.4
+  titel: Overgangsbepalingen archiefbewaarplaatsen
+  hoofdstuk: 12. Overgangs- en slotbepalingen
+- id: Archiefwet:12.4-lid-1
+  vindplaats: art. 12.4 lid 1
+  ouder: Archiefwet:12.4
+  tekst: Een archiefbewaarplaats die op grond van artikel 28, 31, of 36 van de Archiefwet 1995, zoals dat luidde
+    voor de inwerkingtreding van deze wet, is aangewezen door gedeputeerde staten, een college van burgemeester
+    en wethouders, onderscheidenlijk een bestuur van een waterschap, wordt geacht op grond van artikel 6.2, eerste
+    lid, van deze wet, te zijn aangewezen als de decentrale archiefdienst van de desbetreffende provincie, gemeente
+    of het desbetreffende waterschap.
+- id: Archiefwet:12.4-lid-2
+  vindplaats: art. 12.4 lid 2
+  ouder: Archiefwet:12.4
+  tekst: Archiefbescheiden die op grond van de Archiefwet 1995, zoals die luidde voor de inwerkingtreding van deze
+    wet, blijvend worden bewaard door een door gedeputeerde staten, een college van burgemeester en wethouders,
+    of een bestuur van een waterschap aangewezen archiefbewaarplaats, worden geacht op grond van deze wet blijvend
+    te worden bewaard door de door gedeputeerde staten, het college van burgemeester en wethouders, onderscheidenlijk
+    het dagelijks bestuur van een waterschap aangewezen decentrale archiefdienst.
+- id: Archiefwet:12.5
+  vindplaats: art. 12.5
+  titel: Overgangsbepaling rijksarchiefbewaarplaatsen
+  hoofdstuk: 12. Overgangs- en slotbepalingen
+  tekst: Archiefbescheiden die op grond van de Archiefwet 1995, zoals die luidde voor de inwerkingtreding van deze
+    wet, blijvend worden bewaard door de rijksarchiefbewaarplaatsen en de algemene rijksarchiefbewaarplaats als
+    bedoeld in artikel 26, eerste lid, onderscheidenlijk tweede lid, van die wet, worden geacht op grond van deze
+    wet blijvend te worden bewaard door het Nationaal Archief.
+- id: Archiefwet:12.6
+  vindplaats: art. 12.6
+  titel: Overgangsbepalingen archivarissen
+  hoofdstuk: 12. Overgangs- en slotbepalingen
+- id: Archiefwet:12.6-lid-1
+  vindplaats: art. 12.6 lid 1
+  ouder: Archiefwet:12.6
+  tekst: Een archivaris die is aangewezen op grond van artikel 29, derde lid, 32, derde lid, of 37, derde lid, van
+    de Archiefwet 1995, zoals dat luidde voor de inwerkingtreding van deze wet, wordt geacht te zijn aangewezen
+    op grond van artikel 6.3, tweede lid, van deze wet.
+- id: Archiefwet:12.6-lid-2
+  vindplaats: art. 12.6 lid 2
+  ouder: Archiefwet:12.6
+  tekst: Voor de provincies, gemeenten en waterschappen die op het moment van inwerkingtreding van deze wet niet
+    beschikken over een archivaris, wordt door gedeputeerde staten, het college van burgemeester en wethouders,
+    onderscheidenlijk het dagelijks bestuur van een waterschap binnen twee jaar na het moment van inwerkingtreding
+    van deze wet een archivaris aangewezen.
+- id: Archiefwet:12.7
+  vindplaats: art. 12.7
+  titel: Overgangsbepalingen rijksarchivaris
+  hoofdstuk: 12. Overgangs- en slotbepalingen
+- id: Archiefwet:12.7-lid-1
+  vindplaats: art. 12.7 lid 1
+  ouder: Archiefwet:12.7
+  tekst: De algemene rijksarchivaris die is aangewezen op grond van de Archiefwet 1995, zoals die luidde voor de
+    inwerkingtreding van deze wet, wordt geacht als rijksarchivaris te zijn aangewezen op grond van artikel 6.3,
+    eerste lid, van deze wet.
+- id: Archiefwet:12.7-lid-2
+  vindplaats: art. 12.7 lid 2
+  ouder: Archiefwet:12.7
+  tekst: De publiekrechtelijke rechten en verplichtingen van de rijksarchivarissen, bedoeld in artikel 26, tweede
+    lid, van de Archiefwet 1995, zoals dat luidde voor de inwerkingtreding van deze wet, gaan met ingang van het
+    moment van inwerkingtreding van deze wet over op de rijksarchivaris.
+- id: Archiefwet:12.7-lid-3
+  vindplaats: art. 12.7 lid 3
+  ouder: Archiefwet:12.7
+  tekst: Bezwaarschriften die aanhangig zijn bij een rijksarchivaris als bedoeld in artikel 26, tweede lid, van
+    de Archiefwet 1995, zoals dat luidde voor de inwerkingtreding van deze wet, gaan met ingang van het moment van
+    inwerkingtreding van deze wet, in de stand waarin zij zich bevinden, over op de rijksarchivaris.
+- id: Archiefwet:12.7-lid-4
+  vindplaats: art. 12.7 lid 4
+  ouder: Archiefwet:12.7
+  tekst: In bestuursrechtelijke gedingen waarin een rijksarchivaris als bedoeld in artikel 26, tweede lid, van de
+    Archiefwet 1995, zoals dat luidde voor de inwerkingtreding van deze wet, partij is, treedt de rijksarchivaris
+    met ingang van het moment van inwerkingtreding van deze wet in zijn plaats, zonder dat daarvoor een betekening
+    nodig is en met overneming van de aanwijzing van een gemachtigde.
+- id: Archiefwet:12.8
+  vindplaats: art. 12.8
+  titel: Overgangsbepaling openbaarheidsbeperkingen
+  hoofdstuk: 12. Overgangs- en slotbepalingen
+  tekst: Een op grond van artikel 15 of 16 van de Archiefwet 1995, zoals dat luidde voor de inwerkingtreding van
+    deze wet, aan de openbaarheid gestelde beperking blijft na de inwerkingtreding van deze wet van kracht, met
+    dien verstande dat hoofdstuk 8 ten aanzien de desbetreffende documenten van overeenkomstige toepassing is.
+- id: Archiefwet:12.9
+  vindplaats: art. 12.9
+  titel: Overgangsbepaling hoofdinspecteur en inspecteurs
+  hoofdstuk: 12. Overgangs- en slotbepalingen
+  tekst: De op grond van artikel 25a, eerste lid, van de Archiefwet 1995, zoals dat luidde voor de inwerkingtreding
+    van deze wet, als hoofdinspecteur en inspecteurs aangewezen ambtenaren, worden geacht te zijn aangewezen op
+    grond van artikel 10.1, eerste lid, van deze wet.
+- id: Archiefwet:12.10
+  vindplaats: art. 12.10
+  titel: Overgangsbepalingen artikel 46 Archiefwet 1995
+  hoofdstuk: 12. Overgangs- en slotbepalingen
+- id: Archiefwet:12.10-lid-1
+  vindplaats: art. 12.10 lid 1
+  ouder: Archiefwet:12.10
+  tekst: De archiefbescheiden die op grond van een regeling als bedoeld in artikel 46, tweede lid, van de Archiefwet
+    1995, zoals dat luidde voor de inwerkingtreding van deze wet, aan een gemeente in bewaring zijn gegeven, worden,
+    voor zover zij niet reeds eerder zijn vervreemd, geacht aan de desbetreffende gemeente te zijn vervreemd met
+    ingang van met het moment van inwerkingtreding van deze wet.
+- id: Archiefwet:12.10-lid-2
+  vindplaats: art. 12.10 lid 2
+  ouder: Archiefwet:12.10
+  tekst: Onze Minister vervreemdt de archiefbescheiden, bedoeld in artikel 46, derde lid, van de Archiefwet 1995,
+    zoals dat luidde op de dag voorafgaand aan de inwerkingtreding van deze wet, op diens verzoek aan de desbetreffende
+    gemeente.
+- id: Archiefwet:12.11
+  vindplaats: art. 12.11
+  titel: Evaluatie
+  hoofdstuk: 12. Overgangs- en slotbepalingen
+  tekst: Onze Minister zendt binnen vijf jaar, alsmede binnen vijftien jaar na de inwerkingtreding van deze wet
+    aan de Staten-Generaal een verslag over de doeltreffendheid en de effecten van deze wet in de praktijk.
+- id: Archiefwet:12.12
+  vindplaats: art. 12.12
+  titel: Intrekking Archiefwet 1995
+  hoofdstuk: 12. Overgangs- en slotbepalingen
+  tekst: De Archiefwet 1995 wordt ingetrokken.
+- id: Archiefwet:12.13
+  vindplaats: art. 12.13
+  titel: Citeertitel
+  hoofdstuk: 12. Overgangs- en slotbepalingen
+  tekst: Deze wet wordt aangehaald als Archiefwet met vermelding van het jaartal van het Staatsblad waarin zij zal
+    worden geplaatst.
+- id: Archiefwet:12.14
+  vindplaats: art. 12.14
+  titel: Inwerkingtreding
+  hoofdstuk: 12. Overgangs- en slotbepalingen
+  tekst: Deze wet treedt in werking op een bij koninklijk besluit te bepalen tijdstip dat voor de verschillende
+    artikelen of onderdelen daarvan verschillend kan worden vastgesteld.

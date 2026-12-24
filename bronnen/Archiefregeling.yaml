@@ -1,0 +1,486 @@
+# Archiefregeling 2026, letterlijk overgenomen met scripts/import_archief.py.
+# Normtekst: niet met de hand wijzigen (zie CONTRIBUTING.md).
+kader:
+  code: Archiefregeling
+  naam: Archiefregeling 2026
+  soort: regeling
+  publicatie: 'Regeling van 6 november 2026, nr. 66162536; geldend vanaf 1 januari 2027. Tekst: wetten.overheid.nl,
+    BWBR0053431, geraadpleegd op 24 december 2026.'
+  selectie: zonder hoofdstuk 5 en 6 (gebouwen en materialen) en de bijlagen
+  volledig: true
+items:
+- id: Archiefregeling:1.1
+  vindplaats: art. 1.1
+  titel: Begripsbepalingen
+  hoofdstuk: 1. Algemeen
+  tekst: 'In deze regeling wordt verstaan onder: besluit: Archiefbesluit 2026; besturingsprogrammatuur: programmatuur
+    bestemd voor de besturing van computers en software; bestandsformaat: een vaste manier waarop gegevens worden
+    gecodeerd; DIN: door het Deutsches Institut für Normung uitgegeven norm, vermeld in bijlage 1 bij deze regeling;
+    elektronische handtekening: handtekening zoals gedefinieerd in artikel 3, onderdeel tien, van de verordening
+    (EU) nr. 910/2014 van het Europees parlement en de Raad van 23 juli 2014 betreffende elektronische identificatie
+    en vertrouwensdiensten voor elektronische transacties in de interne markt en tot intrekking van Richtlijn 1999/93/EG;
+    emulatie: techniek waarmee een computer of toepassingsprogrammatuur zich hetzelfde gedraagt als één van een
+    oudere generatie; fysiek depot: depot waar blijvend te bewaren documenten in fysieke vorm worden bewaard die
+    nog niet naar een archiefdienst zijn overgebracht; geavanceerde elektronische handtekening: handtekening als
+    bedoeld in artikel 3, onderdeel 11, van de verordening (EU) nr. 910/2014 van het Europees parlement en de Raad
+    van 23 juli 2014 betreffende elektronische identificatie en vertrouwensdiensten voor elektronische transacties
+    in de interne markt en tot intrekking van Richtlijn 1999/93/EG; gekwalificeerde elektronische handtekening:
+    handtekening zoals gedefinieerd in artikel 3, onderdeel twaalf, van de verordening (EU) nr. 910/2014 van het
+    Europees parlement en de Raad van 23 juli 2014 betreffende elektronische identificatie en vertrouwensdiensten
+    voor elektronische transacties in de interne markt en tot intrekking van Richtlijn 1999/93/EG; ICN-kwaliteitseis:
+    in bijlage 2 bij deze regeling opgenomen kwaliteitseis van het Instituut Collectie Nederland; incident: een
+    situatie of calamiteit als bedoeld in artikel 10.2, eerste lid, onder a en b, van de wet; ISO: door de International
+    Organization for Standardization uitgegeven norm, vermeld in bijlage 1 bij deze regeling; jaargemiddelde: rekenkundig
+    gemiddelde van meetwaarden, gemeten over de periode van 8.760 uren; maandgemiddelde: rekenkundig gemiddelde
+    van meetwaarden, gemeten over periode van 720 uren; minister: de Minister van Onderwijs, Cultuur en Wetenschap;
+    NEN, NEN-EN, NEN-EN-ISO, NEN-ISO of NPR: door het Nederlands Normalisatie-Instituut uitgegeven norm of ontwerpnorm;
+    structuur: logisch verband tussen de elementen van een document of van een archief; vindplaats: betreft zowel
+    de fysieke als de logische vindplaats van een document; werkproces: samenhangend geheel van stappen en procedures
+    in het kader van de uitvoering van een taak.'
+- id: Archiefregeling:1.2
+  vindplaats: art. 1.2
+  titel: Gelijkstelling technische eisen en particuliere normen
+  hoofdstuk: 1. Algemeen
+- id: Archiefregeling:1.2-lid-1
+  vindplaats: art. 1.2 lid 1
+  ouder: Archiefregeling:1.2
+  tekst: Met de in deze regeling genoemde technische eisen worden gelijkgesteld technische eisen die worden gesteld
+    in een andere lidstaat van de Europese Unie of in een staat die partij is bij de overeenkomst inzake de Europese
+    Economische Ruimte, en die minimaal een gelijkwaardige product- of proceskwaliteit waarborgen.
+- id: Archiefregeling:1.2-lid-2
+  vindplaats: art. 1.2 lid 2
+  ouder: Archiefregeling:1.2
+  tekst: Met de in deze regeling genoemde normen, uitgegeven door het Deutsches Institut für Normung, de International
+    Organization for Standardization en het Nederlands Normalisatie-Instituut, worden nieuwere versies van die normen,
+    uitgegeven door de betreffende organisaties gelijkgesteld.
+- id: Archiefregeling:1.3
+  vindplaats: art. 1.3
+  titel: Gelijkwaardigheidsbepaling
+  hoofdstuk: 1. Algemeen
+  tekst: Aan een in deze regeling genoemde norm met betrekking tot documenten, uitgegeven door het Deutsches Institut
+    für Normung, de International Organization for Standardization of het Nederlands Normalisatie-Instituut, hoeft
+    niet te worden voldaan voor zover, anders dan door toepassing van die norm, voor de documenten minimaal dezelfde
+    mate van kwaliteit wordt bereikt als is beoogd met het voorschrift waarin die norm is opgenomen.
+- id: Archiefregeling:2.1
+  vindplaats: art. 2.1
+  titel: Opslag en verwerking binnen Europese Unie
+  hoofdstuk: 2. Duurzame toegankelijkheid (§ 2.1 Algemene eisen duurzame toegankelijkheid)
+  tekst: De opslag en verwerking van documenten vindt plaats binnen het grondgebied van de Europese Unie, in landen
+    binnen de Europese Economische Ruimte, of binnen landen waar de Europese Commissie een adequaatheidsbesluit
+    heeft genomen, tenzij het verantwoordelijk overheidsorgaan vanwege zijn taak hiervan moet afwijken op grond
+    van internationale verdragen.
+- id: Archiefregeling:2.2
+  vindplaats: art. 2.2
+  titel: Ordening
+  hoofdstuk: 2. Duurzame toegankelijkheid (§ 2.1 Algemene eisen duurzame toegankelijkheid)
+- id: Archiefregeling:2.2-lid-1
+  vindplaats: art. 2.2 lid 1
+  ouder: Archiefregeling:2.2
+  tekst: Het verantwoordelijk overheidsorgaan beschikt over een of meerdere ordeningsstructuren waarvan er ten minste
+    een aansluit bij de taken en werkprocessen van het verantwoordelijk overheidsorgaan.
+- id: Archiefregeling:2.2-lid-2
+  vindplaats: art. 2.2 lid 2
+  ouder: Archiefregeling:2.2
+  tekst: Een ordeningsstructuur bevat waarden waarmee de logische plaats van documenten in de ordeningsstructuur
+    wordt aangegeven.
+- id: Archiefregeling:2.2-lid-3
+  vindplaats: art. 2.2 lid 3
+  ouder: Archiefregeling:2.2
+  tekst: De plaats van documenten in een ordeningsstructuur wordt vastgelegd met behulp van metadata of een externe
+    registratie.
+- id: Archiefregeling:2.3
+  vindplaats: art. 2.3
+  titel: Overzicht informatiehuishouding
+  hoofdstuk: 2. Duurzame toegankelijkheid (§ 2.1 Algemene eisen duurzame toegankelijkheid)
+  tekst: 'Ieder verantwoordelijk overheidsorgaan beschikt over een actueel overzicht van de informatiehuishouding
+    dat in ieder geval de volgende onderdelen bevat:'
+- id: Archiefregeling:2.3-sub-a
+  vindplaats: art. 2.3 sub a
+  ouder: Archiefregeling:2.3
+  tekst: een omschrijving van de taken van het verantwoordelijk overheidsorgaan en van de daarbij behorende documenten;
+- id: Archiefregeling:2.3-sub-b
+  vindplaats: art. 2.3 sub b
+  ouder: Archiefregeling:2.3
+  tekst: per organisatieonderdeel een omschrijving van de applicaties en andere technische en organisatorische systemen
+    die per werkproces worden gebruikt om documenten op te maken en te ontvangen;
+- id: Archiefregeling:2.3-sub-c
+  vindplaats: art. 2.3 sub c
+  ouder: Archiefregeling:2.3
+  tekst: de vindplaats van documenten en de samenhang tussen documenten; en
+- id: Archiefregeling:2.3-sub-d
+  vindplaats: art. 2.3 sub d
+  ouder: Archiefregeling:2.3
+  tekst: indien het verantwoordelijk overheidsorgaan beschikt over meerdere ordeningsstructuren, een beschrijving
+    van deze ordeningsstructuren, de wijze waarop zij worden toegepast en de onderlinge relaties tussen de toegepaste
+    ordeningsstructuren.
+- id: Archiefregeling:2.4
+  vindplaats: art. 2.4
+  titel: Weergeven en exporteren
+  hoofdstuk: 2. Duurzame toegankelijkheid (§ 2.1 Algemene eisen duurzame toegankelijkheid)
+  tekst: 'De beschikbaarheid, bedoeld in artikel 2.1, eerste lid, onderdeel b, van het besluit, houdt in ieder geval
+    in dat op verzoek:'
+- id: Archiefregeling:2.4-sub-a
+  vindplaats: art. 2.4 sub a
+  ouder: Archiefregeling:2.4
+  tekst: een weergave of export van een document met de juiste en volledige weergave van de inhoud en metadata beschikbaar
+    is; en
+- id: Archiefregeling:2.4-sub-b
+  vindplaats: art. 2.4 sub b
+  ouder: Archiefregeling:2.4
+  tekst: indien een document persoonsgegevens of vertrouwelijke informatie bevat of in het geval er bij overbrenging
+    openbaarheidsbeperkingen aan een document zijn gesteld, een gedeeltelijke weergave of export beschikbaar is.
+- id: Archiefregeling:2.5
+  vindplaats: art. 2.5
+  titel: Metadata algemeen
+  hoofdstuk: 2. Duurzame toegankelijkheid (§ 2.1 Algemene eisen duurzame toegankelijkheid)
+- id: Archiefregeling:2.5-lid-1
+  vindplaats: art. 2.5 lid 1
+  ouder: Archiefregeling:2.5
+  tekst: Het verantwoordelijk overheidsorgaan stelt een of meerdere metadataschema’s vast als bedoeld in NEN-ISO
+    23081-1:2017 nl.
+- id: Archiefregeling:2.5-lid-2
+  vindplaats: art. 2.5 lid 2
+  ouder: Archiefregeling:2.5
+  tekst: 'Het verantwoordelijk overheidsorgaan koppelt metadata aan documenten conform het metadataschema waarbij
+    ten minste de volgende metadata worden vastgelegd:'
+- id: Archiefregeling:2.5-lid-2-sub-a
+  vindplaats: art. 2.5 lid 2 sub a
+  ouder: Archiefregeling:2.5-lid-2
+  tekst: de inhoud;
+- id: Archiefregeling:2.5-lid-2-sub-b
+  vindplaats: art. 2.5 lid 2 sub b
+  ouder: Archiefregeling:2.5-lid-2
+  tekst: de structuur;
+- id: Archiefregeling:2.5-lid-2-sub-c
+  vindplaats: art. 2.5 lid 2 sub c
+  ouder: Archiefregeling:2.5-lid-2
+  tekst: indien relevant, de verschijningsvorm;
+- id: Archiefregeling:2.5-lid-2-sub-d
+  vindplaats: art. 2.5 lid 2 sub d
+  ouder: Archiefregeling:2.5-lid-2
+  tekst: indien beschikbaar, het bestandsformaat waarin het document is ontvangen of opgemaakt;
+- id: Archiefregeling:2.5-lid-2-sub-e
+  vindplaats: art. 2.5 lid 2 sub e
+  ouder: Archiefregeling:2.5-lid-2
+  tekst: een uniek identificatiekenmerk;
+- id: Archiefregeling:2.5-lid-2-sub-f
+  vindplaats: art. 2.5 lid 2 sub f
+  ouder: Archiefregeling:2.5-lid-2
+  tekst: wanneer, door wie en uit hoofde van welke taak het door het verantwoordelijk overheidsorgaan is ontvangen
+    of opgemaakt;
+- id: Archiefregeling:2.5-lid-2-sub-g
+  vindplaats: art. 2.5 lid 2 sub g
+  ouder: Archiefregeling:2.5-lid-2
+  tekst: de samenhang en de aard daarvan met andere door het verantwoordelijk overheidsorgaan opgemaakte en ontvangen
+    documenten;
+- id: Archiefregeling:2.5-lid-2-sub-h
+  vindplaats: art. 2.5 lid 2 sub h
+  ouder: Archiefregeling:2.5-lid-2
+  tekst: de plaats in een ordeningsstructuur;
+- id: Archiefregeling:2.5-lid-2-sub-i
+  vindplaats: art. 2.5 lid 2 sub i
+  ouder: Archiefregeling:2.5-lid-2
+  tekst: de met betrekking tot het document uitgevoerde beheeractiviteiten;
+- id: Archiefregeling:2.5-lid-2-sub-j
+  vindplaats: art. 2.5 lid 2 sub j
+  ouder: Archiefregeling:2.5-lid-2
+  tekst: de toepasselijke categorie uit het selectiebesluit; en
+- id: Archiefregeling:2.5-lid-2-sub-k
+  vindplaats: art. 2.5 lid 2 sub k
+  ouder: Archiefregeling:2.5-lid-2
+  tekst: de bewaartermijn.
+- id: Archiefregeling:2.6
+  vindplaats: art. 2.6
+  titel: Elektronische handtekening
+  hoofdstuk: 2. Duurzame toegankelijkheid (§ 2.1 Algemene eisen duurzame toegankelijkheid)
+  tekst: 'In geval gebruik is gemaakt van een elektronische handtekening legt het verantwoordelijk overheidsorgaan,
+    in aanvulling op artikel 2.5, ten minste de volgende metadata vast:'
+- id: Archiefregeling:2.6-sub-a
+  vindplaats: art. 2.6 sub a
+  ouder: Archiefregeling:2.6
+  tekst: de ondertekenaar;
+- id: Archiefregeling:2.6-sub-b
+  vindplaats: art. 2.6 sub b
+  ouder: Archiefregeling:2.6
+  tekst: indien sprake is van een geavanceerde elektronische handtekening, gegevens die de koppeling tussen document
+    en ondertekenaar bewijzen; en
+- id: Archiefregeling:2.6-sub-c
+  vindplaats: art. 2.6 sub c
+  ouder: Archiefregeling:2.6
+  tekst: indien sprake is van een gekwalificeerde elektronische handtekening, de identificatie van het gekwalificeerde
+    middel en het gekwalificeerde certificaat van de elektronische handtekening.
+- id: Archiefregeling:2.7
+  vindplaats: art. 2.7
+  titel: Reikwijdte
+  hoofdstuk: 2. Duurzame toegankelijkheid (§ 2.2 Aanvullende eisen voor langdurig te bewaren documenten in digitale
+    vorm)
+  tekst: In aanvulling op de artikelen 2.1 tot en met 2.6 zijn de artikelen 2.8 tot en met 2.11 van toepassing op
+    documenten in digitale vorm die op basis van het selectiebesluit langer dan tien jaren worden bewaard.
+- id: Archiefregeling:2.8
+  vindplaats: art. 2.8
+  titel: Aanvullende metadata
+  hoofdstuk: 2. Duurzame toegankelijkheid (§ 2.2 Aanvullende eisen voor langdurig te bewaren documenten in digitale
+    vorm)
+  tekst: 'In aanvulling op het bepaalde in de artikelen 2.5 en 2.6 legt het verantwoordelijk overheidsorgaan ten
+    minste het volgende vast:'
+- id: Archiefregeling:2.8-sub-a
+  vindplaats: art. 2.8 sub a
+  ouder: Archiefregeling:2.8
+  tekst: een omschrijving van de gebruikte hardware, besturingsprogrammatuur en toepassingsprogrammatuur;
+- id: Archiefregeling:2.8-sub-b
+  vindplaats: art. 2.8 sub b
+  ouder: Archiefregeling:2.8
+  tekst: een vermelding van de resultaten van uitgevoerde integriteitschecks; en
+- id: Archiefregeling:2.8-sub-c
+  vindplaats: art. 2.8 sub c
+  ouder: Archiefregeling:2.8
+  tekst: een permanent uniek identificatiekenmerk.
+- id: Archiefregeling:2.9
+  vindplaats: art. 2.9
+  titel: Duurzame bestandsformaten
+  hoofdstuk: 2. Duurzame toegankelijkheid (§ 2.2 Aanvullende eisen voor langdurig te bewaren documenten in digitale
+    vorm)
+- id: Archiefregeling:2.9-lid-1
+  vindplaats: art. 2.9 lid 1
+  ouder: Archiefregeling:2.9
+  tekst: Het verantwoordelijk overheidsorgaan slaat een document op een zo vroeg mogelijk moment op in een duurzaam
+    bestandsformaat.
+- id: Archiefregeling:2.9-lid-2
+  vindplaats: art. 2.9 lid 2
+  ouder: Archiefregeling:2.9
+  tekst: Het gebruik van compressietechniek is slechts toegestaan, voor zover daarbij niet zodanig verlies van informatie
+    optreedt dat niet langer aan de gestelde eisen ten aanzien van de duurzame toegankelijkheid van documenten kan
+    worden voldaan.
+- id: Archiefregeling:2.10
+  vindplaats: art. 2.10
+  titel: Ongewijzigde en onbeschadigde opslag
+  hoofdstuk: 2. Duurzame toegankelijkheid (§ 2.2 Aanvullende eisen voor langdurig te bewaren documenten in digitale
+    vorm)
+  tekst: Het verantwoordelijk overheidsorgaan treft passende maatregelen zodat gewaarborgd is dat elk document ongewijzigd
+    en onbeschadigd wordt opgeslagen en bewaard.
+- id: Archiefregeling:2.11
+  vindplaats: art. 2.11
+  titel: Bijzondere preserveringshandelingen voor duurzame toegankelijkheid
+  hoofdstuk: 2. Duurzame toegankelijkheid (§ 2.2 Aanvullende eisen voor langdurig te bewaren documenten in digitale
+    vorm)
+  tekst: Wanneer een andere preserveringshandeling voor duurzame toegankelijkheid wordt gebruikt dan migratie, conversie
+    of emulatie, legt het verantwoordelijk overheidsorgaan vast hoe voldaan is aan de inhoudelijke kwaliteitseisen
+    voor duurzame toegankelijkheid.
+- id: Archiefregeling:2.12
+  vindplaats: art. 2.12
+  titel: Metadata over te brengen documenten
+  hoofdstuk: 2. Duurzame toegankelijkheid (§ 2.3 Aanvullende eisen voor over te brengen documenten)
+  tekst: 'Voor over te brengen documenten legt het verantwoordelijk overheidsorgaan, ten behoeve van het verlenen
+    van inzage als bedoeld in artikel 8.3 van de wet en ten behoeve van het verstrekken van informatie in andere
+    vorm als bedoeld in artikel 8.4 van de wet, uiterlijk bij overbrenging ten minste de volgende metadata vast:'
+- id: Archiefregeling:2.12-sub-a
+  vindplaats: art. 2.12 sub a
+  ouder: Archiefregeling:2.12
+  tekst: de status openbaar of beperkt openbaar;
+- id: Archiefregeling:2.12-sub-b
+  vindplaats: art. 2.12 sub b
+  ouder: Archiefregeling:2.12
+  tekst: de duur van de openbaarheidsbeperking;
+- id: Archiefregeling:2.12-sub-c
+  vindplaats: art. 2.12 sub c
+  ouder: Archiefregeling:2.12
+  tekst: de datum waarop de openbaarheidsbeperking afloopt; en
+- id: Archiefregeling:2.12-sub-d
+  vindplaats: art. 2.12 sub d
+  ouder: Archiefregeling:2.12
+  tekst: de grond waarop de openbaarheidsbeperking is gebaseerd, bedoeld in artikel 7.2 van de wet.
+- id: Archiefregeling:2.13
+  vindplaats: art. 2.13
+  titel: Ontsleuteling van over te brengen documenten
+  hoofdstuk: 2. Duurzame toegankelijkheid (§ 2.3 Aanvullende eisen voor over te brengen documenten)
+  tekst: Bij de overbrenging van documenten in digitale vorm, verwijdert het verantwoordelijk overheidsorgaan eventuele
+    versleuteling van documenten.
+- id: Archiefregeling:3.1
+  vindplaats: art. 3.1
+  titel: Eisen procesbeschrijving vervanging
+  hoofdstuk: 3. Vervanging en migratie
+  tekst: 'Een procesbeschrijving voor vervanging als bedoeld in artikel 2.3, tweede lid, van het besluit bevat in
+    ieder geval een beschrijving:'
+- id: Archiefregeling:3.1-sub-a
+  vindplaats: art. 3.1 sub a
+  ouder: Archiefregeling:3.1
+  tekst: van de documenten waarop de procesbeschrijving van toepassing is;
+- id: Archiefregeling:3.1-sub-b
+  vindplaats: art. 3.1 sub b
+  ouder: Archiefregeling:3.1
+  tekst: van de inhoud, structuur en vorm van de documenten;
+- id: Archiefregeling:3.1-sub-c
+  vindplaats: art. 3.1 sub c
+  ouder: Archiefregeling:3.1
+  tekst: waaruit blijkt op welke gronden tot vervanging wordt overgegaan;
+- id: Archiefregeling:3.1-sub-d
+  vindplaats: art. 3.1 sub d
+  ouder: Archiefregeling:3.1
+  tekst: van de gevallen waarin de archivaris om advies wordt gevraagd als bedoeld in artikel 2.3, derde lid van
+    het besluit, de wijze waarop dat geschiedt, waar de resultaten van de advisering worden vastgelegd en de wijze
+    waarop de analoge documenten worden bewaard die onderdeel zijn van het cultureel erfgoed;
+- id: Archiefregeling:3.1-sub-e
+  vindplaats: art. 3.1 sub e
+  ouder: Archiefregeling:3.1
+  tekst: van de gevallen waarin documenten waarop de procesbeschrijving van toepassing is, van vervanging worden
+    uitgezonderd;
+- id: Archiefregeling:3.1-sub-f
+  vindplaats: art. 3.1 sub f
+  ouder: Archiefregeling:3.1
+  tekst: van de technische infrastructuur;
+- id: Archiefregeling:3.1-sub-g
+  vindplaats: art. 3.1 sub g
+  ouder: Archiefregeling:3.1
+  tekst: van de procesinrichting;
+- id: Archiefregeling:3.1-sub-h
+  vindplaats: art. 3.1 sub h
+  ouder: Archiefregeling:3.1
+  tekst: van de kwaliteitsprocedures;
+- id: Archiefregeling:3.1-sub-i
+  vindplaats: art. 3.1 sub i
+  ouder: Archiefregeling:3.1
+  tekst: van de wijze waarop de vervangen documenten worden vernietigd;
+- id: Archiefregeling:3.1-sub-j
+  vindplaats: art. 3.1 sub j
+  ouder: Archiefregeling:3.1
+  tekst: van de wijze waarop de procesbeschrijving periodiek wordt geëvalueerd; en
+- id: Archiefregeling:3.1-sub-k
+  vindplaats: art. 3.1 sub k
+  ouder: Archiefregeling:3.1
+  tekst: van de beeldkwaliteit en metadatering waaraan de vervangende documenten minimaal moeten voldoen om informatieverlies
+    te voorkomen.
+- id: Archiefregeling:3.2
+  vindplaats: art. 3.2
+  titel: Eisen migratieplan
+  hoofdstuk: 3. Vervanging en migratie
+  tekst: Dit onderdeel is (nog) niet in werking getreden.
+- id: Archiefregeling:3.3
+  vindplaats: art. 3.3
+  titel: Eisen migratieverklaring
+  hoofdstuk: 3. Vervanging en migratie
+  tekst: Dit onderdeel is (nog) niet in werking getreden.
+- id: Archiefregeling:4.1
+  vindplaats: art. 4.1
+  titel: Eisen procesbeschrijving vernietiging
+  hoofdstuk: 4. Vernietiging
+  tekst: 'Een procesbeschrijving van vernietiging, als bedoeld in artikel 4.1, eerste lid, van het besluit bevat
+    in ieder geval een beschrijving van:'
+- id: Archiefregeling:4.1-sub-a
+  vindplaats: art. 4.1 sub a
+  ouder: Archiefregeling:4.1
+  tekst: de relatie met het overzicht informatiehuishouding, beheerkeuzes voor duurzame toegankelijkheid en de selectiebesluiten
+    op zodanige wijze dat inzichtelijk is welke documenten de organisatie gecontroleerd dient te vernietigen;
+- id: Archiefregeling:4.1-sub-b
+  vindplaats: art. 4.1 sub b
+  ouder: Archiefregeling:4.1
+  tekst: het beleid voor de wijze waarop vernietiging plaatsvindt en met welk effect;
+- id: Archiefregeling:4.1-sub-c
+  vindplaats: art. 4.1 sub c
+  ouder: Archiefregeling:4.1
+  tekst: de rollen en verantwoordelijkheden in het vernietigingsproces; en
+- id: Archiefregeling:4.1-sub-d
+  vindplaats: art. 4.1 sub d
+  ouder: Archiefregeling:4.1
+  tekst: de wijze waarop het verantwoordelijke overheidsorgaan zich ervan vergewist dat documenten zijn vernietigd.
+- id: Archiefregeling:4.2
+  vindplaats: art. 4.2
+  titel: Eisen verklaring van vernietiging
+  hoofdstuk: 4. Vernietiging
+  tekst: 'Een verklaring van vernietiging als bedoeld in artikel 4.1, tweede lid, van het besluit, bevat in ieder
+    geval:'
+- id: Archiefregeling:4.2-sub-a
+  vindplaats: art. 4.2 sub a
+  ouder: Archiefregeling:4.2
+  tekst: een omschrijving van de documenten die zijn vernietigd;
+- id: Archiefregeling:4.2-sub-b
+  vindplaats: art. 4.2 sub b
+  ouder: Archiefregeling:4.2
+  tekst: het systeem waarin de documenten zijn vernietigd;
+- id: Archiefregeling:4.2-sub-c
+  vindplaats: art. 4.2 sub c
+  ouder: Archiefregeling:4.2
+  tekst: een vermelding van de artikelen van het selectiebesluit op grond waarvan de documenten zijn vernietigd;
+    en
+- id: Archiefregeling:4.2-sub-d
+  vindplaats: art. 4.2 sub d
+  ouder: Archiefregeling:4.2
+  tekst: een beschrijving van de wijze waarop de documenten zijn vernietigd.
+- id: Archiefregeling:7.1
+  vindplaats: art. 7.1
+  titel: Meldplicht incidenten
+  hoofdstuk: 7. Meldplicht incidenten
+- id: Archiefregeling:7.1-lid-1
+  vindplaats: art. 7.1 lid 1
+  ouder: Archiefregeling:7.1
+  tekst: Een verantwoordelijk overheidsorgaan als bedoeld in de artikelen 2.1, 2.4 of 2.5 van de wet doet binnen
+    72 uur na ontdekking van een incident melding bij de hoofdinspecteur.
+- id: Archiefregeling:7.1-lid-2
+  vindplaats: art. 7.1 lid 2
+  ouder: Archiefregeling:7.1
+  tekst: 'De melding van een incident bevat in ieder geval:'
+- id: Archiefregeling:7.1-lid-2-sub-a
+  vindplaats: art. 7.1 lid 2 sub a
+  ouder: Archiefregeling:7.1-lid-2
+  tekst: contactgegevens van het verantwoordelijk overheidsorgaan;
+- id: Archiefregeling:7.1-lid-2-sub-b
+  vindplaats: art. 7.1 lid 2 sub b
+  ouder: Archiefregeling:7.1-lid-2
+  tekst: een omschrijving van het incident;
+- id: Archiefregeling:7.1-lid-2-sub-c
+  vindplaats: art. 7.1 lid 2 sub c
+  ouder: Archiefregeling:7.1-lid-2
+  tekst: indien van toepassing, een omschrijving van het aanmerkelijk belang van de documenten, bedoeld in artikel
+    1.3 van de wet;
+- id: Archiefregeling:7.1-lid-2-sub-d
+  vindplaats: art. 7.1 lid 2 sub d
+  ouder: Archiefregeling:7.1-lid-2
+  tekst: een omschrijving van de geconstateerde beschadiging, verlies of vermissing of op welke wijze de documenten
+    anderszins ontoegankelijk zijn geworden;
+- id: Archiefregeling:7.1-lid-2-sub-e
+  vindplaats: art. 7.1 lid 2 sub e
+  ouder: Archiefregeling:7.1-lid-2
+  tekst: een omschrijving van de reeds getroffen maatregelen of voorgenomen maatregelen om de documenten te beschermen
+    tegen verdere beschadiging, verlies, vermissing of anderszins ontoegankelijk worden; en
+- id: Archiefregeling:7.1-lid-2-sub-f
+  vindplaats: art. 7.1 lid 2 sub f
+  ouder: Archiefregeling:7.1-lid-2
+  tekst: de omvang van het aantal getroffen documenten.
+- id: Archiefregeling:8.1
+  vindplaats: art. 8.1
+  titel: Evaluatie
+  hoofdstuk: 8. Slotbepalingen
+  tekst: De minister sluit voor de evaluatie van deze regeling aan bij de evaluaties van de wet en het besluit en
+    in aanvulling daarop evalueert de minister iedere vijf jaren de doeltreffendheid en de effecten van deze regeling
+    in de praktijk.
+- id: Archiefregeling:8.2
+  vindplaats: art. 8.2
+  titel: Overgangsbepaling
+  hoofdstuk: 8. Slotbepalingen
+- id: Archiefregeling:8.2-lid-1
+  vindplaats: art. 8.2 lid 1
+  ouder: Archiefregeling:8.2
+  tekst: Artikel 2.12 is niet van toepassing op documenten die zijn opgemaakt of ontvangen voorafgaand aan de inwerkingtreding
+    van deze regeling.
+- id: Archiefregeling:8.2-lid-2
+  vindplaats: art. 8.2 lid 2
+  ouder: Archiefregeling:8.2
+  tekst: De voor de inwerkingtreding van deze regeling op grond van artikel 57 van de Archiefregeling, zoals die
+    luidde voor inwerkingtreding van deze regeling, verleende ontheffingen blijven van kracht en gelden als ontheffingen
+    als bedoeld in artikel 5.2.
+- id: Archiefregeling:8.3
+  vindplaats: art. 8.3
+  titel: Intrekking Archiefregeling
+  hoofdstuk: 8. Slotbepalingen
+  tekst: De Archiefregeling wordt ingetrokken.
+- id: Archiefregeling:8.4
+  vindplaats: art. 8.4
+  titel: Inwerkingtreding
+  hoofdstuk: 8. Slotbepalingen
+  tekst: Deze regeling treedt in werking op het tijdstip waarop het Archiefbesluit 2026 in werking treedt, met uitzondering
+    van de artikelen 3.2 en 3.3, die in werking treden met ingang van 1 januari 2029.
+- id: Archiefregeling:8.5
+  vindplaats: art. 8.5
+  titel: Citeertitel
+  hoofdstuk: 8. Slotbepalingen
+  tekst: Deze regeling wordt aangehaald als Archiefregeling met vermelding van het jaartal van de Staatscourant
+    waarin zij zal worden geplaatst.

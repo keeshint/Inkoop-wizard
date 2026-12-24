@@ -899,7 +899,7 @@
     if (k === "InstructieICT" || k === "KaderABRO") return laag() === "rijk";
     if (k === "ForumStd") return T.a.bio2 === "ja";
     if (k === "BesluitHTTPS") return voldoet(regels.internet_overheid.voorwaarde);
-    if (["BIO2", "Awb", "Grondwet", "Algoritmeregister"].includes(k)) return T.a.bio2 === "ja";
+    if (["BIO2", "Archiefwet", "Archiefbesluit", "Archiefregeling", "Awb", "Grondwet", "Algoritmeregister"].includes(k)) return T.a.bio2 === "ja";
     if (k === "AVG" || k === "UAVG" || k === "IBD-BP-AVG") return T.a.privacy !== "nee" || T.a.nen7510 === "ja";
     if (k === "CSIR") return voldoet(regels.ot.voorwaarde);
     if (k === "AWR" || k === "IW1990") return voldoet(regels.fiscaal.voorwaarde);
