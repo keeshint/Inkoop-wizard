@@ -4,11 +4,11 @@ domein: D2
 categorie: minimum
 eis: >-
   De leverancier benoemt een aanspreekpunt voor informatiebeveiliging (naam, functie, contactgegevens),
-  bereikbaar voor de opdrachtgever bij beveiligingsvragen en -incidenten. Wijzigingen worden binnen 5
-  werkdagen gemeld.
+  bereikbaar voor de opdrachtgever bij beveiligingsvragen en -incidenten. Een wijziging geeft de leverancier
+  direct door.
 pve_tekst: >-
-  Opdrachtnemer benoemt een beveiligingscontactpersoon. Naam, functie en contactgegevens worden binnen
-  10 werkdagen na contractondertekening verstrekt en bij wijziging binnen 5 werkdagen bijgewerkt.
+  Opdrachtnemer benoemt een beveiligingscontactpersoon en geeft naam, functie en contactgegevens door aan
+  opdrachtgever. Een wijziging geeft opdrachtnemer direct door.
 niveau: verplicht
 moscow: must
 activatie: always
@@ -19,6 +19,5 @@ verificatie:
 bronnen:
 - Cbb:10-lid-2
 - ISO27002:5.20
-- UV2024-2690:Bijlage-5.1.4
 grondslag_oorspronkelijk: Cbb art. 10 lid 2 | ISO 27002:2022 §5.20 | UV 2024/2690 Bijlage 5.1.4
 status: beoordeeld

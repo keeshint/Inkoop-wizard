@@ -3,13 +3,18 @@ titel: Inzicht in de locatie van gegevens
 domein: D3
 categorie: d3-dienst
 eis: >-
-  De leverancier geeft op in welke landen gegevens worden opgeslagen en verwerkt en vanuit welke landen toegang
-  mogelijk is, ook door onderaannemers. Een wijziging wordt minimaal 30 dagen vooraf gemeld. Persoonsgegevens
-  gaan alleen naar landen buiten de EER als aan hoofdstuk V van de AVG is voldaan.
+  De leverancier geeft op in welke landen gegevens worden opgeslagen en verwerkt en vanuit welke landen
+  toegang mogelijk is, ook door onderaannemers. Een wijziging wordt vooraf gemeld, minimaal {veld:termijn}.
+  Persoonsgegevens gaan alleen naar landen buiten de EER als aan hoofdstuk V van de AVG is voldaan.
 pve_tekst: >-
   Opdrachtnemer geeft bij inschrijving op in welke landen gegevens worden opgeslagen en verwerkt en vanuit
-  welke landen toegang mogelijk is, ook door onderaannemers. Wijzigingen worden minimaal 30 dagen vooraf gemeld.
-  Persoonsgegevens worden alleen buiten de EER verwerkt of ingezien als aan hoofdstuk V van de AVG is voldaan.
+  welke landen toegang mogelijk is, ook door onderaannemers. Wijzigingen worden vooraf gemeld, minimaal
+  {veld:termijn}. Persoonsgegevens worden alleen buiten de EER verwerkt of ingezien als aan hoofdstuk V van de
+  AVG is voldaan.
+invulvelden:
+- id: termijn
+  label: termijn voor melding vooraf
+  voorbeeld: '30 dagen'
 niveau: normatief
 moscow: must
 activatie: always

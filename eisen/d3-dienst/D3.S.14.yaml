@@ -3,15 +3,17 @@ titel: Wijzigingen in de dienst vooraf gemeld
 domein: D3
 categorie: d3-dienst
 eis: >-
-  De leverancier meldt belangrijke wijzigingen in de dienst minimaal 30 dagen vooraf schriftelijk.
+  De leverancier meldt belangrijke wijzigingen in de dienst minimaal {veld:termijn} vooraf schriftelijk.
   Beveiligingsupdates vallen hier niet onder; die worden zo snel mogelijk doorgevoerd en uiterlijk op dat
-  moment gemeld. De leverancier houdt een wijzigingsregister bij dat op verzoek beschikbaar is. De
-  opdrachtgever kan bezwaar maken tegen een wijziging die de beveiliging raakt.
+  moment gemeld. De opdrachtgever kan bezwaar maken tegen een wijziging die de beveiliging raakt.
 pve_tekst: >-
-  Opdrachtnemer meldt belangrijke wijzigingen in de dienst minimaal 30 dagen vooraf schriftelijk.
+  Opdrachtnemer meldt belangrijke wijzigingen in de dienst minimaal {veld:termijn} vooraf schriftelijk.
   Beveiligingsupdates vallen hier niet onder; die worden zo snel mogelijk doorgevoerd en uiterlijk op dat
-  moment gemeld. Opdrachtnemer houdt een wijzigingsregister bij dat op verzoek beschikbaar is. Opdrachtgever
-  kan bezwaar maken tegen een wijziging die de beveiliging raakt.
+  moment gemeld. Opdrachtgever kan bezwaar maken tegen een wijziging die de beveiliging raakt.
+invulvelden:
+- id: termijn
+  label: termijn voor melding vooraf
+  voorbeeld: '30 dagen'
 niveau: normatief
 moscow: must
 activatie: always
@@ -22,12 +24,15 @@ van_toepassing:
   - managed
   belang_min: n1
 verificatie:
-  n1: Meldplicht wijzigingen contractueel.
-  n2: Wijzigingsregister aantoonbaar; meldproces getest.
-  n3: Bezwaarrecht contractueel; onopgeloste bezwaren leiden tot kostenloze beëindiging.
+  n1: >-
+    Meldplicht wijzigingen contractueel.
+  n2: >-
+    Meldproces beoordeeld.
+  n3: >-
+    Bezwaarrecht contractueel; onopgeloste bezwaren leiden tot kostenloze beëindiging.
 bronnen:
 - Cbb:11-lid-3
 - UV2024-2690:Bijlage-5.1.4
 - ISO27002:8.32
 grondslag_oorspronkelijk: Cbb art. 11 lid 1 | UV 2024/2690 Bijlage 5.1.4 | ISO 27002:2022 §5.14
-status: concept
+status: beoordeeld

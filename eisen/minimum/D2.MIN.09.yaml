@@ -3,12 +3,17 @@ titel: Eigen verklaring over naleving
 domein: D2
 categorie: minimum
 eis: >-
-  De leverancier verklaart jaarlijks schriftelijk dat hij aan de overeengekomen beveiligingseisen voldoet en
-  onderbouwt dat per eis. Onafhankelijk bewijs, zoals een certificaat, mag de verklaring vervangen.
+  De leverancier verklaart periodiek ({veld:frequentie}) schriftelijk dat hij aan de overeengekomen
+  beveiligingseisen voldoet en onderbouwt dat. Onafhankelijk bewijs, zoals een certificaat, mag de verklaring
+  vervangen.
 pve_tekst: >-
-  Opdrachtnemer levert bij contractsluiting en daarna jaarlijks een ondertekende verklaring dat hij aan de
-  beveiligingseisen voldoet, met per eis een korte onderbouwing. Een onafhankelijk onderzoek of certificaat
-  dat de levering dekt, mag de verklaring vervangen.
+  Opdrachtnemer levert bij contractsluiting en daarna periodiek ({veld:frequentie}) een ondertekende
+  verklaring dat hij aan de beveiligingseisen voldoet, met onderbouwing. Een onafhankelijk onderzoek of
+  certificaat dat de levering dekt, mag de verklaring vervangen.
+invulvelden:
+- id: frequentie
+  label: hoe vaak
+  voorbeeld: 'jaarlijks'
 niveau: normatief
 moscow: must
 activatie: eigen_verklaring

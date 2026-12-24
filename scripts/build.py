@@ -231,6 +231,11 @@ def main():
         for a in e.get("aanvullingen", []) + e.get("moscow_als", []):
             if a.get("als") not in regel_ids:
                 fouten.append(f"{rel}: aanvullingen of moscow_als met onbekende regel {a.get('als')}")
+        # elk invulveld staat in de tekst en elk veld in de tekst is beschreven
+        in_tekst = set(re.findall(r"\{veld:([a-z_]+)\}", json.dumps([e.get(k) for k in ("eis", "pve_tekst", "per_niveau", "aanvullingen")])))
+        velden = [v["id"] for v in e.get("invulvelden", [])]
+        if in_tekst != set(velden) or len(velden) != len(set(velden)):
+            fouten.append(f"{rel}: invulvelden {sorted(velden)} passen niet bij de tekst {sorted(in_tekst)}")
         for b in e.get("bronnen", []):
             if b not in bronnen:
                 fouten.append(f"{rel}: onbekende bron {b}")

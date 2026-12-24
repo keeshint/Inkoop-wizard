@@ -3,15 +3,17 @@ titel: Single sign-on (SSO) en multifactorauthenticatie (MFA)
 domein: D3
 categorie: d3-dienst
 eis: >-
-  De dienst ondersteunt single sign-on (SSO) via koppeling met de identiteitsvoorziening van de opdrachtgever,
-  op basis van een open standaard zoals SAML of OpenID Connect. Multifactorauthenticatie (MFA) is verplicht en
-  loopt bij voorkeur via die koppeling. Voor accounts zonder SSO dwingt de dienst zelf MFA af: bij voorkeur
-  zonder wachtwoord (passkey of hardwaretoken), anders met een wachtwoord en een tweede factor.
+  De dienst ondersteunt waar mogelijk en veilig single sign-on (SSO) via koppeling met de
+  identiteitsvoorziening van de opdrachtgever, op basis van een open standaard zoals SAML of OpenID Connect.
+  Multifactorauthenticatie (MFA) is verplicht en loopt bij voorkeur via die koppeling. Voor accounts zonder
+  SSO dwingt de dienst zelf MFA af: bij voorkeur zonder wachtwoord (passkey of hardwaretoken), anders met een
+  wachtwoord en een tweede factor.
 pve_tekst: >-
-  De dienst ondersteunt single sign-on (SSO) via koppeling met de identiteitsvoorziening van opdrachtgever, op
-  basis van een open standaard zoals SAML of OpenID Connect. Multifactorauthenticatie (MFA) is verplicht en
-  loopt bij voorkeur via die koppeling. Voor accounts zonder SSO dwingt de dienst zelf MFA af: bij voorkeur
-  zonder wachtwoord (passkey of hardwaretoken), anders met een wachtwoord en een tweede factor.
+  De dienst ondersteunt waar mogelijk en veilig single sign-on (SSO) via koppeling met de
+  identiteitsvoorziening van opdrachtgever, op basis van een open standaard zoals SAML of OpenID Connect.
+  Multifactorauthenticatie (MFA) is verplicht en loopt bij voorkeur via die koppeling. Voor accounts zonder
+  SSO dwingt de dienst zelf MFA af: bij voorkeur zonder wachtwoord (passkey of hardwaretoken), anders met een
+  wachtwoord en een tweede factor.
 per_niveau:
   n1: >-
     MFA geldt ten minste voor beheerders, voor personeel van de leverancier met toegang en voor alle
@@ -47,9 +49,10 @@ bronnen:
 - NEN7510-2:8.5
 opmerkingen:
 - >-
-  De aanvulling voor zorggegevens is van 23 december 2026 en is nog niet beoordeeld.
+  De aanvulling voor zorggegevens is van 23 december 2026, beoordeeld door Kees Hintzbergen op 24 december
+  2026.
 - >-
-  Volgorde volgens BIO2 5.17.01: MFA waar mogelijk via SSO, eerst wachtwoordloos (passkey), daarna
-  wachtwoord met een tweede factor.
+  Volgorde volgens BIO2 5.17.01: MFA waar mogelijk via SSO, eerst wachtwoordloos (passkey), daarna wachtwoord
+  met een tweede factor.
 grondslag_oorspronkelijk: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
-status: concept
+status: beoordeeld

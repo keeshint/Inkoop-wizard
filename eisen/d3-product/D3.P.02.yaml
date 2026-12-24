@@ -12,14 +12,19 @@ pve_tekst: >-
   met per regel actie, object, resultaat, oorsprong, actor en tijdstip. Logbestanden zijn beschermd tegen ongeautoriseerde
   wijziging en te exporteren in een gestandaardiseerd formaat. Tijdstippen zijn gebaseerd op een betrouwbare,
   gesynchroniseerde tijdbron.
+invulvelden:
+- id: bewaartermijn
+  label: bewaartermijn
+  voorbeeld: '12 maanden'
 per_niveau:
-  n1: De bewaartermijn is door de opdrachtgever in te stellen.
+  n1: >-
+    De bewaartermijn is door de opdrachtgever in te stellen.
   n2: >-
-    De bewaartermijn is door de opdrachtgever in te stellen, tot minimaal 12 maanden. Het product is te koppelen
-    aan de beveiligingsmonitoring (SIEM) van de opdrachtgever.
+    De bewaartermijn is door de opdrachtgever in te stellen, tot minimaal {veld:bewaartermijn}. Het product is
+    te koppelen aan de beveiligingsmonitoring (SIEM) van de opdrachtgever.
   n3: >-
-    De bewaartermijn is door de opdrachtgever in te stellen, tot minimaal 12 maanden. Het product is gekoppeld
-    aan de beveiligingsmonitoring (SIEM) van de opdrachtgever, met automatische meldingen.
+    De bewaartermijn is door de opdrachtgever in te stellen, tot minimaal {veld:bewaartermijn}. Het product is
+    gekoppeld aan de beveiligingsmonitoring (SIEM) van de opdrachtgever, met automatische meldingen.
 aanvullingen:
 - als: privacy
   tekst: >-
@@ -61,6 +66,10 @@ bronnen:
 grondslag_oorspronkelijk: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
 opmerkingen:
 - >-
-  De aanvulling voor zorggegevens is van 23 december 2026 en is nog niet beoordeeld. Het Begz regelt logging
-  in art. 5, niet in art. 3; Wkkgz art. 7 gaat over kwaliteitsbewaking en is als bron verwijderd.
+  Het Cbb vraagt een vooraf bepaalde bewaarperiode en noemt geen termijn (art. 8, zesde lid). Bij
+  persoonsgegevens is langer bewaren niet vanzelf beter. De ABRO en NEN 7513 hebben eigen termijnen.
+- >-
+  De aanvulling voor zorggegevens is van 23 december 2026, beoordeeld door Kees Hintzbergen op 24 december
+  2026. Het Begz regelt logging in art. 5, niet in art. 3; Wkkgz art. 7 gaat over kwaliteitsbewaking en is als
+  bron verwijderd.
 status: beoordeeld

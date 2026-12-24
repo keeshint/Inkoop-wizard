@@ -21,11 +21,14 @@ van_toepassing:
   - saas
   - iaas
   - managed
-  belang_min: n2
+  belang_min: n1
 verificatie:
-  n1: N.v.t.
-  n2: Beschrijving van de segmenten en van de authenticatie ertussen beoordeeld.
-  n3: Werking van de segmentatie getest door een onafhankelijke partij.
+  n1: >-
+    Beschrijving van de segmenten ontvangen.
+  n2: >-
+    Beschrijving van de segmenten en van de authenticatie ertussen beoordeeld.
+  n3: >-
+    Werking van de segmentatie getest door een onafhankelijke partij.
 bronnen:
 - NEN7510-2:8.35
 - Cbb:15
@@ -34,4 +37,4 @@ opmerkingen:
 - >-
   Herschreven op 23 december 2026 na toetsing aan de tekst van NEN 7510-2, 8.35. Segmentatie en wederzijdse
   authenticatie zijn de inhoud van de maatregel; die ontbraken in de eis. Geldt nu ook voor diensten.
-status: concept
+status: beoordeeld

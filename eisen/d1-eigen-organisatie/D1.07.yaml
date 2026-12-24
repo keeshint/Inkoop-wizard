@@ -18,15 +18,18 @@ verificatie:
   n2: Risicoafweging en besluit vastgelegd; overstap op hoofdlijnen uitgewerkt.
   n3: Afhankelijkheid jaarlijks opnieuw beoordeeld; overstap uitgewerkt en getoetst op haalbaarheid.
 bronnen:
+- Cbw:21-lid-3-sub-d
 - BIO2:5.20.06
 - ISO27002:5.20
 - DORA:28-lid-4-sub-c
 - DORA:28-lid-8
 - DORA:29-lid-1
 - GV2024-1773:10
+- Cbb:10-lid-1
 opmerkingen:
 - >-
-  De aanvulling voor DORA is van 23 december 2026 en is nog niet beoordeeld.
-- De exitafspraken zelf staan in het contract (D1.03 en D2.MIN.06).
+  De aanvulling voor DORA is van 23 december 2026, beoordeeld door Kees Hintzbergen op 24 december 2026.
+- >-
+  De exitafspraken zelf staan in het contract (D1.03 en D2.MIN.06).
 grondslag_oorspronkelijk: BIO2 5.20.06 OVM | ISO 27002:2022 §5.20
-status: concept
+status: beoordeeld

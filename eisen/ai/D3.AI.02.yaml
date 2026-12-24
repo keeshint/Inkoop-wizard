@@ -4,23 +4,23 @@ domein: D3
 categorie: ai
 eis: >-
   Een bevoegde medewerker kan de uitkomst van het systeem beoordelen, corrigeren of negeren voordat die
-  gevolgen heeft, en kan het gebruik van het systeem stoppen. Het systeem legt vast wanneer van de uitkomst is
-  afgeweken.
+  gevolgen heeft, en kan het gebruik van het systeem stoppen.
 pve_tekst: >-
   Een bevoegde medewerker kan de uitkomst van het systeem beoordelen, corrigeren of negeren voordat die
-  gevolgen heeft, en kan het gebruik van het systeem stoppen. Het systeem legt vast wanneer van de uitkomst is
-  afgeweken.
+  gevolgen heeft, en kan het gebruik van het systeem stoppen.
 niveau: verplicht
 moscow: must
 activatie: ai_toezicht
 verificatie:
-  n1: Mogelijkheid tot beoordelen, corrigeren en stoppen gedemonstreerd.
-  n2: Mogelijkheid gedemonstreerd bij acceptatie; afwijkingen van de uitkomst worden vastgelegd.
+  n1: >-
+    Mogelijkheid tot beoordelen, corrigeren en stoppen gedemonstreerd.
+  n2: >-
+    Mogelijkheid gedemonstreerd bij acceptatie.
   n3: >-
-    Mogelijkheid gedemonstreerd bij acceptatie; vastgelegde afwijkingen worden periodiek geëvalueerd.
+    Mogelijkheid gedemonstreerd bij acceptatie en periodiek opnieuw beoordeeld.
 bronnen:
 - AIAct:14
 - AIAct:26-lid-2
 - AVG:22
 grondslag_oorspronkelijk: AI Act art. 14 | AVG art. 22
-status: concept
+status: beoordeeld

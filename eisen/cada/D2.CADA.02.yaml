@@ -10,13 +10,18 @@ eis: >-
   maatregelen is weg te nemen, dan mag de opdrachtgever het contract beëindigen.
 pve_tekst: >-
   Opdrachtnemer geeft vóór contractsluiting schriftelijk op: de eigendomsstructuur, inclusief moederbedrijf en
-  uiteindelijk belanghebbenden, en de wetgeving van landen buiten de EU/EER waarmee overheden via opdrachtnemer of zijn
-  moederbedrijf toegang tot gegevens of invloed op de levering kunnen krijgen, met de maatregelen daartegen.
-  Opdrachtnemer meldt een voorgenomen wijziging in eigendom of zeggenschap minimaal 30 dagen vooraf, of zodra dat
-  wettelijk is toegestaan. Een verzoek van een overheid buiten de EU/EER om gegevens van opdrachtgever meldt
-  opdrachtnemer direct, tenzij de wet dat verbiedt. Levert een wijziging een aantoonbaar risico op dat partijen niet
-  binnen een redelijke termijn met maatregelen kunnen wegnemen, dan mag opdrachtgever de overeenkomst opzeggen, met
-  toepassing van de afspraken over export en vernietiging van gegevens.
+  uiteindelijk belanghebbenden, en de wetgeving van landen buiten de EU/EER waarmee overheden via
+  opdrachtnemer of zijn moederbedrijf toegang tot gegevens of invloed op de levering kunnen krijgen, met de
+  maatregelen daartegen. Opdrachtnemer meldt een voorgenomen wijziging in eigendom of zeggenschap minimaal
+  {veld:termijn} vooraf, of zodra dat wettelijk is toegestaan. Een verzoek van een overheid buiten de EU/EER
+  om gegevens van opdrachtgever meldt opdrachtnemer direct, tenzij de wet dat verbiedt. Levert een wijziging
+  een aantoonbaar risico op dat partijen niet binnen een redelijke termijn met maatregelen kunnen wegnemen,
+  dan mag opdrachtgever de overeenkomst opzeggen, met toepassing van de afspraken over export en vernietiging
+  van gegevens.
+invulvelden:
+- id: termijn
+  label: termijn voor melding vooraf
+  voorbeeld: '30 dagen'
 niveau: normatief
 moscow: must
 activatie: soevereiniteit
@@ -29,14 +34,14 @@ bronnen:
 - ISO27002:5.22
 opmerkingen:
 - >-
-  Herschreven op 22 december 2026. De oude eis vroeg een verklaring van onafhankelijkheid van overheden buiten de EU,
-  met CADA art. 7 als grondslag. CADA is nog geen geldend recht.
+  Herschreven op 22 december 2026. De oude eis vroeg een verklaring van onafhankelijkheid van overheden buiten
+  de EU, met CADA art. 7 als grondslag. CADA is nog geen geldend recht.
 - >-
-  Dit is een uitvoeringsvoorwaarde en geen uitsluitingsgrond. Volgens de Handvatten kan een onderneming uit de EU of EER
-  onder de Aanbestedingswet op defensie- en veiligheidsgebied niet alleen vanwege een moederbedrijf buiten de EU worden
-  uitgesloten; voor de Aanbestedingswet 2012 geven zij hierover geen uitdrukkelijke regel.
+  Dit is een uitvoeringsvoorwaarde en geen uitsluitingsgrond. Volgens de Handvatten kan een onderneming uit de
+  EU of EER onder de Aanbestedingswet op defensie- en veiligheidsgebied niet alleen vanwege een moederbedrijf
+  buiten de EU worden uitgesloten; voor de Aanbestedingswet 2012 geven zij hierover geen uitdrukkelijke regel.
 - >-
-  De voorwaarde moet in redelijke verhouding staan tot de opdracht en vooraf in de aanbestedingsstukken staan. De
-  termijn van 30 dagen is een eigen keuze. Laten toetsen door een aanbestedingsjurist.
+  De voorwaarde moet in redelijke verhouding staan tot de opdracht en vooraf in de aanbestedingsstukken staan.
+  De termijn is een keuze van de opdrachtgever. Laten toetsen door een aanbestedingsjurist.
 grondslag_oorspronkelijk: CADA art. 7 (L2)
 status: beoordeeld

@@ -49,6 +49,25 @@
       "type": "string",
       "description": "Tekst voor het programma van eisen."
     },
+    "invulvelden": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "label", "voorbeeld"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z_]+$" },
+          "label": { "type": "string", "minLength": 3 },
+          "voorbeeld": { "type": "string", "minLength": 2 }
+        }
+      },
+      "description": "Getallen en termijnen die niet uit een norm komen. In de tekst staat {veld:id}. De opdrachtgever vult de waarde in; het voorbeeld is geen norm en komt niet in het programma van eisen."
+    },
+    "eigen_keuze": {
+      "type": "boolean",
+      "description": "De hele eis is een keuze van de opdrachtgever en volgt uit geen norm."
+    },
     "per_niveau": {
       "type": "object",
       "additionalProperties": false,

@@ -41,15 +41,21 @@ bronnen:
 - UAVG:22
 - UAVG:31
 - UAVG:46
+- Cbb:7-lid-3
 grondslag_oorspronkelijk: BIO2 5.19.01 OVM | ISO 27002:2022 §5.19
 opmerkingen:
+- >-
+  Belangniveau laag, midden en hoog is een hulpmiddel van de wizard en geen norm. De indeling in drie niveaus
+  is ontleend aan PLC van de IBD.
 - >-
   De aanvulling voor persoonsgegevens is van 24 december 2026 en is nog niet beoordeeld. De UAVG richt zich
   tot de opdrachtgever; er volgt geen leverancierseis uit.
 - >-
-  De aanvulling voor fiscale gegevens is van 23 december 2026 en is nog niet beoordeeld.
+  De aanvulling voor fiscale gegevens is van 23 december 2026, beoordeeld door Kees Hintzbergen op 24 december
+  2026.
 - >-
-  De aanvulling voor zorggegevens is van 23 december 2026 en is nog niet beoordeeld.
+  De aanvulling voor zorggegevens is van 23 december 2026, beoordeeld door Kees Hintzbergen op 24 december
+  2026.
 - >-
-  De aanvulling voor DORA is van 23 december 2026 en is nog niet beoordeeld.
-status: concept
+  De aanvulling voor DORA is van 23 december 2026, beoordeeld door Kees Hintzbergen op 24 december 2026.
+status: beoordeeld

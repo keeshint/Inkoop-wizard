@@ -3,28 +3,30 @@ titel: Versleuteling van opgeslagen gegevens
 domein: D3
 categorie: d3-product
 eis: >-
-  Het product slaat gegevens van de opdrachtgever versleuteld op, inclusief back-ups, met algemeen erkende en
-  actuele cryptografie (AES-256 of gelijkwaardig). Sleutels zijn te vervangen zonder verlies van gegevens. Kan
-  het product dat niet, bijvoorbeeld bij OT-apparatuur, dan beschrijft de leverancier vervangende maatregelen
-  en stemt hij die af met de opdrachtgever.
+  Het product slaat gegevens van de opdrachtgever versleuteld op, inclusief back-ups, volgens het actuele
+  advies van het NCSC. Sleutels zijn te vervangen zonder verlies van gegevens. Kan het product dat niet,
+  bijvoorbeeld bij OT-apparatuur, dan beschrijft de leverancier vervangende maatregelen en stemt hij die af
+  met de opdrachtgever.
 pve_tekst: >-
-  Het product slaat alle gegevens van opdrachtgever versleuteld op, inclusief back-ups, met AES-256 of
-  gelijkwaardig. Sleutels zijn te vervangen zonder verlies van gegevens. Kan het product dat niet,
+  Het product slaat alle gegevens van opdrachtgever versleuteld op, inclusief back-ups, volgens het actuele
+  advies van het NCSC. Sleutels zijn te vervangen zonder verlies van gegevens. Kan het product dat niet,
   bijvoorbeeld bij OT-apparatuur, dan beschrijft opdrachtnemer vervangende maatregelen en stemt hij die af met
   opdrachtgever.
 per_niveau:
-  n1: Het sleutelbeheer is gescheiden van de versleutelde gegevens.
+  n1: >-
+    Het sleutelbeheer is gescheiden van de versleutelde gegevens.
   n2: >-
     Het sleutelbeheer is gescheiden van de versleutelde gegevens; het vervangen van sleutels is
     gedocumenteerd.
   n3: >-
-    Het sleutelbeheer is gescheiden van de versleutelde gegevens; het vervangen van sleutels wordt jaarlijks
-    getest en de opdrachtgever kan zelf de sleutels beheren.
+    Het sleutelbeheer is gescheiden van de versleutelde gegevens; het vervangen van sleutels is
+    gedocumenteerd.
 aanvullingen:
 - als: nen7510
   tekst: >-
     Gezondheidsgegevens op verwijderbare media en gezondheidsgegevens waar de leverancier bij kan, zijn ook
-    versleuteld.
+    versleuteld. De uitzondering voor producten die niet kunnen versleutelen, geldt niet voor
+    gezondheidsgegevens.
 niveau: normatief
 moscow: must
 activatie: always
@@ -35,9 +37,12 @@ van_toepassing:
   - ot
   belang_min: n1
 verificatie:
-  n1: Documentatie van de versleuteling ontvangen.
-  n2: Encryptie-documentatie aanwezig; sleutelbeheerbeleid aanwezig.
-  n3: Encryptie-audit via onafhankelijke derde; ISAE/SOC 2 Type II bevestigt encryptie-controls.
+  n1: >-
+    Documentatie van de versleuteling ontvangen.
+  n2: >-
+    Encryptie-documentatie aanwezig; sleutelbeheerbeleid aanwezig.
+  n3: >-
+    Documentatie van de versleuteling en het sleutelbeheer beoordeeld.
 bronnen:
 - Cbb:13-lid-1
 - ISO27002:8.24
@@ -51,5 +56,6 @@ bronnen:
 grondslag_oorspronkelijk: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
 opmerkingen:
 - >-
-  De aanvulling voor zorggegevens is van 23 december 2026 en is nog niet beoordeeld.
-status: concept
+  De aanvulling voor zorggegevens is van 23 december 2026, beoordeeld door Kees Hintzbergen op 24 december
+  2026.
+status: beoordeeld

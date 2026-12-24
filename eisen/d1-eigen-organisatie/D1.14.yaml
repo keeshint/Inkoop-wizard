@@ -4,7 +4,8 @@ domein: D1
 categorie: d1-eigen-organisatie
 eis: >-
   De organisatie neemt het systeem op in het Nederlandse algoritmeregister, met een actuele beschrijving van
-  doel, werking en risico.
+  doel, werking en risico. Dit is een afspraak en geen wettelijke plicht. Dit is een afspraak en geen
+  wettelijke plicht.
 niveau: aanbevolen
 moscow: should
 moscow_als:
@@ -23,4 +24,4 @@ opmerkingen:
   algoritmes met een hoog risico registreren; daarom must voor het Rijk. Voor andere overheden is
   registratie vrijwillig (stand 22 december 2026).
 - Registratie in de EU-databank bij een hoog risico is een aparte wettelijke plicht (D1.16).
-status: concept
+status: beoordeeld

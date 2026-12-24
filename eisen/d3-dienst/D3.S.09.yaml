@@ -3,18 +3,20 @@ titel: Versleuteling van opgeslagen gegevens
 domein: D3
 categorie: d3-dienst
 eis: >-
-  De dienst slaat gegevens van de opdrachtgever versleuteld op, inclusief back-ups, met algemeen erkende en
-  actuele cryptografie (AES-256 of gelijkwaardig). Sleutels zijn te vervangen zonder verlies van gegevens.
+  De dienst slaat gegevens van de opdrachtgever versleuteld op, inclusief back-ups, volgens het actuele advies
+  van het NCSC. Sleutels zijn te vervangen zonder verlies van gegevens.
 pve_tekst: >-
-  De dienst slaat alle gegevens van opdrachtgever versleuteld op, inclusief back-ups, met AES-256 of gelijkwaardig.
-  Sleutels zijn te vervangen zonder verlies van gegevens.
+  De dienst slaat alle gegevens van opdrachtgever versleuteld op, inclusief back-ups, volgens het actuele
+  advies van het NCSC. Sleutels zijn te vervangen zonder verlies van gegevens.
 per_niveau:
-  n1: Het sleutelbeheer is gescheiden van de versleutelde gegevens.
+  n1: >-
+    Het sleutelbeheer is gescheiden van de versleutelde gegevens.
   n2: >-
-    Het sleutelbeheer is gescheiden van de versleutelde gegevens; het vervangen van sleutels is gedocumenteerd.
+    Het sleutelbeheer is gescheiden van de versleutelde gegevens; het vervangen van sleutels is
+    gedocumenteerd.
   n3: >-
-    Het sleutelbeheer is gescheiden van de versleutelde gegevens; het vervangen van sleutels wordt jaarlijks
-    getest en de opdrachtgever kan zelf de sleutels beheren.
+    Het sleutelbeheer is gescheiden van de versleutelde gegevens; het vervangen van sleutels is
+    gedocumenteerd.
 aanvullingen:
 - als: nen7510
   tekst: >-
@@ -30,9 +32,12 @@ van_toepassing:
   - managed
   belang_min: n1
 verificatie:
-  n1: Documentatie van de versleuteling ontvangen.
-  n2: Encryptie-documentatie aanwezig; sleutelbeheerbeleid aanwezig.
-  n3: BYOK geïmplementeerd; sleutelrotatie gedocumenteerd en getest.
+  n1: >-
+    Documentatie van de versleuteling ontvangen.
+  n2: >-
+    Encryptie-documentatie aanwezig; sleutelbeheerbeleid aanwezig.
+  n3: >-
+    Documentatie van de versleuteling en het sleutelbeheer beoordeeld.
 bronnen:
 - Cbb:13-lid-1
 - ISO27002:8.24
@@ -46,5 +51,6 @@ bronnen:
 grondslag_oorspronkelijk: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
 opmerkingen:
 - >-
-  De aanvulling voor zorggegevens is van 23 december 2026 en is nog niet beoordeeld.
+  De aanvulling voor zorggegevens is van 23 december 2026, beoordeeld door Kees Hintzbergen op 24 december
+  2026.
 status: beoordeeld

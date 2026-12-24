@@ -49,6 +49,7 @@ Een nieuwe vraag die een eis activeert, krijgt een regel in `regels/activatie.ya
 - **Samenvoegen, niet stapelen.** Bestaat er al een eis over het onderwerp, voeg dan de norm als bron toe. Vraagt de norm meer, gebruik dan `aanvullingen`. Maak alleen een nieuwe eis voor een nieuw onderwerp.
 - **Geen wettelijke plicht herhalen.** Heeft de leverancier een plicht al uit de wet, maak er dan alleen een eis van als de opdrachtgever iets extra's of een bewijsstuk nodig heeft.
 - **Verschil per niveau.** Verschilt de eis per belangniveau, zet dat dan in `per_niveau`; de wizard toont alleen de tekst van het gekozen niveau.
+- **Geen eigen normen.** Staat een getal of termijn niet in de aangehaalde bron, gebruik dan een invulveld: `{veld:termijn}` in de tekst en onder `invulvelden` het id, een label en een voorbeeld.
 - **Verificatie per niveau.** Geef voor `n1` (belangniveau laag), `n2` (midden) en `n3` (hoog) aan hoe de eis wordt aangetoond.
 
 ## Codes

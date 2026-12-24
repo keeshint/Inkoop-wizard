@@ -2,9 +2,7 @@ id: D1.11
 titel: Actueel leveranciersregister
 domein: D1
 categorie: d1-eigen-organisatie
-eis: >-
-  Houd een actueel register bij van leveranciers en afgesloten contracten, inclusief looptijden, verlengingsdata
-  en beveiligingsclassificatie.
+eis: Houd een actueel register bij van leveranciers en afgesloten contracten.
 aanvullingen:
 - als: dora
   tekst: >-
@@ -14,10 +12,12 @@ niveau: verplicht
 moscow: must
 activatie: always
 verificatie:
-  n1: Register aanwezig en actueel (max. 3 maanden oud).
-  n2: Register bevat risicoclassificatie per leverancier; verlengingsdata bewaakt.
+  n1: >-
+    Register aanwezig en actueel.
+  n2: >-
+    Register aanwezig en actueel; belang per leverancier vastgelegd.
   n3: >-
-    Register geïntegreerd in contractbeheerproces; automatische signaleringslijst verlopen contracten.
+    Register aanwezig en actueel; controle op volledigheid vastgelegd.
 bronnen:
 - BIO2:5.22.02
 - ISO27002:5.22
@@ -25,5 +25,5 @@ bronnen:
 grondslag_oorspronkelijk: BIO2 5.22.02 | ISO 27002:2022 §5.22
 opmerkingen:
 - >-
-  De aanvulling voor DORA is van 23 december 2026 en is nog niet beoordeeld.
+  De aanvulling voor DORA is van 23 december 2026, beoordeeld door Kees Hintzbergen op 24 december 2026.
 status: beoordeeld
