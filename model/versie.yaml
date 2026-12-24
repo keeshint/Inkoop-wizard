@@ -1,6 +1,6 @@
 # Versie van de tool. Verhoog het nummer bij elke publicatie (zie CONTRIBUTING.md): kleine wijziging +0.1, grote wijziging +1.0.
 # 1.0 is gereserveerd voor de eerste versie die de beheerder heeft vastgesteld.
-versie: "0.19"
+versie: "0.20"
 # Adres waar de tool online staat, met een schuine streep aan het eind. Elke gedownloade kopie controleert hier de versie.
 adres: https://keeshint.github.io/Inkoop-wizard/
 # Verhuist de tool, vul dan hier op het OUDE adres het nieuwe adres in en laat docs/versie.json daar staan.

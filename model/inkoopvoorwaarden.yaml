@@ -133,3 +133,30 @@ sets:
   - {eisen: [D2.13], artikel: "5.1", oordeel: lichter, tekst: "Geheimhouding geldt ook na afloop, met een boete van 5.000 euro per geval. Training van personeel staat er niet."}
   - {eisen: [D2.17], artikel: "10.3", oordeel: regelt, tekst: "De leverancier meldt direct als faillissement, surseance, staking of een wijziging in de zeggenschap optreedt of te voorzien is."}
   - {eisen: [D2.P.12], artikel: "5a", oordeel: regelt, tekst: "Verwerking gebeurt alleen op schriftelijke instructie en met een verwerkersovereenkomst."}
+- code: awvodi
+  naam: AWVODI-2018
+  link: https://unievanwaterschappen.nl/publicaties/awvodi-2018/
+  rangorde: >-
+    De overeenkomst gaat voor op de AWVODI (art. 2.3). De AWVODI-2018 is voor diensten in het algemeen en stamt van voor de Cbw: er is geen
+    algemene incidentmelding, geen auditrecht en geen exitregeling. Koopt u IT, kijk dan of de AWBIT-2023 beter past.
+  regels:
+  - {eisen: [D2.MIN.01], artikel: "2.1", oordeel: regelt, tekst: "Algemene voorwaarden van de leverancier zijn uitgesloten."}
+  - {eisen: [D2.MIN.03], artikel: "12.7", oordeel: lichter, tekst: "De leverancier meldt alleen incidenten met persoonsgegevens in zijn eigen systemen, onverwijld. Andere incidenten en kwetsbaarheden staan er niet."}
+  - {eisen: [D2.MIN.06], artikel: "11.4", oordeel: lichter, tekst: "Gegevens worden op verzoek binnen 10 werkdagen na afloop ter beschikking gesteld. Vernietigen, formaat en overstap zijn niet geregeld."}
+  - {eisen: [D2.08], artikel: "7.1", oordeel: regelt, tekst: "Derden mogen alleen met schriftelijke toestemming worden ingezet. Informatie over hun beveiliging staat er niet."}
+  - {eisen: [D2.05], artikel: "13.2 en 13.3", oordeel: regelt, tekst: "De opdrachtgever kan een VOG vragen en personeel laten onderzoeken."}
+  - {eisen: [D2.13], artikel: "11", oordeel: lichter, tekst: "Geheimhouding is geregeld. Training van personeel staat er niet."}
+  - {eisen: [D2.17], artikel: "20.4", oordeel: lichter, tekst: "Bij onder meer surseance, faillissement of een fusie mag de opdrachtgever direct ontbinden. De leverancier hoeft het volgens dit artikel niet zelf te melden."}
+  - {eisen: [D2.P.09], artikel: "12.6", oordeel: regelt, tekst: "De leverancier helpt bij verzoeken van betrokkenen en verwijst hen door naar de opdrachtgever."}
+  - {eisen: [D2.P.12], artikel: "12.2 en 12.3", oordeel: regelt, tekst: "Zo nodig sluiten partijen een aparte verwerkersovereenkomst; die gaat dan voor."}
+- code: awiv
+  naam: AWIV-2018
+  link: https://lokaleregelgeving.overheid.nl/CVDR611304/1
+  rangorde: >-
+    De overeenkomst gaat voor op de AWIV (art. 2.3). De AWIV-2018 is voor de koop van producten in het algemeen en regelt bijna niets over
+    informatiebeveiliging. Koopt u IT, kijk dan of de AWBIT-2023 beter past. De eisen uit deze tool zijn hier extra nodig.
+  regels:
+  - {eisen: [D2.MIN.01], artikel: "2.1", oordeel: regelt, tekst: "Algemene voorwaarden van de leverancier zijn uitgesloten."}
+  - {eisen: [D2.13], artikel: "8.1 en 8.2", oordeel: lichter, tekst: "Geheimhouding is geregeld. Training van personeel staat er niet."}
+  - {eisen: [D2.17], artikel: "15.3", oordeel: lichter, tekst: "Bij onder meer surseance, faillissement of een fusie mag de koper direct ontbinden. De leverancier hoeft het volgens dit artikel niet zelf te melden."}
+  - {eisen: [D2.P.12], artikel: "4.5", oordeel: regelt, tekst: "De leverancier is bereid een aparte verwerkersovereenkomst te sluiten; die gaat dan voor."}

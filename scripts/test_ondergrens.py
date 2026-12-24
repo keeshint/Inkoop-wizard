@@ -180,7 +180,7 @@ for i in ("D3.S.04", "D2.MIN.06", "D2.P.09"):
     eis("overheid" in {a["als"] for a in EISEN[i]["aanvullingen"]}, f"{i}: aanvulling Archiefwet ontbreekt")
 # 5f6. inkoopvoorwaarden: elke vergelijking hoort bij een antwoord op vraag H; het addendum bij de ARBIT heft de auditdrempel op
 IV = M["inkoopvoorwaarden"]["sets"]
-eis(set(IV) == {"gibit", "arbit", "arbit_cbw", "awbit", "arvodi", "ariv", "aip2022"}, "onverwachte sets inkoopvoorwaarden")
+eis(set(IV) == {"gibit", "arbit", "arbit_cbw", "awbit", "arvodi", "ariv", "aip2022", "awvodi", "awiv"}, "onverwachte sets inkoopvoorwaarden")
 oordeel = {c: {i: r["oordeel"] for r in s["regels"] for i in r["eisen"]} for c, s in IV.items()}
 eis([oordeel[c]["D2.MIN.05"] for c in ("gibit", "arbit", "awbit", "arbit_cbw")] == ["botst"] * 3 + ["regelt"], "auditrecht: verkeerd oordeel bij de inkoopvoorwaarden")
 eis("D3.P.08" in oordeel["arbit_cbw"], "het addendum hoort de regels van de ARBIT over te nemen")
