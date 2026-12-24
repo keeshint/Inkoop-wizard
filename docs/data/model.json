@@ -83,8 +83,8 @@
   ],
   "aantal_bronnen": 5508,
   "versie": "0.16",
-  "code": "ba1542c3",
-  "gebouwd_op": "2026-12-24T21:55:33Z",
+  "code": "9788a527",
+  "gebouwd_op": "2026-12-24T22:15:12Z",
   "adres": "https://keeshint.github.io/Inkoop-wizard/",
   "verhuisd_naar": "",
   "gebouwd": "2026-12-24"
@@ -46821,11 +46821,11 @@
     "ISO27002:5.22"
    ],
    "opmerkingen": [
-    "Nieuw op 24 december 2026 en nog niet beoordeeld.",
+    "Nieuw op 24 december 2026, beoordeeld door Kees Hintzbergen op 24 december 2026.",
     "Should, want geen norm verplicht dit buiten DORA en de ABRO (besluit Kees Hintzbergen, 24 december 2026). BIO2 5.23.01 vraagt bij clouddiensten wel dat de organisatie de risico's van belangrijke wijzigingen bij de leverancier beoordeelt; daarvoor moet zij die kennen.",
     "Onder de ABRO meldt de leverancier dit al aan het NBIV (ABRO 2026, 1.3.4). Voor een kritieke of belangrijke functie onder DORA staat het in D2.16."
    ],
-   "status": "concept"
+   "status": "beoordeeld"
   },
   {
    "id": "D2.18",
@@ -46851,11 +46851,11 @@
     "ISO27002:5.30"
    ],
    "opmerkingen": [
-    "Nieuw op 24 december 2026 en nog niet beoordeeld.",
+    "Nieuw op 24 december 2026, beoordeeld door Kees Hintzbergen op 24 december 2026.",
     "Should en alleen bij belangniveau hoog. Geen norm vraagt escrow; BIO2 5.20.06 vraagt wel een uitgewerkte exit-strategie en een afweging of de afhankelijkheid beheersbaar is.",
     "Voor financiële entiteiten staat de toegang tot gegevens bij insolventie als plicht in D2.MIN.06 (DORA art. 30)."
    ],
-   "status": "concept"
+   "status": "beoordeeld"
   },
   {
    "id": "D3.S.01",
@@ -47493,10 +47493,10 @@
     "UV2024-2690:Bijlage-13.3.1"
    ],
    "opmerkingen": [
-    "Nieuw op 24 december 2026 en nog niet beoordeeld.",
+    "Nieuw op 24 december 2026, beoordeeld door Kees Hintzbergen op 24 december 2026.",
     "De BIO2 heeft over fysieke beveiliging bijna geen overheidsmaatregelen; daar is ISO 27002 de basis. De zin over één beveiligde zone komt uit BIO2 7.01.02. De Cbw noemt de fysieke omgeving van systemen in art. 21, derde lid."
    ],
-   "status": "concept"
+   "status": "beoordeeld"
   },
   {
    "id": "D3.S.17",
@@ -47533,10 +47533,10 @@
     "RegLVVN:5-lid-3"
    ],
    "opmerkingen": [
-    "Nieuw op 24 december 2026 en nog niet beoordeeld.",
+    "Nieuw op 24 december 2026, beoordeeld door Kees Hintzbergen op 24 december 2026.",
     "De eis geldt voor wat de leverancier zelf beheert. Bij IaaS beheert de opdrachtgever de eigen servers en regelt hij daar zelf de bescherming."
    ],
-   "status": "concept"
+   "status": "beoordeeld"
   },
   {
    "id": "D3.S.18",
@@ -47574,10 +47574,10 @@
     "NEN7510-2:7.10"
    ],
    "opmerkingen": [
-    "Nieuw op 24 december 2026 en nog niet beoordeeld.",
+    "Nieuw op 24 december 2026, beoordeeld door Kees Hintzbergen op 24 december 2026.",
     "Het vernietigen van gegevens bij het einde van het contract staat in D2.MIN.06. Deze eis gaat over media en apparatuur tijdens de looptijd."
    ],
-   "status": "concept"
+   "status": "beoordeeld"
   },
   {
    "id": "D3.P.02",

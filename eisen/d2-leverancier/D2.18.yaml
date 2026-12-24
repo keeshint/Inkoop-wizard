@@ -30,11 +30,11 @@ bronnen:
 - ISO27002:5.30
 opmerkingen:
 - >-
-  Nieuw op 24 december 2026 en nog niet beoordeeld.
+  Nieuw op 24 december 2026, beoordeeld door Kees Hintzbergen op 24 december 2026.
 - >-
   Should en alleen bij belangniveau hoog. Geen norm vraagt escrow; BIO2 5.20.06 vraagt wel een uitgewerkte
   exit-strategie en een afweging of de afhankelijkheid beheersbaar is.
 - >-
   Voor financiële entiteiten staat de toegang tot gegevens bij insolventie als plicht in D2.MIN.06 (DORA art.
   30).
-status: concept
+status: beoordeeld

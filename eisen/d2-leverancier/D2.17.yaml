@@ -27,7 +27,7 @@ bronnen:
 - ISO27002:5.22
 opmerkingen:
 - >-
-  Nieuw op 24 december 2026 en nog niet beoordeeld.
+  Nieuw op 24 december 2026, beoordeeld door Kees Hintzbergen op 24 december 2026.
 - >-
   Should, want geen norm verplicht dit buiten DORA en de ABRO (besluit Kees Hintzbergen, 24 december 2026).
   BIO2 5.23.01 vraagt bij clouddiensten wel dat de organisatie de risico's van belangrijke wijzigingen bij de
@@ -35,4 +35,4 @@ opmerkingen:
 - >-
   Onder de ABRO meldt de leverancier dit al aan het NBIV (ABRO 2026, 1.3.4). Voor een kritieke of belangrijke
   functie onder DORA staat het in D2.16.
-status: concept
+status: beoordeeld
