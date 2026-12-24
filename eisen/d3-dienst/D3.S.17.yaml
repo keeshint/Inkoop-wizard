@@ -1,0 +1,42 @@
+id: D3.S.17
+titel: Bescherming tegen malware
+domein: D3
+categorie: d3-dienst
+eis: >-
+  De leverancier beschermt de systemen die hij voor de dienst beheert tegen malware. De bescherming is actueel
+  en wordt regelmatig bijgewerkt. Bestanden die deze systemen ontvangen, worden gescand vóór gebruik of
+  opslag.
+pve_tekst: >-
+  Opdrachtnemer beschermt de systemen die hij voor de dienst beheert tegen malware. De bescherming is actueel
+  en wordt regelmatig bijgewerkt. Bestanden die deze systemen ontvangen, worden gescand vóór gebruik of
+  opslag.
+niveau: verplicht
+moscow: must
+activatie: always
+van_toepassing:
+  type:
+  - saas
+  - iaas
+  - managed
+verificatie:
+  n1: Beschrijving van de bescherming ontvangen.
+  n2: Bescherming en updates zijn aantoonbaar, bijvoorbeeld met een auditrapport.
+  n3: Werking gedemonstreerd of getest; opvolging van meldingen aantoonbaar.
+bronnen:
+- Cbw:21-lid-3-sub-e
+- BIO2:8.07.03
+- BIO2:8.07.04
+- ISO27002:8.7
+- UV2024-2690:Bijlage-6.9.1
+- UV2024-2690:Bijlage-6.9.2
+- RegIenW:12-lid-3
+- RegKGG:44-lid-3
+- RegEZK:5-lid-3
+- RegLVVN:5-lid-3
+opmerkingen:
+- >-
+  Nieuw op 24 december 2026 en nog niet beoordeeld.
+- >-
+  De eis geldt voor wat de leverancier zelf beheert. Bij IaaS beheert de opdrachtgever de eigen servers en
+  regelt hij daar zelf de bescherming.
+status: concept

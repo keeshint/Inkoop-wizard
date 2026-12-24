@@ -1,0 +1,47 @@
+id: D3.S.16
+titel: Fysieke beveiliging van de locaties
+domein: D3
+categorie: d3-dienst
+eis: >-
+  De leverancier beveiligt de locaties waar de dienst draait en waar gegevens van de opdrachtgever staan, ook
+  als een onderaannemer die locaties levert. Alleen bevoegde personen hebben toegang en de toegang wordt
+  bewaakt. Kritieke systemen zijn nooit via één beveiligde zone te bereiken. De locaties zijn beschermd tegen
+  brand, water en andere omgevingsdreigingen, en tegen uitval van stroom en andere nutsvoorzieningen.
+pve_tekst: >-
+  Opdrachtnemer beveiligt de locaties waar de dienst draait en waar gegevens van opdrachtgever staan, ook als
+  een onderaannemer die locaties levert. Alleen bevoegde personen hebben toegang en de toegang wordt bewaakt.
+  Kritieke systemen zijn nooit via één beveiligde zone te bereiken. De locaties zijn beschermd tegen brand,
+  water en andere omgevingsdreigingen, en tegen uitval van stroom en andere nutsvoorzieningen.
+niveau: verplicht
+moscow: must
+activatie: always
+van_toepassing:
+  type:
+  - saas
+  - iaas
+  - managed
+verificatie:
+  n1: Beschrijving van de fysieke maatregelen ontvangen.
+  n2: Fysieke beveiliging valt aantoonbaar binnen de scope van het certificaat of auditrapport.
+  n3: Bevindingen over de fysieke beveiliging in het auditrapport beoordeeld; opvolging aantoonbaar.
+bronnen:
+- Cbw:21-lid-3
+- Cbb:15-lid-1
+- BIO2:7.01.02
+- ISO27002:7.1
+- ISO27002:7.2
+- ISO27002:7.4
+- ISO27002:7.5
+- ISO27002:7.8
+- ISO27002:7.11
+- UV2024-2690:Bijlage-13.1.1
+- UV2024-2690:Bijlage-13.2.1
+- UV2024-2690:Bijlage-13.3.1
+opmerkingen:
+- >-
+  Nieuw op 24 december 2026 en nog niet beoordeeld.
+- >-
+  De BIO2 heeft over fysieke beveiliging bijna geen overheidsmaatregelen; daar is ISO 27002 de basis. De zin
+  over één beveiligde zone komt uit BIO2 7.01.02. De Cbw noemt de fysieke omgeving van systemen in art. 21,
+  derde lid.
+status: concept

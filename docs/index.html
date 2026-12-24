@@ -552,7 +552,7 @@
       ${q.invoer === "getal"
         ? `<input type="number" min="1" max="60" step="1" data-getal="${esc(q.sleutel)}" value="${esc(T.a[q.sleutel] || "")}" placeholder="${esc(q.placeholder || "")}" style="max-width:200px">${q.sleutel === "gebruiksduur" && meldingGebruiksduur() ? `<p class="let-op">${esc(meldingGebruiksduur())}</p>` : ""}`
         : q.invoer === "tekst"
-        ? `<input type="text" data-tekst="${esc(q.sleutel)}" value="${esc(T.a[q.sleutel] || "")}" placeholder="${esc(q.placeholder || "")}">`
+        ? `<input type="text" data-tekst="${esc(q.sleutel)}" aria-label="${esc(q.vraag || q.label || q.code)}" value="${esc(T.a[q.sleutel] || "")}" placeholder="${esc(q.placeholder || "")}">`
         : q.lijst
         ? `<div class="opties" style="flex-direction:column">${q.opties.map(o => `<label><input type="radio" name="${esc(q.sleutel)}" value="${esc(o.waarde)}" ${T.a[q.sleutel] === o.waarde ? "checked" : ""}><strong>${esc(o.label)}</strong><span style="display:block;margin-left:22px;white-space:pre-line;font-size:.85rem">${esc(o.toelichting || "")}</span></label>`).join("")}</div>`
         : q.meerkeuze
@@ -1010,7 +1010,7 @@
       <p><span class="label">Verificatie${waarden().belangniveau ? ` (belangniveau ${BELANG_LABEL[niv]})` : ""}:</span> ${esc(verificatieTekst(e))}</p>
       <div>${heeftGrondslag(e) ? "" : `<span class="label">Grondslag: eigen risicoanalyse.</span> `}${bronnenVan(e).map(b => `<button class="bron" data-bron="${esc(b)}" title="${esc(((D.kaders[D.bronnen[b].kader] || {}).naam || "") + (D.bronnen[b].tekst ? ": " + D.bronnen[b].tekst : ""))}">${esc(bronLabel(b))}</button>`).join("")}${bronnenVan(e).some(b => plichtOpdrachtgever(e, b)) ? ` <span class="uitleg">Cbw en Cbb: grondslag is de plicht van de opdrachtgever, niet van de leverancier.</span>` : ""}</div>
       <div class="rij noprint">
-        MoSCoW <select data-moscow="${esc(e.id)}">${["must", "should", "could", "wont"].map(m => `<option ${effMoscow(e) === m ? "selected" : ""}>${m}</option>`).join("")}</select>
+        MoSCoW <select data-moscow="${esc(e.id)}" aria-label="MoSCoW voor ${esc(e.id)} ${esc(e.titel)}">${["must", "should", "could", "wont"].map(m => `<option ${effMoscow(e) === m ? "selected" : ""}>${m}</option>`).join("")}</select>
         ${nv !== "verplicht" ? `<label><input type="checkbox" data-toepassen="${esc(e.id)}" ${aan ? "checked" : ""}> toepassen</label>
           ${aan ? "" : `<input type="text" data-motivering="${esc(e.id)}" placeholder="Motivering voor niet toepassen" value="${esc(k.motivering || "")}" style="flex:1;margin:0">`}` : ""}
         <a href="${issue}" target="_blank" rel="noopener">Wijziging voorstellen</a>

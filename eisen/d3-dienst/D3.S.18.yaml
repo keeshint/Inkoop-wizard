@@ -1,0 +1,40 @@
+id: D3.S.18
+titel: Opslagmedia en apparatuur veilig afvoeren
+domein: D3
+categorie: d3-dienst
+eis: >-
+  De leverancier wist of vernietigt opslagmedia en apparatuur met gegevens van de opdrachtgever onherstelbaar
+  voordat hij ze hergebruikt of afvoert. Hij controleert dat en legt het vast.
+pve_tekst: >-
+  Opdrachtnemer wist of vernietigt opslagmedia en apparatuur met gegevens van opdrachtgever onherstelbaar
+  voordat hij ze hergebruikt of afvoert. Hij controleert dat en legt het vast.
+aanvullingen:
+- als: overheid
+  tekst: >-
+    De leverancier gebruikt waar mogelijk wisproducten met een positief inzetadvies van het Nationaal Bureau voor
+    Verbindingsbeveiliging (NBV) van de AIVD.
+niveau: normatief
+moscow: must
+activatie: always
+van_toepassing:
+  type:
+  - saas
+  - iaas
+  - managed
+verificatie:
+  n1: Werkwijze beschreven.
+  n2: Verslagen van wissen of vernietigen op verzoek ingezien.
+  n3: Verslagen beoordeeld; volledigheid gecontroleerd.
+bronnen:
+- BIO2:7.10.01
+- BIO2:7.10.02
+- ISO27002:7.10
+- ISO27002:7.14
+- NEN7510-2:7.10
+opmerkingen:
+- >-
+  Nieuw op 24 december 2026 en nog niet beoordeeld.
+- >-
+  Het vernietigen van gegevens bij het einde van het contract staat in D2.MIN.06. Deze eis gaat over media en
+  apparatuur tijdens de looptijd.
+status: concept

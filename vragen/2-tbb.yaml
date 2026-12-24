@@ -49,7 +49,7 @@ vragen:
 - sleutel: tbb_10
   code: '6'
   bijlage1: 6
-  toelichting: Wat zijn de betrouwbaarheidseisen (B, I en V) van dit systeem? ZL is zeer laag, H is hoog, ZH is zeer hoog. Zijn twee van de drie aspecten zeer hoog, kies dan TBB3; bij alle drie geldt TBB2.
+  toelichting: Wat zijn de betrouwbaarheidseisen (B, I en V) van dit systeem? ZL is zeer laag, H is hoog, ZH is zeer hoog. De quickscan BIR staat in bijlage 2 van Stcrt. 2019, 26526. Bijlage 1 noemt alleen één aspect of alle aspecten zeer hoog. Zijn het er twee, dan gaat de tool uit van TBB3; dat is een uitleg van de tool en staat niet in de regeling.
 - sleutel: tbb_06
   code: '7'
   bijlage1: 7
