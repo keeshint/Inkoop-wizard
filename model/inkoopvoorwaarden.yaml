@@ -1,0 +1,135 @@
+# Wat de gekozen inkoopvoorwaarden (vraag H) al regelen, per eis. In eigen woorden, met het artikel; geen letterlijke tekst.
+# oordeel: regelt   = de voorwaarden regelen dit onderwerp al; de eis maakt het concreter
+#          lichter  = de voorwaarden vragen minder; zonder de eis blijft het daarbij
+#          botst    = de voorwaarden zeggen iets anders; neem de eis op in de overeenkomst zelf en benoem de afwijking
+# types: alleen tonen bij deze soorten product of dienst.
+status: concept
+gecontroleerd: 25 december 2026
+sets:
+- code: gibit
+  naam: GIBIT 2025
+  link: https://vng.nl/sites/default/files/2026-03/gibit-2025-artikelen.pdf
+  rangorde: >-
+    De overeenkomst en haar bijlagen gaan voor op de GIBIT (art. 2.5). Neem het programma van eisen daarom op als onderdeel van de
+    overeenkomst. Let op: licentievoorwaarden van derden kunnen weer voorgaan op de overeenkomst, als de leverancier die vooraf heeft gemeld.
+  regels:
+  - {eisen: [D2.MIN.01], artikel: "2.3 en 2.5", oordeel: regelt, tekst: "Algemene voorwaarden van de leverancier zijn uitgesloten. Licentievoorwaarden voor programmatuur van derden kunnen wel gelden."}
+  - {eisen: [D2.MIN.02], artikel: "32.2", oordeel: lichter, tekst: "De leverancier deelt op verzoek de contactgegevens van zijn incidentteam met het CSIRT; een vast aanspreekpunt voor de opdrachtgever staat er niet."}
+  - {eisen: [D2.MIN.03], artikel: "32.6 en 32.7", oordeel: lichter, tekst: "De leverancier rapporteert over incidenten, minimaal een keer per jaar, en neemt bij een significant incident contact op met het CSIRT. Een termijn voor melding aan de opdrachtgever staat er niet."}
+  - {eisen: [D2.MIN.04], artikel: "38", oordeel: regelt, types: [saas, iaas, managed], tekst: "Bij een generieke dienst op afstand heeft de leverancier een jaarlijkse derdenverklaring of een geldige certificering, op eigen kosten. Afspraken die alleen voor u gelden, vallen daarbuiten (38.2)."}
+  - {eisen: [D2.MIN.05], artikel: "28.1 tot en met 28.6", oordeel: botst, tekst: "Een controle mag pas na een verzoek om informatie en alleen bij gerede twijfel of een ander gerechtvaardigd belang. De opdrachtgever betaalt, tenzij er tekortkomingen van niet ondergeschikte aard zijn. Controle door het CSIRT mag zonder die drempel (28.7)."}
+  - {eisen: [D2.MIN.06], artikel: "22.8 en 29", oordeel: lichter, tekst: "Overstap, export en vernietiging zijn geregeld, maar zonder termijn voor levering. De leverancier mag de gegevens pas uit zichzelf vernietigen na twee waarschuwingen met minstens 30 dagen ertussen. Werk voor de exit kost het reguliere tarief, tenzij anders is afgesproken of de leverancier tekortschoot; vernietigen is gratis."}
+  - {eisen: [D2.09], artikel: "39", oordeel: lichter, types: [saas, iaas, managed], tekst: "De leverancier is alleen bereid tot aanvullende afspraken over continuïteit, op verzoek en tegen een redelijke vergoeding. Een continuïteitsplan wordt niet gevraagd."}
+  - {eisen: [D2.13], artikel: "19.2 en 32.4", oordeel: botst, tekst: "De geheimhouding stopt twee jaar na afloop van de overeenkomst, behalve voor de SBOM. Training van personeel staat er niet."}
+  - {eisen: [D2.17], artikel: "26 en 27.11", oordeel: lichter, tekst: "Bij onder meer surseance, faillissement of een ingrijpende wijziging in de zeggenschap mag de opdrachtgever ontbinden, binnen twaalf maanden nadat hij het constateert. De leverancier hoeft het volgens deze artikelen niet zelf te melden."}
+  - {eisen: [D2.18], artikel: "39", oordeel: regelt, types: [saas, iaas, managed], tekst: "Op verzoek volgen afspraken over data-escrow, borgstelling of overname door een derde, tegen een redelijke vergoeding. Maak die afspraken bij het sluiten van het contract."}
+  - {eisen: [D2.AI.04], artikel: "13.2", oordeel: botst, tekst: "De leverancier mag uw gegevens gebruiken om de algoritmische toepassing te verrijken, als dat niet tot u te herleiden is. Wilt u dat niet, neem de eis dan op in de overeenkomst."}
+  - {eisen: [D2.AI.03], artikel: "14.4 en 14.5", oordeel: regelt, tekst: "De leverancier helpt bij de risicoclassificatie en meldt een verwacht hoog risico in zijn aanbod."}
+  - {eisen: [D3.AI.01], artikel: "13.3", oordeel: regelt, tekst: "De leverancier legt op verzoek en zonder extra kosten uit hoe een uitkomst in een concreet geval tot stand kwam."}
+  - {eisen: [D3.AI.02], artikel: "14.1", oordeel: regelt, tekst: "De leverancier garandeert dat menselijk toezicht mogelijk is."}
+  - {eisen: [D3.S.01], artikel: "37.2", oordeel: lichter, tekst: "Zonder afspraak geldt 98% beschikbaarheid per maand, gemeten op werkdagen van 9.00 tot 17.00 uur."}
+  - {eisen: [D3.S.13], artikel: "10.10", oordeel: regelt, tekst: "Reactietijd en hersteltijd horen in de SLA. De GIBIT noemt zelf geen waarden."}
+  - {eisen: [D3.S.14], artikel: "37.4", oordeel: lichter, tekst: "Alleen updates met uitval worden tijdig vooraf aangekondigd, tenzij er spoed is."}
+  - {eisen: [D3.S.15], artikel: "32.5", oordeel: lichter, tekst: "Zonder afspraak geldt maximaal 28 uur dataverlies en 16 werkuren hersteltijd, in 85% van de gevallen, en alleen als er back-ups zijn afgesproken."}
+  - {eisen: [D3.S.04], artikel: "25.1", oordeel: lichter, tekst: "De SBOM vermeldt de fysieke locatie van de gegevens. Een grens aan de landen staat er niet."}
+  - {eisen: [D3.P.07], artikel: "25", oordeel: regelt, tekst: "De leverancier stelt kosteloos een SBOM beschikbaar. U mag hem alleen met het CSIRT delen. Onderdelen die een gevaar voor de beveiliging opleveren, mag hij weglaten."}
+  - {eisen: [D3.P.08], artikel: "12.1 onder iii", oordeel: lichter, tekst: "De leverancier garandeert onderhoud tot minimaal twee jaar na acceptatie."}
+  - {eisen: [D3.MIN.02], artikel: "10.14 onder iii", oordeel: lichter, tekst: "Beveiligingsadviezen van het NCSC worden zo spoedig mogelijk opgevolgd, zonder termijn."}
+  - {eisen: [D3.AR.01], artikel: "33.2", oordeel: regelt, tekst: "Gegevens met een bewaartermijn worden zo lang bewaard en alleen met toestemming verwijderd."}
+  - {eisen: [D3.AR.02], artikel: "22.3 en 33.3", oordeel: regelt, tekst: "Gegevens worden geleverd in een algemeen leesbaar formaat met een beschrijving van het datamodel. Overzetten naar het archiefsysteem kost het afgesproken of reguliere tarief."}
+  - {eisen: [D2.P.12], artikel: "31.1", oordeel: regelt, tekst: "De verwerkersovereenkomst van de VNG is van toepassing."}
+- code: arbit
+  naam: ARBIT-2022
+  link: https://www.pianoo.nl/nl/regelgeving/voorwaarden/rijksoverheid/algemene-rijksinkoopvoorwaarden-bij-it-overeenkomsten-arbit
+  rangorde: >-
+    De ARBIT-2022 stamt van voor de Cbw. Er is een addendum voor de Cbw en de Wwke (december 2026), te gebruiken bij nieuwe en lopende
+    overeenkomsten. Kies bij vraag H de variant met addendum als u dat gebruikt.
+  regels:
+  - {eisen: [D2.MIN.03], artikel: "19.7 en 19.8", oordeel: lichter, tekst: "De leverancier informeert zodra hij kennis heeft van een inbreuk. Een uiterste termijn en het melden van kwetsbaarheden staan er niet."}
+  - {eisen: [D2.MIN.05], artikel: "5.3", oordeel: botst, tekst: "Een audit mag alleen als concrete omstandigheden daar aanleiding toe geven. Elke partij draagt de eigen kosten."}
+  - {eisen: [D2.MIN.06], artikel: "32", oordeel: lichter, tekst: "Overstap, teruggave en wissen zijn geregeld, ook bij onderaannemers. Dat gebeurt onverwijld, zonder termijn in dagen. Hulp bij de overstap kost in de regel het afgesproken of gebruikelijke tarief."}
+  - {eisen: [D2.08], artikel: "23.1", oordeel: regelt, tekst: "Derden mogen alleen met toestemming vooraf worden ingezet. Informatie over hun beveiliging staat er niet."}
+  - {eisen: [D2.05], artikel: "19.2 en 19.3", oordeel: regelt, tekst: "De opdrachtgever kan een VOG vragen voor werk op zijn eigen locatie, en een veiligheidsonderzoek."}
+  - {eisen: [D2.13], artikel: "17", oordeel: lichter, tekst: "Geheimhouding is geregeld, met een boete van 50.000 euro per overtreding. Training van personeel staat er niet."}
+  - {eisen: [D2.17], artikel: "30.3", oordeel: lichter, tekst: "Bij onder meer surseance, faillissement of een ingrijpende wijziging in de zeggenschap mag de opdrachtgever direct ontbinden. De leverancier hoeft het volgens dit artikel niet zelf te melden."}
+  - {eisen: [D2.18], artikel: "47", oordeel: regelt, types: [cots, maatwerk, saas, ot], tekst: "Bij standaardprogrammatuur kan de opdrachtgever altijd escrow verlangen, ook achteraf. De redelijke kosten zijn dan voor hem."}
+  - {eisen: [D3.P.08], artikel: "12.7", oordeel: lichter, tekst: "De leverancier garandeert dat hij de prestatie tot vijf jaar na acceptatie kan onderhouden."}
+  - {eisen: [D2.P.12], artikel: "18.2 en 18.3", oordeel: regelt, tekst: "Verwerking gebeurt alleen op schriftelijke instructie en met een verwerkersovereenkomst."}
+- code: arbit_cbw
+  naam: ARBIT-2022 met addendum Cbw en Wwke
+  link: https://www.pianoo.nl/nl/regelgeving/voorwaarden/rijksoverheid/algemene-rijksinkoopvoorwaarden-bij-it-overeenkomsten-arbit
+  rangorde: >-
+    Het addendum gaat voor op de overeenkomst en op de ARBIT, maar niet op de verwerkersovereenkomst (addendum 2.3). Stelt de overeenkomst
+    verdergaande eisen, dan gelden die (2.2). Het addendum heeft een bijlage met invulvelden: daar passen de eisen uit deze tool in.
+    Bijlage 3 vraagt de leverancier de relevante maatregelen uit de BIO2 toe te passen; geef met deze eisen aan welke dat zijn.
+  erft: arbit
+  regels:
+  - {eisen: [D2.MIN.02], artikel: "bijlage 4", oordeel: regelt, tekst: "De contactgegevens voor meldingen staan in de bijlage."}
+  - {eisen: [D2.MIN.03], artikel: "addendum 4 en 13.1", oordeel: regelt, tekst: "Melden uiterlijk 12 uur na kennisname, een update binnen 48 uur en een eindverslag binnen een maand. Kwetsbaarheden en bijna-incidenten horen daar ook bij. Het CSIRT en de toezichthouder krijgen de melding van de opdrachtgever, niet van de leverancier."}
+  - {eisen: [D2.MIN.04], artikel: "addendum 9 en bijlage 8", oordeel: regelt, tekst: "De leverancier toont minstens jaarlijks aan dat hij voldoet, standaard met een certificaat of verklaring van een onafhankelijke auditor."}
+  - {eisen: [D2.MIN.09], artikel: "bijlage 8", oordeel: regelt, tekst: "Een eigen verklaring volstaat alleen als dat gelet op het risico in de bijlage is aangekruist."}
+  - {eisen: [D2.MIN.05], artikel: "addendum 10", oordeel: regelt, tekst: "Periodieke audits mogen ook zonder concrete aanleiding. Frequentie, norm en vorm vult u in de bijlage in."}
+  - {eisen: [D2.MIN.07], artikel: "addendum 11.2 en 11.3", oordeel: regelt, tekst: "De leverancier legt de verplichtingen schriftelijk op aan ingeschakelde derden. Het auditrecht geldt ook bij hen, voor zover nodig."}
+  - {eisen: [D2.MIN.08], artikel: "addendum 12", oordeel: regelt, tekst: "De opdrachtgever mag de overeenkomst wijzigen of beëindigen om aan het besluit van de minister te voldoen. De leverancier krijgt zijn redelijke kosten vergoed."}
+  - {eisen: [D2.08], artikel: "addendum 11.1 en bijlage 7", oordeel: regelt, tekst: "Overzicht van betrokken derden bij aanvang en bij elke wijziging, met hun beveiligingsmaatregelen. Voor inzet is toestemming nodig."}
+  - {eisen: [D2.09], artikel: "addendum 8 en bijlage 6", oordeel: regelt, tekst: "Plannen, hersteldoelen en testfrequentie vult u in de bijlage in."}
+  - {eisen: [D3.S.15], artikel: "bijlage 6", oordeel: regelt, tekst: "De hersteldoelen (RTO en RPO) vult u in de bijlage in."}
+  - {eisen: [D2.12], artikel: "bijlage 14", oordeel: regelt, tekst: "De veilige ontwikkelprocedures vult u in de bijlage in."}
+  - {eisen: [D3.P.07], artikel: "bijlage 14", oordeel: regelt, tekst: "Bij programmatuur van de leverancier zelf een machineleesbare SBOM bij elke release; bij producten van anderen voor zover redelijk verkrijgbaar."}
+  - {eisen: [D2.13], artikel: "17 en bijlage 13", oordeel: regelt, tekst: "Geheimhouding volgt uit de ARBIT; het personeel wordt aantoonbaar en periodiek getraind."}
+  - {eisen: [D3.MIN.02], artikel: "addendum 4.5 en bijlage 5", oordeel: regelt, tekst: "De termijnen voor updates vult u in de bijlage in. Het voorbeeld daar is 48 uur voor kritieke, 7 dagen voor hoge en 30 dagen voor overige kwetsbaarheden. Bij de BIO2 geldt in elk geval de week uit 8.08.01."}
+  - {eisen: [D3.S.04], artikel: "bijlage 6a onder c", oordeel: regelt, tekst: "Inzicht in de landen van waaruit wordt geleverd of toegang mogelijk is; wijzigingen worden vooraf gemeld."}
+  - {eisen: [D2.MIN.06], artikel: "32 en bijlage 6a", oordeel: regelt, tekst: "Export in een open, gedocumenteerd en machineleesbaar formaat, zonder belemmeringen voor de overstap. Een termijn in dagen staat er niet."}
+- code: awbit
+  naam: AWBIT-2023
+  link: https://unievanwaterschappen.nl/publicaties/modelovereenkomst-awbit-2023/
+  rangorde: >-
+    De AWBIT-2023 lijkt sterk op de ARBIT-2022 en stamt van voor de Cbw. Artikel 19.6 verplicht de leverancier om maatregelen uit of gebaseerd op
+    de BIO toe te passen. Maak dat concreet met de eisen uit deze tool: de BIO2 is geschreven voor de overheid zelf.
+  regels:
+  - {eisen: [D2.MIN.03], artikel: "19.7 en 19.8", oordeel: lichter, tekst: "De leverancier informeert zodra hij kennis heeft van een inbreuk. Een uiterste termijn en het melden van kwetsbaarheden staan er niet."}
+  - {eisen: [D2.MIN.05], artikel: "5.2 en 5.3", oordeel: botst, tekst: "Een audit mag alleen als concrete omstandigheden daar aanleiding toe geven. Elke partij draagt de eigen kosten, tenzij de auditor tekortkomingen van niet ondergeschikte aard vindt."}
+  - {eisen: [D2.MIN.06], artikel: "32", oordeel: lichter, tekst: "Overstap, teruggave en wissen zijn geregeld, ook bij onderaannemers. Dat gebeurt onverwijld, zonder termijn in dagen."}
+  - {eisen: [D2.18], artikel: "47", oordeel: regelt, types: [cots, maatwerk, saas, ot], tekst: "Bij standaardprogrammatuur kan de opdrachtgever altijd escrow verlangen, ook achteraf. De redelijke kosten zijn dan voor hem."}
+  - {eisen: [D2.08], artikel: "23.1", oordeel: regelt, tekst: "Derden mogen alleen met toestemming vooraf worden ingezet. Informatie over hun beveiliging staat er niet."}
+  - {eisen: [D2.13], artikel: "17", oordeel: lichter, tekst: "Geheimhouding is geregeld, met een boete van 50.000 euro per overtreding. Training van personeel staat er niet."}
+  - {eisen: [D2.17], artikel: "30.3", oordeel: lichter, tekst: "Bij onder meer surseance mag de opdrachtgever direct ontbinden. De leverancier hoeft het volgens dit artikel niet zelf te melden."}
+  - {eisen: [D3.P.08], artikel: "12.7", oordeel: lichter, tekst: "De leverancier onderhoudt de prestatie tot vijf jaar na acceptatie."}
+  - {eisen: [D2.P.12], artikel: "18.2 en 18.3", oordeel: regelt, tekst: "Verwerking gebeurt alleen op schriftelijke instructie en met een overeenkomst over de verwerking."}
+  - {eisen: [D2.05], artikel: "19.2 en 19.3", oordeel: regelt, tekst: "De opdrachtgever kan een VOG vragen voor werk op zijn eigen locatie, en een veiligheidsonderzoek."}
+- code: arvodi
+  naam: ARVODI-2025
+  link: https://www.pianoo.nl/nl/regelgeving/voorwaarden/rijksoverheid
+  rangorde: >-
+    De ARVODI-2025 is voor diensten in het algemeen en regelt weinig over informatiebeveiliging: geen incidentmelding, geen audit en geen
+    exitregeling. Koopt u IT, kijk dan of de ARBIT-2022 beter past. De eisen uit deze tool zijn hier extra nodig.
+  regels:
+  - {eisen: [D2.08], artikel: "6.1", oordeel: regelt, tekst: "Onderaannemers mogen alleen met toestemming worden ingezet. Informatie over hun beveiliging staat er niet."}
+  - {eisen: [D2.05], artikel: "13.2 en 13.3", oordeel: regelt, tekst: "De opdrachtgever kan een VOG vragen en een veiligheidsonderzoek laten doen."}
+  - {eisen: [D2.13], artikel: "11", oordeel: lichter, tekst: "Geheimhouding is geregeld. Training van personeel staat er niet."}
+  - {eisen: [D2.MIN.06], artikel: "11.5", oordeel: lichter, tekst: "Gegevens worden na afloop op verzoek zo spoedig mogelijk ter beschikking gesteld. Vernietigen, formaat en overstap zijn niet geregeld."}
+  - {eisen: [D2.17], artikel: "21.3", oordeel: lichter, tekst: "Bij onder meer surseance, faillissement of een ingrijpende wijziging in de zeggenschap mag de opdrachtgever ontbinden. De leverancier hoeft het volgens dit artikel niet zelf te melden."}
+  - {eisen: [D2.P.12], artikel: "12.2 en 12.3", oordeel: regelt, tekst: "Verwerking gebeurt alleen op schriftelijke instructie en met een overeenkomst over de verwerking."}
+- code: ariv
+  naam: ARIV-2026
+  link: https://www.pianoo.nl/nl/regelgeving/voorwaarden/rijksoverheid
+  rangorde: >-
+    De ARIV-2026 is voor de koop van producten in het algemeen en regelt weinig over informatiebeveiliging: geen incidentmelding, geen audit en
+    geen beveiligingsupdates. Koopt u IT, kijk dan of de ARBIT-2022 beter past. De eisen uit deze tool zijn hier extra nodig.
+  regels:
+  - {eisen: [D2.13], artikel: "8", oordeel: lichter, tekst: "Geheimhouding is geregeld. Training van personeel staat er niet."}
+  - {eisen: [D2.MIN.06], artikel: "8.4", oordeel: lichter, tekst: "Gegevens worden na afloop op verzoek zo spoedig mogelijk ter beschikking gesteld. Vernietigen, formaat en overstap zijn niet geregeld."}
+  - {eisen: [D2.17], artikel: "17.3", oordeel: lichter, tekst: "Bij onder meer surseance, faillissement of een ingrijpende wijziging in de zeggenschap mag de koper ontbinden. De leverancier hoeft het volgens dit artikel niet zelf te melden."}
+  - {eisen: [D2.P.12], artikel: "9.2 en 9.3", oordeel: regelt, tekst: "Verwerking gebeurt alleen op schriftelijke instructie en met een overeenkomst over de verwerking."}
+- code: aip2022
+  naam: AIP 2022
+  link: https://lokaleregelgeving.overheid.nl/CVDR677641/1
+  rangorde: >-
+    De AIP 2022 is voor leveringen en diensten in het algemeen. Artikel 4.7 verwijst naar de overeengekomen beveiligingseisen op basis van de BIO.
+    Die moeten er dan wel zijn: de eisen uit deze tool vullen dat in.
+  regels:
+  - {eisen: [D2.08], artikel: "4.2", oordeel: regelt, tekst: "Uitbesteden aan een derde mag alleen met schriftelijke instemming vooraf. Informatie over de beveiliging van die derde staat er niet."}
+  - {eisen: [D2.MIN.05], artikel: "6", oordeel: regelt, tekst: "De provincie mag de prestatie laten toetsen, zonder dat een aanleiding nodig is. Onderzoek bij de leverancier zelf staat er niet."}
+  - {eisen: [D2.13], artikel: "5.1", oordeel: lichter, tekst: "Geheimhouding geldt ook na afloop, met een boete van 5.000 euro per geval. Training van personeel staat er niet."}
+  - {eisen: [D2.17], artikel: "10.3", oordeel: regelt, tekst: "De leverancier meldt direct als faillissement, surseance, staking of een wijziging in de zeggenschap optreedt of te voorzien is."}
+  - {eisen: [D2.P.12], artikel: "5a", oordeel: regelt, tekst: "Verwerking gebeurt alleen op schriftelijke instructie en met een verwerkersovereenkomst."}

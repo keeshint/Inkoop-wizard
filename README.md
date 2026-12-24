@@ -39,6 +39,10 @@ Het belangniveau is een eigen indeling van de tool; de BIO2 en de Cbw kennen haa
 
 Volgt een antwoord uit een eerder antwoord, dan vult de tool het vast in, met de reden erbij. In `vragen/` staat dat onder `vooraf`. De gebruiker kan het wijzigen; bij een antwoord dat uit een wet volgt (`wet: true`) geeft de tool dan een melding. Een vervolgvraag die maar bij een antwoord hoort, kan als pop-up verschijnen (`popup_bij`).
 
+### Inkoopvoorwaarden (vraag H)
+
+`model/inkoopvoorwaarden.yaml` zegt per eis wat de GIBIT 2025, ARBIT-2022 (met of zonder addendum voor de Cbw en de Wwke), ARVODI-2025, ARIV-2026, AIP 2022 en AWBIT-2023 al regelen: `regelt` (staat er ook in), `lichter` (de voorwaarden vragen minder) of `botst` (de voorwaarden zeggen iets anders). De tool toont dat bij de eis en in de export. Er vervalt geen eis. De teksten zijn een samenvatting in eigen woorden; de voorwaarden zelf gelden.
+
 ### Operationele technologie (OT)
 
 Bij OT komen er vijf eisen bij (`eisen/ot/`) en krijgen vier bestaande eisen een aanvulling. De CSIR van Rijkswaterstaat en Het Waterschapshuis staat als bron bij die eisen. De BIO2 vraagt om OT mee te nemen, maar schrijft de CSIR niet voor; de CSIR maakt een eis dus niet verplicht. De tool vraagt niet naar het weerstandsniveau van de CSIR: van de 203 maatregelen in paragraaf 2.2 tot en met 2.10 gelden er 174 op alle vier de niveaus.
