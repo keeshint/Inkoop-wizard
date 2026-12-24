@@ -1072,7 +1072,7 @@
   }
   // samenvatting boven de eisen
   function vwSamenvatting() {
-    const s = vwSet(); if (!s) return ["awvodi", "awiv"].includes(T.a.inkoopvw) ? "Deze inkoopvoorwaarden zijn nog niet met de eisen vergeleken." : "";
+    const s = vwSet(); if (!s) return "";
     const lijst = (o) => selectie().filter(e => (vwRegel(e) || {}).oordeel === o).map(e => e.id); const b = lijst("botst"), l = lijst("lichter");
     return `${s.rangorde}${b.length ? ` ${s.naam} zegt iets anders bij ${b.join(", ")}: benoem die afwijking in de overeenkomst.` : ""}${l.length ? ` De voorwaarden vragen minder bij ${l.join(", ")}.` : ""} Een eis zonder opmerking is niet teruggevonden in de voorwaarden.`;
   }

@@ -426,9 +426,9 @@ vragen:
   - waarde: awbit
     label: AWBIT-2023 (waterschappen, IT)
   - waarde: awvodi
-    label: AWVODI (waterschappen, diensten)
+    label: AWVODI-2018 (waterschappen, diensten)
   - waarde: awiv
-    label: AWIV (waterschappen, producten)
+    label: AWIV-2018 (waterschappen, producten)
   - waarde: anders
     label: Anders
   - waarde: onbekend
