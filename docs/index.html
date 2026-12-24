@@ -861,7 +861,7 @@
   // verhouding tussen de basis en aanvullende normen; de voorrangsregel geldt alleen bij de overheid, want alleen daar geldt de BIO2
   function voorrangTekst() {
     if (T.a.bio2 === "ja") return (metCbw() ? "De Cbw en de BIO2 zijn de basis." : "De BIO2 is de basis.") + " Een aanvullende norm, zoals NEN 7510, de ABRO of het VIRBI, kan verzwaren maar niet verlichten: is hij op een punt lichter, dan blijft de basis gelden."
-      + (T.a.abro === "ja" ? " Bij de ABRO blijven in elk geval gelden: kritieke kwetsbaarheden uiterlijk binnen een week (BIO2 8.08.01), een test bij elke release van een systeem op internet (BIO2 8.08.05) en jaarlijks bewijs door een onafhankelijke derde (BIO2 5.20.03)." : "");
+      + (T.a.abro === "ja" ? " Bij de ABRO blijven in elk geval gelden: kritieke kwetsbaarheden uiterlijk binnen een week (BIO2 8.08.01), een test bij elke release van een systeem op internet (BIO2 8.08.05) en jaarlijks bewijs door een onafhankelijke derde (BIO2 5.20.03). De controle door het NBIV gaat over de ABRO en vervangt dat bewijs niet." : "");
     if (T.a.organisatie === "privaat" && cbbZorgplicht()) return "De Cbw en het Cbb zijn de basis. De BIO2 geldt niet voor uw organisatie.";
     return "";
   }
