@@ -352,7 +352,7 @@ def main():
 
     for st in stappen:
         st.pop("_bestand", None)
-    volgorde = ["BIO2", "ISO27002", "Cbw", "Cbb", "Cbr", "InstructieICT", "ForumStd", "BesluitHTTPS", "RegIenW", "RegKGG", "RegEZK", "RegLVVN", "RegZorg", "DORA", "GV2025-532", "GV2024-1773", "UV2024-2690", "AVG", "UAVG", "IBD-BP-AVG", "CRA", "AIAct", "NEN7510-1", "NEN7510-2", "NEN7512", "NEN7513", "NCS7510",
+    volgorde = ["BIO2", "ISO27002", "Cbw", "Cbb", "Cbr", "InstructieICT", "ForumStd", "BesluitHTTPS", "RegIenW", "RegKGG", "RegEZK", "RegLVVN", "RegZorg", "DORA", "GV2025-532", "GV2024-1773", "UV2024-2690", "AVG", "UAVG", "IBD-BP-AVG", "Archiefwet", "Archiefbesluit", "Archiefregeling", "CRA", "AIAct", "NEN7510-1", "NEN7510-2", "NEN7512", "NEN7513", "NCS7510",
                 "Wkkgz", "Begz", "BesluitLogging", "ABRO2026", "KaderABRO", "VIRBI2025", "Wvo", "AWR", "IW1990", "CADA", "Awb", "Grondwet", "Algoritmeregister", "CSIR", "NCTV-TVI", "Besluit"]
     kaders = dict(sorted(kaders.items(), key=lambda kv: volgorde.index(kv[0]) if kv[0] in volgorde else 99))
     links = yaml.safe_load((ROOT / "model" / "bronlinks.yaml").read_text(encoding="utf-8"))

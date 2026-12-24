@@ -15,6 +15,13 @@ invulvelden:
 - id: termijn
   label: termijn voor melding vooraf
   voorbeeld: '30 dagen'
+aanvullingen:
+- als: overheid
+  tekst: >-
+    Vanaf 1 januari 2027 worden documenten van de opdrachtgever alleen opgeslagen en verwerkt in de EU, de EER
+    of een land waarvoor de Europese Commissie een adequaatheidsbesluit heeft genomen. Dat geldt ook voor
+    back-ups en onderaannemers. Afwijken kan alleen als een internationaal verdrag de opdrachtgever daartoe
+    verplicht.
 niveau: normatief
 moscow: must
 activatie: always
@@ -39,9 +46,13 @@ bronnen:
 - ISO27002:5.23
 - DORA:30-lid-2-sub-b
 - GV2025-532:4-lid-1-sub-e
+- Archiefregeling:2.1
 opmerkingen:
 - >-
-  Tot 21 december 2026 eiste deze eis opslag binnen de EU/EER, ook zonder onderbouwing. Die eis geldt nu alleen
-  nog via D2.CADA.01 en D3.CADA.01, als de BIA of de baselinetoets een locatierisico toont.
+  De aanvulling voor de overheid is van 24 december 2026 en is nog niet beoordeeld. De regel over back-ups en
+  onderaannemers is een uitleg: de Archiefregeling spreekt over alle opslag en verwerking van documenten.
+- >-
+  Tot 21 december 2026 eiste deze eis opslag binnen de EU/EER, ook zonder onderbouwing. Die eis geldt nu
+  alleen nog via D2.CADA.01 en D3.CADA.01, als de BIA of de baselinetoets een locatierisico toont.
 grondslag_oorspronkelijk: AVG art. 44 e.v. | Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
 status: beoordeeld

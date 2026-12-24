@@ -84,6 +84,7 @@ scripts/import_bio2.py         leest deel 2 van de BIO2 opnieuw in uit de Staats
 scripts/import_eu_publicatieblad.py  leest gekozen artikelen uit DORA en de gedelegeerde verordeningen 2024/1773 en 2025/532
 scripts/import_openstandaarden.py  leest de Instructie rijksdienst (open standaarden) en het Besluit over HTTPS en HSTS
 scripts/import_sectorregelingen.py  leest de zorgplichtartikelen uit de vijf sectorregelingen bij de Cbw (Staatscourant, html)
+scripts/import_archief.py      leest de Archiefwet, het Archiefbesluit en de Archiefregeling 2026 uit de rtf van wetten.overheid.nl
 scripts/import_csir.py         leest de maatregelen uit hoofdstuk 2 van de CSIR 3.4 (Rijkswaterstaat en Het Waterschapshuis) letterlijk in
 scripts/import_wet.py          leest Cbw (Stb. 2026, 187), Cbb (Stb. 2026, 189) en Cbr (Stcrt. 2026, 27679) volledig in uit de officiële pdf
 scripts/import_avg.py          leest de AVG (PB L 119, 4.5.2016) in en past de rectificaties van 2018 en 2021 toe

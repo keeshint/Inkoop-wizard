@@ -1,0 +1,50 @@
+id: D3.AR.02
+titel: Documenten vindbaar, leesbaar en te exporteren
+domein: D3
+categorie: archief
+eis: >-
+  Bevat het systeem documenten in de zin van de Archiefwet 2026, dan legt het de metadata vast volgens het
+  metadataschema van de opdrachtgever. Documenten zijn te vinden, te tonen en te exporteren met de juiste en
+  volledige inhoud en metadata. Bij persoonsgegevens of vertrouwelijke informatie kan dat ook gedeeltelijk.
+  Wijzigingen zijn alleen gecontroleerd mogelijk. Documenten die langer dan tien jaar worden bewaard, zijn op
+  te slaan in een duurzaam bestandsformaat.
+pve_tekst: >-
+  Bevat het systeem documenten in de zin van de Archiefwet 2026, dan legt het de metadata vast volgens het
+  metadataschema van opdrachtgever. Documenten zijn te vinden, te tonen en te exporteren met de juiste en
+  volledige inhoud en metadata. Bij persoonsgegevens of vertrouwelijke informatie kan dat ook gedeeltelijk.
+  Wijzigingen zijn alleen gecontroleerd mogelijk. Documenten die langer dan tien jaar worden bewaard, zijn op
+  te slaan in een duurzaam bestandsformaat.
+niveau: verplicht
+moscow: must
+activatie: overheid
+van_toepassing:
+  type:
+  - cots
+  - maatwerk
+  - saas
+verificatie:
+  n1: >-
+    Vergelijking met het metadataschema ontvangen.
+  n2: >-
+    Export met inhoud en metadata getest bij acceptatie.
+  n3: >-
+    Export getest en volledigheid gecontroleerd; integriteitscontrole aantoonbaar.
+bronnen:
+- Archiefwet:4.1-lid-1
+- Archiefbesluit:2.1-lid-1
+- Archiefregeling:2.4
+- Archiefregeling:2.5-lid-2
+- Archiefregeling:2.9-lid-1
+- Archiefregeling:2.10
+- ISO27002:5.33
+opmerkingen:
+- >-
+  Nieuw op 24 december 2026 en nog niet beoordeeld. De Archiefwet 2026, het Archiefbesluit 2026 en de
+  Archiefregeling 2026 gelden vanaf 1 januari 2027.
+- >-
+  Het metadataschema stelt de opdrachtgever zelf vast (Archiefregeling art. 2.5, eerste lid). Artikel 2.5,
+  tweede lid, noemt wat er minimaal in staat.
+- >-
+  Bij elektronische handtekeningen en bij documenten die naar een archiefdienst gaan, gelden extra metadata
+  (Archiefregeling art. 2.6, 2.8 en 2.12).
+status: concept

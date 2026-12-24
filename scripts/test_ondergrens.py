@@ -53,7 +53,7 @@ for t, n in product(TYPEN, ORDE):
             f"{t} {n}: geen leverancierseis voor zorgplichtmaatregel {sub}")
     # 2. dezelfde ondergrens met en zonder Cbw en BIO2; alleen het bewijs en het weren op last van de minister verschillen
     met = selectie(**{**BASIS, "bio2": "ja", "cbw": "ess"}, type=t, belangniveau=n)
-    verschil = {i for i in met ^ zonder if not i.startswith("D1")} - BEWIJS - {"D2.MIN.08", "D3.OS.01"}   # D3.OS.01: open standaarden, alleen overheid
+    verschil = {i for i in met ^ zonder if not i.startswith("D1")} - BEWIJS - {"D2.MIN.08", "D3.OS.01", "D3.AR.01", "D3.AR.02"}   # open standaarden en Archiefwet: alleen overheid
     eis(not verschil, f"{t} {n}: ondergrens verschilt met en zonder Cbw/BIO2: {sorted(verschil)}")
     # 3. precies één bewijseis; bij de BIO2 altijd onafhankelijk (5.20.03)
     eis(met & BEWIJS == {"D2.MIN.04"}, f"{t} {n}: BIO2-organisatie zonder onafhankelijk bewijs")
@@ -171,6 +171,13 @@ for i, e in EISEN.items():
     for k in ("eis", "pve_tekst"):
         z = re.split(r"(?<=\.)\s", e.get(k) or "")
         eis(len(z) == len(set(z)), f"{i}: dubbele zin in {k}")
+# 5f5. Archiefwet 2026: alleen bij de overheid, en alleen bij applicaties
+AR = {"D3.AR.01", "D3.AR.02"}
+for t, n in product(TYPEN, ORDE):
+    eis(not selectie(**BASIS, type=t, belangniveau=n) & AR, f"{t} {n}: Archiefwet-eisen buiten de overheid")
+    eis(selectie(**{**BASIS, "bio2": "ja"}, type=t, belangniveau=n) & AR == (AR if t in ("cots", "maatwerk", "saas") else set()), f"{t} {n}: Archiefwet-eisen bij de overheid")
+for i in ("D3.S.04", "D2.MIN.06", "D2.P.09"):
+    eis("overheid" in {a["als"] for a in EISEN[i]["aanvullingen"]}, f"{i}: aanvulling Archiefwet ontbreekt")
 # 5g. geen vrijwillige toepassing van de ABRO meer; elke D1-eis over leveranciers steunt ook buiten de BIO2 op het Cbb waar dat kan
 eis("abro_vrijwillig" not in {q["sleutel"] for s in M["stappen"] for q in s["vragen"]}, "vraag E5 (ABRO vrijwillig) hoort te zijn vervallen")
 for i in ("D1.01", "D1.02", "D1.03", "D1.04", "D1.05", "D1.07", "D1.08", "D1.10"):

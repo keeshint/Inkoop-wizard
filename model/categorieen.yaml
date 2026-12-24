@@ -16,6 +16,8 @@ categorieen:
   label: 'D3: producteisen'
 - id: d3-dienst
   label: 'D3: diensteisen'
+- id: archief
+  label: Archiefwet 2026 (overheid)
 - id: ot
   label: Operationele technologie (OT)
 - id: abro

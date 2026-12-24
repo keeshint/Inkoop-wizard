@@ -1,0 +1,763 @@
+# Archiefbesluit 2026, letterlijk overgenomen met scripts/import_archief.py.
+# Normtekst: niet met de hand wijzigen (zie CONTRIBUTING.md).
+kader:
+  code: Archiefbesluit
+  naam: Archiefbesluit 2026
+  soort: amvb
+  publicatie: 'Besluit van 23 september 2026; geldend vanaf 1 januari 2027 (Stb. 2026, 375). Tekst: wetten.overheid.nl,
+    BWBR0053211, geraadpleegd op 24 december 2026.'
+  volledig: true
+items:
+- id: Archiefbesluit:1.1
+  vindplaats: art. 1.1
+  titel: Begripsbepalingen
+  hoofdstuk: 1. Algemene bepalingen
+  tekst: 'In dit besluit en de daarop berustende bepalingen wordt verstaan onder: conversie: omzetting van documenten
+    in digitale vorm naar een ander bestandsformaat; informatiehuishouding: het geheel aan beleid, voorzieningen,
+    processen en handelingen voor het beheer van documenten binnen een verantwoordelijk overheidsorgaan, dat ook
+    ziet op de uitwisseling van documenten met andere verantwoordelijke overheidsorganen; metadata: gegevens die
+    de inhoud, structuur en context van documenten en het beheer ervan door de tijd heen beschrijven; migratie:
+    overzetting van documenten in digitale vorm naar andere toepassingsprogrammatuur of een ander platform; ontheffing:
+    ontheffing van overbrenging als bedoeld in artikel 5.6 van de wet; opschorting: latere overbrenging van documenten
+    als bedoeld in artikel 5.5, tweede lid, van de wet; toepassingsprogrammatuur: programmatuur bestemd voor de
+    ondersteuning van de uitvoering van een werkproces; vervanging: handeling als bedoeld in artikel 4.3 van de
+    wet; waardering: bepaling in een selectiebesluit dat een categorie documenten blijvend wordt bewaard of tijdelijk
+    wordt bewaard gedurende een in het selectiebesluit opgenomen bewaartermijn als bedoeld in artikel 5.1, tweede
+    lid, onderdeel b, en vierde lid, van de wet; wet: Archiefwet 2026.'
+- id: Archiefbesluit:2.1
+  vindplaats: art. 2.1
+  titel: Duurzame toegankelijkheid documenten
+  hoofdstuk: 2. Duurzame toegankelijkheid
+- id: Archiefbesluit:2.1-lid-1
+  vindplaats: art. 2.1 lid 1
+  ouder: Archiefbesluit:2.1
+  tekst: 'Het verantwoordelijke overheidsorgaan beheert de door hem opgemaakte of ontvangen documenten op zodanige
+    wijze dat, zolang als bepaald in het geldende selectiebesluit:'
+- id: Archiefbesluit:2.1-lid-1-sub-a
+  vindplaats: art. 2.1 lid 1 sub a
+  ouder: Archiefbesluit:2.1-lid-1
+  tekst: de documenten binnen een redelijke termijn kunnen worden gevonden;
+- id: Archiefbesluit:2.1-lid-1-sub-b
+  vindplaats: art. 2.1 lid 1 sub b
+  ouder: Archiefbesluit:2.1-lid-1
+  tekst: de documenten binnen een redelijke termijn beschikbaar zijn;
+- id: Archiefbesluit:2.1-lid-1-sub-c
+  vindplaats: art. 2.1 lid 1 sub c
+  ouder: Archiefbesluit:2.1-lid-1
+  tekst: de documenten binnen een redelijke termijn kunnen worden weergegeven in een door de mens of een machine
+    leesbare vorm;
+- id: Archiefbesluit:2.1-lid-1-sub-d
+  vindplaats: art. 2.1 lid 1 sub d
+  ouder: Archiefbesluit:2.1-lid-1
+  tekst: van de documenten kan worden vastgesteld wanneer, door wie, en uit hoofde van welke taak zij zijn opgemaakt
+    of ontvangen en in welke relatie zij staan tot andere door het verantwoordelijke overheidsorgaan opgemaakte
+    of ontvangen documenten;
+- id: Archiefbesluit:2.1-lid-1-sub-e
+  vindplaats: art. 2.1 lid 1 sub e
+  ouder: Archiefbesluit:2.1-lid-1
+  tekst: de oorspronkelijke inhoud van de documenten betrouwbaar en volledig kan worden vastgesteld en beschermd
+    is tegen ongecontroleerde veranderingen; en
+- id: Archiefbesluit:2.1-lid-1-sub-f
+  vindplaats: art. 2.1 lid 1 sub f
+  ouder: Archiefbesluit:2.1-lid-1
+  tekst: de documenten geen aanmerkelijke fysieke of digitale achteruitgang of informatieverlies ondervinden.
+- id: Archiefbesluit:2.1-lid-2
+  vindplaats: art. 2.1 lid 2
+  ouder: Archiefbesluit:2.1
+  tekst: Het verantwoordelijk overheidsorgaan neemt passende maatregelen ter beveiliging van zijn documenten.
+- id: Archiefbesluit:2.2
+  vindplaats: art. 2.2
+  titel: Migratie
+  hoofdstuk: 2. Duurzame toegankelijkheid
+- id: Archiefbesluit:2.2-lid-1
+  vindplaats: art. 2.2 lid 1
+  ouder: Archiefbesluit:2.2
+  tekst: Het verantwoordelijke overheidsorgaan treft passende maatregelen om ervoor te zorgen dat de migratie geschiedt
+    met juiste en volledige weergave van de inhoud van de documenten en de voorkomende metadata.
+- id: Archiefbesluit:2.2-lid-2
+  vindplaats: art. 2.2 lid 2
+  ouder: Archiefbesluit:2.2
+  tekst: Het verantwoordelijke overheidsorgaan geeft uitvoering aan het eerste lid met toepassing van een door hem
+    vastgesteld migratieplan, tenzij de migratie enkel bestaat uit het wijzigen van de locatie waar de documenten
+    zijn opgeslagen.
+- id: Archiefbesluit:2.2-lid-3
+  vindplaats: art. 2.2 lid 3
+  ouder: Archiefbesluit:2.2
+  tekst: Het verantwoordelijke overheidsorgaan maakt van de migratie een verklaring op.
+- id: Archiefbesluit:2.3
+  vindplaats: art. 2.3
+  titel: Vervanging van analoge documenten
+  hoofdstuk: 2. Duurzame toegankelijkheid
+- id: Archiefbesluit:2.3-lid-1
+  vindplaats: art. 2.3 lid 1
+  ouder: Archiefbesluit:2.3
+  tekst: Het verantwoordelijke overheidsorgaan treft passende maatregelen om ervoor te zorgen dat de vervanging
+    van analoge documenten geschiedt met juiste en volledige weergave van de inhoud van de documenten en de voorkomende
+    metadata.
+- id: Archiefbesluit:2.3-lid-2
+  vindplaats: art. 2.3 lid 2
+  ouder: Archiefbesluit:2.3
+  tekst: Het verantwoordelijke overheidsorgaan geeft uitvoering aan het eerste lid met toepassing van een door hem
+    vastgestelde procesbeschrijving.
+- id: Archiefbesluit:2.3-lid-3
+  vindplaats: art. 2.3 lid 3
+  ouder: Archiefbesluit:2.3
+  tekst: Bij vervanging van analoge, nog niet overgebrachte documenten die op grond van een selectiebesluit voor
+    blijvende bewaring in aanmerking komen, vraagt het verantwoordelijke overheidsorgaan advies aan de betreffende
+    archivaris van de archiefdienst waarnaar de documenten zouden moeten worden overgebracht.
+- id: Archiefbesluit:2.3-lid-4
+  vindplaats: art. 2.3 lid 4
+  ouder: Archiefbesluit:2.3
+  tekst: Het derde lid is niet van toepassing op categorieën documenten waarvoor de rijksarchivaris algemene adviezen
+    heeft vastgesteld.
+- id: Archiefbesluit:2.4
+  vindplaats: art. 2.4
+  titel: Conversie
+  hoofdstuk: 2. Duurzame toegankelijkheid
+  tekst: Het verantwoordelijke overheidsorgaan treft passende maatregelen om ervoor te zorgen dat conversie van
+    documenten geschiedt met juiste en volledige weergave van de inhoud van de documenten en de voorkomende metadata.
+- id: Archiefbesluit:2.5
+  vindplaats: art. 2.5
+  titel: Nadere regels
+  hoofdstuk: 2. Duurzame toegankelijkheid
+- id: Archiefbesluit:2.5-lid-1
+  vindplaats: art. 2.5 lid 1
+  ouder: Archiefbesluit:2.5
+  tekst: 'Bij ministeriële regeling worden nadere regels gesteld omtrent de duurzame toegankelijkheid van documenten,
+    ten aanzien van:'
+- id: Archiefbesluit:2.5-lid-1-sub-a
+  vindplaats: art. 2.5 lid 1 sub a
+  ouder: Archiefbesluit:2.5-lid-1
+  tekst: de digitale kwaliteitseisen;
+- id: Archiefbesluit:2.5-lid-1-sub-b
+  vindplaats: art. 2.5 lid 1 sub b
+  ouder: Archiefbesluit:2.5-lid-1
+  tekst: de digitale bewaaromgevingen;
+- id: Archiefbesluit:2.5-lid-1-sub-c
+  vindplaats: art. 2.5 lid 1 sub c
+  ouder: Archiefbesluit:2.5-lid-1
+  tekst: de ordening en het overzicht;
+- id: Archiefbesluit:2.5-lid-1-sub-d
+  vindplaats: art. 2.5 lid 1 sub d
+  ouder: Archiefbesluit:2.5-lid-1
+  tekst: de aan documenten te verbinden metadata;
+- id: Archiefbesluit:2.5-lid-1-sub-e
+  vindplaats: art. 2.5 lid 1 sub e
+  ouder: Archiefbesluit:2.5-lid-1
+  tekst: de beveiliging;
+- id: Archiefbesluit:2.5-lid-1-sub-f
+  vindplaats: art. 2.5 lid 1 sub f
+  ouder: Archiefbesluit:2.5-lid-1
+  tekst: het migratieplan, bedoeld in artikel 2.2, tweede lid;
+- id: Archiefbesluit:2.5-lid-1-sub-g
+  vindplaats: art. 2.5 lid 1 sub g
+  ouder: Archiefbesluit:2.5-lid-1
+  tekst: de verklaring van migratie, bedoeld in artikel 2.2, derde lid;
+- id: Archiefbesluit:2.5-lid-1-sub-h
+  vindplaats: art. 2.5 lid 1 sub h
+  ouder: Archiefbesluit:2.5-lid-1
+  tekst: de procesbeschrijving, bedoeld in artikel 2.3, tweede lid;
+- id: Archiefbesluit:2.5-lid-1-sub-i
+  vindplaats: art. 2.5 lid 1 sub i
+  ouder: Archiefbesluit:2.5-lid-1
+  tekst: de fysieke ruimten waar documenten worden bewaard; en
+- id: Archiefbesluit:2.5-lid-1-sub-j
+  vindplaats: art. 2.5 lid 1 sub j
+  ouder: Archiefbesluit:2.5-lid-1
+  tekst: de materialen.
+- id: Archiefbesluit:2.5-lid-2
+  vindplaats: art. 2.5 lid 2
+  ouder: Archiefbesluit:2.5
+  tekst: Bij ministeriële regeling kunnen nadere regels worden gesteld omtrent de adequate voorziening, bedoeld
+    in artikel 5.6, tweede lid, onderdeel c, van de wet.
+- id: Archiefbesluit:3.1
+  vindplaats: art. 3.1
+  titel: Reikwijdte, vorm en inhoud selectiebesluit
+  hoofdstuk: 3. Selectiebesluiten
+- id: Archiefbesluit:3.1-lid-1
+  vindplaats: art. 3.1 lid 1
+  ouder: Archiefbesluit:3.1
+  tekst: 'Een selectiebesluit bevat tenminste:'
+- id: Archiefbesluit:3.1-lid-1-sub-a
+  vindplaats: art. 3.1 lid 1 sub a
+  ouder: Archiefbesluit:3.1-lid-1
+  tekst: een opschrift waaruit blijkt op welk verantwoordelijk overheidsorgaan of welke verantwoordelijke overheidsorganen
+    het betrekking heeft;
+- id: Archiefbesluit:3.1-lid-1-sub-b
+  vindplaats: art. 3.1 lid 1 sub b
+  ouder: Archiefbesluit:3.1-lid-1
+  tekst: een omschrijving van de taken en structuur van de organisaties op het moment van opstellen van het selectiebesluit;
+- id: Archiefbesluit:3.1-lid-1-sub-c
+  vindplaats: art. 3.1 lid 1 sub c
+  ouder: Archiefbesluit:3.1-lid-1
+  tekst: de periode waarop het besluit door het verantwoordelijke overheidsorgaan wordt toegepast; en
+- id: Archiefbesluit:3.1-lid-1-sub-d
+  vindplaats: art. 3.1 lid 1 sub d
+  ouder: Archiefbesluit:3.1-lid-1
+  tekst: een toelichting op de afbakening met andere selectiebesluiten die in dezelfde periode door het verantwoordelijke
+    overheidsorgaan worden toegepast.
+- id: Archiefbesluit:3.1-lid-2
+  vindplaats: art. 3.1 lid 2
+  ouder: Archiefbesluit:3.1
+  tekst: Een selectiebesluit heeft in beginsel betrekking op documenten die na de vaststelling door het verantwoordelijke
+    overheidsorgaan worden ontvangen en opgemaakt.
+- id: Archiefbesluit:3.1-lid-3
+  vindplaats: art. 3.1 lid 3
+  ouder: Archiefbesluit:3.1
+  tekst: In afwijking van het tweede lid kan een selectiebesluit geheel of gedeeltelijk betrekking hebben op een
+    periode die begint voorafgaand aan het moment waarop een selectiebesluit wordt vastgesteld.
+- id: Archiefbesluit:3.1-lid-4
+  vindplaats: art. 3.1 lid 4
+  ouder: Archiefbesluit:3.1
+  tekst: Een selectiebesluit heeft een toepassingsperiode tot maximaal tien jaar na de eerste januari volgend op
+    het moment van inwerkingtreding.
+- id: Archiefbesluit:3.2
+  vindplaats: art. 3.2
+  titel: Modelselectiebesluiten
+  hoofdstuk: 3. Selectiebesluiten
+  tekst: De rijksarchivaris kan modelselectiebesluiten vaststellen.
+- id: Archiefbesluit:3.3
+  vindplaats: art. 3.3
+  titel: Toepassing uniforme openbare voorbereidingsprocedure
+  hoofdstuk: 3. Selectiebesluiten
+- id: Archiefbesluit:3.3-lid-1
+  vindplaats: art. 3.3 lid 1
+  ouder: Archiefbesluit:3.3
+  tekst: Op de voorbereiding van een selectiebesluit als bedoeld in artikel 3.1 is afdeling 3.4 van de Algemene
+    wet bestuursrecht van toepassing. Onze Minister geeft toepassing aan deze procedure.
+- id: Archiefbesluit:3.3-lid-2
+  vindplaats: art. 3.3 lid 2
+  ouder: Archiefbesluit:3.3
+  tekst: Zienswijzen kunnen naar voren worden gebracht door eenieder.
+- id: Archiefbesluit:3.4
+  vindplaats: art. 3.4
+  titel: Te wegen belangen bij waardering
+  hoofdstuk: 3. Selectiebesluiten
+- id: Archiefbesluit:3.4-lid-1
+  vindplaats: art. 3.4 lid 1
+  ouder: Archiefbesluit:3.4
+  tekst: Het verantwoordelijke overheidsorgaan maakt in het selectiebesluit een indeling in categorieën documenten,
+    die aansluit bij de taken van het desbetreffende overheidsorgaan en de wijze waarop zijn informatiebeheer is
+    ingericht.
+- id: Archiefbesluit:3.4-lid-2
+  vindplaats: art. 3.4 lid 2
+  ouder: Archiefbesluit:3.4
+  tekst: Bij het bepalen van de waarderingen van categorieën documenten wordt in aanvulling op de belangen, genoemd
+    in artikel 1.3 van de wet, rekening gehouden met het belang van de bescherming van persoonsgegevens als bedoeld
+    in de Algemene verordening gegevensbescherming.
+- id: Archiefbesluit:3.4-lid-3
+  vindplaats: art. 3.4 lid 3
+  ouder: Archiefbesluit:3.4
+  tekst: 'Categorieën documenten die zien op ten minste een van de volgende onderwerpen worden in ieder geval blijvend
+    bewaard:'
+- id: Archiefbesluit:3.4-lid-3-sub-a
+  vindplaats: art. 3.4 lid 3 sub a
+  ouder: Archiefbesluit:3.4-lid-3
+  tekst: strategische besluitvorming, met de daarbij behorende verslaglegging, waaronder in elk geval, voor zover
+    van toepassing, organisatie overstijgende en internationale strategische besluitvorming;
+- id: Archiefbesluit:3.4-lid-3-sub-b
+  vindplaats: art. 3.4 lid 3 sub b
+  ouder: Archiefbesluit:3.4-lid-3
+  tekst: planvorming en verantwoording;
+- id: Archiefbesluit:3.4-lid-3-sub-c
+  vindplaats: art. 3.4 lid 3 sub c
+  ouder: Archiefbesluit:3.4-lid-3
+  tekst: cruciale processen; en
+- id: Archiefbesluit:3.4-lid-3-sub-d
+  vindplaats: art. 3.4 lid 3 sub d
+  ouder: Archiefbesluit:3.4-lid-3
+  tekst: essentiële registraties.
+- id: Archiefbesluit:3.5
+  vindplaats: art. 3.5
+  titel: Betrokken deskundigen
+  hoofdstuk: 3. Selectiebesluiten
+  tekst: 'Bij het ontwerpen van een selectiebesluit betrekt het verantwoordelijke overheidsorgaan in elk geval:'
+- id: Archiefbesluit:3.5-sub-a
+  vindplaats: art. 3.5 sub a
+  ouder: Archiefbesluit:3.5
+  tekst: een door het verantwoordelijke overheidsorgaan aangewezen persoon op grond van diens verantwoordelijkheid
+    voor de informatiehuishouding;
+- id: Archiefbesluit:3.5-sub-b
+  vindplaats: art. 3.5 sub b
+  ouder: Archiefbesluit:3.5
+  tekst: de betreffende archivaris van de archiefdienst waarnaar de documenten zouden moeten worden overgebracht;
+    en
+- id: Archiefbesluit:3.5-sub-c
+  vindplaats: art. 3.5 sub c
+  ouder: Archiefbesluit:3.5
+  tekst: een deskundige op het terrein van de relatie tussen burger en overheid en de betekenis van overheidsinformatie
+    voor deze relatie.
+- id: Archiefbesluit:3.6
+  vindplaats: art. 3.6
+  titel: Deskundige
+  hoofdstuk: 3. Selectiebesluiten
+- id: Archiefbesluit:3.6-lid-1
+  vindplaats: art. 3.6 lid 1
+  ouder: Archiefbesluit:3.6
+  tekst: De deskundige, bedoeld in artikel 3.5, onderdeel c, wordt, op voordracht van de personen, bedoeld in artikel
+    3.5, onderdelen a en b, benoemd, geschorst of ontslagen door het verantwoordelijke overheidsorgaan dat na overbrenging
+    verantwoordelijk is voor de blijvend te bewaren documenten, waarop het selectiebesluit betrekking heeft.
+- id: Archiefbesluit:3.6-lid-2
+  vindplaats: art. 3.6 lid 2
+  ouder: Archiefbesluit:3.6
+  tekst: De deskundige verricht niet op regelmatige basis werkzaamheden voor het verantwoordelijke overheidsorgaan
+    dat hem heeft benoemd, noch voor het verantwoordelijke overheidsorgaan dat het selectiebesluit ontwerpt, anders
+    dan uit hoofde van zijn benoeming.
+- id: Archiefbesluit:3.6-lid-3
+  vindplaats: art. 3.6 lid 3
+  ouder: Archiefbesluit:3.6
+  tekst: De deskundige heeft geen belangen en bekleedt geen andere functies waardoor de onafhankelijkheid van zijn
+    inbreng of het vertrouwen in die onafhankelijkheid in het geding zou kunnen zijn.
+- id: Archiefbesluit:3.6-lid-4
+  vindplaats: art. 3.6 lid 4
+  ouder: Archiefbesluit:3.6
+  tekst: De deskundige wordt benoemd voor een periode van ten hoogste vijf jaar en kan eenmalig voor een periode
+    van ten hoogste vijf jaar worden herbenoemd.
+- id: Archiefbesluit:3.7
+  vindplaats: art. 3.7
+  titel: Onderbouwing selectiebesluit
+  hoofdstuk: 3. Selectiebesluiten
+- id: Archiefbesluit:3.7-lid-1
+  vindplaats: art. 3.7 lid 1
+  ouder: Archiefbesluit:3.7
+  tekst: 'Een selectiebesluit bevat een motivering van:'
+- id: Archiefbesluit:3.7-lid-1-sub-a
+  vindplaats: art. 3.7 lid 1 sub a
+  ouder: Archiefbesluit:3.7-lid-1
+  tekst: de wijze waarop de indeling in categorieën en de waarderingen zijn bepaald; en
+- id: Archiefbesluit:3.7-lid-1-sub-b
+  vindplaats: art. 3.7 lid 1 sub b
+  ouder: Archiefbesluit:3.7-lid-1
+  tekst: bij toepassing van artikel 3.1, derde lid, de wijze waarop de periode waarop het selectiebesluit van toepassing
+    is, is bepaald.
+- id: Archiefbesluit:3.7-lid-2
+  vindplaats: art. 3.7 lid 2
+  ouder: Archiefbesluit:3.7
+  tekst: Een selectiebesluit gaat tevens vergezeld van een verslag van de wijze waarop de personen, bedoeld in artikel
+    3.5, bij het ontwerpen van het besluit betrokken zijn en van de inhoud van het met hen gevoerde overleg.
+- id: Archiefbesluit:3.8
+  vindplaats: art. 3.8
+  titel: Publicatie selectiebesluiten
+  hoofdstuk: 3. Selectiebesluiten
+- id: Archiefbesluit:3.8-lid-1
+  vindplaats: art. 3.8 lid 1
+  ouder: Archiefbesluit:3.8
+  tekst: De bij een selectiebesluit behorende bijlage waarin de indeling in categorieën documenten en de waarderingen
+    zijn opgenomen, wordt bekendgemaakt door plaatsing op het algemeen toegankelijke elektronische medium dat bereikbaar
+    is via de website van het Nationaal Archief, bereikbaar via www.nationaalarchief.nl.
+- id: Archiefbesluit:3.8-lid-2
+  vindplaats: art. 3.8 lid 2
+  ouder: Archiefbesluit:3.8
+  tekst: Onze Minister publiceert vastgestelde selectiebesluiten en afwijkingen daarvan als bedoeld in artikel 3.9
+    elektronisch op een algemeen toegankelijke wijze door middel van een door Onze Minister in stand gehouden digitale
+    infrastructuur.
+- id: Archiefbesluit:3.9
+  vindplaats: art. 3.9
+  titel: Afwijking in de toepassing van het selectiebesluit
+  hoofdstuk: 3. Selectiebesluiten
+  tekst: 'Het verantwoordelijke overheidsorgaan kan in afwijking van een vastgesteld selectiebesluit, vooruitlopend
+    op een nieuw vast te stellen selectiebesluit:'
+- id: Archiefbesluit:3.9-sub-a
+  vindplaats: art. 3.9 sub a
+  ouder: Archiefbesluit:3.9
+  tekst: documenten die verband houden met een gebeurtenis die grote gevolgen heeft of heeft gehad voor een verantwoordelijk
+    overheidsorgaan of de samenleving, blijvend bewaren;
+- id: Archiefbesluit:3.9-sub-b
+  vindplaats: art. 3.9 sub b
+  ouder: Archiefbesluit:3.9
+  tekst: tijdelijk te bewaren documenten eerder vernietigen om te voldoen aan een wettelijk voorschrift;
+- id: Archiefbesluit:3.9-sub-c
+  vindplaats: art. 3.9 sub c
+  ouder: Archiefbesluit:3.9
+  tekst: tijdelijk te bewaren documenten langer bewaren dan is bepaald in het selectiebesluit als een wettelijk
+    voorschrift daartoe verplicht, of gelet op de belangen, genoemd in artikel 1.3 van de wet en artikel 3.4, tweede
+    lid; of
+- id: Archiefbesluit:3.9-sub-d
+  vindplaats: art. 3.9 sub d
+  ouder: Archiefbesluit:3.9
+  tekst: een andere indeling en omschrijving van categorieën documenten toepassen, voor zover dit een ondergeschikte
+    aanpassing betreft.
+- id: Archiefbesluit:3.10
+  vindplaats: art. 3.10
+  titel: Procedure bij afwijking van selectiebesluit
+  hoofdstuk: 3. Selectiebesluiten
+- id: Archiefbesluit:3.10-lid-1
+  vindplaats: art. 3.10 lid 1
+  ouder: Archiefbesluit:3.10
+  tekst: Het verantwoordelijk overheidsorgaan legt afwijkingen als bedoeld in artikel 3.9 met motivering vast en
+    zendt deze aan de rijksarchivaris.
+- id: Archiefbesluit:3.10-lid-2
+  vindplaats: art. 3.10 lid 2
+  ouder: Archiefbesluit:3.10
+  tekst: Door het verantwoordelijke overheidsorgaan toegepaste afwijkingen als bedoeld in artikel 3.9 worden betrokken
+    bij het ontwerpen van het volgende selectiebesluit.
+- id: Archiefbesluit:3.10-lid-3
+  vindplaats: art. 3.10 lid 3
+  ouder: Archiefbesluit:3.10
+  tekst: Het verantwoordelijke overheidsorgaan betrekt bij afwijkingen als bedoeld in artikel 3.9, onderdeel a,
+    de desbetreffende archivaris.
+- id: Archiefbesluit:3.11
+  vindplaats: art. 3.11
+  titel: Gezamenlijke selectiebesluiten
+  hoofdstuk: 3. Selectiebesluiten
+- id: Archiefbesluit:3.11-lid-1
+  vindplaats: art. 3.11 lid 1
+  ouder: Archiefbesluit:3.11
+  tekst: Meerdere verantwoordelijke overheidsorganen kunnen besluiten gezamenlijk een selectiebesluit te ontwerpen
+    en in te dienen.
+- id: Archiefbesluit:3.11-lid-2
+  vindplaats: art. 3.11 lid 2
+  ouder: Archiefbesluit:3.11
+  tekst: Het ontwerpbesluit, bedoeld in het eerste lid, voldoet aan het bepaalde in de artikelen 3.1 tot en met
+    3.5.
+- id: Archiefbesluit:3.11-lid-3
+  vindplaats: art. 3.11 lid 3
+  ouder: Archiefbesluit:3.11
+  tekst: In afwijking van artikel 3.5, kan voor gezamenlijke selectiebesluiten volstaan worden met één betrokken
+    archivaris, één verantwoordelijke persoon voor de informatiehuishouding en één deskundige als bedoeld in artikel
+    3.5, onderdeel c.
+- id: Archiefbesluit:3.12
+  vindplaats: art. 3.12
+  titel: Groepsselectiebesluiten voor privaatrechtelijke verantwoordelijke overheidsorganen
+  hoofdstuk: 3. Selectiebesluiten
+- id: Archiefbesluit:3.12-lid-1
+  vindplaats: art. 3.12 lid 1
+  ouder: Archiefbesluit:3.12
+  tekst: Het ontwerpbesluit, bedoeld in artikel 5.2 van de wet, voldoet aan het bepaalde in de artikelen 3.1 tot
+    en met 3.7.
+- id: Archiefbesluit:3.12-lid-2
+  vindplaats: art. 3.12 lid 2
+  ouder: Archiefbesluit:3.12
+  tekst: Onze Minister kan de organisatie die een ontwerp indient als bedoeld in artikel 5.2, tweede lid, van de
+    wet, vragen nadere documentatie te overleggen met betrekking tot haar representativiteit.
+- id: Archiefbesluit:3.12-lid-3
+  vindplaats: art. 3.12 lid 3
+  ouder: Archiefbesluit:3.12
+  tekst: In afwijking van artikel 3.5, kan voor groepsselectiebesluiten volstaan worden met één betrokken archivaris,
+    één verantwoordelijke persoon voor de informatiehuishouding en één deskundige als bedoeld in artikel 3.5, onderdeel
+    c.
+- id: Archiefbesluit:3.13
+  vindplaats: art. 3.13
+  titel: Afwijkingen bij groepsselectiebesluiten en gezamenlijke selectiebesluiten
+  hoofdstuk: 3. Selectiebesluiten
+- id: Archiefbesluit:3.13-lid-1
+  vindplaats: art. 3.13 lid 1
+  ouder: Archiefbesluit:3.13
+  tekst: De artikelen 3.9 en 3.10 zijn van overeenkomstige toepassing op afwijkingen van groepsselectiebesluiten
+    en gezamenlijke selectiebesluiten.
+- id: Archiefbesluit:3.13-lid-2
+  vindplaats: art. 3.13 lid 2
+  ouder: Archiefbesluit:3.13
+  tekst: Bij toepassing van artikel 3.10 bij gezamenlijke selectiebesluiten kan toezending aan de rijksarchivaris
+    geschieden in gezamenlijkheid of door een door de deelnemers aan te wijzen vertegenwoordiger.
+- id: Archiefbesluit:4.1
+  vindplaats: art. 4.1
+  titel: Vernietiging
+  hoofdstuk: 4. Vernietiging, vervanging en vervreemding
+- id: Archiefbesluit:4.1-lid-1
+  vindplaats: art. 4.1 lid 1
+  ouder: Archiefbesluit:4.1
+  tekst: Het verantwoordelijke overheidsorgaan vernietigt de daarvoor in aanmerking komende documenten met gebruikmaking
+    van een door hem vastgestelde procesbeschrijving.
+- id: Archiefbesluit:4.1-lid-2
+  vindplaats: art. 4.1 lid 2
+  ouder: Archiefbesluit:4.1
+  tekst: Het verantwoordelijke overheidsorgaan maakt van de vernietiging van documenten een verklaring op.
+- id: Archiefbesluit:4.1-lid-3
+  vindplaats: art. 4.1 lid 3
+  ouder: Archiefbesluit:4.1
+  tekst: Het eerste en tweede lid zijn niet van toepassing op categorieën documenten waarvan in het selectiebesluit
+    is bepaald dat zij op elk moment kunnen worden vernietigd.
+- id: Archiefbesluit:4.1-lid-4
+  vindplaats: art. 4.1 lid 4
+  ouder: Archiefbesluit:4.1
+  tekst: 'Bij ministeriële regeling kunnen nadere regels worden gesteld met betrekking tot:'
+- id: Archiefbesluit:4.1-lid-4-sub-a
+  vindplaats: art. 4.1 lid 4 sub a
+  ouder: Archiefbesluit:4.1-lid-4
+  tekst: de procesbeschrijving, bedoeld in het eerste lid; en
+- id: Archiefbesluit:4.1-lid-4-sub-b
+  vindplaats: art. 4.1 lid 4 sub b
+  ouder: Archiefbesluit:4.1-lid-4
+  tekst: de verklaring van vernietiging, bedoeld in het tweede lid.
+- id: Archiefbesluit:4.2
+  vindplaats: art. 4.2
+  titel: Vervanging
+  hoofdstuk: 4. Vernietiging, vervanging en vervreemding
+- id: Archiefbesluit:4.2-lid-1
+  vindplaats: art. 4.2 lid 1
+  ouder: Archiefbesluit:4.2
+  tekst: Indien bij het uitvoeren van preserveringshandelingen als bedoeld in de artikelen 2.2 en 2.4 originele
+    documenten worden vernietigd is sprake van vervanging als bedoeld in artikel 4.3 van de wet.
+- id: Archiefbesluit:4.2-lid-2
+  vindplaats: art. 4.2 lid 2
+  ouder: Archiefbesluit:4.2
+  tekst: Indien documenten vernietigd worden in het kader van vervanging is artikel 4.1 niet van toepassing.
+- id: Archiefbesluit:4.3
+  vindplaats: art. 4.3
+  titel: Vervreemding
+  hoofdstuk: 4. Vernietiging, vervanging en vervreemding
+- id: Archiefbesluit:4.3-lid-1
+  vindplaats: art. 4.3 lid 1
+  ouder: Archiefbesluit:4.3
+  tekst: 'Het verantwoordelijke overheidsorgaan betrekt bij de voorbereiding van een besluit tot vervreemding van
+    documenten in elk geval de volgende personen:'
+- id: Archiefbesluit:4.3-lid-1-sub-a
+  vindplaats: art. 4.3 lid 1 sub a
+  ouder: Archiefbesluit:4.3-lid-1
+  tekst: een door het verantwoordelijke overheidsorgaan aangewezen persoon op grond van diens verantwoordelijkheid
+    voor de informatiehuishouding; en
+- id: Archiefbesluit:4.3-lid-1-sub-b
+  vindplaats: art. 4.3 lid 1 sub b
+  ouder: Archiefbesluit:4.3-lid-1
+  tekst: de betreffende archivaris van de archiefdienst waarnaar de documenten zouden moeten worden overgebracht.
+- id: Archiefbesluit:4.3-lid-2
+  vindplaats: art. 4.3 lid 2
+  ouder: Archiefbesluit:4.3
+  tekst: Het eerste lid is niet van toepassing indien de vervreemding betrekking heeft op documenten die voor blijvende
+    bewaring bij een archiefdienst berusten en na vervreemding bij een andere archiefdienst komen te berusten.
+- id: Archiefbesluit:5.1
+  vindplaats: art. 5.1
+  titel: Overbrenging
+  hoofdstuk: 5. Overbrenging
+- id: Archiefbesluit:5.1-lid-1
+  vindplaats: art. 5.1 lid 1
+  ouder: Archiefbesluit:5.1
+  tekst: Het verantwoordelijke overheidsorgaan en de desbetreffende archivaris overleggen tijdig over een voorgenomen
+    overbrenging.
+- id: Archiefbesluit:5.1-lid-2
+  vindplaats: art. 5.1 lid 2
+  ouder: Archiefbesluit:5.1
+  tekst: 'Het verantwoordelijke overheidsorgaan en de desbetreffende archivaris maken van de overbrenging gezamenlijk
+    een verklaring op die ten minste de volgende documenten bevat:'
+- id: Archiefbesluit:5.1-lid-2-sub-a
+  vindplaats: art. 5.1 lid 2 sub a
+  ouder: Archiefbesluit:5.1-lid-2
+  tekst: een specificatie van de over te brengen documenten; en
+- id: Archiefbesluit:5.1-lid-2-sub-b
+  vindplaats: art. 5.1 lid 2 sub b
+  ouder: Archiefbesluit:5.1-lid-2
+  tekst: indien het verantwoordelijk overheidsorgaan met toepassing van artikel 7.2 van de wet beperkingen aan de
+    openbaarheid van documenten stelt, het daartoe strekkende besluit.
+- id: Archiefbesluit:5.1-lid-3
+  vindplaats: art. 5.1 lid 3
+  ouder: Archiefbesluit:5.1
+  tekst: 'In geval de overbrenging plaatsvindt zonder fysieke verplaatsing van de over te brengen documenten naar
+    een archiefdienst, gelden de volgende aanvullende voorwaarden:'
+- id: Archiefbesluit:5.1-lid-3-sub-a
+  vindplaats: art. 5.1 lid 3 sub a
+  ouder: Archiefbesluit:5.1-lid-3
+  tekst: Het verantwoordelijke overheidsorgaan kan alleen met toestemming van de desbetreffende archivaris documenten
+    overbrengen zonder verplaatsing naar een archiefdienst.
+- id: Archiefbesluit:5.1-lid-3-sub-b
+  vindplaats: art. 5.1 lid 3 sub b
+  ouder: Archiefbesluit:5.1-lid-3
+  tekst: Het verantwoordelijke overheidsorgaan dat overbrengt en de desbetreffende archivaris treffen gezamenlijk
+    maatregelen om de archivaris in staat te stellen zijn wettelijke taken te vervullen, waaronder in elk geval
+    begrepen de beheertaken en het ter beschikking stellen.
+- id: Archiefbesluit:5.1-lid-3-sub-c
+  vindplaats: art. 5.1 lid 3 sub c
+  ouder: Archiefbesluit:5.1-lid-3
+  tekst: De verklaring, bedoeld in het tweede lid, bevat tevens een uitwerking van de toestemming, bedoeld in het
+    derde lid, onderdeel a, alsmede van de gezamenlijke maatregelen, bedoeld in het derde lid, onderdeel b.
+- id: Archiefbesluit:5.2
+  vindplaats: art. 5.2
+  titel: Opschorting overbrenging
+  hoofdstuk: 5. Overbrenging
+- id: Archiefbesluit:5.2-lid-1
+  vindplaats: art. 5.2 lid 1
+  ouder: Archiefbesluit:5.2
+  tekst: De verlening van een machtiging tot opschorting als bedoeld in artikel 5.5, tweede lid, van de wet gebeurt
+    op aanvraag.
+- id: Archiefbesluit:5.2-lid-2
+  vindplaats: art. 5.2 lid 2
+  ouder: Archiefbesluit:5.2
+  tekst: 'De aanvraag omvat ten minste:'
+- id: Archiefbesluit:5.2-lid-2-sub-a
+  vindplaats: art. 5.2 lid 2 sub a
+  ouder: Archiefbesluit:5.2-lid-2
+  tekst: een beschrijving van de documenten waarvoor de machtiging wordt aangevraagd;
+- id: Archiefbesluit:5.2-lid-2-sub-b
+  vindplaats: art. 5.2 lid 2 sub b
+  ouder: Archiefbesluit:5.2-lid-2
+  tekst: de periode waarop de opschorting betrekking heeft; en
+- id: Archiefbesluit:5.2-lid-2-sub-c
+  vindplaats: art. 5.2 lid 2 sub c
+  ouder: Archiefbesluit:5.2-lid-2
+  tekst: een motivering waaruit blijkt dat het verantwoordelijke overheidsorgaan de documenten gedurende deze periode
+    naar verwachting nog veelvuldig zal gebruiken of raadplegen.
+- id: Archiefbesluit:5.2-lid-3
+  vindplaats: art. 5.2 lid 3
+  ouder: Archiefbesluit:5.2
+  tekst: Het verantwoordelijke overheidsorgaan dat de opschorting aanvraagt, vraagt hierover advies aan de betreffende
+    archivaris van de archiefdienst waarnaar de documenten zouden moeten worden overgebracht en voegt dit advies
+    bij de aanvraag.
+- id: Archiefbesluit:5.2-lid-4
+  vindplaats: art. 5.2 lid 4
+  ouder: Archiefbesluit:5.2
+  tekst: Het besluit over de machtigingsaanvraag wordt met de aanvraag door Onze Minister of gedeputeerde staten
+    actief openbaar gemaakt.
+- id: Archiefbesluit:5.2-lid-5
+  vindplaats: art. 5.2 lid 5
+  ouder: Archiefbesluit:5.2
+  tekst: Het eerste tot en met het vierde lid zijn van overeenkomstige toepassing op een verlenging van het besluit,
+    bedoeld in het vierde lid.
+- id: Archiefbesluit:5.3
+  vindplaats: art. 5.3
+  titel: Ontheffing overbrenging
+  hoofdstuk: 5. Overbrenging
+- id: Archiefbesluit:5.3-lid-1
+  vindplaats: art. 5.3 lid 1
+  ouder: Archiefbesluit:5.3
+  tekst: De verlening van een ontheffing als bedoeld in artikel 5.6, eerste lid, van de wet gebeurt op aanvraag.
+- id: Archiefbesluit:5.3-lid-2
+  vindplaats: art. 5.3 lid 2
+  ouder: Archiefbesluit:5.3
+  tekst: 'De aanvraag omvat ten minste een beschrijving van:'
+- id: Archiefbesluit:5.3-lid-2-sub-a
+  vindplaats: art. 5.3 lid 2 sub a
+  ouder: Archiefbesluit:5.3-lid-2
+  tekst: de documenten waarvoor ontheffing wordt gevraagd;
+- id: Archiefbesluit:5.3-lid-2-sub-b
+  vindplaats: art. 5.3 lid 2 sub b
+  ouder: Archiefbesluit:5.3-lid-2
+  tekst: het beheersysteem of de fysieke ruimte waar de documenten zich bevinden;
+- id: Archiefbesluit:5.3-lid-2-sub-c
+  vindplaats: art. 5.3 lid 2 sub c
+  ouder: Archiefbesluit:5.3-lid-2
+  tekst: de verzameling waar de documenten deel van uitmaken;
+- id: Archiefbesluit:5.3-lid-2-sub-d
+  vindplaats: art. 5.3 lid 2 sub d
+  ouder: Archiefbesluit:5.3-lid-2
+  tekst: de naleving van het bepaalde bij of krachtens hoofdstuk 2 met een beschrijving van de wijze waarop een
+    periodieke evaluatie en bijstelling van deze maatregelen is georganiseerd;
+- id: Archiefbesluit:5.3-lid-2-sub-e
+  vindplaats: art. 5.3 lid 2 sub e
+  ouder: Archiefbesluit:5.3-lid-2
+  tekst: de wijze waarop een overzicht van de documenten beschikbaar wordt gemaakt voor eenieder;
+- id: Archiefbesluit:5.3-lid-2-sub-f
+  vindplaats: art. 5.3 lid 2 sub f
+  ouder: Archiefbesluit:5.3-lid-2
+  tekst: de wijze van dienstverlening aan eenieder die de desbetreffende documenten wenst te raadplegen en de plaats
+    en wijze waarop de documenten geraadpleegd kunnen worden; en
+- id: Archiefbesluit:5.3-lid-2-sub-g
+  vindplaats: art. 5.3 lid 2 sub g
+  ouder: Archiefbesluit:5.3-lid-2
+  tekst: de redenen waarom overbrenging ernstig afbreuk zou doen aan de integriteit van de omvangrijke en samenhangende
+    verzameling aan documenten of de uitvoering van de wettelijke taak van het verantwoordelijke overheidsorgaan.
+- id: Archiefbesluit:5.3-lid-3
+  vindplaats: art. 5.3 lid 3
+  ouder: Archiefbesluit:5.3
+  tekst: Indien de aanvraag betrekking heeft op documenten die naar een decentrale archiefdienst zouden moeten worden
+    overgebracht, vraagt het verantwoordelijke overheidsorgaan dat de ontheffing aanvraagt hierover advies aan de
+    archivaris van de decentrale archiefdienst. Het verantwoordelijke overheidsorgaan voegt dat advies bij de aanvraag.
+- id: Archiefbesluit:5.3-lid-4
+  vindplaats: art. 5.3 lid 4
+  ouder: Archiefbesluit:5.3
+  tekst: Het besluit over de ontheffingsaanvraag wordt met de aanvraag door de rijksarchivaris actief openbaar gemaakt.
+- id: Archiefbesluit:6.1
+  vindplaats: art. 6.1
+  titel: Verzoek toegang beperkt openbare documenten met bijzondere persoonsgegevens, strafrechtelijke persoonsgegevens
+    of identificatienummers
+  hoofdstuk: 6. Toegang tot beperkt openbaar archief
+- id: Archiefbesluit:6.1-lid-1
+  vindplaats: art. 6.1 lid 1
+  ouder: Archiefbesluit:6.1
+  tekst: De archivaris verleent de toegang, bedoeld in artikel 8.7, tweede lid, van de wet, tot documenten die bijzondere
+    categorieën van persoonsgegevens, persoonsgegevens van strafrechtelijke aard of identificatienummers bevatten,
+    indien de verzoeker aantoont dat op het verzoek een uitzonderingsgrond genoemd in de artikelen 22, tweede lid,
+    23 tot en met 30, 32 en 33 van Uitvoeringswet Algemene verordening gegevensbescherming van toepassing is.
+- id: Archiefbesluit:6.1-lid-2
+  vindplaats: art. 6.1 lid 2
+  ouder: Archiefbesluit:6.1
+  tekst: 'Een verzoek om toegang als bedoeld in artikel 8.7, tweede lid, van de wet, tot documenten die bijzondere
+    categorieën van persoonsgegevens, persoonsgegevens van strafrechtelijke aard of identificatienummers bevatten
+    gaat vergezeld van:'
+- id: Archiefbesluit:6.1-lid-2-sub-a
+  vindplaats: art. 6.1 lid 2 sub a
+  ouder: Archiefbesluit:6.1-lid-2
+  tekst: bewijs dat betrokkene is overleden;
+- id: Archiefbesluit:6.1-lid-2-sub-b
+  vindplaats: art. 6.1 lid 2 sub b
+  ouder: Archiefbesluit:6.1-lid-2
+  tekst: bewijs dat door betrokkene uitdrukkelijk toestemming voor het verlenen van toegang is gegeven; of
+- id: Archiefbesluit:6.1-lid-2-sub-c
+  vindplaats: art. 6.1 lid 2 sub c
+  ouder: Archiefbesluit:6.1-lid-2
+  tekst: een motivering dat het overleggen van een bewijs van overlijden of het vragen om uitdrukkelijke toestemming
+    van de betrokkene onmogelijk is of een onevenredige inspanning kost, waarbij tevens wordt gemotiveerd dat een
+    uitzonderingsgrond, genoemd in de artikelen 22, tweede lid, 23 tot en met 30, 32 en 33 van de Uitvoeringswet
+    Algemene verordening gegevensbescherming van toepassing is.
+- id: Archiefbesluit:6.1-lid-3
+  vindplaats: art. 6.1 lid 3
+  ouder: Archiefbesluit:6.1
+  tekst: Een verzoek ten behoeve van wetenschappelijk, journalistiek of historisch onderzoek of statistische doeleinden
+    gaat vergezeld van informatie over de wijze waarop in het kader van het onderzoek de bescherming van de bijzondere
+    categorieën van persoonsgegevens, de persoonsgegevens van strafrechtelijke aard en de identificatienummers bij
+    wet zijn voorgeschreven, wordt gewaarborgd.
+- id: Archiefbesluit:6.2
+  vindplaats: art. 6.2
+  titel: Verstrekken kopieën van beperkt openbare documenten die persoonsgegevens bevatten
+  hoofdstuk: 6. Toegang tot beperkt openbaar archief
+- id: Archiefbesluit:6.2-lid-1
+  vindplaats: art. 6.2 lid 1
+  ouder: Archiefbesluit:6.2
+  tekst: 'Toegang tot beperkt openbare documenten die persoonsgegevens bevatten, wordt alleen verleend onder de
+    voorwaarde dat door of vanwege de verzoeker geen kopieën worden gemaakt, tenzij:'
+- id: Archiefbesluit:6.2-lid-1-sub-a
+  vindplaats: art. 6.2 lid 1 sub a
+  ouder: Archiefbesluit:6.2-lid-1
+  tekst: de verzoeker de kopieën nodig heeft voor de instelling, uitoefening of onderbouwing van een rechtsvordering;
+    of
+- id: Archiefbesluit:6.2-lid-1-sub-b
+  vindplaats: art. 6.2 lid 1 sub b
+  ouder: Archiefbesluit:6.2-lid-1
+  tekst: het verzoek betrekking heeft op onderzoek naar genocide, misdrijven tegen de menselijkheid, of oorlogsmisdrijven.
+- id: Archiefbesluit:6.2-lid-2
+  vindplaats: art. 6.2 lid 2
+  ouder: Archiefbesluit:6.2
+  tekst: De archivaris kan eveneens kopieën verstrekken in gevallen waarin het niet verstrekken van kopieën tot
+    een onbillijkheid van overwegende aard zouden leiden.
+- id: Archiefbesluit:7.1
+  vindplaats: art. 7.1
+  titel: Evaluatie
+  hoofdstuk: 7. Slotbepalingen
+  tekst: Onze Minister zendt binnen vijf jaar, alsmede binnen vijftien jaar na de inwerkingtreding van dit besluit
+    aan de Staten-Generaal een verslag over de doeltreffendheid en de effecten van dit besluit in de praktijk.
+- id: Archiefbesluit:7.2
+  vindplaats: art. 7.2
+  titel: Overgangsrecht
+  hoofdstuk: 7. Slotbepalingen
+- id: Archiefbesluit:7.2-lid-1
+  vindplaats: art. 7.2 lid 1
+  ouder: Archiefbesluit:7.2
+  tekst: In afwijking van artikel 3.1, vierde lid, geldt voor selectielijsten als bedoeld in artikel 12.2 van de
+    wet een toepassingsperiode van ten hoogste twintig jaar vanaf het moment van inwerkingtreding van de selectielijst.
+- id: Archiefbesluit:7.2-lid-2
+  vindplaats: art. 7.2 lid 2
+  ouder: Archiefbesluit:7.2
+  tekst: De deskundige die op grond van artikel 3a van het Archiefbesluit 1995 is benoemd ten tijde van de inwerkingtreding
+    van dit besluit, wordt na inwerkingtreding van dit besluit geacht benoemd te zijn op grond van artikel 3.6,
+    eerste lid.
+- id: Archiefbesluit:7.2-lid-3
+  vindplaats: art. 7.2 lid 3
+  ouder: Archiefbesluit:7.2
+  tekst: Artikel 9, eerste lid, van het Archiefbesluit 1995 blijft van toepassing op documenten die zijn opgemaakt
+    of ontvangen voor de inwerkingtreding van dit besluit.
+- id: Archiefbesluit:7.3
+  vindplaats: art. 7.3
+  titel: Intrekking Archiefbesluit 1995
+  hoofdstuk: 7. Slotbepalingen
+  tekst: Het Archiefbesluit 1995 wordt ingetrokken.
+- id: Archiefbesluit:7.4
+  vindplaats: art. 7.4
+  titel: Inwerkingtreding
+  hoofdstuk: 7. Slotbepalingen
+  tekst: Dit besluit treedt in werking op een bij koninklijk besluit te bepalen tijdstip, dat voor de verschillende
+    artikelen of onderdelen daarvan verschillend kan worden vastgesteld.
+- id: Archiefbesluit:7.5
+  vindplaats: art. 7.5
+  titel: Citeertitel
+  hoofdstuk: 7. Slotbepalingen
+  tekst: Dit besluit wordt aangehaald als Archiefbesluit met vermelding van het jaartal van het Staatsblad waarin
+    hij zal worden geplaatst.
