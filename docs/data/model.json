@@ -1,7 +1,7 @@
 {
  "inkoopvoorwaarden": {
   "status": "concept",
-  "gecontroleerd": "25 december 2026",
+  "gecontroleerd": "28 december 2026",
   "sets": {
    "gibit": {
     "code": "gibit",
@@ -714,7 +714,7 @@
        "D2.MIN.05"
       ],
       "artikel": "6",
-      "oordeel": "regelt",
+      "oordeel": "lichter",
       "tekst": "De provincie mag de prestatie laten toetsen, zonder dat een aanleiding nodig is. Onderzoek bij de leverancier zelf staat er niet."
      },
      {
@@ -753,9 +753,9 @@
       "eisen": [
        "D2.MIN.01"
       ],
-      "artikel": "2.1",
+      "artikel": "2.1 en 13.1",
       "oordeel": "regelt",
-      "tekst": "Algemene voorwaarden van de leverancier zijn uitgesloten."
+      "tekst": "Algemene voorwaarden van de leverancier zijn uitgesloten. Zijn personeel houdt zich bij werk voor de opdrachtgever aan de normen voor informatieveiligheid die in de overeenkomst staan. Die moeten er dus wel in staan."
      },
      {
       "eisen": [
@@ -763,7 +763,7 @@
       ],
       "artikel": "12.7",
       "oordeel": "lichter",
-      "tekst": "De leverancier meldt alleen incidenten met persoonsgegevens in zijn eigen systemen, onverwijld. Andere incidenten en kwetsbaarheden staan er niet."
+      "tekst": "De leverancier meldt incidenten onverwijld, maar alleen als hij persoonsgegevens verwerkt in systemen die niet bij de opdrachtgever staan. Andere incidenten en kwetsbaarheden staan er niet."
      },
      {
       "eisen": [
@@ -810,16 +810,40 @@
        "D2.P.09"
       ],
       "artikel": "12.6",
-      "oordeel": "regelt",
-      "tekst": "De leverancier helpt bij verzoeken van betrokkenen en verwijst hen door naar de opdrachtgever."
+      "oordeel": "lichter",
+      "tekst": "De leverancier helpt op verzoek zo spoedig mogelijk en verwijst betrokkenen door naar de opdrachtgever. Functies om verzoeken zelf af te handelen en het verwijderen na de bewaartermijn staan er niet."
      },
      {
       "eisen": [
        "D2.P.12"
       ],
-      "artikel": "12.2 en 12.3",
-      "oordeel": "regelt",
-      "tekst": "Zo nodig sluiten partijen een aparte verwerkersovereenkomst; die gaat dan voor."
+      "artikel": "12.1 tot en met 12.3",
+      "oordeel": "lichter",
+      "tekst": "Verwerkt de leverancier persoonsgegevens voor de opdrachtgever, dan is hij verwerker en is hij bereid een aparte verwerkersovereenkomst te sluiten. Die gaat dan voor. Sluit haar ook echt: verwerking op schriftelijke instructie staat er niet."
+     },
+     {
+      "eisen": [
+       "D2.MIN.02"
+      ],
+      "artikel": "9.1",
+      "oordeel": "lichter",
+      "tekst": "Beide partijen wijzen een contactpersoon aan voor de uitvoering. Een aanspreekpunt voor informatiebeveiliging staat er niet."
+     },
+     {
+      "eisen": [
+       "D2.MIN.05"
+      ],
+      "artikel": "4.1",
+      "oordeel": "lichter",
+      "tekst": "De opdrachtgever mag de diensten keuren of laten keuren, en de leverancier werkt mee. Onderzoek naar de beveiliging bij de leverancier zelf staat er niet."
+     },
+     {
+      "eisen": [
+       "D2.P.13"
+      ],
+      "artikel": "12.3",
+      "oordeel": "lichter",
+      "tekst": "De leverancier gebruikt persoonsgegevens alleen om de overeenkomst uit te voeren. Verwijderen staat er niet."
      }
     ]
    },
@@ -858,8 +882,24 @@
        "D2.P.12"
       ],
       "artikel": "4.5",
-      "oordeel": "regelt",
-      "tekst": "De leverancier is bereid een aparte verwerkersovereenkomst te sluiten; die gaat dan voor."
+      "oordeel": "lichter",
+      "tekst": "De leverancier houdt zich aan de AVG en is bereid een aparte verwerkersovereenkomst te sluiten. Die gaat dan voor. Sluit haar ook echt: verwerking op schriftelijke instructie staat er niet."
+     },
+     {
+      "eisen": [
+       "D2.MIN.02"
+      ],
+      "artikel": "6.1",
+      "oordeel": "lichter",
+      "tekst": "Beide partijen wijzen een contactpersoon aan voor de uitvoering. Een aanspreekpunt voor informatiebeveiliging staat er niet."
+     },
+     {
+      "eisen": [
+       "D3.OT.04"
+      ],
+      "artikel": "17.1",
+      "oordeel": "lichter",
+      "tekst": "De leverancier geeft op verzoek documentatie over de eigenschappen en het gebruik. Netwerktekeningen, configuratie en bijwerken na een wijziging staan er niet."
      }
     ]
    }
@@ -948,9 +988,9 @@
    "D2.P.11"
   ],
   "aantal_bronnen": 6113,
-  "versie": "0.22",
-  "code": "b94aa266",
-  "gebouwd_op": "2026-12-28T10:25:48Z",
+  "versie": "0.23",
+  "code": "9ace942e",
+  "gebouwd_op": "2026-12-28T11:45:01Z",
   "adres": "https://keeshint.github.io/Inkoop-wizard/",
   "verhuisd_naar": "",
   "gebouwd": "2026-12-28"
@@ -54508,9 +54548,9 @@
     "AVG:5-lid-1-sub-e"
    ],
    "opmerkingen": [
-    "Nieuw op 28 december 2026 na een LinkedIn-discussie over kerstpakketten: geen verwerker betekent niet dat afspraken over gegevens overbodig zijn. De AVG verplicht deze contractafspraak niet; doelbinding en opslagbeperking gelden wel rechtstreeks voor de leverancier."
+    "Nieuw op 28 december 2026, beoordeeld door Kees Hintzbergen op 28 december 2026. Aanleiding is een discussie over kerstpakketten: geen verwerker betekent niet dat afspraken over gegevens overbodig zijn. De AVG verplicht deze contractafspraak niet; doelbinding en opslagbeperking gelden wel rechtstreeks voor de leverancier."
    ],
-   "status": "concept"
+   "status": "beoordeeld"
   }
  ],
  "eisen_per_bron": {
