@@ -988,9 +988,9 @@
    "D2.P.11"
   ],
   "aantal_bronnen": 6113,
-  "versie": "0.23",
-  "code": "9ace942e",
-  "gebouwd_op": "2026-12-28T11:45:01Z",
+  "versie": "0.24",
+  "code": "b3e5ea21",
+  "gebouwd_op": "2026-12-28T13:45:23Z",
   "adres": "https://keeshint.github.io/Inkoop-wizard/",
   "verhuisd_naar": "",
   "gebouwd": "2026-12-28"
@@ -1047,6 +1047,188 @@
   {
    "id": "privacy",
    "label": "Privacy (AVG, verwerkersovereenkomst)"
+  }
+ ],
+ "onderwerpen": [
+  {
+   "id": "voorbereiding",
+   "label": "Beleid en voorbereiding van de inkoop",
+   "eisen": [
+    "D1.01",
+    "D1.02",
+    "D1.03",
+    "D1.07",
+    "D1.13"
+   ]
+  },
+  {
+   "id": "afspraken",
+   "label": "Afspraken, bewijs en controle",
+   "eisen": [
+    "D2.MIN.01",
+    "D2.MIN.02",
+    "D2.MIN.04",
+    "D2.MIN.09",
+    "D2.01",
+    "D2.MIN.05",
+    "D2.16",
+    "D3.OT.05",
+    "D1.04",
+    "D1.05",
+    "D1.10"
+   ]
+  },
+  {
+   "id": "keten",
+   "label": "Leverancier en toeleveringsketen",
+   "eisen": [
+    "D2.08",
+    "D2.MIN.07",
+    "D2.17",
+    "D1.08",
+    "D1.11",
+    "D1.12"
+   ]
+  },
+  {
+   "id": "personeel",
+   "label": "Personeel en geheimhouding",
+   "eisen": [
+    "D2.05",
+    "D2.13"
+   ]
+  },
+  {
+   "id": "toegang",
+   "label": "Toegang en rechten",
+   "eisen": [
+    "D3.S.06",
+    "D3.P.03",
+    "D3.S.07",
+    "D3.P.04",
+    "D3.S.12",
+    "D3.OT.01"
+   ]
+  },
+  {
+   "id": "gegevens",
+   "label": "Bescherming van gegevens",
+   "eisen": [
+    "D3.S.08",
+    "D3.P.05",
+    "D3.S.09",
+    "D3.P.06",
+    "D3.S.11",
+    "D3.S.18"
+   ]
+  },
+  {
+   "id": "incidenten",
+   "label": "Logging en incidenten",
+   "eisen": [
+    "D2.MIN.03",
+    "D3.S.13",
+    "D3.S.02",
+    "D3.P.02"
+   ]
+  },
+  {
+   "id": "kwetsbaarheden",
+   "label": "Kwetsbaarheden, updates en testen",
+   "eisen": [
+    "D3.MIN.02",
+    "D3.P.08",
+    "D3.P.07",
+    "D3.MIN.04",
+    "D3.S.17"
+   ]
+  },
+  {
+   "id": "wijzigingen",
+   "label": "Ontwikkeling, configuratie en wijzigingen",
+   "eisen": [
+    "D3.MIN.01",
+    "D2.12",
+    "D3.P.13",
+    "D2.11",
+    "D3.S.14",
+    "D3.OT.04"
+   ]
+  },
+  {
+   "id": "continuiteit",
+   "label": "Continuïteit, back-up en exit",
+   "eisen": [
+    "D3.S.01",
+    "D3.S.15",
+    "D3.P.16",
+    "D2.09",
+    "D2.18",
+    "D2.MIN.06",
+    "D2.15"
+   ]
+  },
+  {
+   "id": "netwerk",
+   "label": "Netwerk, locaties en apparatuur",
+   "eisen": [
+    "D3.OT.02",
+    "D3.NEN.05",
+    "D3.S.16",
+    "D3.OT.03"
+   ]
+  },
+  {
+   "id": "soevereiniteit",
+   "label": "Nationale veiligheid, rubricering en locatie van gegevens",
+   "eisen": [
+    "D1.18",
+    "D1.20",
+    "D2.MIN.08",
+    "D2.14",
+    "D3.S.04",
+    "D2.CADA.02",
+    "D3.CADA.01"
+   ]
+  },
+  {
+   "id": "privacy",
+   "label": "Privacy en zorggegevens",
+   "eisen": [
+    "D2.P.12",
+    "D2.P.13",
+    "D2.P.09",
+    "D3.SN.03",
+    "D3.NEN.02",
+    "D3.NEN.03"
+   ]
+  },
+  {
+   "id": "ai",
+   "label": "Algoritmen en AI",
+   "eisen": [
+    "D2.AI.03",
+    "D2.AI.04",
+    "D2.AI.05",
+    "D3.AI.01",
+    "D3.AI.02",
+    "D3.AI.03",
+    "D1.14",
+    "D1.15",
+    "D1.16",
+    "D1.17",
+    "D1.19"
+   ]
+  },
+  {
+   "id": "standaarden",
+   "label": "Open standaarden en archief",
+   "eisen": [
+    "D3.OS.01",
+    "D1.21",
+    "D3.AR.01",
+    "D3.AR.02"
+   ]
   }
  ],
  "regels": {

@@ -822,6 +822,27 @@
     return h;
   }
 
+  // ---------- indeling: op onderwerp (elke eis één keer) of op bron (een eis onder elke norm waarop hij steunt) ----------
+  const opBron = () => T.indeling === "bron";
+  // groepen {code, naam, eisen}; geldt voor het scherm, de PDF, Excel en de CSV
+  function groepen(sel) {
+    const g = opBron()
+      ? Object.keys(D.kaders).filter(c => !T.filter.kaders.length || T.filter.kaders.includes(c)).map(c => ({ code: c, naam: D.kaders[c].naam, eisen: sel.filter(e => kadersVan(e).includes(c)) }))
+        .concat(T.filter.kaders.length ? [] : [{ code: ZONDER_NORM, naam: "Zonder norm: eigen risicoanalyse", eisen: sel.filter(e => !kadersVan(e).length) }])
+      : D.onderwerpen.map(o => ({ code: "o-" + o.id, naam: o.label, eisen: o.eisen.map(id => sel.find(e => e.id === id)).filter(Boolean) }));
+    return g.filter(x => x.eisen.length);
+  }
+  const bronTekst = (e, code) => bronnenVan(e).filter(b => D.bronnen[b].kader === code).map(b => { const x = D.bronnen[b]; const t = x.tekst || x.titel; return bronMetPlicht(e)(b) + (t ? ": " + t : ""); }).join("\n");
+  // op onderwerp: de volledige lijsten uit een norm staan apart onder de onderwerpen
+  function onderwerpLijsten(sel, w, niv) {
+    const L = groepen(sel).map(g => ({ code: g.code, naam: g.naam, tel: [meervoud(g.eisen.length, "eis", "eisen")], inhoud: () => g.eisen.map(e => kaart(e, niv)).join("") }));
+    const bio2 = metOpdrachtgever() ? bio2Gefilterd(w) : null, cbb = metOpdrachtgever() ? cbbArtikelen() : null, abro = metOpdrachtnemer() ? abroGefilterd(w) : null;
+    if (bio2) L.push({ code: "v-bio2", naam: "Eigen organisatie: alle beheersmaatregelen (BIO2 en ISO 27002)", tel: [meervoud(bio2.length, "overheidsmaatregel", "overheidsmaatregelen")], inhoud: () => bio2Html(w) });
+    if (cbb) L.push({ code: "v-cbb", naam: "Eigen organisatie: zorgplicht uit het Cbb", tel: [meervoud(cbb.length, "artikel", "artikelen")], inhoud: () => cbbHtml() });
+    if (abro && abro.length) L.push({ code: "v-abro", naam: "ABRO 2026 (letterlijke tekst)", tel: [meervoud(abro.length, "ABRO-eis", "ABRO-eisen")], inhoud: () => abroHtml(w) });
+    return L;
+  }
+
   // ---------- eisenset per doelgroep ----------
   const VOOR = {
     opdrachtgever: { label: "Eigen organisatie", kort: "Eigen organisatie", domeinen: ["D1"], uitleg: "Wat de eigen organisatie regelt: de D1-eisen en, bij een BIO2-organisatie, alle beheersmaatregelen uit ISO 27002 met de overheidsmaatregelen uit de BIO2, of bij een bedrijf onder de Cbw de zorgplichtartikelen uit het Cbb." },
@@ -1011,15 +1032,19 @@
   function resultaatHtml() {
     const w = waarden(); const doms = VOOR[voor()].domeinen; const basis = selectie().filter(e => doms.includes(e.domein));
     const sel = basis.filter(filterOk); const aan = sel.filter(toegepast); const niv = w.belangniveau || "n1";
-    const lijsten = normLijsten(sel, w); const allesOpen = lijsten.every(l => T.open.includes(l.code));
+    const lijsten = opBron() ? normLijsten(sel, w).map(l => ({ ...l, inhoud: () => normInhoud(l, w, niv) })) : onderwerpLijsten(sel, w, niv);
+    const perBron = sel.reduce((n, e) => n + (kadersVan(e).length || 1), 0); const telling = opBron() ? `${perBron} ${perBron === 1 ? "regel" : "regels"}` : `${sel.length} ${sel.length === 1 ? "eis" : "eisen"}`; const allesOpen = lijsten.every(l => T.open.includes(l.code));
     return `<h2>Eisen voor ${esc(T.p.projectnaam || "deze inkoop")}${T.p.organisatie ? " · " + esc(T.p.organisatie) : ""}</h2>
       <div class="knoppen noprint"><button id="terug">Antwoorden wijzigen</button><span>
-        <button id="excel">Download Excel</button> <button id="csv">Download CSV</button> <button id="pdf">Afdrukken of PDF</button>
+        <button id="excel">Download Excel (${telling})</button> <button id="csv">Download CSV</button> <button id="pdf">Afdrukken of PDF</button>
         <button id="bewaar">Antwoorden opslaan</button> <label class="noprint" style="font-size:.85rem">Antwoorden laden <input type="file" id="laad" accept=".json"></label></span></div>
       <div class="noprint">
       <div class="uitkomst"><strong>Eisen voor:</strong>
         <div class="opties" style="margin-top:6px">${["opdrachtnemer", "opdrachtgever", "beide"].map(k => `<label><input type="radio" name="voor" value="${k}" ${voor() === k ? "checked" : ""}>${esc(VOOR[k].kort)}</label>`).join("")}</div>
         <p class="uitleg" style="margin:6px 0 0">${esc(VOOR[voor()].uitleg)} De keuze geldt voor het scherm, de PDF, Excel en de CSV.</p></div>
+      <div class="uitkomst"><strong>Indeling:</strong>
+        <div class="opties" style="margin-top:6px">${[["onderwerp", `Op onderwerp: elke eis één keer <span class="mono">${sel.length}</span>`], ["bron", `Op bron: alle eisen per norm <span class="mono">${perBron}</span>`]].map(([k, t]) => `<label><input type="radio" name="indeling" value="${k}" ${opBron() === (k === "bron") ? "checked" : ""}>${t}</label>`).join("")}</div>
+        <p class="uitleg" style="margin:6px 0 0">${opBron() ? "Een eis die op meer normen steunt, staat onder elk van die normen. In Excel staat er per norm bij welk artikel of welke maatregel het is." : "Gelijke eisen uit verschillende normen zijn samengevoegd. Bij elke eis staan de bronnen."} De keuze geldt voor het scherm, de PDF, Excel en de CSV. Wat u bij een eis kiest, geldt in beide indelingen.</p></div>
       ${meldingen().map(m => `<p class="melding-pve"><strong>Let op.</strong> ${esc(m)}</p>`).join("")}
       ${uitklap("_kop", "Projectgegevens en gemaakte keuzes", "", () => kopHtml(false))}
       <div class="samenvatting">
@@ -1033,27 +1058,26 @@
       ${filterHtml(basis)}
       ${voorrangTekst() ? `<p class="uitkomst"><strong>Hoe de normen zich verhouden.</strong> ${esc(voorrangTekst())}</p>` : ""}
       ${vwSamenvatting() ? `<p class="uitkomst"><strong>Uw inkoopvoorwaarden${vwSet() ? ` (${esc(vwSet().naam)})` : ""}.</strong> ${esc(vwSamenvatting())}</p>` : ""}
-      <h3>Eisen per norm</h3>
-      <div class="rij"><span class="uitleg" style="flex:1">Een eis kan op meer normen steunen en staat dan onder elk van die normen. Wat u bij een eis kiest, geldt overal. In de PDF en de volledige download staat elke eis één keer.</span>
+      <h3>${opBron() ? "Eisen per norm" : "Eisen per onderwerp"}</h3>
+      <div class="rij"><span class="uitleg" style="flex:1"></span>
         ${lijsten.length ? `<button id="alles">${allesOpen ? "Alles inklappen" : "Alles uitklappen"}</button>` : ""}</div>
       ${metOpdrachtnemer() && !abroSet(w) ? abroHtml(w) : ""}
-      ${lijsten.length ? lijsten.map(l => uitklap(l.code, l.naam, l.tel.join(" en "), () => normInhoud(l, w, niv))).join("") : `<p class="leeg">Geen eisen binnen het filter.</p>`}
+      ${!opBron() && metOpdrachtnemer() ? zorgplichtHtml() + doraHtml() : ""}
+      ${lijsten.length ? lijsten.map(l => uitklap(l.code, l.naam, l.tel.join(" en "), l.inhoud)).join("") : `<p class="leeg">Geen eisen binnen het filter.</p>`}
       <p class="uitleg">${niveauUitleg(w, niv)}</p>
       </div>
       <div class="alleenprint" id="afdruk"></div>`;
   }
   const niveauUitleg = (w, niv) => `Verplichte eisen volgen uit een wet of kader dat voor uw organisatie geldt. Normatieve eisen kun je met motivering buiten toepassing laten. ${w.belangniveau ? `De verificatie hoort bij belangniveau ${BELANG_LABEL[niv]}.` : "Het belangniveau is nog niet bepaald; de verificatie toont alle niveaus."}`;
-  // PDF en afdruk: elke eis één keer, per domein; wordt gevuld vlak voor het afdrukken
+  // PDF en afdruk: in de gekozen indeling; wordt gevuld vlak voor het afdrukken
   function afdrukHtml() {
     const w = waarden(); const doms = VOOR[voor()].domeinen; const sel = selectie().filter(e => doms.includes(e.domein)).filter(filterOk); const niv = w.belangniveau || "n1";
     let h = `${kopHtml(true)}<h3>Eisenset voor: ${esc(VOOR[voor()].label.toLowerCase())} (${sel.length} eisen)</h3><p class="uitleg">${niveauUitleg(w, niv)} ${esc(voorrangTekst())}</p>`;
     if (metOpdrachtnemer()) h += zorgplichtHtml() + doraHtml();
-    if (voor() === "beide") h += `<h3 style="border-top:2px solid var(--navy);padding-top:10px">Deel 1: eigen organisatie</h3>`;
-    for (const d of doms) {
-      if (d === "D2" && voor() === "beide") h += bio2Html(w) + `<h3 style="border-top:2px solid var(--navy);padding-top:10px;margin-top:28px">Deel 2: leverancier</h3>`;
-      const lijst = sel.filter(e => e.domein === d);
-      h += `<h3 style="font-size:.98rem">${DOMEINEN[d][0]} (${lijst.length})</h3><p class="uitleg">${DOMEINEN[d][1]}</p>` + (lijst.length ? lijst.map(e => kaart(e, niv)).join("") : `<p class="leeg">Geen eisen van toepassing.</p>`);
-    }
+    const deel = (lijst) => groepen(lijst).map(g => `<h3 style="font-size:.98rem">${esc(g.naam)} (${g.eisen.length})</h3>` + g.eisen.map(e => kaart(e, niv)).join("")).join("") || `<p class="leeg">Geen eisen van toepassing.</p>`;
+    if (voor() === "beide") h += `<h3 style="border-top:2px solid var(--navy);padding-top:10px">Deel 1: eigen organisatie</h3>` + deel(sel.filter(e => e.domein === "D1")) + bio2Html(w)
+      + `<h3 style="border-top:2px solid var(--navy);padding-top:10px;margin-top:28px">Deel 2: leverancier</h3>` + deel(sel.filter(e => e.domein !== "D1"));
+    else h += deel(sel);
     if (voor() === "opdrachtgever") h += bio2Html(w);
     if (metOpdrachtnemer()) h += abroHtml(w);
     return h;
@@ -1186,15 +1210,15 @@
 
   // ---------- export ----------
   // de inhoud van de export, los van de vorm: CSV en Excel gebruiken dezelfde gegevens
-  const EXPORTKOLOMMEN = ["id", "domein", "categorie", "titel", "eis", "pve_tekst", "niveau", "moscow", "toepassen", "motivering", "verificatie", "bronnen", "keuze_opdrachtgever", "inkoopvoorwaarden"];
+  const EXPORTKOLOMMEN = ["id", "domein", "categorie", "titel", "eis", "pve_tekst", "niveau", "moscow", "toepassen", "motivering", "verificatie", "bronnen", "keuze_opdrachtgever", "inkoopvoorwaarden", "groep", "bron_vindplaats"];
   function exportGegevens() {
     const w = waarden(); const doms = VOOR[voor()].domeinen;
-    const kop = [["Eisenset voor", VOOR[voor()].label]].concat(filterActief() ? [["Filter", filterTekst()]] : [], PROJECTVELDEN.map(v => [v.label, T.p[v.k]]),
+    const kop = [["Eisenset voor", VOOR[voor()].label], ["Indeling", opBron() ? "Op bron: een eis staat onder elke norm waarop hij steunt" : "Op onderwerp: elke eis één keer"]].concat(filterActief() ? [["Filter", filterTekst()]] : [], PROJECTVELDEN.map(v => [v.label, T.p[v.k]]),
       [["Onderbouwing", onderbouwingTekst()], ["Grondslag", grondslagTekst()], ...(voorrangTekst() ? [["Verhouding tussen de normen", voorrangTekst()]] : []), ...(vwSamenvatting() ? [["Inkoopvoorwaarden", vwSamenvatting()]] : [])], meldingen().map(m => ["Let op", m]), versiecontrole.soort === "verouderd" ? [["Let op", "Gemaakt met een verouderde versie van de tool: " + versieTekst() + "."]] : []);
-    const eisen = selectie().filter(e => doms.includes(e.domein)).filter(filterOk).map(e => {
+    const eisen = groepen(selectie().filter(e => doms.includes(e.domein)).filter(filterOk)).flatMap(g => g.eisen.map(e => [e, g])).map(([e, g]) => {
       const k = keuze(e);
       return [e.id, e.domein, catLabel[e.categorie], e.titel, tekstVan(e, "eis"), tekstVan(e, "pve_tekst"), effNiveau(e), effMoscow(e),
-        toegepast(e) ? "ja" : "nee", k.motivering || "", verificatieTekst(e), (heeftGrondslag(e) ? [] : ["eigen risicoanalyse"]).concat(bronnenVan(e).map(bronMetPlicht(e))).join(" | "), eigenKeuzeTekst(e), vwTekst(e)];
+        toegepast(e) ? "ja" : "nee", k.motivering || "", verificatieTekst(e), (heeftGrondslag(e) ? [] : ["eigen risicoanalyse"]).concat(bronnenVan(e).map(bronMetPlicht(e))).join(" | "), eigenKeuzeTekst(e), vwTekst(e), g.naam, opBron() ? bronTekst(e, g.code) : ""];
     });
     const bio2 = [], abro = [];
     if (metOpdrachtgever() && bio2Gefilterd(w)) for (const x of bio2Beheers(bio2Gefilterd(w))) {
@@ -1228,9 +1252,10 @@
       leeg, { stijl: "tussenkop", cellen: ["Gemaakte keuzes"] }, { stijl: "kop", cellen: ["Stap", "Code", "Vraag", "Antwoord"] },
       ...g.keuzes.map(r => ({ stijl: "cel", stijlen: ["cel", "cel", "cel", "vet"], cellen: r })),
       leeg, { stijl: "gewoon", cellen: ["Versie van de tool", "", `${versieTekst()}. Concept; de inhoud is nog niet vastgesteld.`] }] };
-    const EISKOP = ["Code", "Titel", "Eis", "Tekst voor het programma van eisen", "Niveau", "MoSCoW", "Toepassen", "Motivering", "Verificatie", "Keuze van de opdrachtgever, geen norm", "Wat de inkoopvoorwaarden regelen", "Bronnen", "Categorie"];
-    const eisblad = (bladnaam, rijen) => ({ naam: bladnaam, kop: 1, vast: 2, breedtes: [13, 32, 62, 62, 12, 10, 11, 28, 42, 34, 44, 42, 26],
-      rijen: [{ stijl: "kop", cellen: EISKOP }, ...rijen.map(r => ({ stijl: "cel", stijlen: ["vet", "vet"], cellen: [r[0], r[3], r[4], r[5], r[6], r[7], r[8], r[9], r[10], String(r[12] || "").split(" | ").join("\n"), r[13] || "", r[11].split(" | ").join("\n"), r[2]] }))] });
+    const bron = opBron();
+    const EISKOP = [bron ? "Bron" : "Onderwerp", "Code", "Titel", "Eis", "Tekst voor het programma van eisen", ...(bron ? ["Artikel of maatregel in deze bron"] : []), "Niveau", "MoSCoW", "Toepassen", "Motivering", "Verificatie", "Keuze van de opdrachtgever, geen norm", "Wat de inkoopvoorwaarden regelen", "Bronnen", "Categorie"];
+    const eisblad = (bladnaam, rijen) => ({ naam: bladnaam, kop: 1, vast: 3, breedtes: [24, 13, 30, 62, 62, ...(bron ? [62] : []), 12, 10, 11, 28, 42, 34, 44, 42, 26],
+      rijen: [{ stijl: "kop", cellen: EISKOP }, ...rijen.map(r => ({ stijl: "cel", stijlen: ["cel", "vet", "vet"], cellen: [r[14], r[0], r[3], r[4], r[5], ...(bron ? [r[15]] : []), r[6], r[7], r[8], r[9], r[10], String(r[12] || "").split(" | ").join("\n"), r[13] || "", r[11].split(" | ").join("\n"), r[2]] }))] });
     const bladen = [overzicht];
     const lev = g.eisen.filter(r => r[1] !== "D1"), eigen = g.eisen.filter(r => r[1] === "D1");
     if (metOpdrachtnemer()) bladen.push(eisblad("Eisen leverancier", lev));
@@ -1296,7 +1321,7 @@
   // ---------- events ----------
   function koppel() {
     const w = $("wizard");
-    w.querySelectorAll("input[type=radio]:not([name=voor])").forEach(r => r.addEventListener("change", () => { 
+    w.querySelectorAll("input[type=radio]:not([name=voor]):not([name=indeling])").forEach(r => r.addEventListener("change", () => { 
       T.a[r.name] = r.value; if (T.auto) delete T.auto[r.name]; bewaar(); const y = window.scrollY; render(); window.scrollTo(0, y);
       const n = w.querySelector(`input[name="${r.name}"][value="${r.value}"]`); if (n) n.focus({ preventScroll: true });
       const pv = popupVraag(vraagDef(r.name) || {}); if (pv && r.value === pv.popup_bij && !T.a[pv.sleutel]) openPopup(pv); }));   // toetsenbord: blijf op dezelfde plek
@@ -1340,6 +1365,7 @@
     w.querySelectorAll("[data-fmoscow]").forEach(c => c.addEventListener("change", () => zetFilter("moscow", c.dataset.fmoscow, c.checked)));
     const fw = $("filter-wis"); if (fw) fw.addEventListener("click", () => { T.filter = { kaders: [], moscow: [] }; bewaar(); const y = window.scrollY; render(); window.scrollTo(0, y); });
     w.querySelectorAll("input[name=voor]").forEach(r => r.addEventListener("change", () => { T.voor = r.value; bewaar(); render(); }));
+    w.querySelectorAll("input[name=indeling]").forEach(r => r.addEventListener("change", () => { T.indeling = r.value; bewaar(); const y = window.scrollY; render(); window.scrollTo(0, y); const f = w.querySelector(`input[name=indeling][value=${r.value}]`); if (f) f.focus({ preventScroll: true }); }));
     const pd = $("pdf"); if (pd) pd.addEventListener("click", () => window.print());
     const bw = $("bewaar"); if (bw) bw.addEventListener("click", () => download(new Blob([JSON.stringify(T, null, 1)], { type: "application/json" }), `inkoopselectietool-${bestandsnaam()}.json`));
     const ld = $("laad"); if (ld) ld.addEventListener("change", async () => { try { T = normaliseer(JSON.parse(await ld.files[0].text())); bewaar(); render(); } catch (e) { alert("Dit bestand kan niet worden gelezen."); } });
@@ -1370,7 +1396,7 @@
       <ol>
         <li>Vul de projectgegevens in.</li>
         <li>Beantwoord de vragen per stap. Afhankelijk van uw antwoorden verschijnen extra stappen, zoals het te beschermen belang van het eigen systeem en de reikwijdte van de ABRO.</li>
-        <li>Bekijk de eisenset. Elke norm heeft een eigen lijst die u uitklapt. Pas per eis zo nodig MoSCoW aan, of laat een normatieve eis met motivering buiten toepassing.</li>
+        <li>Bekijk de eisenset. Kies de indeling op onderwerp (elke eis één keer) of op bron (alle eisen per norm) en klap een lijst uit. Pas per eis zo nodig MoSCoW aan, of laat een normatieve eis met motivering buiten toepassing.</li>
         <li>Kies voor wie de eisenset is: de leverancier (eisen aan de leverancier, aan het product of de dienst en eventueel de ABRO), de eigen organisatie (D1-eisen en de BIO2) of beide.</li>
         <li>Exporteer naar Excel, CSV of PDF. Bovenaan staan de projectgegevens en uw keuzes, daarna de eisen.</li>
         <li>Sla uw antwoorden op als bestand om later verder te gaan of ze te delen.</li>

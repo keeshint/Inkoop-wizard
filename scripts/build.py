@@ -363,6 +363,11 @@ def main():
             k["link"] = links[c]
         elif k["soort"] != "intern":
             sys.exit(f"model/bronlinks.yaml: geen adres voor kader {c}")
+    # indeling op onderwerp: elke eis precies één keer
+    onderwerpen = yaml.safe_load((ROOT / "model" / "onderwerpen.yaml").read_text(encoding="utf-8"))["onderwerpen"]
+    ingedeeld = [i for o in onderwerpen for i in o["eisen"]]
+    if sorted(ingedeeld) != sorted(e["id"] for e in eisen):
+        sys.exit(f"model/onderwerpen.yaml: ontbreekt, onbekend of dubbel: {sorted(set(ingedeeld) ^ {e['id'] for e in eisen}) or sorted({i for i in ingedeeld if ingedeeld.count(i) > 1})}")
     # vraag H: wat de gekozen inkoopvoorwaarden al regelen
     iv = yaml.safe_load((ROOT / "model" / "inkoopvoorwaarden.yaml").read_text(encoding="utf-8"))
     eis_ids, codes_h = {e["id"] for e in eisen}, {o["waarde"] for s in stappen for q in s["vragen"] if q["sleutel"] == "inkoopvw" for o in q["opties"]}
@@ -385,6 +390,7 @@ def main():
         "inkoopvoorwaarden": {"status": iv["status"], "gecontroleerd": iv["gecontroleerd"], "sets": {s["code"]: s for s in iv["sets"]}},
         "meta": {"aantal_eisen": len(eisen), "vervallen_eisen": vervallen, "aantal_bronnen": len(bronnen)},
         "categorieen": cats,
+        "onderwerpen": onderwerpen,
         "regels": regels,
         "stappen": stappen,
         "kaders": kaders,
