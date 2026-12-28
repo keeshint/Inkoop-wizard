@@ -27,7 +27,7 @@ per_niveau:
   n3: >-
     De exitprocedure staat in het contract en de export is bij acceptatie getest.
 aanvullingen:
-- als: privacy
+- als: verwerker
   tekst: >-
     Persoonsgegevens worden, naar keuze van de opdrachtgever, teruggegeven of gewist, tenzij een wet bewaring
     verplicht.
@@ -75,6 +75,9 @@ bronnen:
 - Archiefregeling:4.2
 grondslag_oorspronkelijk: Cbb art. 10 lid 2 | BIO2 5.20.06 | UV 2024/2690 Bijlage 5.1.4 sub h
 opmerkingen:
+- >-
+  Sinds 28 december 2026 geldt de aanvulling over persoonsgegevens alleen als de leverancier verwerker is of dat nog niet bekend is (vraag Ca;
+  akkoord Kees Hintzbergen).
 - >-
   De aanvulling voor de overheid is van 24 december 2026 en op die dag beoordeeld door Kees Hintzbergen. De opdrachtgever maakt
   zelf de verklaring van migratie en van vernietiging op; de leverancier levert de gegevens daarvoor.

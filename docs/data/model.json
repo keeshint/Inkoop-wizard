@@ -866,7 +866,7 @@
   }
  },
  "meta": {
-  "aantal_eisen": 89,
+  "aantal_eisen": 90,
   "vervallen_eisen": [
    "D2.ABRO.01",
    "D2.ABRO.02",
@@ -948,12 +948,12 @@
    "D2.P.11"
   ],
   "aantal_bronnen": 6113,
-  "versie": "0.21",
-  "code": "4568f305",
-  "gebouwd_op": "2026-12-24T23:20:02Z",
+  "versie": "0.22",
+  "code": "b94aa266",
+  "gebouwd_op": "2026-12-28T10:25:48Z",
   "adres": "https://keeshint.github.io/Inkoop-wizard/",
   "verhuisd_naar": "",
-  "gebouwd": "2026-12-24"
+  "gebouwd": "2026-12-28"
  },
  "categorieen": [
   {
@@ -1114,6 +1114,69 @@
        "vraag": "nen7510",
        "in": [
         "ja"
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "verwerker",
+    "omschrijving": "De leverancier is verwerker, of dat is nog niet vastgesteld (AVG art. 28)",
+    "voorwaarde": {
+     "alle": [
+      {
+       "een_van": [
+        {
+         "vraag": "privacy",
+         "in": [
+          "basis",
+          "bijzonder"
+         ]
+        },
+        {
+         "vraag": "nen7510",
+         "in": [
+          "ja"
+         ]
+        }
+       ]
+      },
+      {
+       "vraag": "verwerkersrol",
+       "in": [
+        "verwerker",
+        "onbekend"
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "zelf_verantwoordelijk",
+    "omschrijving": "De leverancier bepaalt zelf doel en middelen en is dus zelf verwerkingsverantwoordelijke",
+    "voorwaarde": {
+     "alle": [
+      {
+       "een_van": [
+        {
+         "vraag": "privacy",
+         "in": [
+          "basis",
+          "bijzonder"
+         ]
+        },
+        {
+         "vraag": "nen7510",
+         "in": [
+          "ja"
+         ]
+        }
+       ]
+      },
+      {
+       "vraag": "verwerkersrol",
+       "in": [
+        "zelf"
        ]
       }
      ]
@@ -2275,7 +2338,7 @@
     {
      "sleutel": "privacy",
      "code": "C",
-     "vraag": "Worden persoonsgegevens verwerkt (AVG art. 28)?",
+     "vraag": "Bevat of gebruikt het product of de dienst persoonsgegevens?",
      "toelichting": "Bijzondere persoonsgegevens zijn bijvoorbeeld gegevens over gezondheid, geloof of etnische afkomst (AVG art. 9). Het BSN en strafrechtelijke gegevens horen daar niet bij, maar hebben eigen regels: UAVG art. 46 en art. 31 tot en met 33.",
      "vooraf": [
       {
@@ -2302,6 +2365,66 @@
       {
        "waarde": "bijzonder",
        "label": "Bijzondere persoonsgegevens"
+      }
+     ]
+    },
+    {
+     "sleutel": "verwerkersrol",
+     "code": "Ca",
+     "vraag": "Wat doet de leverancier met die persoonsgegevens?",
+     "toelichting": "Niet elke leverancier die persoonsgegevens ziet, is verwerker. Het gaat om wat hij feitelijk doet en wie het doel en de belangrijkste middelen bepaalt (AVG art. 4 en 28; EDPB-richtsnoeren 07/2020, randnummers 76 tot en met 84). Ook als verwerken niet het hoofddoel van de dienst is, kan hij verwerker zijn. Bij twijfel beslist uw privacy officer of functionaris gegevensbescherming mee.",
+     "lijst": true,
+     "tonen_als": {
+      "een_van": [
+       {
+        "vraag": "privacy",
+        "in": [
+         "basis",
+         "bijzonder"
+        ]
+       },
+       {
+        "vraag": "nen7510",
+        "in": [
+         "ja"
+        ]
+       }
+      ]
+     },
+     "vooraf": [
+      {
+       "als": {
+        "vraag": "type",
+        "in": [
+         "saas",
+         "iaas",
+         "managed"
+        ]
+       },
+       "waarde": "verwerker",
+       "reden": "Bij SaaS, IaaS en een beheerde dienst staan de gegevens meestal bij de leverancier of kan hij er structureel bij."
+      }
+     ],
+     "opties": [
+      {
+       "waarde": "verwerker",
+       "label": "Hij verwerkt ze voor ons of kan er structureel bij",
+       "toelichting": "Bijvoorbeeld hosting, technisch beheer of support met toegang. De leverancier is dan verwerker."
+      },
+      {
+       "waarde": "geen",
+       "label": "Hij kan er niet bij, of hooguit toevallig",
+       "toelichting": "Bijvoorbeeld software in eigen beheer, of een specialist die één keer een fout oplost. Hij is dan geen verwerker."
+      },
+      {
+       "waarde": "zelf",
+       "label": "Hij gebruikt ze voor zijn eigen dienst en bepaalt zelf hoe",
+       "toelichting": "Bijvoorbeeld een taxibedrijf of een bezorgdienst. Hij is dan zelf verwerkingsverantwoordelijke."
+      },
+      {
+       "waarde": "onbekend",
+       "label": "Dat weten we nog niet",
+       "toelichting": "De eisen voor een verwerker blijven staan tot het antwoord bekend is."
       }
      ]
     },
@@ -51810,7 +51933,7 @@
    },
    "aanvullingen": [
     {
-     "als": "privacy",
+     "als": "verwerker",
      "tekst": "Een subverwerker wordt alleen ingezet na voorafgaande specifieke of algemene schriftelijke toestemming; bij algemene toestemming kan de opdrachtgever bezwaar maken. De subverwerker is gebonden aan dezelfde verplichtingen als de leverancier."
     },
     {
@@ -51850,6 +51973,7 @@
    ],
    "grondslag_oorspronkelijk": "BIO2 5.21.02–5.21.04 | Cbw art. 21 lid 4 | UV 2024/2690 Bijlage 5.1.4 sub g | ISO 27002:2022 §5.21",
    "opmerkingen": [
+    "Sinds 28 december 2026 geldt de aanvulling over persoonsgegevens alleen als de leverancier verwerker is of dat nog niet bekend is (vraag Ca; akkoord Kees Hintzbergen).",
     "De aanvulling voor DORA is van 23 december 2026, beoordeeld door Kees Hintzbergen op 24 december 2026."
    ],
    "status": "beoordeeld"
@@ -52407,7 +52531,7 @@
    "pve_tekst": "De dienst regelt toegang op basis van rollen. Opdrachtgever kan zelf rollen toekennen, wijzigen en intrekken. Rollen en rechten zijn in te stellen volgens het principe van minimale rechten; wijzigingen in rechten worden gelogd. Overzichten van speciale rechten zijn beschikbaar, zodat opdrachtgever ze elk kwartaal kan beoordelen.",
    "aanvullingen": [
     {
-     "als": "privacy",
+     "als": "verwerker",
      "tekst": "De leverancier heeft alleen toegang tot persoonsgegevens op instructie van de opdrachtgever; elke toegang wordt gelogd."
     },
     {
@@ -52452,6 +52576,7 @@
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
    "opmerkingen": [
+    "Sinds 28 december 2026 geldt de aanvulling over persoonsgegevens alleen als de leverancier verwerker is of dat nog niet bekend is (vraag Ca; akkoord Kees Hintzbergen).",
     "De aanvulling voor zorggegevens is van 23 december 2026, beoordeeld door Kees Hintzbergen op 24 december 2026. Wkkgz art. 7 gaat over kwaliteitsbewaking en is als bron verwijderd. De jaarlijkse beoordeling van toegangsrechten is vervallen: die termijn staat niet in NEN 7510-2."
    ],
    "status": "beoordeeld"
@@ -53051,7 +53176,7 @@
    "pve_tekst": "Het product regelt toegang op basis van rollen. Opdrachtgever kan zelf rollen toekennen, wijzigen en intrekken. Rollen en rechten zijn in te stellen volgens het principe van minimale rechten; wijzigingen in rechten worden gelogd. Overzichten van speciale rechten zijn beschikbaar, zodat opdrachtgever ze elk kwartaal kan beoordelen.",
    "aanvullingen": [
     {
-     "als": "privacy",
+     "als": "verwerker",
      "tekst": "De leverancier heeft alleen toegang tot persoonsgegevens op instructie van de opdrachtgever; elke toegang wordt gelogd."
     },
     {
@@ -53096,6 +53221,7 @@
    ],
    "grondslag_oorspronkelijk": "Cbb art. 11 lid 1 | ISO 27002:2022 §5.14",
    "opmerkingen": [
+    "Sinds 28 december 2026 geldt de aanvulling over persoonsgegevens alleen als de leverancier verwerker is of dat nog niet bekend is (vraag Ca; akkoord Kees Hintzbergen).",
     "De aanvulling voor zorggegevens is van 23 december 2026, beoordeeld door Kees Hintzbergen op 24 december 2026. Wkkgz art. 7 gaat over kwaliteitsbewaking en is als bron verwijderd. De jaarlijkse beoordeling van toegangsrechten is vervallen: die termijn staat niet in NEN 7510-2."
    ],
    "status": "beoordeeld"
@@ -53465,7 +53591,7 @@
    ],
    "aanvullingen": [
     {
-     "als": "privacy",
+     "als": "verwerker",
      "tekst": "Bij een (vermoedelijk) datalek bevat de melding ook het soort persoonsgegevens, het aantal betrokkenen en een contactpersoon. De opdrachtgever beslist over melding aan de Autoriteit Persoonsgegevens."
     },
     {
@@ -53508,6 +53634,7 @@
     "CSIR:TMe5"
    ],
    "opmerkingen": [
+    "Sinds 28 december 2026 geldt de aanvulling over persoonsgegevens alleen als de leverancier verwerker is of dat nog niet bekend is (vraag Ca; akkoord Kees Hintzbergen).",
     "De CSIR als extra bron voor OT is beoordeeld in het OT-voorstel (besluit Kees Hintzbergen, 24 december 2026).",
     "24 uur staat in geen norm voor de leverancier en is daarom een voorbeeld bij een invulveld (besluit Kees Hintzbergen, 24 december 2026). De opdrachtgever moet zelf een significant incident uiterlijk binnen 24 uur melden (Cbw art. 26).",
     "Kiest de opdrachtgever bij vraag H de ARBIT-2022 met addendum, dan is het voorbeeld 12 uur, omdat het addendum die termijn noemt (besluit Kees Hintzbergen, 25 december 2026).",
@@ -53656,7 +53783,7 @@
    },
    "aanvullingen": [
     {
-     "als": "privacy",
+     "als": "verwerker",
      "tekst": "Persoonsgegevens worden, naar keuze van de opdrachtgever, teruggegeven of gewist, tenzij een wet bewaring verplicht."
     },
     {
@@ -53700,6 +53827,7 @@
    ],
    "grondslag_oorspronkelijk": "Cbb art. 10 lid 2 | BIO2 5.20.06 | UV 2024/2690 Bijlage 5.1.4 sub h",
    "opmerkingen": [
+    "Sinds 28 december 2026 geldt de aanvulling over persoonsgegevens alleen als de leverancier verwerker is of dat nog niet bekend is (vraag Ca; akkoord Kees Hintzbergen).",
     "De aanvulling voor de overheid is van 24 december 2026 en op die dag beoordeeld door Kees Hintzbergen. De opdrachtgever maakt zelf de verklaring van migratie en van vernietiging op; de leverancier levert de gegevens daarvoor.",
     "De aanvulling voor DORA is van 23 december 2026, beoordeeld door Kees Hintzbergen op 24 december 2026."
    ],
@@ -54335,7 +54463,7 @@
    ],
    "niveau": "verplicht",
    "moscow": "must",
-   "activatie": "privacy",
+   "activatie": "verwerker",
    "verificatie": {
     "n1": "Verwerkersovereenkomst getekend vóór de start.",
     "n2": "Verwerkersovereenkomst beoordeeld door de functionaris gegevensbescherming.",
@@ -54353,10 +54481,36 @@
     "Begz:5"
    ],
    "opmerkingen": [
+    "Sinds 28 december 2026 geldt deze eis alleen als de leverancier verwerker is of dat nog niet bekend is (vraag Ca; akkoord Kees Hintzbergen).",
     "De aanvulling voor zorggegevens is op 23 december 2026 verbeterd, beoordeeld door Kees Hintzbergen op 24 december 2026. De Wkkgz stelt geen eisen aan een verwerkersovereenkomst (art. 11 gaat over het melden van calamiteiten); het Begz verwijst wel naar deze normen.",
     "Een leverancier die geen persoonsgegevens voor de opdrachtgever verwerkt (bijvoorbeeld bij software in eigen beheer zonder toegang), is geen verwerker."
    ],
    "status": "beoordeeld"
+  },
+  {
+   "id": "D2.P.13",
+   "titel": "Persoonsgegevens alleen gebruiken voor deze opdracht",
+   "domein": "D2",
+   "categorie": "privacy",
+   "eis": "De leverancier is zelf verwerkingsverantwoordelijke. Hij gebruikt de persoonsgegevens die hij van de opdrachtgever krijgt alleen om deze opdracht uit te voeren. Hij verwijdert ze zodra ze daarvoor niet meer nodig zijn, tenzij een wet bewaring verplicht.",
+   "pve_tekst": "Opdrachtnemer is zelf verwerkingsverantwoordelijke. Hij gebruikt de persoonsgegevens die hij van opdrachtgever krijgt alleen om deze opdracht uit te voeren. Hij verwijdert ze zodra ze daarvoor niet meer nodig zijn, tenzij een wet bewaring verplicht.",
+   "eigen_keuze": true,
+   "niveau": "aanbevolen",
+   "moscow": "should",
+   "activatie": "zelf_verantwoordelijk",
+   "verificatie": {
+    "n1": "Afspraak staat in de overeenkomst.",
+    "n2": "Afspraak staat in de overeenkomst.",
+    "n3": "Afspraak staat in de overeenkomst; verwijdering na afloop schriftelijk bevestigd."
+   },
+   "bronnen": [
+    "AVG:5-lid-1-sub-b",
+    "AVG:5-lid-1-sub-e"
+   ],
+   "opmerkingen": [
+    "Nieuw op 28 december 2026 na een LinkedIn-discussie over kerstpakketten: geen verwerker betekent niet dat afspraken over gegevens overbodig zijn. De AVG verplicht deze contractafspraak niet; doelbinding en opslagbeperking gelden wel rechtstreeks voor de leverancier."
+   ],
+   "status": "concept"
   }
  ],
  "eisen_per_bron": {
@@ -54392,7 +54546,8 @@
    "D3.P.05"
   ],
   "AVG:5-lid-1-sub-b": [
-   "D2.AI.04"
+   "D2.AI.04",
+   "D2.P.13"
   ],
   "AVG:28-lid-3-sub-a": [
    "D2.AI.04",
@@ -55706,7 +55861,8 @@
    "D2.P.09"
   ],
   "AVG:5-lid-1-sub-e": [
-   "D2.P.09"
+   "D2.P.09",
+   "D2.P.13"
   ],
   "Archiefwet:12.2": [
    "D2.P.09"

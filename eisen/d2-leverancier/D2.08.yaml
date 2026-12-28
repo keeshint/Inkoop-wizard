@@ -24,7 +24,7 @@ per_niveau:
     Het overzicht vermeldt per toeleverancier ook het beveiligingsniveau en het bewijs daarvan, en wordt jaarlijks
     samen met de opdrachtgever beoordeeld.
 aanvullingen:
-- als: privacy
+- als: verwerker
   tekst: >-
     Een subverwerker wordt alleen ingezet na voorafgaande specifieke of algemene schriftelijke toestemming;
     bij algemene toestemming kan de opdrachtgever bezwaar maken. De subverwerker is gebonden aan dezelfde
@@ -68,6 +68,9 @@ bronnen:
 grondslag_oorspronkelijk: BIO2 5.21.02–5.21.04 | Cbw art. 21 lid 4 | UV 2024/2690 Bijlage 5.1.4 sub g | ISO
   27002:2022 §5.21
 opmerkingen:
+- >-
+  Sinds 28 december 2026 geldt de aanvulling over persoonsgegevens alleen als de leverancier verwerker is of dat nog niet bekend is (vraag Ca;
+  akkoord Kees Hintzbergen).
 - >-
   De aanvulling voor DORA is van 23 december 2026, beoordeeld door Kees Hintzbergen op 24 december 2026.
 status: beoordeeld
