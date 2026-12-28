@@ -1,0 +1,29 @@
+id: D2.P.13
+titel: Persoonsgegevens alleen gebruiken voor deze opdracht
+domein: D2
+categorie: privacy
+eis: >-
+  De leverancier is zelf verwerkingsverantwoordelijke. Hij gebruikt de persoonsgegevens die hij van de opdrachtgever
+  krijgt alleen om deze opdracht uit te voeren. Hij verwijdert ze zodra ze daarvoor niet meer nodig zijn, tenzij een
+  wet bewaring verplicht.
+pve_tekst: >-
+  Opdrachtnemer is zelf verwerkingsverantwoordelijke. Hij gebruikt de persoonsgegevens die hij van opdrachtgever
+  krijgt alleen om deze opdracht uit te voeren. Hij verwijdert ze zodra ze daarvoor niet meer nodig zijn, tenzij een
+  wet bewaring verplicht.
+eigen_keuze: true
+niveau: aanbevolen
+moscow: should
+activatie: zelf_verantwoordelijk
+verificatie:
+  n1: Afspraak staat in de overeenkomst.
+  n2: Afspraak staat in de overeenkomst.
+  n3: Afspraak staat in de overeenkomst; verwijdering na afloop schriftelijk bevestigd.
+bronnen:
+- AVG:5-lid-1-sub-b
+- AVG:5-lid-1-sub-e
+opmerkingen:
+- >-
+  Nieuw op 28 december 2026 na een LinkedIn-discussie over kerstpakketten: geen verwerker betekent niet dat afspraken
+  over gegevens overbodig zijn. De AVG verplicht deze contractafspraak niet; doelbinding en opslagbeperking gelden wel
+  rechtstreeks voor de leverancier.
+status: concept

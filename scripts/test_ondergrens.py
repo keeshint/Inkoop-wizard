@@ -76,7 +76,7 @@ eis([i for i, e in EISEN.items() if any(a["als"] == "nationale_veiligheid" for a
 ONDERWERPEN = {"mfa": "8.5", "autorisaties": "8.3", "logging": "8.15", "back-up": "8.13", "configuratie": "8.9", "kwetsbaarheden": "8.8"}
 MAG_SAMEN = {"kwetsbaarheden": {"D3.MIN.02", "D3.MIN.04"}, "autorisaties": {"D3.S.07", "D3.S.11"}, "logging": {"D3.S.02", "D3.S.12"}}
 for t, n in product(TYPEN, ORDE):
-    alles = selectie(bio2="ja", cbw="ess", privacy="bijzonder", nen7510="ja", abro="nee-nee", ai="nee", locatie_risico="ja", type=t, belangniveau=n)
+    alles = selectie(bio2="ja", cbw="ess", privacy="bijzonder", verwerkersrol="verwerker", nen7510="ja", abro="nee-nee", ai="nee", locatie_risico="ja", type=t, belangniveau=n)
     for naam, nr in ONDERWERPEN.items():
         ids = {i for i in alles if not i.startswith("D1") and f"ISO27002:{nr}" in EISEN[i]["bronnen"]}
         eis(len(ids) == 1 or ids <= MAG_SAMEN.get(naam, set()) and ids, f"{t} {n}: onderwerp {naam} heeft geen of dubbele eisen: {sorted(ids)}")
@@ -185,6 +185,11 @@ oordeel = {c: {i: r["oordeel"] for r in s["regels"] for i in r["eisen"]} for c, 
 eis([oordeel[c]["D2.MIN.05"] for c in ("gibit", "arbit", "awbit", "arbit_cbw")] == ["botst"] * 3 + ["regelt"], "auditrecht: verkeerd oordeel bij de inkoopvoorwaarden")
 eis("D3.P.08" in oordeel["arbit_cbw"], "het addendum hoort de regels van de ARBIT over te nemen")
 eis([c for c, s in IV.items() for r in s["regels"] if r.get("voorbeelden")] == ["arbit_cbw"], "alleen het addendum bij de ARBIT geeft een eigen voorbeeld voor de meldtermijn")
+# 5f7. verwerker of niet (vraag Ca): alleen een verwerker krijgt de verwerkersovereenkomst; rechten van betrokkenen gelden altijd bij persoonsgegevens
+for rol, wel in {"verwerker": {"D2.P.09", "D2.P.12"}, "onbekend": {"D2.P.09", "D2.P.12"}, "geen": {"D2.P.09"}, "zelf": {"D2.P.09", "D2.P.13"}}.items():
+    s = selectie(**{**BASIS, "privacy": "basis"}, verwerkersrol=rol, type="cots", belangniveau="n1")
+    eis(s & {"D2.P.09", "D2.P.12", "D2.P.13"} == wel, f"vraag Ca {rol}: verkeerde privacy-eisen")
+eis(not selectie(**BASIS, verwerkersrol="verwerker", type="cots", belangniveau="n1") & {"D2.P.09", "D2.P.12", "D2.P.13"}, "zonder persoonsgegevens geen privacy-eisen")
 # 5g. geen vrijwillige toepassing van de ABRO meer; elke D1-eis over leveranciers steunt ook buiten de BIO2 op het Cbb waar dat kan
 eis("abro_vrijwillig" not in {q["sleutel"] for s in M["stappen"] for q in s["vragen"]}, "vraag E5 (ABRO vrijwillig) hoort te zijn vervallen")
 for i in ("D1.01", "D1.02", "D1.03", "D1.04", "D1.05", "D1.07", "D1.08", "D1.10"):

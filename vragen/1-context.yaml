@@ -322,7 +322,7 @@ vragen:
     - anders
 - sleutel: privacy
   code: C
-  vraag: Worden persoonsgegevens verwerkt (AVG art. 28)?
+  vraag: Bevat of gebruikt het product of de dienst persoonsgegevens?
   toelichting: >-
     Bijzondere persoonsgegevens zijn bijvoorbeeld gegevens over gezondheid, geloof of etnische afkomst (AVG art. 9). Het BSN
     en strafrechtelijke gegevens horen daar niet bij, maar hebben eigen regels: UAVG art. 46 en art. 31 tot en met 33.
@@ -341,6 +341,46 @@ vragen:
     label: Gewone persoonsgegevens
   - waarde: bijzonder
     label: Bijzondere persoonsgegevens
+- sleutel: verwerkersrol
+  code: Ca
+  vraag: Wat doet de leverancier met die persoonsgegevens?
+  toelichting: >-
+    Niet elke leverancier die persoonsgegevens ziet, is verwerker. Het gaat om wat hij feitelijk doet en wie het doel en de
+    belangrijkste middelen bepaalt (AVG art. 4 en 28; EDPB-richtsnoeren 07/2020, randnummers 76 tot en met 84). Ook als
+    verwerken niet het hoofddoel van de dienst is, kan hij verwerker zijn. Bij twijfel beslist uw privacy officer of
+    functionaris gegevensbescherming mee.
+  lijst: true
+  tonen_als:
+    een_van:
+    - vraag: privacy
+      in:
+      - basis
+      - bijzonder
+    - vraag: nen7510
+      in:
+      - ja
+  vooraf:
+  - als:
+      vraag: type
+      in:
+      - saas
+      - iaas
+      - managed
+    waarde: verwerker
+    reden: Bij SaaS, IaaS en een beheerde dienst staan de gegevens meestal bij de leverancier of kan hij er structureel bij.
+  opties:
+  - waarde: verwerker
+    label: Hij verwerkt ze voor ons of kan er structureel bij
+    toelichting: Bijvoorbeeld hosting, technisch beheer of support met toegang. De leverancier is dan verwerker.
+  - waarde: geen
+    label: Hij kan er niet bij, of hooguit toevallig
+    toelichting: Bijvoorbeeld software in eigen beheer, of een specialist die één keer een fout oplost. Hij is dan geen verwerker.
+  - waarde: zelf
+    label: Hij gebruikt ze voor zijn eigen dienst en bepaalt zelf hoe
+    toelichting: Bijvoorbeeld een taxibedrijf of een bezorgdienst. Hij is dan zelf verwerkingsverantwoordelijke.
+  - waarde: onbekend
+    label: Dat weten we nog niet
+    toelichting: De eisen voor een verwerker blijven staan tot het antwoord bekend is.
 - sleutel: fiscaal
   code: C1
   vraag: Krijgt de leverancier toegang tot fiscale gegevens?

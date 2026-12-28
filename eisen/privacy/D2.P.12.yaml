@@ -20,7 +20,7 @@ aanvullingen:
     De verwerkersovereenkomst regelt ook wat NEN 7510, NEN 7512 en NEN 7513 voor patiëntgegevens vragen.
 niveau: verplicht
 moscow: must
-activatie: privacy
+activatie: verwerker
 verificatie:
   n1: Verwerkersovereenkomst getekend vóór de start.
   n2: Verwerkersovereenkomst beoordeeld door de functionaris gegevensbescherming.
@@ -36,6 +36,9 @@ bronnen:
 - Begz:3
 - Begz:5
 opmerkingen:
+- >-
+  Sinds 28 december 2026 geldt deze eis alleen als de leverancier verwerker is of dat nog niet bekend is (vraag Ca;
+  akkoord Kees Hintzbergen).
 - >-
   De aanvulling voor zorggegevens is op 23 december 2026 verbeterd, beoordeeld door Kees Hintzbergen op 24
   december 2026. De Wkkgz stelt geen eisen aan een verwerkersovereenkomst (art. 11 gaat over het melden van

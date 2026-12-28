@@ -12,7 +12,7 @@ pve_tekst: >-
   rechten worden gelogd. Overzichten van speciale rechten zijn beschikbaar, zodat opdrachtgever ze elk
   kwartaal kan beoordelen.
 aanvullingen:
-- als: privacy
+- als: verwerker
   tekst: >-
     De leverancier heeft alleen toegang tot persoonsgegevens op instructie van de opdrachtgever; elke toegang
     wordt gelogd.
@@ -57,6 +57,9 @@ bronnen:
 - NEN7513:9.2
 grondslag_oorspronkelijk: Cbb art. 11 lid 1 | ISO 27002:2022 §5.14
 opmerkingen:
+- >-
+  Sinds 28 december 2026 geldt de aanvulling over persoonsgegevens alleen als de leverancier verwerker is of dat nog niet bekend is (vraag Ca;
+  akkoord Kees Hintzbergen).
 - >-
   De aanvulling voor zorggegevens is van 23 december 2026, beoordeeld door Kees Hintzbergen op 24 december
   2026. Wkkgz art. 7 gaat over kwaliteitsbewaking en is als bron verwijderd. De jaarlijkse beoordeling van

@@ -19,7 +19,7 @@ invulvelden:
   label: uiterste termijn
   voorbeeld: '24 uur'
 aanvullingen:
-- als: privacy
+- als: verwerker
   tekst: >-
     Bij een (vermoedelijk) datalek bevat de melding ook het soort persoonsgegevens, het aantal betrokkenen en
     een contactpersoon. De opdrachtgever beslist over melding aan de Autoriteit Persoonsgegevens.
@@ -59,6 +59,9 @@ bronnen:
 - CSIR:IP6
 - CSIR:TMe5
 opmerkingen:
+- >-
+  Sinds 28 december 2026 geldt de aanvulling over persoonsgegevens alleen als de leverancier verwerker is of dat nog niet bekend is (vraag Ca;
+  akkoord Kees Hintzbergen).
 - >-
   De CSIR als extra bron voor OT is beoordeeld in het OT-voorstel (besluit Kees Hintzbergen, 24 december
   2026).

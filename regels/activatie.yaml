@@ -75,6 +75,37 @@ regels:
     - vraag: nen7510
       in:
       - ja
+- id: verwerker
+  omschrijving: De leverancier is verwerker, of dat is nog niet vastgesteld (AVG art. 28)
+  voorwaarde:
+    alle:
+    - een_van:
+      - vraag: privacy
+        in:
+        - basis
+        - bijzonder
+      - vraag: nen7510
+        in:
+        - ja
+    - vraag: verwerkersrol
+      in:
+      - verwerker
+      - onbekend
+- id: zelf_verantwoordelijk
+  omschrijving: De leverancier bepaalt zelf doel en middelen en is dus zelf verwerkingsverantwoordelijke
+  voorwaarde:
+    alle:
+    - een_van:
+      - vraag: privacy
+        in:
+        - basis
+        - bijzonder
+      - vraag: nen7510
+        in:
+        - ja
+    - vraag: verwerkersrol
+      in:
+      - zelf
 - id: privacy_bijzonder
   omschrijving: Verwerking van bijzondere persoonsgegevens (waaronder zorggegevens)
   voorwaarde:
