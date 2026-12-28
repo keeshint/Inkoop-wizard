@@ -5,7 +5,7 @@
 # voorbeelden: waarde uit de voorwaarden zelf als voorbeeld bij een invulveld van die eis, in plaats van het algemene voorbeeld.
 # types: alleen tonen bij deze soorten product of dienst.
 status: concept
-gecontroleerd: 25 december 2026
+gecontroleerd: 28 december 2026
 sets:
 - code: gibit
   naam: GIBIT 2025
@@ -130,7 +130,7 @@ sets:
     Die moeten er dan wel zijn: de eisen uit deze tool vullen dat in.
   regels:
   - {eisen: [D2.08], artikel: "4.2", oordeel: regelt, tekst: "Uitbesteden aan een derde mag alleen met schriftelijke instemming vooraf. Informatie over de beveiliging van die derde staat er niet."}
-  - {eisen: [D2.MIN.05], artikel: "6", oordeel: regelt, tekst: "De provincie mag de prestatie laten toetsen, zonder dat een aanleiding nodig is. Onderzoek bij de leverancier zelf staat er niet."}
+  - {eisen: [D2.MIN.05], artikel: "6", oordeel: lichter, tekst: "De provincie mag de prestatie laten toetsen, zonder dat een aanleiding nodig is. Onderzoek bij de leverancier zelf staat er niet."}
   - {eisen: [D2.13], artikel: "5.1", oordeel: lichter, tekst: "Geheimhouding geldt ook na afloop, met een boete van 5.000 euro per geval. Training van personeel staat er niet."}
   - {eisen: [D2.17], artikel: "10.3", oordeel: regelt, tekst: "De leverancier meldt direct als faillissement, surseance, staking of een wijziging in de zeggenschap optreedt of te voorzien is."}
   - {eisen: [D2.P.12], artikel: "5a", oordeel: regelt, tekst: "Verwerking gebeurt alleen op schriftelijke instructie en met een verwerkersovereenkomst."}
@@ -141,15 +141,18 @@ sets:
     De overeenkomst gaat voor op de AWVODI (art. 2.3). De AWVODI-2018 is voor diensten in het algemeen en stamt van voor de Cbw: er is geen
     algemene incidentmelding, geen auditrecht en geen exitregeling. Koopt u IT, kijk dan of de AWBIT-2023 beter past.
   regels:
-  - {eisen: [D2.MIN.01], artikel: "2.1", oordeel: regelt, tekst: "Algemene voorwaarden van de leverancier zijn uitgesloten."}
-  - {eisen: [D2.MIN.03], artikel: "12.7", oordeel: lichter, tekst: "De leverancier meldt alleen incidenten met persoonsgegevens in zijn eigen systemen, onverwijld. Andere incidenten en kwetsbaarheden staan er niet."}
+  - {eisen: [D2.MIN.01], artikel: "2.1 en 13.1", oordeel: regelt, tekst: "Algemene voorwaarden van de leverancier zijn uitgesloten. Zijn personeel houdt zich bij werk voor de opdrachtgever aan de normen voor informatieveiligheid die in de overeenkomst staan. Die moeten er dus wel in staan."}
+  - {eisen: [D2.MIN.03], artikel: "12.7", oordeel: lichter, tekst: "De leverancier meldt incidenten onverwijld, maar alleen als hij persoonsgegevens verwerkt in systemen die niet bij de opdrachtgever staan. Andere incidenten en kwetsbaarheden staan er niet."}
   - {eisen: [D2.MIN.06], artikel: "11.4", oordeel: lichter, tekst: "Gegevens worden op verzoek binnen 10 werkdagen na afloop ter beschikking gesteld. Vernietigen, formaat en overstap zijn niet geregeld."}
   - {eisen: [D2.08], artikel: "7.1", oordeel: regelt, tekst: "Derden mogen alleen met schriftelijke toestemming worden ingezet. Informatie over hun beveiliging staat er niet."}
   - {eisen: [D2.05], artikel: "13.2 en 13.3", oordeel: regelt, tekst: "De opdrachtgever kan een VOG vragen en personeel laten onderzoeken."}
   - {eisen: [D2.13], artikel: "11", oordeel: lichter, tekst: "Geheimhouding is geregeld. Training van personeel staat er niet."}
   - {eisen: [D2.17], artikel: "20.4", oordeel: lichter, tekst: "Bij onder meer surseance, faillissement of een fusie mag de opdrachtgever direct ontbinden. De leverancier hoeft het volgens dit artikel niet zelf te melden."}
-  - {eisen: [D2.P.09], artikel: "12.6", oordeel: regelt, tekst: "De leverancier helpt bij verzoeken van betrokkenen en verwijst hen door naar de opdrachtgever."}
-  - {eisen: [D2.P.12], artikel: "12.2 en 12.3", oordeel: regelt, tekst: "Zo nodig sluiten partijen een aparte verwerkersovereenkomst; die gaat dan voor."}
+  - {eisen: [D2.P.09], artikel: "12.6", oordeel: lichter, tekst: "De leverancier helpt op verzoek zo spoedig mogelijk en verwijst betrokkenen door naar de opdrachtgever. Functies om verzoeken zelf af te handelen en het verwijderen na de bewaartermijn staan er niet."}
+  - {eisen: [D2.P.12], artikel: "12.1 tot en met 12.3", oordeel: lichter, tekst: "Verwerkt de leverancier persoonsgegevens voor de opdrachtgever, dan is hij verwerker en is hij bereid een aparte verwerkersovereenkomst te sluiten. Die gaat dan voor. Sluit haar ook echt: verwerking op schriftelijke instructie staat er niet."}
+  - {eisen: [D2.MIN.02], artikel: "9.1", oordeel: lichter, tekst: "Beide partijen wijzen een contactpersoon aan voor de uitvoering. Een aanspreekpunt voor informatiebeveiliging staat er niet."}
+  - {eisen: [D2.MIN.05], artikel: "4.1", oordeel: lichter, tekst: "De opdrachtgever mag de diensten keuren of laten keuren, en de leverancier werkt mee. Onderzoek naar de beveiliging bij de leverancier zelf staat er niet."}
+  - {eisen: [D2.P.13], artikel: "12.3", oordeel: lichter, tekst: "De leverancier gebruikt persoonsgegevens alleen om de overeenkomst uit te voeren. Verwijderen staat er niet."}
 - code: awiv
   naam: AWIV-2018
   link: https://lokaleregelgeving.overheid.nl/CVDR611304/1
@@ -160,4 +163,6 @@ sets:
   - {eisen: [D2.MIN.01], artikel: "2.1", oordeel: regelt, tekst: "Algemene voorwaarden van de leverancier zijn uitgesloten."}
   - {eisen: [D2.13], artikel: "8.1 en 8.2", oordeel: lichter, tekst: "Geheimhouding is geregeld. Training van personeel staat er niet."}
   - {eisen: [D2.17], artikel: "15.3", oordeel: lichter, tekst: "Bij onder meer surseance, faillissement of een fusie mag de koper direct ontbinden. De leverancier hoeft het volgens dit artikel niet zelf te melden."}
-  - {eisen: [D2.P.12], artikel: "4.5", oordeel: regelt, tekst: "De leverancier is bereid een aparte verwerkersovereenkomst te sluiten; die gaat dan voor."}
+  - {eisen: [D2.P.12], artikel: "4.5", oordeel: lichter, tekst: "De leverancier houdt zich aan de AVG en is bereid een aparte verwerkersovereenkomst te sluiten. Die gaat dan voor. Sluit haar ook echt: verwerking op schriftelijke instructie staat er niet."}
+  - {eisen: [D2.MIN.02], artikel: "6.1", oordeel: lichter, tekst: "Beide partijen wijzen een contactpersoon aan voor de uitvoering. Een aanspreekpunt voor informatiebeveiliging staat er niet."}
+  - {eisen: [D3.OT.04], artikel: "17.1", oordeel: lichter, tekst: "De leverancier geeft op verzoek documentatie over de eigenschappen en het gebruik. Netwerktekeningen, configuratie en bijwerken na een wijziging staan er niet."}
